@@ -1,0 +1,660 @@
+{
+  "date": "2026-11-29",
+  "lang": "es",
+  "level": "A1",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": null
+    },
+    "culture": {
+      "text": null,
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-11-29",
+    "level": "A1",
+    "word": {
+      "text": "feliz",
+      "level": "A1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/feˈliθ/",
+      "meaning": "que siente alegría",
+      "meaning_fr": "heureux",
+      "example": "Estoy feliz de verte.",
+      "anki_answer": "feliz",
+      "tags": [
+        "sentimientos"
+      ],
+      "key": "f53ddc6673ee0a688c8bf853db7d0de127bb3040",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "mucho gusto",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "se usa al conocer a alguien",
+      "meaning_fr": "enchanté",
+      "example": "Mucho gusto, soy Lucía.",
+      "anki_answer": "mucho gusto",
+      "tags": [
+        "saludos"
+      ],
+      "key": "538fe13b1947bc2172d5b51992fb34f50d40e8cb",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "mercado",
+      "aliases": [
+        "mercado",
+        "mercados"
+      ],
+      "level": "A1",
+      "meaning": "un lugar donde se compra y vende",
+      "meaning_fr": "marché",
+      "period": "General",
+      "theme": "Economía",
+      "example": "El mercado abría al amanecer.",
+      "tags": [
+        "economía"
+      ],
+      "key": "a41a2540df1ea944ab78c56eedc4bb48fc2235c0",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "f53ddc6673ee0a688c8bf853db7d0de127bb3040",
+      "kind": "word",
+      "level": "A1",
+      "text": "feliz",
+      "meaning": "que siente alegría",
+      "meaning_fr": "heureux",
+      "example": "Estoy feliz de verte.",
+      "phonetic": "/feˈliθ/",
+      "anki_answer": "feliz",
+      "tags": [
+        "sentimientos"
+      ]
+    },
+    {
+      "key": "538fe13b1947bc2172d5b51992fb34f50d40e8cb",
+      "kind": "expression",
+      "level": "A1",
+      "text": "mucho gusto",
+      "meaning": "se usa al conocer a alguien",
+      "meaning_fr": "enchanté",
+      "example": "Mucho gusto, soy Lucía.",
+      "phonetic": "",
+      "anki_answer": "mucho gusto",
+      "tags": [
+        "saludos"
+      ]
+    },
+    {
+      "key": "a41a2540df1ea944ab78c56eedc4bb48fc2235c0",
+      "kind": "history",
+      "level": "A1",
+      "text": "mercado",
+      "meaning": "un lugar donde se compra y vende",
+      "meaning_fr": "marché",
+      "example": "El mercado abría al amanecer.",
+      "phonetic": "",
+      "anki_answer": "marché",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "09a3a28ecc3dd5c62288d03cb4fd65498cef00f8",
+      "kind": "word",
+      "level": "A2",
+      "text": "aeropuerto",
+      "meaning": "un lugar donde aterrizan y despegan aviones",
+      "meaning_fr": "aéroport",
+      "example": "El aeropuerto está a diez kilómetros.",
+      "phonetic": "/aeɾoˈpweɾto/",
+      "anki_answer": "aeropuerto",
+      "tags": [
+        "viajes"
+      ]
+    },
+    {
+      "key": "7500077f90b5b9bfc87c8d02082b190a0caea3a1",
+      "kind": "expression",
+      "level": "A2",
+      "text": "tener suerte",
+      "meaning": "ser afortunado",
+      "meaning_fr": "avoir de la chance",
+      "example": "Tuvimos suerte con el tiempo.",
+      "phonetic": "",
+      "anki_answer": "tener suerte",
+      "tags": [
+        "suerte"
+      ]
+    },
+    {
+      "key": "4204ed4ec3e181f73f9b5beb0f55b52294ee822f",
+      "kind": "history",
+      "level": "A2",
+      "text": "alcalde",
+      "meaning": "la autoridad principal de un municipio",
+      "meaning_fr": "maire",
+      "example": "El alcalde abrió el mercado.",
+      "phonetic": "",
+      "anki_answer": "maire",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "a7c0ee55440f29be3a2d056ef0720e51ae108157",
+      "kind": "word",
+      "level": "B1",
+      "text": "campesino",
+      "meaning": "una persona que trabaja la tierra",
+      "meaning_fr": "paysan",
+      "example": "El campesino pagaba impuestos.",
+      "phonetic": "/kampeˈsino/",
+      "anki_answer": "campesino",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "6e32d0e1e6fe49e41a1e188aa5833cecb39344b3",
+      "kind": "expression",
+      "level": "B1",
+      "text": "salir a la luz",
+      "meaning": "hacerse público",
+      "meaning_fr": "voir le jour",
+      "example": "El documento salió a la luz.",
+      "phonetic": "",
+      "anki_answer": "salir a la luz",
+      "tags": [
+        "información"
+      ]
+    },
+    {
+      "key": "cb6df9c1fe07670b7a5cc8ceaff131de713e0496",
+      "kind": "history",
+      "level": "B1",
+      "text": "tratado",
+      "meaning": "un acuerdo formal entre Estados",
+      "meaning_fr": "traité",
+      "example": "El tratado puso fin a la guerra.",
+      "phonetic": "",
+      "anki_answer": "traité",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "e227dc3976f05780285613978f384bc52a3eaa0f",
+      "kind": "word",
+      "level": "B2",
+      "text": "sociedad",
+      "meaning": "un grupo de personas que viven juntas",
+      "meaning_fr": "société",
+      "example": "La sociedad cambió con la industria.",
+      "phonetic": "/soθjeˈðað/",
+      "anki_answer": "sociedad",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "d705cdb7c1b7aab8ebd1375a511a4c30c1d8d704",
+      "kind": "expression",
+      "level": "B2",
+      "text": "pasar factura",
+      "meaning": "tener consecuencias negativas",
+      "meaning_fr": "se faire sentir",
+      "example": "La guerra pasó factura a la economía.",
+      "phonetic": "",
+      "anki_answer": "pasar factura",
+      "tags": [
+        "consecuencias"
+      ]
+    },
+    {
+      "key": "44bb0adde2837016785aba77e65dba8105766eb1",
+      "kind": "history",
+      "level": "B2",
+      "text": "excavación",
+      "meaning": "la acción de desenterrar restos antiguos",
+      "meaning_fr": "fouille",
+      "example": "La excavación reveló un templo.",
+      "phonetic": "",
+      "anki_answer": "fouille",
+      "tags": [
+        "ciencia"
+      ]
+    },
+    {
+      "key": "5d5aee67df9726fbacea0bfaa4a5ca3833d9a027",
+      "kind": "word",
+      "level": "C1",
+      "text": "arqueología",
+      "meaning": "el estudio de sociedades pasadas mediante restos materiales",
+      "meaning_fr": "archéologie",
+      "example": "La arqueología descubrió la ciudad antigua.",
+      "phonetic": "/aɾkeoloˈχia/",
+      "anki_answer": "arqueología",
+      "tags": [
+        "ciencia"
+      ]
+    },
+    {
+      "key": "cd7ce59e52bd12b86df9432d9d08c68fd3c7c309",
+      "kind": "expression",
+      "level": "C1",
+      "text": "extraer conclusiones",
+      "meaning": "obtener conclusiones de los datos",
+      "meaning_fr": "tirer des conclusions",
+      "example": "Extrajeron conclusiones del censo.",
+      "phonetic": "",
+      "anki_answer": "extraer conclusiones",
+      "tags": [
+        "análisis"
+      ]
+    },
+    {
+      "key": "faf456de8df15ca38819a7441e6a477fa055cdf9",
+      "kind": "history",
+      "level": "C1",
+      "text": "urbanización",
+      "meaning": "el crecimiento de las ciudades",
+      "meaning_fr": "urbanisation",
+      "example": "La urbanización transformó el campo.",
+      "phonetic": "",
+      "anki_answer": "urbanisation",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "71a53dcd7da6616ae88b96622b5b3b426555b49c",
+      "kind": "word",
+      "level": "C2",
+      "text": "discontinuidad",
+      "meaning": "una ruptura en la continuidad de un proceso",
+      "meaning_fr": "discontinuité",
+      "example": "La novela subrayó la discontinuidad histórica.",
+      "phonetic": "/diskontiˈnuiðað/",
+      "anki_answer": "discontinuidad",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "cef93c7557f77b66e7bfa4f40ba565b26d2f0eff",
+      "kind": "expression",
+      "level": "C2",
+      "text": "elaborar una hipótesis",
+      "meaning": "formular una hipótesis fundamentada",
+      "meaning_fr": "élaborer une hypothèse",
+      "example": "Elaboraron una hipótesis nueva.",
+      "phonetic": "",
+      "anki_answer": "elaborar una hipótesis",
+      "tags": [
+        "ciencia"
+      ]
+    },
+    {
+      "key": "9131d0f351f7c2a8c003e4a0ddbaac1977764325",
+      "kind": "history",
+      "level": "C2",
+      "text": "teleología",
+      "meaning": "la explicación de los hechos por su finalidad",
+      "meaning_fr": "téléologie",
+      "example": "La teleología veía el imperio como un destino.",
+      "phonetic": "",
+      "anki_answer": "téléologie",
+      "tags": [
+        "cultura"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “feliz”?",
+      "options": [
+        "archéologie",
+        "aéroport",
+        "discontinuité",
+        "heureux"
+      ],
+      "answer": "heureux",
+      "item_key": "f53ddc6673ee0a688c8bf853db7d0de127bb3040"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: ____ gusto",
+      "options": [
+        "conclusiones",
+        "elaborar",
+        "extraer",
+        "factura"
+      ],
+      "answer": "mucho",
+      "item_key": "538fe13b1947bc2172d5b51992fb34f50d40e8cb"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “mercado”?",
+      "options": [
+        "Antigüedad",
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "a41a2540df1ea944ab78c56eedc4bb48fc2235c0"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “aeropuerto”?",
+      "options": [
+        "archéologie",
+        "aéroport",
+        "discontinuité",
+        "heureux"
+      ],
+      "answer": "aéroport",
+      "item_key": "09a3a28ecc3dd5c62288d03cb4fd65498cef00f8"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: tener ____",
+      "options": [
+        "conclusiones",
+        "elaborar",
+        "extraer",
+        "factura"
+      ],
+      "answer": "suerte",
+      "item_key": "7500077f90b5b9bfc87c8d02082b190a0caea3a1"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “alcalde”?",
+      "options": [
+        "Antigüedad",
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Edad Media",
+      "item_key": "4204ed4ec3e181f73f9b5beb0f55b52294ee822f"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “campesino”?",
+      "options": [
+        "archéologie",
+        "aéroport",
+        "discontinuité",
+        "heureux"
+      ],
+      "answer": "paysan",
+      "item_key": "a7c0ee55440f29be3a2d056ef0720e51ae108157"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: ____ a la luz",
+      "options": [
+        "conclusiones",
+        "elaborar",
+        "extraer",
+        "factura"
+      ],
+      "answer": "salir",
+      "item_key": "6e32d0e1e6fe49e41a1e188aa5833cecb39344b3"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “tratado”?",
+      "options": [
+        "Antigüedad",
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "cb6df9c1fe07670b7a5cc8ceaff131de713e0496"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “sociedad”?",
+      "options": [
+        "archéologie",
+        "aéroport",
+        "discontinuité",
+        "heureux"
+      ],
+      "answer": "société",
+      "item_key": "e227dc3976f05780285613978f384bc52a3eaa0f"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: pasar ____",
+      "options": [
+        "conclusiones",
+        "elaborar",
+        "extraer",
+        "factura"
+      ],
+      "answer": "factura",
+      "item_key": "d705cdb7c1b7aab8ebd1375a511a4c30c1d8d704"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “excavación”?",
+      "options": [
+        "Antigüedad",
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Antigüedad",
+      "item_key": "44bb0adde2837016785aba77e65dba8105766eb1"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “arqueología”?",
+      "options": [
+        "archéologie",
+        "aéroport",
+        "discontinuité",
+        "heureux"
+      ],
+      "answer": "archéologie",
+      "item_key": "5d5aee67df9726fbacea0bfaa4a5ca3833d9a027"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: extraer ____",
+      "options": [
+        "conclusiones",
+        "elaborar",
+        "extraer",
+        "factura"
+      ],
+      "answer": "conclusiones",
+      "item_key": "cd7ce59e52bd12b86df9432d9d08c68fd3c7c309"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “urbanización”?",
+      "options": [
+        "Antigüedad",
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "faf456de8df15ca38819a7441e6a477fa055cdf9"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “discontinuidad”?",
+      "options": [
+        "archéologie",
+        "aéroport",
+        "discontinuité",
+        "heureux"
+      ],
+      "answer": "discontinuité",
+      "item_key": "71a53dcd7da6616ae88b96622b5b3b426555b49c"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: elaborar una ____",
+      "options": [
+        "conclusiones",
+        "elaborar",
+        "extraer",
+        "factura"
+      ],
+      "answer": "hipótesis",
+      "item_key": "cef93c7557f77b66e7bfa4f40ba565b26d2f0eff"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “teleología”?",
+      "options": [
+        "Antigüedad",
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "9131d0f351f7c2a8c003e4a0ddbaac1977764325"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 0,
+    "total": 6,
+    "origins": {},
+    "source_count": 0,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-11-29.json"
+  }
+}

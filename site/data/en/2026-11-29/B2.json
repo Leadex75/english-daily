@@ -1,0 +1,861 @@
+{
+  "date": "2026-11-29",
+  "lang": "en",
+  "level": "B2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 35,
+        "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+        "source": "The Guardian - World news",
+        "source_id": "guardian_world",
+        "category": "news",
+        "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+        "published_at": "2026-11-28T18:44:41",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 473,
+        "duration_sec": null,
+        "body_text": "Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of the UN human rights chief. Albanese, an Italian national, went to Costa Rica to receive an honorary doctorate from the University of Costa Rica.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "103290a787b54ad7080b94cf11149ce43ac9ec67",
+        "summary": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of the UN human rights chief. Albanese, an Italian national, went to Costa Rica to receive an honorary doctorate from the University of Costa Rica. She was stopped at the airport in San José on Thursday and not allowed to enter the country, and was only transferred to a hotel on Saturday, shortly before her departure for Mexico.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country — The Guardian - World news",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/world/rss",
+        "reading_time_min": 3
+      },
+      "audio": {
+        "id": 4,
+        "title": "8am ET, November 29 | The latest headlines from NPR",
+        "source": "NPR News Now",
+        "source_id": "npr_news_now",
+        "category": "news",
+        "url": "",
+        "published_at": "2026-11-29T13:09:35",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 23,
+        "duration_sec": 280,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/b065c5c7-f2e0-41a5-a9f0-6f9e1d5b8cb4/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_cF9mX3NraXA9aSAg_05f5bf38249613a3c3a2269c0c67e9fa_4587136.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=b065c5c7-f2e0-41a5-a9f0-6f9e1d5b8cb4&feed=O9WlY7a5&t=podcast&e=nx-s1-20261129-0800-long&p=500005&d=280&size=4586729&hash_redirect=1&x-total-bytes=4587136&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_332__986ce290acebbd3a8c5c966a3f7c27651e46be12",
+        "description": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "af56a3614421bebad290b71dd675429b71e854ac",
+        "summary": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "8am ET, November 29 | The latest headlines from NPR — NPR News Now",
+        "duration_formatted": "4:40",
+        "source_url": "https://feeds.npr.org/500005/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": {
+        "id": 49,
+        "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
+        "source": "The Guardian - Science",
+        "source_id": "guardian_science",
+        "category": "culture",
+        "url": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
+        "published_at": "2026-11-29T07:00:03",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "C1",
+        "word_count": 992,
+        "duration_sec": null,
+        "body_text": "European leaders are to make a historic decision on whether to launch the continent’s first human space-flight programme. Ministers will meet in Rome on 15 December to decide whether to give the green light to a programme that will ultimately cost €10bn (£8.4bn) and aim to cut Europe’s dependence on the US for getting astronauts into space.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "248dbcd16f36e38ad26fbef6c448a127655dd2ca",
+        "summary": "Ministers will vote on €10bn space project in hopes of ending reliance on US to get astronauts into space European leaders are to make a historic decision on whether to launch the continent’s first human space-flight programme. Ministers will meet in Rome on 15 December to decide whether to give the green light to a programme that will ultimately cost €10bn (£8.4bn) and aim to cut Europe’s dependence on the US for getting astronauts into space.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: C1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "‘Historic moment’ as Europe to decide on continent’s first human space programme — The Guardian - Science",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/science/rss",
+        "reading_time_min": 5
+      },
+      "audio": {
+        "id": 1001320569,
+        "title": "Princess of Mars - Chapter 02",
+        "source": "LibriVox (culture)",
+        "source_id": "librivox_culture",
+        "category": "culture",
+        "url": "https://librivox.org/a-princess-of-mars-by-edgar-rice-burroughs/",
+        "published_at": "2026-11-29T13:59:56",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 76,
+        "duration_sec": 582,
+        "body_text": null,
+        "audio_url": "https://www.archive.org/download/princess_of_mars_librivox/princess_of_mars_02_burroughs_64kb.mp3",
+        "description": "Princess of Mars by . Part One of Edgar Rice Burroughs’s Mars-Series. Easy, swank, pulp read about an omnipotent gentleman teleported to Mars, finding an outlandish society of ape-, tree- and lizardmen, red-, white-, yellowmen, brains on legs, strange bastions and curious apparatuses, where the strongest survives and women are needy beauties to be saved. How can something be so platitudinous and a",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "9eee910e728bf74258396824b621023649cd3dc8",
+        "summary": "Princess of Mars by . Part One of Edgar Rice Burroughs’s Mars-Series. Easy, swank, pulp read about an omnipotent gentleman teleported to Mars, finding an outlandish society of ape-, tree- and lizardmen, red-, white-, yellowmen, brains on legs, strange bastions and curious apparatuses, where the strongest survives and women are needy beauties to be saved. How can something be so platitudinous and a",
+        "origin": "reserve",
+        "badges": [
+          "Reserve · LibriVox (culture)"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Princess of Mars - Chapter 02 — LibriVox (culture)",
+        "duration_formatted": "9:42",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": {
+        "id": 1444121279,
+        "title": "Chronicles of Canada Volume 02 - Mariner of St. Malo: A Chronicle of the Voyages of Jacques Cartier - THE FIRST VOYAGE--THE GULF OF ST LAWRENCE",
+        "source": "LibriVox (history & biography)",
+        "source_id": "librivox_history",
+        "category": "history",
+        "url": "https://librivox.org/the-mariner-of-st-malo-a-chronicle-of-the-voyages-of-jacques-cartier/",
+        "published_at": "2026-11-29T13:59:37",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 95,
+        "duration_sec": 1144,
+        "body_text": null,
+        "audio_url": "https://www.archive.org/download/jacques_cartier/cartier_03_leacock_64kb.mp3",
+        "description": "Chronicles of Canada Volume 02 - Mariner of St. Malo: A Chronicle of the Voyages of Jacques Cartier by . Jacques Cartier grew up as a sailor, married well and became an agent of exploration for King Francis I of France. In April, 1534, he sailed for the New World. Before sailing, his men took an oath that they would “behave themselves truly and faithfully in the service of the Most Christian King.",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "635bbb0893b79288c5f635d6f209ddc18f4e6578",
+        "summary": "Chronicles of Canada Volume 02 - Mariner of St. Malo: A Chronicle of the Voyages of Jacques Cartier by . Jacques Cartier grew up as a sailor, married well and became an agent of exploration for King Francis I of France. In April, 1534, he sailed for the New World. Before sailing, his men took an oath that they would “behave themselves truly and faithfully in the service of the Most Christian King.",
+        "origin": "reserve",
+        "badges": [
+          "Reserve · LibriVox (history & biography)"
+        ],
+        "periods": [
+          "Middle Ages"
+        ],
+        "themes": [
+          "Politics"
+        ],
+        "history_terms": [
+          {
+            "text": "king",
+            "aliases": [
+              "king",
+              "monarch"
+            ],
+            "level": "A1",
+            "meaning": "a man who rules a kingdom",
+            "meaning_fr": "roi",
+            "period": "Middle Ages",
+            "theme": "Politics",
+            "example": "The king lived in a castle.",
+            "tags": [
+              "people"
+            ]
+          }
+        ],
+        "alt_text": "Chronicles of Canada Volume 02 - Mariner of St. Malo: A Chronicle of the Voyages of Jacques Cartier - THE FIRST VOYAGE--THE GULF OF ST LAWRENCE — LibriVox (history & biography)",
+        "duration_formatted": "19:04",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
+    }
+  },
+  "phrase": {
+    "date": "2026-11-29",
+    "level": "B2",
+    "word": {
+      "text": "decline",
+      "level": "B2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/dɪˈklaɪn/",
+      "meaning": "politely refuse something",
+      "meaning_fr": "refuser poliment",
+      "example": "She declined the invitation.",
+      "anki_answer": "refuser",
+      "tags": [
+        "polite"
+      ],
+      "key": "50fc738342a2ad3a170a864cf08ac75a4e779a89",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/dɪˈklaɪn/",
+        "definitions": [
+          "Downward movement, fall.",
+          "A sloping downward, e.g. of a hill or road.",
+          "A weakening.",
+          "A reduction or diminution of activity."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/decline-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"ib-colon sense-qualifier-colon\" about=\"#mwt16\">:</span> <a rel=\"mw:WikiLink\" href=\"/wiki/downward\" title=\"downward\">Downward</a> <a rel=\"mw:WikiLink\" href=\"/wiki/movement\" title=\"movement\">movement</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/fall\" title=\"fall\">fall</a>.",
+          "<span class=\"ib-colon sense-qualifier-colon\" about=\"#mwt19\">:</span> A <a rel=\"mw:WikiLink\" href=\"/wiki/sloping\" title=\"sloping\">sloping</a> <a rel=\"mw:WikiLink\" href=\"/wiki/downward\" title=\"downward\">downward</a>, e.g. of a hill or road.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/deterioration\" title=\"deterioration\">deterioration</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/condition\" title=\"condition\">condition</a>; a <a rel=\"mw:WikiLink\" href=\"/wiki/weakening\" title=\"weakening\">weakening</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/worsening\" title=\"worsening\">worsening</a>.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/reduction\" title=\"reduction\">reduction</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/diminution\" title=\"diminution\">diminution</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/activity\" title=\"activity\">activity</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/prevalence\" title=\"prevalence\">prevalence</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/quantity\" title=\"quantity\">quantity</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "speak your mind",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "say what you really think",
+      "meaning_fr": "dire ce que l'on pense",
+      "example": "She is not afraid to speak her mind.",
+      "anki_answer": "dire pensée",
+      "tags": [
+        "communication"
+      ],
+      "key": "5b96ef7d7f62633141c2d7c23d64427dc28aa8ab",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "factory",
+      "aliases": [
+        "factory",
+        "factories"
+      ],
+      "level": "B2",
+      "meaning": "a building where goods are made",
+      "meaning_fr": "usine",
+      "period": "19th century",
+      "theme": "Economy",
+      "example": "The factory employed hundreds of people.",
+      "tags": [
+        "work"
+      ],
+      "key": "9634d6c7047039631c2b2f7ede5e1c1c53befe73",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "cd8e4ef76d4b68bc592c9a8527068d8929e2f65a",
+      "kind": "word",
+      "level": "A1",
+      "text": "happy",
+      "meaning": "feeling good and pleased",
+      "meaning_fr": "heureux",
+      "example": "I am happy to see you.",
+      "phonetic": "/ˈhæpi/",
+      "anki_answer": "heureux",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "key": "a70eded93fdff121e8fe1ea1f77624701fb1ac14",
+      "kind": "expression",
+      "level": "A1",
+      "text": "look for",
+      "meaning": "try to find something",
+      "meaning_fr": "chercher",
+      "example": "I am looking for my keys.",
+      "phonetic": "",
+      "anki_answer": "chercher",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "763b3ad193bc922655753057398e1ea35c45d9fb",
+      "kind": "history",
+      "level": "A1",
+      "text": "name",
+      "meaning": "what a person or place is called",
+      "meaning_fr": "nom",
+      "example": "The city changed its name.",
+      "phonetic": "",
+      "anki_answer": "nom",
+      "tags": [
+        "language"
+      ]
+    },
+    {
+      "key": "68d0c7340ccd3c1dc903c8b456f57f1fc9127d45",
+      "kind": "word",
+      "level": "A2",
+      "text": "airport",
+      "meaning": "a place where aircraft land and take off",
+      "meaning_fr": "aéroport",
+      "example": "The airport is ten kilometres away.",
+      "phonetic": "/ˈer.pɔːrt/",
+      "anki_answer": "aéroport",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "key": "8a8db391b308a397e4e937a1f8b41acbe181d93c",
+      "kind": "expression",
+      "level": "A2",
+      "text": "take off",
+      "meaning": "remove clothing",
+      "meaning_fr": "enlever",
+      "example": "He took off his hat indoors.",
+      "phonetic": "",
+      "anki_answer": "enlever",
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "key": "a04d587b87f0133e960e532bf36afb9e59540363",
+      "kind": "history",
+      "level": "A2",
+      "text": "chronicler",
+      "meaning": "a person who writes about past events",
+      "meaning_fr": "chroniqueur",
+      "example": "The chronicler recorded the battle.",
+      "phonetic": "",
+      "anki_answer": "chroniqueur",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "key": "7349f24ed2b76acd5f3fed884a7af762a13b851b",
+      "kind": "word",
+      "level": "B1",
+      "text": "apprentice",
+      "meaning": "a young person learning a trade",
+      "meaning_fr": "apprenti",
+      "example": "The apprentice worked with a master carpenter.",
+      "phonetic": "/əˈprentɪs/",
+      "anki_answer": "apprenti",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "cf69686e595038924f4b18074cac7ebb2b37ea17",
+      "kind": "expression",
+      "level": "B1",
+      "text": "set up",
+      "meaning": "establish or arrange something",
+      "meaning_fr": "mettre en place",
+      "example": "They set up a small company.",
+      "phonetic": "",
+      "anki_answer": "mettre en place",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "99b03a37783a231cd9fae7437533780d5e819387",
+      "kind": "history",
+      "level": "B1",
+      "text": "siege",
+      "meaning": "a military blockade of a town",
+      "meaning_fr": "siège",
+      "example": "The siege lasted three months.",
+      "phonetic": "",
+      "anki_answer": "siège",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "50fc738342a2ad3a170a864cf08ac75a4e779a89",
+      "kind": "word",
+      "level": "B2",
+      "text": "decline",
+      "meaning": "politely refuse something",
+      "meaning_fr": "refuser poliment",
+      "example": "She declined the invitation.",
+      "phonetic": "/dɪˈklaɪn/",
+      "anki_answer": "refuser",
+      "tags": [
+        "polite"
+      ]
+    },
+    {
+      "key": "5b96ef7d7f62633141c2d7c23d64427dc28aa8ab",
+      "kind": "expression",
+      "level": "B2",
+      "text": "speak your mind",
+      "meaning": "say what you really think",
+      "meaning_fr": "dire ce que l'on pense",
+      "example": "She is not afraid to speak her mind.",
+      "phonetic": "",
+      "anki_answer": "dire pensée",
+      "tags": [
+        "communication"
+      ]
+    },
+    {
+      "key": "9634d6c7047039631c2b2f7ede5e1c1c53befe73",
+      "kind": "history",
+      "level": "B2",
+      "text": "factory",
+      "meaning": "a building where goods are made",
+      "meaning_fr": "usine",
+      "example": "The factory employed hundreds of people.",
+      "phonetic": "",
+      "anki_answer": "usine",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "cbe30902759c094637f66856e0f862c34152af09",
+      "kind": "word",
+      "level": "C1",
+      "text": "anticipate",
+      "meaning": "expect something and prepare for it",
+      "meaning_fr": "anticiper",
+      "example": "We anticipated the demand.",
+      "phonetic": "/ænˈtɪsɪpeɪt/",
+      "anki_answer": "anticiper",
+      "tags": [
+        "planning"
+      ]
+    },
+    {
+      "key": "8511ec457140fe706ee7b72079183d46790c971d",
+      "kind": "expression",
+      "level": "C1",
+      "text": "in the limelight",
+      "meaning": "receiving a lot of public attention",
+      "meaning_fr": "sous les feux de la rampe",
+      "example": "The actor has been in the limelight lately.",
+      "phonetic": "",
+      "anki_answer": "feux rampe",
+      "tags": [
+        "fame"
+      ]
+    },
+    {
+      "key": "9e044e374b3bdceb18ded6222e3e5c7bd30f16f7",
+      "kind": "history",
+      "level": "C1",
+      "text": "chronology",
+      "meaning": "the arrangement of events in time order",
+      "meaning_fr": "chronologie",
+      "example": "The chronology was based on inscriptions.",
+      "phonetic": "",
+      "anki_answer": "chronologie",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "05ca4db34a2e2c7ad4381514748278430386c4da",
+      "kind": "word",
+      "level": "C2",
+      "text": "paradigm",
+      "meaning": "a model or pattern of thought",
+      "meaning_fr": "paradigme",
+      "example": "The discovery created a new paradigm.",
+      "phonetic": "/ˈpærədaɪm/",
+      "anki_answer": "paradigme",
+      "tags": [
+        "ideas"
+      ]
+    },
+    {
+      "key": "8ae0f64f137a8ff7d86729fad536f0f6d62fc93e",
+      "kind": "expression",
+      "level": "C2",
+      "text": "hold something in abeyance",
+      "meaning": "postpone something temporarily",
+      "meaning_fr": "mettre en suspens",
+      "example": "The committee held the proposal in abeyance.",
+      "phonetic": "",
+      "anki_answer": "mettre en suspens",
+      "tags": [
+        "delay"
+      ]
+    },
+    {
+      "key": "78d59e300f758097279ec9e2052d80d42135e651",
+      "kind": "history",
+      "level": "C2",
+      "text": "totalitarianism",
+      "meaning": "a system where the state controls almost all aspects of life",
+      "meaning_fr": "totalitarisme",
+      "example": "Totalitarianism emerged in the 1930s.",
+      "phonetic": "",
+      "anki_answer": "totalitarisme",
+      "tags": [
+        "government"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “happy” mean?",
+      "options": [
+        "anticiper",
+        "apprenti",
+        "aéroport",
+        "heureux"
+      ],
+      "answer": "heureux",
+      "item_key": "cd8e4ef76d4b68bc592c9a8527068d8929e2f65a"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ for",
+      "options": [
+        "abeyance",
+        "hold",
+        "limelight",
+        "look"
+      ],
+      "answer": "look",
+      "item_key": "a70eded93fdff121e8fe1ea1f77624701fb1ac14"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “name” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "General",
+      "item_key": "763b3ad193bc922655753057398e1ea35c45d9fb"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “airport” mean?",
+      "options": [
+        "anticiper",
+        "apprenti",
+        "aéroport",
+        "heureux"
+      ],
+      "answer": "aéroport",
+      "item_key": "68d0c7340ccd3c1dc903c8b456f57f1fc9127d45"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: ____ off",
+      "options": [
+        "abeyance",
+        "hold",
+        "limelight",
+        "look"
+      ],
+      "answer": "take",
+      "item_key": "8a8db391b308a397e4e937a1f8b41acbe181d93c"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “chronicler” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "a04d587b87f0133e960e532bf36afb9e59540363"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “apprentice” mean?",
+      "options": [
+        "anticiper",
+        "apprenti",
+        "aéroport",
+        "heureux"
+      ],
+      "answer": "apprenti",
+      "item_key": "7349f24ed2b76acd5f3fed884a7af762a13b851b"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: ____ up",
+      "options": [
+        "abeyance",
+        "hold",
+        "limelight",
+        "look"
+      ],
+      "answer": "set",
+      "item_key": "cf69686e595038924f4b18074cac7ebb2b37ea17"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “siege” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "99b03a37783a231cd9fae7437533780d5e819387"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “decline” mean?",
+      "options": [
+        "anticiper",
+        "apprenti",
+        "aéroport",
+        "heureux"
+      ],
+      "answer": "refuser poliment",
+      "item_key": "50fc738342a2ad3a170a864cf08ac75a4e779a89"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: ____ your mind",
+      "options": [
+        "abeyance",
+        "hold",
+        "limelight",
+        "look"
+      ],
+      "answer": "speak",
+      "item_key": "5b96ef7d7f62633141c2d7c23d64427dc28aa8ab"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “factory” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "19th century",
+      "item_key": "9634d6c7047039631c2b2f7ede5e1c1c53befe73"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “anticipate” mean?",
+      "options": [
+        "anticiper",
+        "apprenti",
+        "aéroport",
+        "heureux"
+      ],
+      "answer": "anticiper",
+      "item_key": "cbe30902759c094637f66856e0f862c34152af09"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: in the ____",
+      "options": [
+        "abeyance",
+        "hold",
+        "limelight",
+        "look"
+      ],
+      "answer": "limelight",
+      "item_key": "8511ec457140fe706ee7b72079183d46790c971d"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “chronology” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "General",
+      "item_key": "9e044e374b3bdceb18ded6222e3e5c7bd30f16f7"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “paradigm” mean?",
+      "options": [
+        "anticiper",
+        "apprenti",
+        "aéroport",
+        "heureux"
+      ],
+      "answer": "paradigme",
+      "item_key": "05ca4db34a2e2c7ad4381514748278430386c4da"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: hold ____ in abeyance",
+      "options": [
+        "abeyance",
+        "hold",
+        "limelight",
+        "look"
+      ],
+      "answer": "something",
+      "item_key": "8ae0f64f137a8ff7d86729fad536f0f6d62fc93e"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “totalitarianism” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "World War II",
+      "item_key": "78d59e300f758097279ec9e2052d80d42135e651"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 5,
+    "total": 6,
+    "origins": {
+      "reserve": 2,
+      "adjacent": 1,
+      "fresh": 2
+    },
+    "source_count": 5,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [
+      "Middle Ages"
+    ],
+    "history_themes": [
+      "Politics"
+    ],
+    "search_path": "./data/en/search/2026-11-29.json"
+  }
+}

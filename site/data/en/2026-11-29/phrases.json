@@ -1,0 +1,461 @@
+{
+  "A1": {
+    "date": "2026-11-29",
+    "level": "A1",
+    "word": {
+      "text": "happy",
+      "level": "A1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈhæpi/",
+      "meaning": "feeling good and pleased",
+      "meaning_fr": "heureux",
+      "example": "I am happy to see you.",
+      "anki_answer": "heureux",
+      "tags": [
+        "feelings"
+      ],
+      "key": "cd8e4ef76d4b68bc592c9a8527068d8929e2f65a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈhæpiː/",
+        "definitions": [
+          "A happy event, thing, person, etc.",
+          "Preceded by the: happy people as a group.",
+          "Often followed by up: to become happy; to brighten up, to cheer up.",
+          "Often followed by up: to make happy; to brighten, to cheer, to enliven."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/happy-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Having a <a rel=\"mw:WikiLink\" href=\"/wiki/feeling\" title=\"feeling\">feeling</a> <a rel=\"mw:WikiLink\" href=\"/wiki/arise\" title=\"arise\">arising</a> from a <a rel=\"mw:WikiLink\" href=\"/wiki/consciousness\" title=\"consciousness\">consciousness</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/well-being\" title=\"well-being\">well-being</a> or of <a rel=\"mw:WikiLink\" href=\"/wiki/enjoyment\" title=\"enjoyment\">enjoyment</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/enjoy\" title=\"enjoy\">enjoying</a> <a rel=\"mw:WikiLink\" href=\"/wiki/good\" title=\"good\">good</a> of any kind, such as <a rel=\"mw:WikiLink\" href=\"/wiki/comfort\" title=\"comfort\">comfort</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/peace\" title=\"peace\">peace</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/tranquillity\" title=\"tranquillity\">tranquillity</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/blissful\" title=\"blissful\">blissful</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/contented\" title=\"contented\">contented</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/joyous\" title=\"joyous\">joyous</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt43\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/experience#Verb\" title=\"experience\">Experiencing</a> the effect of <a rel=\"mw:WikiLink\" href=\"/wiki/favourable\" title=\"favourable\">favourable</a> <a rel=\"mw:WikiLink\" href=\"/wiki/fortune\" title=\"fortune\">fortune</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/favor#Verb\" title=\"favor\">favored</a> by fortune or <a rel=\"mw:WikiLink\" href=\"/wiki/luck\" title=\"luck\">luck</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/fortunate\" title=\"fortunate\">fortunate</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/lucky\" title=\"lucky\">lucky</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt48\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/elect\" title=\"elect\">Elect</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/saved\" title=\"saved\">saved</a> after <a rel=\"mw:WikiLink\" href=\"/wiki/death\" title=\"death\">death</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/blessed\" title=\"blessed\">blessed</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/content#Adjective\" title=\"content\">Content</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/willing\" title=\"willing\">willing</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/satisfied\" title=\"satisfied\">satisfied</a> (with or to do something); having no <a rel=\"mw:WikiLink\" href=\"/wiki/objection\" title=\"objection\">objection</a> (to something)."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "look for",
+      "level": "A1",
+      "type": "phrasal verb",
+      "meaning": "try to find something",
+      "meaning_fr": "chercher",
+      "example": "I am looking for my keys.",
+      "anki_answer": "chercher",
+      "tags": [
+        "daily"
+      ],
+      "key": "a70eded93fdff121e8fe1ea1f77624701fb1ac14",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/seek\" title=\"seek\">seek</a>, to <a rel=\"mw:WikiLink\" href=\"/wiki/try\" title=\"try\">try</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/find\" title=\"find\">find</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/expect\" title=\"expect\">expect</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "name",
+      "aliases": [
+        "name",
+        "names"
+      ],
+      "level": "A1",
+      "meaning": "what a person or place is called",
+      "meaning_fr": "nom",
+      "period": "General",
+      "theme": "Society",
+      "example": "The city changed its name.",
+      "tags": [
+        "language"
+      ],
+      "key": "763b3ad193bc922655753057398e1ea35c45d9fb",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-11-29",
+    "level": "A2",
+    "word": {
+      "text": "airport",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈer.pɔːrt/",
+      "meaning": "a place where aircraft land and take off",
+      "meaning_fr": "aéroport",
+      "example": "The airport is ten kilometres away.",
+      "anki_answer": "aéroport",
+      "tags": [
+        "travel"
+      ],
+      "key": "68d0c7340ccd3c1dc903c8b456f57f1fc9127d45",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈɛə.pɔːt/",
+        "definitions": [
+          "An airfield (an area designated for the takeoff and landing of aircraft), including one or more runways and (for commercial airports) one or more passenger terminals."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/airport-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "An <a rel=\"mw:WikiLink\" href=\"/wiki/airfield\" title=\"airfield\">airfield</a> (an area designated for the <a rel=\"mw:WikiLink\" href=\"/wiki/takeoff\" title=\"takeoff\">takeoff</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/landing\" title=\"landing\">landing</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/aircraft\" title=\"aircraft\">aircraft</a>), including one or more <a rel=\"mw:WikiLink\" href=\"/wiki/runway\" title=\"runway\">runways</a> and (for <a rel=\"mw:WikiLink\" href=\"/wiki/commercial\" title=\"commercial\">commercial</a> airports) one or more passenger <a rel=\"mw:WikiLink\" href=\"/wiki/terminal\" title=\"terminal\">terminals</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "take off",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "remove clothing",
+      "meaning_fr": "enlever",
+      "example": "He took off his hat indoors.",
+      "anki_answer": "enlever",
+      "tags": [
+        "clothes"
+      ],
+      "key": "8a8db391b308a397e4e937a1f8b41acbe181d93c",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/remove\" title=\"remove\">remove</a>.",
+          "<span class=\"usage-label-sense\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/leave\" title=\"leave\">leave</a> the <a rel=\"mw:WikiLink\" href=\"/wiki/ground\" title=\"ground\">ground</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/ascend\" title=\"ascend\">ascend</a> into the <a rel=\"mw:WikiLink\" href=\"/wiki/air\" title=\"air\">air</a> or into <a rel=\"mw:WikiLink\" href=\"/wiki/flight\" title=\"flight\">flight</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt17\" typeof=\"mw:Transclusion\"></span> To stand up on a <a rel=\"mw:WikiLink\" href=\"/wiki/surfboard\" title=\"surfboard\">surfboard</a> and begin to surf a breaking <a rel=\"mw:WikiLink\" href=\"/wiki/wave\" title=\"wave\">wave</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt19\" typeof=\"mw:Transclusion\"></span> To become <a rel=\"mw:WikiLink\" href=\"/wiki/successful\" title=\"successful\">successful</a>, to <a rel=\"mw:WikiLink\" href=\"/wiki/flourish\" title=\"flourish\">flourish</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "chronicler",
+      "aliases": [
+        "chronicler",
+        "chroniclers"
+      ],
+      "level": "A2",
+      "meaning": "a person who writes about past events",
+      "meaning_fr": "chroniqueur",
+      "period": "Middle Ages",
+      "theme": "Culture",
+      "example": "The chronicler recorded the battle.",
+      "tags": [
+        "culture"
+      ],
+      "key": "a04d587b87f0133e960e532bf36afb9e59540363",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-11-29",
+    "level": "B1",
+    "word": {
+      "text": "apprentice",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/əˈprentɪs/",
+      "meaning": "a young person learning a trade",
+      "meaning_fr": "apprenti",
+      "example": "The apprentice worked with a master carpenter.",
+      "anki_answer": "apprenti",
+      "tags": [
+        "work"
+      ],
+      "key": "7349f24ed2b76acd5f3fed884a7af762a13b851b",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/əˈpɹɛntɪs/",
+        "definitions": [
+          "A trainee, especially in a skilled trade.",
+          "One who is bound by indentures or by legal agreement to serve a tradesperson, or other person, for a certain time, with a view to learn the art, or trade, in which his master is bound to instruct him.",
+          "One not well versed in a subject; a tyro or newbie.",
+          "To put under the care and supervision of a master, for the purpose of instruction in a trade or business."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/trainee\" title=\"trainee\">trainee</a>, especially in a <a rel=\"mw:WikiLink\" href=\"/wiki/skilled\" title=\"skilled\">skilled</a> <a rel=\"mw:WikiLink\" href=\"/wiki/trade\" title=\"trade\">trade</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt24\" typeof=\"mw:Transclusion\"></span> One who is bound by <a rel=\"mw:WikiLink\" href=\"/wiki/indentures\" title=\"indentures\">indentures</a> or by <a rel=\"mw:WikiLink\" href=\"/wiki/legal\" title=\"legal\">legal</a> <a rel=\"mw:WikiLink\" href=\"/wiki/agreement\" title=\"agreement\">agreement</a> to serve a <a rel=\"mw:WikiLink\" href=\"/wiki/tradesperson\" title=\"tradesperson\">tradesperson</a>, or other person, for a certain time, with a view to learn the art, or <a rel=\"mw:WikiLink\" href=\"/wiki/trade\" title=\"trade\">trade</a>, in which his master is bound to instruct him.",
+          "<span class=\"usage-label-sense\" about=\"#mwt25\" typeof=\"mw:Transclusion\"></span> One not well versed in a subject; a <a rel=\"mw:WikiLink\" href=\"/wiki/tyro\" title=\"tyro\">tyro</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/newbie\" title=\"newbie\">newbie</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt188\" typeof=\"mw:Transclusion\"></span> To put under the <a rel=\"mw:WikiLink\" href=\"/wiki/care\" title=\"care\">care</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/supervision\" title=\"supervision\">supervision</a> of a <a rel=\"mw:WikiLink\" href=\"/wiki/master\" title=\"master\">master</a>, for the purpose of <a rel=\"mw:WikiLink\" href=\"/wiki/instruction\" title=\"instruction\">instruction</a> in a <a rel=\"mw:WikiLink\" href=\"/wiki/trade\" title=\"trade\">trade</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/business\" title=\"business\">business</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "set up",
+      "level": "B1",
+      "type": "phrasal verb",
+      "meaning": "establish or arrange something",
+      "meaning_fr": "mettre en place",
+      "example": "They set up a small company.",
+      "anki_answer": "mettre en place",
+      "tags": [
+        "work"
+      ],
+      "key": "cf69686e595038924f4b18074cac7ebb2b37ea17",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\"></span> To make <a rel=\"mw:WikiLink\" href=\"/wiki/ready\" title=\"ready\">ready</a> for use.",
+          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> To arrange logically.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> To cause to happen.",
+          "<span class=\"usage-label-sense\" about=\"#mwt15\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/trap\" title=\"trap\">trap</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/ensnare\" title=\"ensnare\">ensnare</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "siege",
+      "aliases": [
+        "siege",
+        "sieges"
+      ],
+      "level": "B1",
+      "meaning": "a military blockade of a town",
+      "meaning_fr": "siège",
+      "period": "Middle Ages",
+      "theme": "War",
+      "example": "The siege lasted three months.",
+      "tags": [
+        "war"
+      ],
+      "key": "99b03a37783a231cd9fae7437533780d5e819387",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-11-29",
+    "level": "B2",
+    "word": {
+      "text": "decline",
+      "level": "B2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/dɪˈklaɪn/",
+      "meaning": "politely refuse something",
+      "meaning_fr": "refuser poliment",
+      "example": "She declined the invitation.",
+      "anki_answer": "refuser",
+      "tags": [
+        "polite"
+      ],
+      "key": "50fc738342a2ad3a170a864cf08ac75a4e779a89",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/dɪˈklaɪn/",
+        "definitions": [
+          "Downward movement, fall.",
+          "A sloping downward, e.g. of a hill or road.",
+          "A weakening.",
+          "A reduction or diminution of activity."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/decline-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"ib-colon sense-qualifier-colon\" about=\"#mwt16\">:</span> <a rel=\"mw:WikiLink\" href=\"/wiki/downward\" title=\"downward\">Downward</a> <a rel=\"mw:WikiLink\" href=\"/wiki/movement\" title=\"movement\">movement</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/fall\" title=\"fall\">fall</a>.",
+          "<span class=\"ib-colon sense-qualifier-colon\" about=\"#mwt19\">:</span> A <a rel=\"mw:WikiLink\" href=\"/wiki/sloping\" title=\"sloping\">sloping</a> <a rel=\"mw:WikiLink\" href=\"/wiki/downward\" title=\"downward\">downward</a>, e.g. of a hill or road.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/deterioration\" title=\"deterioration\">deterioration</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/condition\" title=\"condition\">condition</a>; a <a rel=\"mw:WikiLink\" href=\"/wiki/weakening\" title=\"weakening\">weakening</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/worsening\" title=\"worsening\">worsening</a>.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/reduction\" title=\"reduction\">reduction</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/diminution\" title=\"diminution\">diminution</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/activity\" title=\"activity\">activity</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/prevalence\" title=\"prevalence\">prevalence</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/quantity\" title=\"quantity\">quantity</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "speak your mind",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "say what you really think",
+      "meaning_fr": "dire ce que l'on pense",
+      "example": "She is not afraid to speak her mind.",
+      "anki_answer": "dire pensée",
+      "tags": [
+        "communication"
+      ],
+      "key": "5b96ef7d7f62633141c2d7c23d64427dc28aa8ab",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "factory",
+      "aliases": [
+        "factory",
+        "factories"
+      ],
+      "level": "B2",
+      "meaning": "a building where goods are made",
+      "meaning_fr": "usine",
+      "period": "19th century",
+      "theme": "Economy",
+      "example": "The factory employed hundreds of people.",
+      "tags": [
+        "work"
+      ],
+      "key": "9634d6c7047039631c2b2f7ede5e1c1c53befe73",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-11-29",
+    "level": "C1",
+    "word": {
+      "text": "anticipate",
+      "level": "C1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ænˈtɪsɪpeɪt/",
+      "meaning": "expect something and prepare for it",
+      "meaning_fr": "anticiper",
+      "example": "We anticipated the demand.",
+      "anki_answer": "anticiper",
+      "tags": [
+        "planning"
+      ],
+      "key": "cbe30902759c094637f66856e0f862c34152af09",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ænˈtɪs.ɪ.peɪt/",
+        "definitions": [
+          "To act before (someone), especially to prevent an action.",
+          "To take up or introduce (something) prematurely.",
+          "To know of (something) before it happens; to expect.",
+          "To eagerly wait for (something)"
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/anticipate-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt17\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/act\" title=\"act\">act</a> <a rel=\"mw:WikiLink\" href=\"/wiki/before\" title=\"before\">before</a> (someone), especially to <a rel=\"mw:WikiLink\" href=\"/wiki/prevent\" title=\"prevent\">prevent</a> an <a rel=\"mw:WikiLink\" href=\"/wiki/action\" title=\"action\">action</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt21\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/take_up\" title=\"take up\">take up</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/introduce\" title=\"introduce\">introduce</a> (something) <a rel=\"mw:WikiLink\" href=\"/wiki/premature\" title=\"premature\">prematurely</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt23\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/know\" title=\"know\">know</a> of (something) before it <a rel=\"mw:WikiLink\" href=\"/wiki/happen\" title=\"happen\">happens</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/expect\" title=\"expect\">expect</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt30\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/eager\" title=\"eager\">eagerly</a> <a rel=\"mw:WikiLink\" href=\"/wiki/wait\" title=\"wait\">wait</a> for (something)"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "in the limelight",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "receiving a lot of public attention",
+      "meaning_fr": "sous les feux de la rampe",
+      "example": "The actor has been in the limelight lately.",
+      "anki_answer": "feux rampe",
+      "tags": [
+        "fame"
+      ],
+      "key": "8511ec457140fe706ee7b72079183d46790c971d",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> In the focus of <a rel=\"mw:WikiLink\" href=\"/wiki/attention\" title=\"attention\">attention</a>, especially from the <a rel=\"mw:WikiLink\" href=\"/wiki/media\" title=\"media\">media</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "chronology",
+      "aliases": [
+        "chronology",
+        "chronologies"
+      ],
+      "level": "C1",
+      "meaning": "the arrangement of events in time order",
+      "meaning_fr": "chronologie",
+      "period": "General",
+      "theme": "Science",
+      "example": "The chronology was based on inscriptions.",
+      "tags": [
+        "time"
+      ],
+      "key": "9e044e374b3bdceb18ded6222e3e5c7bd30f16f7",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-11-29",
+    "level": "C2",
+    "word": {
+      "text": "paradigm",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈpærədaɪm/",
+      "meaning": "a model or pattern of thought",
+      "meaning_fr": "paradigme",
+      "example": "The discovery created a new paradigm.",
+      "anki_answer": "paradigme",
+      "tags": [
+        "ideas"
+      ],
+      "key": "05ca4db34a2e2c7ad4381514748278430386c4da",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈpæ.ɹə.daɪm/",
+        "definitions": [
+          "A pattern, a way of doing something, especially a pattern of thought, a system of beliefs, a conceptual framework.",
+          "An example serving as the model for such a pattern.",
+          "A set of all forms which contain a common element, especially the set of all inflectional forms of a word or a particular grammatical category."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/paradigm-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/pattern\" title=\"pattern\">pattern</a>, a <a rel=\"mw:WikiLink\" href=\"/wiki/way\" title=\"way\">way</a> of doing something; <i>especially</i> a pattern of <a rel=\"mw:WikiLink\" href=\"/wiki/thought\" title=\"thought\">thought</a>, a <a rel=\"mw:WikiLink\" href=\"/wiki/system\" title=\"system\">system</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/belief\" title=\"belief\">beliefs</a>, a <a rel=\"mw:WikiLink\" href=\"/wiki/conceptual\" title=\"conceptual\">conceptual</a> <a rel=\"mw:WikiLink\" href=\"/wiki/framework\" title=\"framework\">framework</a>.",
+          "An <a rel=\"mw:WikiLink\" href=\"/wiki/example\" title=\"example\">example</a> serving as the <a rel=\"mw:WikiLink\" href=\"/wiki/model\" title=\"model\">model</a> for such a <a rel=\"mw:WikiLink\" href=\"/wiki/pattern\" title=\"pattern\">pattern</a>; an exceptionally good or prototypical example of a pattern or group.",
+          "<span class=\"usage-label-sense\" about=\"#mwt28\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/set\" title=\"set\">set</a> of all <a rel=\"mw:WikiLink\" href=\"/wiki/form\" title=\"form\">forms</a> which contain a common element, especially the set of all <a rel=\"mw:WikiLink\" href=\"/wiki/inflection\" title=\"inflection\">inflectional</a> forms of a <a rel=\"mw:WikiLink\" href=\"/wiki/word\" title=\"word\">word</a> or a particular grammatical category."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "hold something in abeyance",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "postpone something temporarily",
+      "meaning_fr": "mettre en suspens",
+      "example": "The committee held the proposal in abeyance.",
+      "anki_answer": "mettre en suspens",
+      "tags": [
+        "delay"
+      ],
+      "key": "8ae0f64f137a8ff7d86729fad536f0f6d62fc93e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "totalitarianism",
+      "aliases": [
+        "totalitarianism",
+        "totalitarian"
+      ],
+      "level": "C2",
+      "meaning": "a system where the state controls almost all aspects of life",
+      "meaning_fr": "totalitarisme",
+      "period": "World War II",
+      "theme": "Politics",
+      "example": "Totalitarianism emerged in the 1930s.",
+      "tags": [
+        "government"
+      ],
+      "key": "78d59e300f758097279ec9e2052d80d42135e651",
+      "kind": "history"
+    }
+  }
+}

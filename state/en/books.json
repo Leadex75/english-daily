@@ -1923,5 +1923,60 @@
     "url_rss": "https://librivox.org/rss/179",
     "fetched_at": "2026-11-28T13:55:33",
     "level_method": "source"
+  },
+  "312": {
+    "title": "Chronicles of Canada Volume 01 - The Dawn of Canadian History: A Chronicle of Aboriginal Canada",
+    "author": "",
+    "gutenberg_id": "4069",
+    "genre": "Middle Ages/Middle History",
+    "level": "C1",
+    "score": 0.6695,
+    "url_rss": "https://librivox.org/rss/312",
+    "fetched_at": "2026-11-29T13:59:36",
+    "level_method": "source"
+  },
+  "313": {
+    "title": "Chronicles of Canada Volume 02 - Mariner of St. Malo: A Chronicle of the Voyages of Jacques Cartier",
+    "author": "",
+    "gutenberg_id": "4077",
+    "genre": "Middle Ages/Middle History",
+    "level": "B2",
+    "score": 0.45,
+    "url_rss": "https://librivox.org/rss/313",
+    "fetched_at": "2026-11-29T13:59:37",
+    "level_method": "source"
+  },
+  "203": {
+    "title": "Danse Russe",
+    "author": "",
+    "gutenberg_id": "",
+    "genre": "Poetry, Multi-version (Weekly and Fortnightly poetry)",
+    "level": "B2",
+    "score": 0.494,
+    "url_rss": "https://librivox.org/rss/203",
+    "fetched_at": "2026-11-29T13:59:55",
+    "level_method": "source"
+  },
+  "205": {
+    "title": "Princess of Mars",
+    "author": "",
+    "gutenberg_id": "62",
+    "genre": "Action & Adventure Fiction, Fantastic Fiction",
+    "level": "B2",
+    "score": 0.5728,
+    "url_rss": "https://librivox.org/rss/205",
+    "fetched_at": "2026-11-29T13:59:56",
+    "level_method": "source"
+  },
+  "216": {
+    "title": "Mother Night",
+    "author": "",
+    "gutenberg_id": "",
+    "genre": "Poetry, Multi-version (Weekly and Fortnightly poetry)",
+    "level": "B1",
+    "score": 0.4152,
+    "url_rss": "https://librivox.org/rss/216",
+    "fetched_at": "2026-11-29T13:59:56",
+    "level_method": "source"
   }
 }

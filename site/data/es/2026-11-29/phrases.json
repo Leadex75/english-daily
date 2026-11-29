@@ -1,0 +1,350 @@
+{
+  "A1": {
+    "date": "2026-11-29",
+    "level": "A1",
+    "word": {
+      "text": "feliz",
+      "level": "A1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/feˈliθ/",
+      "meaning": "que siente alegría",
+      "meaning_fr": "heureux",
+      "example": "Estoy feliz de verte.",
+      "anki_answer": "feliz",
+      "tags": [
+        "sentimientos"
+      ],
+      "key": "f53ddc6673ee0a688c8bf853db7d0de127bb3040",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "mucho gusto",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "se usa al conocer a alguien",
+      "meaning_fr": "enchanté",
+      "example": "Mucho gusto, soy Lucía.",
+      "anki_answer": "mucho gusto",
+      "tags": [
+        "saludos"
+      ],
+      "key": "538fe13b1947bc2172d5b51992fb34f50d40e8cb",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "mercado",
+      "aliases": [
+        "mercado",
+        "mercados"
+      ],
+      "level": "A1",
+      "meaning": "un lugar donde se compra y vende",
+      "meaning_fr": "marché",
+      "period": "General",
+      "theme": "Economía",
+      "example": "El mercado abría al amanecer.",
+      "tags": [
+        "economía"
+      ],
+      "key": "a41a2540df1ea944ab78c56eedc4bb48fc2235c0",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-11-29",
+    "level": "A2",
+    "word": {
+      "text": "aeropuerto",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/aeɾoˈpweɾto/",
+      "meaning": "un lugar donde aterrizan y despegan aviones",
+      "meaning_fr": "aéroport",
+      "example": "El aeropuerto está a diez kilómetros.",
+      "anki_answer": "aeropuerto",
+      "tags": [
+        "viajes"
+      ],
+      "key": "09a3a28ecc3dd5c62288d03cb4fd65498cef00f8",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "tener suerte",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "ser afortunado",
+      "meaning_fr": "avoir de la chance",
+      "example": "Tuvimos suerte con el tiempo.",
+      "anki_answer": "tener suerte",
+      "tags": [
+        "suerte"
+      ],
+      "key": "7500077f90b5b9bfc87c8d02082b190a0caea3a1",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "alcalde",
+      "aliases": [
+        "alcalde",
+        "alcaldes"
+      ],
+      "level": "A2",
+      "meaning": "la autoridad principal de un municipio",
+      "meaning_fr": "maire",
+      "period": "Edad Media",
+      "theme": "Política",
+      "example": "El alcalde abrió el mercado.",
+      "tags": [
+        "política"
+      ],
+      "key": "4204ed4ec3e181f73f9b5beb0f55b52294ee822f",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-11-29",
+    "level": "B1",
+    "word": {
+      "text": "campesino",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/kampeˈsino/",
+      "meaning": "una persona que trabaja la tierra",
+      "meaning_fr": "paysan",
+      "example": "El campesino pagaba impuestos.",
+      "anki_answer": "campesino",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "a7c0ee55440f29be3a2d056ef0720e51ae108157",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "salir a la luz",
+      "level": "B1",
+      "type": "phrasal verb",
+      "meaning": "hacerse público",
+      "meaning_fr": "voir le jour",
+      "example": "El documento salió a la luz.",
+      "anki_answer": "salir a la luz",
+      "tags": [
+        "información"
+      ],
+      "key": "6e32d0e1e6fe49e41a1e188aa5833cecb39344b3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "tratado",
+      "aliases": [
+        "tratado",
+        "tratados"
+      ],
+      "level": "B1",
+      "meaning": "un acuerdo formal entre Estados",
+      "meaning_fr": "traité",
+      "period": "General",
+      "theme": "Política",
+      "example": "El tratado puso fin a la guerra.",
+      "tags": [
+        "política"
+      ],
+      "key": "cb6df9c1fe07670b7a5cc8ceaff131de713e0496",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-11-29",
+    "level": "B2",
+    "word": {
+      "text": "sociedad",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/soθjeˈðað/",
+      "meaning": "un grupo de personas que viven juntas",
+      "meaning_fr": "société",
+      "example": "La sociedad cambió con la industria.",
+      "anki_answer": "sociedad",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "e227dc3976f05780285613978f384bc52a3eaa0f",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "pasar factura",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "tener consecuencias negativas",
+      "meaning_fr": "se faire sentir",
+      "example": "La guerra pasó factura a la economía.",
+      "anki_answer": "pasar factura",
+      "tags": [
+        "consecuencias"
+      ],
+      "key": "d705cdb7c1b7aab8ebd1375a511a4c30c1d8d704",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "excavación",
+      "aliases": [
+        "excavación",
+        "excavaciones"
+      ],
+      "level": "B2",
+      "meaning": "la acción de desenterrar restos antiguos",
+      "meaning_fr": "fouille",
+      "period": "Antigüedad",
+      "theme": "Ciencia",
+      "example": "La excavación reveló un templo.",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "44bb0adde2837016785aba77e65dba8105766eb1",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-11-29",
+    "level": "C1",
+    "word": {
+      "text": "arqueología",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/aɾkeoloˈχia/",
+      "meaning": "el estudio de sociedades pasadas mediante restos materiales",
+      "meaning_fr": "archéologie",
+      "example": "La arqueología descubrió la ciudad antigua.",
+      "anki_answer": "arqueología",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "5d5aee67df9726fbacea0bfaa4a5ca3833d9a027",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "extraer conclusiones",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "obtener conclusiones de los datos",
+      "meaning_fr": "tirer des conclusions",
+      "example": "Extrajeron conclusiones del censo.",
+      "anki_answer": "extraer conclusiones",
+      "tags": [
+        "análisis"
+      ],
+      "key": "cd7ce59e52bd12b86df9432d9d08c68fd3c7c309",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "urbanización",
+      "aliases": [
+        "urbanización",
+        "urbanizacion"
+      ],
+      "level": "C1",
+      "meaning": "el crecimiento de las ciudades",
+      "meaning_fr": "urbanisation",
+      "period": "Siglo XIX",
+      "theme": "Sociedad",
+      "example": "La urbanización transformó el campo.",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "faf456de8df15ca38819a7441e6a477fa055cdf9",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-11-29",
+    "level": "C2",
+    "word": {
+      "text": "discontinuidad",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/diskontiˈnuiðað/",
+      "meaning": "una ruptura en la continuidad de un proceso",
+      "meaning_fr": "discontinuité",
+      "example": "La novela subrayó la discontinuidad histórica.",
+      "anki_answer": "discontinuidad",
+      "tags": [
+        "cultura"
+      ],
+      "key": "71a53dcd7da6616ae88b96622b5b3b426555b49c",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "elaborar una hipótesis",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "formular una hipótesis fundamentada",
+      "meaning_fr": "élaborer une hypothèse",
+      "example": "Elaboraron una hipótesis nueva.",
+      "anki_answer": "elaborar una hipótesis",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "cef93c7557f77b66e7bfa4f40ba565b26d2f0eff",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "teleología",
+      "aliases": [
+        "teleología",
+        "teleologia"
+      ],
+      "level": "C2",
+      "meaning": "la explicación de los hechos por su finalidad",
+      "meaning_fr": "téléologie",
+      "period": "General",
+      "theme": "Cultura",
+      "example": "La teleología veía el imperio como un destino.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "9131d0f351f7c2a8c003e4a0ddbaac1977764325",
+      "kind": "history"
+    }
+  }
+}
