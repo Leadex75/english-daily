@@ -1,0 +1,458 @@
+{
+  "A1": {
+    "date": "2026-11-30",
+    "level": "A1",
+    "word": {
+      "text": "friend",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/frend/",
+      "meaning": "a person you like and know well",
+      "meaning_fr": "ami",
+      "example": "He is my best friend.",
+      "anki_answer": "ami",
+      "tags": [
+        "people"
+      ],
+      "key": "ce2b99f9b28ab92ba52f1f63a4ac61729253a7c1",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/fɹɛnd/",
+        "definitions": [
+          "A person other than a family member, spouse or lover whose company one enjoys and towards whom one feels affection.",
+          "An associate who provides assistance.",
+          "A person with whom one is vaguely or indirectly acquainted.",
+          "A person who backs or supports something."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/friend-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A person, typically someone other than a <a rel=\"mw:WikiLink\" href=\"/wiki/family\" title=\"family\">family</a> <a rel=\"mw:WikiLink\" href=\"/wiki/member\" title=\"member\">member</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/spouse\" title=\"spouse\">spouse</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/lover\" title=\"lover\">lover</a>, whose company one enjoys and towards whom one feels <a rel=\"mw:WikiLink\" href=\"/wiki/affection\" title=\"affection\">affection</a>.",
+          "An <a rel=\"mw:WikiLink\" href=\"/wiki/associate\" title=\"associate\">associate</a> who provides <a rel=\"mw:WikiLink\" href=\"/wiki/assistance\" title=\"assistance\">assistance</a>; patron, mentor.",
+          "A person with whom one is <a rel=\"mw:WikiLink\" href=\"/wiki/vaguely\" title=\"vaguely\">vaguely</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/indirectly\" title=\"indirectly\">indirectly</a> <a rel=\"mw:WikiLink\" href=\"/wiki/acquainted\" title=\"acquainted\">acquainted</a>.",
+          "A person who backs or supports something."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "a piece of cake",
+      "level": "A1",
+      "type": "idiom",
+      "meaning": "something very easy",
+      "meaning_fr": "facile, du gâteau",
+      "example": "The test was a piece of cake.",
+      "anki_answer": "facile, gâteau",
+      "tags": [
+        "easy",
+        "food"
+      ],
+      "key": "e60400a7202182957054b95524ab681ebc8178d2",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/job\" title=\"job\">job</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/task\" title=\"task\">task</a> or other <a rel=\"mw:WikiLink\" href=\"/wiki/activity\" title=\"activity\">activity</a> that is <a rel=\"mw:WikiLink\" href=\"/wiki/pleasant\" title=\"pleasant\">pleasant</a> or, by extension, <a rel=\"mw:WikiLink\" href=\"/wiki/easy\" title=\"easy\">easy</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/simple\" title=\"simple\">simple</a>.",
+          "<span class=\"use-with-mention\" about=\"#mwt18\" typeof=\"mw:Transclusion\">Used other than figuratively or idiomatically<span typeof=\"mw:Entity\">:</span> <i>see</i> <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/piece#English\" title=\"piece\">piece</a></span>,<span typeof=\"mw:Entity\">‎</span> <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/cake#English\" title=\"cake\">cake</a></span>.</span>"
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "food",
+      "aliases": [
+        "food",
+        "foods"
+      ],
+      "level": "A1",
+      "meaning": "what people and animals eat",
+      "meaning_fr": "nourriture",
+      "period": "General",
+      "theme": "Society",
+      "example": "Food was scarce during the siege.",
+      "tags": [
+        "daily"
+      ],
+      "key": "c0ce5d0f9b1ab30208617abeec44f2b2b273399f",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-11-30",
+    "level": "A2",
+    "word": {
+      "text": "evening",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈiːvnɪŋ/",
+      "meaning": "the later part of the day",
+      "meaning_fr": "soir",
+      "example": "We watch a film in the evening.",
+      "anki_answer": "soir",
+      "tags": [
+        "time"
+      ],
+      "key": "a93b4fafd489757969345867ac5c8e7eec0aa9bf",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈivnɪŋ/",
+        "definitions": [
+          "The time of the day between dusk and night, when it gets dark.",
+          "The time of the day between the approximate time of midwinter dusk and midnight (compare afternoon); the period after the end of regular office working hours.",
+          "A concluding time period; a point in time near the end of something; the beginning of the end of something.",
+          "A party or gathering held in the evening."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/evening-1-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "The time of day between <a rel=\"mw:WikiLink\" href=\"/wiki/afternoon\" title=\"afternoon\">afternoon</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/night\" title=\"night\">night</a>.",
+          "The time of the day between the approximate time of midwinter dusk and midnight (compare <a rel=\"mw:WikiLink\" href=\"/wiki/afternoon\" title=\"afternoon\">afternoon</a>); the period after the end of regular office working hours.",
+          "<span class=\"usage-label-sense\" about=\"#mwt28\" typeof=\"mw:Transclusion\"></span> A concluding time period; a point in time near the end of something; the <a rel=\"mw:WikiLink\" href=\"/wiki/beginning\" title=\"beginning\">beginning</a> of the <a rel=\"mw:WikiLink\" href=\"/wiki/end\" title=\"end\">end</a> of something.",
+          "A party or gathering held in the evening."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "pick up",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "take something from a place",
+      "meaning_fr": "aller chercher",
+      "example": "I will pick up the children at school.",
+      "anki_answer": "chercher",
+      "tags": [
+        "movement"
+      ],
+      "key": "a1226b8f2ce470d9c4b5594d296622abae2707b6",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt7\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/lift\" title=\"lift\">lift</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/grasp\" title=\"grasp\">grasp</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/raise\" title=\"raise\">raise</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/collect\" title=\"collect\">collect</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/purchase\" title=\"purchase\">purchase</a> an object, especially in passing.",
+          "<span class=\"usage-label-sense\" about=\"#mwt17\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/acquire\" title=\"acquire\">acquire</a> (something) <a rel=\"mw:WikiLink\" href=\"/wiki/accidentally\" title=\"accidentally\">accidentally</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/catch\" title=\"catch\">catch</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/contract\" title=\"contract\">contract</a> (a disease).",
+          "<span class=\"usage-label-sense\" about=\"#mwt21\" typeof=\"mw:Transclusion\"></span> To be <a rel=\"mw:WikiLink\" href=\"/wiki/caught\" title=\"caught\">caught</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/accused\" title=\"accused\">accused</a> of wrongdoing, usually criminal charges."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "council",
+      "aliases": [
+        "council",
+        "councils"
+      ],
+      "level": "A2",
+      "meaning": "a group that meets to make decisions",
+      "meaning_fr": "conseil",
+      "period": "Middle Ages",
+      "theme": "Politics",
+      "example": "The council advised the king.",
+      "tags": [
+        "politics"
+      ],
+      "key": "8022dc9cbd1f4af006660b98b7c955deb1c2a215",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-11-30",
+    "level": "B1",
+    "word": {
+      "text": "customer",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈkʌstəmər/",
+      "meaning": "a person who buys goods or services",
+      "meaning_fr": "client",
+      "example": "The customer asked for a refund.",
+      "anki_answer": "client",
+      "tags": [
+        "shopping"
+      ],
+      "key": "e65f34b0f839e56d089736643a451dceef55353b",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈkʌstəmə/",
+        "definitions": [
+          "A patron, a client; one who purchases or receives a product or service from a business or merchant, or intends to do so.",
+          "A person, especially one engaging in some sort of interaction with others."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt16\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/habitual\" title=\"habitual\">habitual</a> <a rel=\"mw:WikiLink\" href=\"/wiki/patron\" title=\"patron\">patron</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/regular\" title=\"regular\">regular</a> <a rel=\"mw:WikiLink\" href=\"/wiki/purchaser\" title=\"purchaser\">purchaser</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/returning\" title=\"returning\">returning</a> <a rel=\"mw:WikiLink\" href=\"/wiki/client\" title=\"client\">client</a>; a <a rel=\"mw:WikiLink\" href=\"/wiki/person\" title=\"person\">person</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/company\" title=\"company\">company</a> who has a <a rel=\"mw:WikiLink\" href=\"/wiki/custom\" title=\"custom\">custom</a> of buying from a particular business.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/person\" title=\"person\">person</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/company\" title=\"company\">company</a> who <a rel=\"mw:WikiLink\" href=\"/wiki/purchase\" title=\"purchase\">purchases</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/receive\" title=\"receive\">receives</a> a <a rel=\"mw:WikiLink\" href=\"/wiki/product\" title=\"product\">product</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/service\" title=\"service\">service</a> from a <a rel=\"mw:WikiLink\" href=\"/wiki/business\" title=\"business\">business</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/merchant\" title=\"merchant\">merchant</a> or intends to do so.",
+          "<span class=\"usage-label-sense\" about=\"#mwt20\" typeof=\"mw:Transclusion\"></span> A person, especially one engaging in some sort of <a rel=\"mw:WikiLink\" href=\"/wiki/interaction\" title=\"interaction\">interaction</a> with others.",
+          "<span class=\"usage-label-sense\" about=\"#mwt23\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/native\" title=\"native\">native</a> <a rel=\"mw:WikiLink\" href=\"/wiki/official\" title=\"official\">official</a> who <a rel=\"mw:WikiLink\" href=\"/wiki/exact\" title=\"exact\">exacted</a> <a rel=\"mw:WikiLink\" href=\"/wiki/customs\" title=\"customs\">customs</a> <a rel=\"mw:WikiLink\" href=\"/wiki/duty\" title=\"duty\">duties</a>. <!--for full citation sources, see Hobson&#x2D;Jobson 1903-->"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be worth doing",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "deserve the effort",
+      "meaning_fr": "valoir la peine",
+      "example": "The museum is worth visiting.",
+      "anki_answer": "valoir peine",
+      "tags": [
+        "value"
+      ],
+      "key": "6cacd392bded71fa580be33d9e2526c588a8f6a3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "parliament",
+      "aliases": [
+        "parliament",
+        "parliaments"
+      ],
+      "level": "B1",
+      "meaning": "a group that makes a country's laws",
+      "meaning_fr": "parlement",
+      "period": "Early modern",
+      "theme": "Politics",
+      "example": "Parliament debated the new tax.",
+      "tags": [
+        "politics"
+      ],
+      "key": "d09a4ec180faa8365e0940f5713b6fecb8b16321",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-11-30",
+    "level": "B2",
+    "word": {
+      "text": "consequence",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈkɑːnsɪkwens/",
+      "meaning": "a result of an action",
+      "meaning_fr": "conséquence",
+      "example": "Every choice has consequences.",
+      "anki_answer": "conséquence",
+      "tags": [
+        "causes"
+      ],
+      "key": "4e396bf555f2f693489aa7d61c2cd75d9d9b8e2a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈkɒnsɪkwɛns/",
+        "definitions": [
+          "That which follows something on which it depends; that which is produced by a cause.",
+          "A result of actions, especially if such a result is unwanted or unpleasant.",
+          "A proposition collected from the agreement of other previous propositions; any conclusion which results from reason or argument; inference.",
+          "Chain of causes and effects; consecution."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/consequence-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "An <a rel=\"mw:WikiLink\" href=\"/wiki/effect\" title=\"effect\">effect</a>; something that follows a <a rel=\"mw:WikiLink\" href=\"/wiki/cause\" title=\"cause\">cause</a> as a result.\n\n<ol><li>An unwanted or unpleasant <a rel=\"mw:WikiLink\" href=\"/wiki/effect\" title=\"effect\">effect</a>.",
+          "An unwanted or unpleasant <a rel=\"mw:WikiLink\" href=\"/wiki/effect\" title=\"effect\">effect</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/consecution\" title=\"consecution\">Consecution</a>; the chain of causes and effects.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/conclusion\" title=\"conclusion\">conclusion</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/deduction\" title=\"deduction\">deduction</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/inference\" title=\"inference\">inference</a>; the thing concluded."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "hit the sack",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "go to bed",
+      "meaning_fr": "aller au lit",
+      "example": "It is midnight, I will hit the sack.",
+      "anki_answer": "aller lit",
+      "tags": [
+        "sleep"
+      ],
+      "key": "bc4594be245811025e1f1e7415c4bfdb9e4cf1f7",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/go_to_bed\" title=\"go to bed\">go to bed</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "federation",
+      "aliases": [
+        "federation",
+        "federal state"
+      ],
+      "level": "B2",
+      "meaning": "a country made of several states with shared laws",
+      "meaning_fr": "fédération",
+      "period": "19th century",
+      "theme": "Politics",
+      "example": "The federation was created in 1871.",
+      "tags": [
+        "government"
+      ],
+      "key": "a679f2bba297559fd92ae472a71176afd5b08bca",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-11-30",
+    "level": "C1",
+    "word": {
+      "text": "tenuous",
+      "level": "C1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈtenjuəs/",
+      "meaning": "very weak or slight",
+      "meaning_fr": "ténu",
+      "example": "The link between the two events is tenuous.",
+      "anki_answer": "ténu",
+      "tags": [
+        "strength"
+      ],
+      "key": "e12056d41163aab4f5578334a2111e330dcbc67b",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈtɛn.ju.əs/",
+        "definitions": [
+          "Thin in substance or consistency.",
+          "Insubstantial."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "Thin in <a rel=\"mw:WikiLink\" href=\"/wiki/substance\" title=\"substance\">substance</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/consistency\" title=\"consistency\">consistency</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/insubstantial\" title=\"insubstantial\">Insubstantial</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/precarious\" title=\"precarious\">Precarious</a>, dependent upon unreliable things."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "grasp at straws",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "try any hopeless solution",
+      "meaning_fr": "s'accrocher à des brins de paille",
+      "example": "The team was grasping at straws.",
+      "anki_answer": "paille, espoir",
+      "tags": [
+        "desperation"
+      ],
+      "key": "43b9f7d87eacd2ddcde4fd376704b8dea1106216",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt7\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/guess\" title=\"guess\">guess</a> <a rel=\"mw:WikiLink\" href=\"/wiki/random\" title=\"random\">randomly</a> or pursue any apparent <a rel=\"mw:WikiLink\" href=\"/wiki/option\" title=\"option\">option</a>, due to a lack of clear choices or <a rel=\"mw:WikiLink\" href=\"/wiki/information\" title=\"information\">information</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/obtain\" title=\"obtain\">obtain</a> any <a rel=\"mw:WikiLink\" href=\"/wiki/form\" title=\"form\">form</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/help\" title=\"help\">help</a>, even if it is <a rel=\"mw:WikiLink\" href=\"/wiki/insignificant\" title=\"insignificant\">insignificant</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "suzerainty",
+      "aliases": [
+        "suzerainty"
+      ],
+      "level": "C1",
+      "meaning": "the authority of a state over another",
+      "meaning_fr": "suzeraineté",
+      "period": "Middle Ages",
+      "theme": "Politics",
+      "example": "The kingdom claimed suzerainty over the duchy.",
+      "tags": [
+        "politics"
+      ],
+      "key": "48899a8fd967dbf564fcaeab67e0c895b2c0738d",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-11-30",
+    "level": "C2",
+    "word": {
+      "text": "hegemony",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/hɪˈɡeməni/",
+      "meaning": "leadership or dominance by one group",
+      "meaning_fr": "hégémonie",
+      "example": "The empire maintained its hegemony for centuries.",
+      "anki_answer": "hégémonie",
+      "tags": [
+        "politics"
+      ],
+      "key": "93a72bb0bf177d75e2f7875f462c587bb8430baa",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/hɪˈdʒɛm.ə.ni/",
+        "definitions": [
+          "Domination, influence, or authority over another, especially by one political group over a society or by one nation over others.",
+          "Dominance of one social group over another, such that the ruling group or hegemon acquires some degree of consent from the subordinate, as opposed to dominance purely by force."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/hegemony-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> Domination, influence, or authority over another, especially by one political group over a society or by one nation over others.",
+          "Dominance of one social group over another, such that the ruling group or <a rel=\"mw:WikiLink\" href=\"/wiki/hegemon\" title=\"hegemon\">hegemon</a> acquires some degree of consent from the subordinate, as opposed to dominance purely by force."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "set great store by",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "consider something very important",
+      "meaning_fr": "attacher une grande importance à",
+      "example": "She sets great store by punctuality.",
+      "anki_answer": "grande importance",
+      "tags": [
+        "values"
+      ],
+      "key": "b127e1cb6bf90af612377b59b053d1c4ba865dd6",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "interregnum",
+      "aliases": [
+        "interregnum",
+        "interregna"
+      ],
+      "level": "C2",
+      "meaning": "the period between two reigns",
+      "meaning_fr": "interrègne",
+      "period": "Middle Ages",
+      "theme": "Politics",
+      "example": "An interregnum followed the king's death.",
+      "tags": [
+        "politics"
+      ],
+      "key": "d91cbc5c2465b008f435bc0d5cb7974da073c843",
+      "kind": "history"
+    }
+  }
+}

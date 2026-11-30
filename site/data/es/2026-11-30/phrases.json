@@ -1,0 +1,349 @@
+{
+  "A1": {
+    "date": "2026-11-30",
+    "level": "A1",
+    "word": {
+      "text": "río",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈrio/",
+      "meaning": "un curso de agua natural y largo",
+      "meaning_fr": "rivière",
+      "example": "El río es muy ancho aquí.",
+      "anki_answer": "río",
+      "tags": [
+        "naturaleza"
+      ],
+      "key": "bafb08275cb1485a2a835c5ad8805ad99424a796",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "hasta luego",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "se dice al despedirse",
+      "meaning_fr": "à plus tard",
+      "example": "Hasta luego, nos vemos mañana.",
+      "anki_answer": "hasta luego",
+      "tags": [
+        "despedidas"
+      ],
+      "key": "68834749e67c57f4c481ea6730ee93c8d6d41d56",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "camino",
+      "aliases": [
+        "camino",
+        "caminos"
+      ],
+      "level": "A1",
+      "meaning": "una ruta entre dos lugares",
+      "meaning_fr": "route",
+      "period": "Antigüedad",
+      "theme": "Sociedad",
+      "example": "El camino cruzaba las montañas.",
+      "tags": [
+        "lugares"
+      ],
+      "key": "803e251c83fe144192bc4617cc1569e49796176e",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-11-30",
+    "level": "A2",
+    "word": {
+      "text": "compartir",
+      "level": "A2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/kompaɾˈtiɾ/",
+      "meaning": "dar parte de algo a otras personas",
+      "meaning_fr": "partager",
+      "example": "Comparten el pastel.",
+      "anki_answer": "compartir",
+      "tags": [
+        "social"
+      ],
+      "key": "5d2466e401c90ab67e25f194a1426b0cc6f88a7b",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "quedar en",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "acordar una cita",
+      "meaning_fr": "donner rendez-vous",
+      "example": "Quedamos en la plaza a las cinco.",
+      "anki_answer": "quedar en",
+      "tags": [
+        "planes"
+      ],
+      "key": "2b3fd5b31786badef3865d5ab5ffdc6f64989f28",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "capitán",
+      "aliases": [
+        "capitán",
+        "capitanes"
+      ],
+      "level": "A2",
+      "meaning": "un oficial que dirige a un grupo",
+      "meaning_fr": "capitaine",
+      "period": "Edad Moderna",
+      "theme": "Guerra",
+      "example": "El capitán dirigía el barco.",
+      "tags": [
+        "guerra"
+      ],
+      "key": "f1072e7c4ece116649cd206c8cf8cbc90498cf4b",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-11-30",
+    "level": "B1",
+    "word": {
+      "text": "coronación",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/koɾonaˈθjon/",
+      "meaning": "la ceremonia de coronar a un soberano",
+      "meaning_fr": "couronnement",
+      "example": "La coronación tuvo lugar en la catedral.",
+      "anki_answer": "coronación",
+      "tags": [
+        "historia"
+      ],
+      "key": "56d9bfdb51b8856618bd523a9b5236066c431306",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "dar un paso adelante",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "avanzar o asumir responsabilidad",
+      "meaning_fr": "faire un pas en avant",
+      "example": "El equipo dio un paso adelante.",
+      "anki_answer": "dar un paso adelante",
+      "tags": [
+        "movimiento"
+      ],
+      "key": "ecc658f35283f5d3f3f9b0be113158e2a19386e1",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "imperio",
+      "aliases": [
+        "imperio",
+        "imperios"
+      ],
+      "level": "B1",
+      "meaning": "un conjunto de territorios gobernados por un emperador",
+      "meaning_fr": "empire",
+      "period": "Antigüedad",
+      "theme": "Imperio",
+      "example": "El imperio abarcaba tres continentes.",
+      "tags": [
+        "imperio"
+      ],
+      "key": "ba1ce24c541acf65490cc81c4f5f4d22fe2506ef",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-11-30",
+    "level": "B2",
+    "word": {
+      "text": "civilización",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/θiβiliθaˈθjon/",
+      "meaning": "una sociedad humana avanzada",
+      "meaning_fr": "civilisation",
+      "example": "La civilización dejó grandes monumentos.",
+      "anki_answer": "civilización",
+      "tags": [
+        "cultura"
+      ],
+      "key": "e3ce2f30d94360e63d3325589ab2790a1250b197",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "dar lugar a",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "producir o permitir algo",
+      "meaning_fr": "donner lieu à",
+      "example": "El error dio lugar a un debate.",
+      "anki_answer": "dar lugar a",
+      "tags": [
+        "causa"
+      ],
+      "key": "b3292a6aa03276037ad161f25119e1c9b2008938",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "ferrocarril",
+      "aliases": [
+        "ferrocarril",
+        "ferrocarriles"
+      ],
+      "level": "B2",
+      "meaning": "una vía para trenes",
+      "meaning_fr": "chemin de fer",
+      "period": "Siglo XIX",
+      "theme": "Economía",
+      "example": "El ferrocarril conectó la costa.",
+      "tags": [
+        "transporte"
+      ],
+      "key": "85622f2b361a04774ece9cd8c154792dc4fb08b7",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-11-30",
+    "level": "C1",
+    "word": {
+      "text": "soberanía",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/sobeɾaˈnia/",
+      "meaning": "el poder supremo de un Estado",
+      "meaning_fr": "souveraineté",
+      "example": "El tratado reconoció la soberanía del reino.",
+      "anki_answer": "soberanía",
+      "tags": [
+        "política"
+      ],
+      "key": "d52bb88e823972e5fc900d8b5424ba7294ffe194",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "establecer un vínculo",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "encontrar una relación",
+      "meaning_fr": "établir un lien",
+      "example": "Establecieron un vínculo entre reforma y guerra.",
+      "anki_answer": "establecer un vínculo",
+      "tags": [
+        "análisis"
+      ],
+      "key": "02169c1305b400d344aae90b91ef90b9ac654a18",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "nacionalismo",
+      "aliases": [
+        "nacionalismo"
+      ],
+      "level": "C1",
+      "meaning": "la defensa de la identidad de una nación",
+      "meaning_fr": "nationalisme",
+      "period": "Siglo XIX",
+      "theme": "Política",
+      "example": "El nacionalismo se extendió por Europa.",
+      "tags": [
+        "política"
+      ],
+      "key": "ec07213dcad82daabcb143523d9f9e73f5014390",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-11-30",
+    "level": "C2",
+    "word": {
+      "text": "sincronía",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/siŋkɾoˈnia/",
+      "meaning": "el estudio de un fenómeno en un momento dado",
+      "meaning_fr": "synchronie",
+      "example": "La sincronía mostró el estado de la lengua en 1900.",
+      "anki_answer": "sincronía",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "629cbdd6a4b3b2c4599e1df8b4b88d9afd475626",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "resituar en su contexto",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "volver a colocar algo en su contexto",
+      "meaning_fr": "replacer dans son contexte",
+      "example": "Resituaron la carta en su contexto.",
+      "anki_answer": "resituar en su contexto",
+      "tags": [
+        "historia"
+      ],
+      "key": "e67ef9ddc25b625441fef0c847c5ed0cbbaa700a",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "historiometría",
+      "aliases": [
+        "historiometría",
+        "historiometria"
+      ],
+      "level": "C2",
+      "meaning": "el uso de métodos cuantitativos para estudiar la historia",
+      "meaning_fr": "historiométrie",
+      "period": "Contemporáneo",
+      "theme": "Ciencia",
+      "example": "La historiometría contabilizó decretos.",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "0afcb2dd84ac8ffbb4392164bd023e3660f30d7b",
+      "kind": "history"
+    }
+  }
+}
