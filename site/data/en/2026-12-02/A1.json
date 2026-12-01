@@ -1,0 +1,718 @@
+{
+  "date": "2026-12-02",
+  "lang": "en",
+  "level": "A1",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 42,
+        "title": "‘Exposed and bare as bones’: Brittany Howard on Nina Simone’s best performance",
+        "source": "The Guardian - Culture",
+        "source_id": "guardian_culture",
+        "category": "culture",
+        "url": "https://www.theguardian.com/books/2026/dec/01/brittany-howard-nina-simone-best-performance",
+        "published_at": "2026-12-01T10:00:21",
+        "level": "A1",
+        "slot_level": "A1",
+        "source_level": "A2",
+        "word_count": 2266,
+        "duration_sec": null,
+        "body_text": "The new book On the Records, by Brian Beck with Piotr Orlov, is a treasure trove for music fans seeking overlooked treasures. More than 80 artists contributed to the title including Billie Eilish, Chris Stapleton, Dev Hynes and Dolly Parton. Read the contributions of Brittany Howard (Alabama Shakes), Justin Vernon and the late Sonny Rollins below.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "7de9b8dec04d5b3b4b982c658d248fea9be21085",
+        "summary": "In excerpts from new book On the Records, Bon Iver and Sonny Rollins also share their most beloved overlooked albums The new book On the Records , by Brian Beck with Piotr Orlov, is a treasure trove for music fans seeking overlooked treasures. More than 80 artists contributed to the title including Billie Eilish , Chris Stapleton, Dev Hynes and Dolly Parton. Read the contributions of Brittany Howard (Alabama Shakes), Justin Vernon and the late Sonny Rollins below.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: A2",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "‘Exposed and bare as bones’: Brittany Howard on Nina Simone’s best performance — The Guardian - Culture",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/culture/rss",
+        "reading_time_min": 12
+      },
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-02",
+    "level": "A1",
+    "word": {
+      "text": "small",
+      "level": "A1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/smɔːl/",
+      "meaning": "not large in size",
+      "meaning_fr": "petit",
+      "example": "They live in a small flat.",
+      "anki_answer": "petit",
+      "tags": [
+        "size"
+      ],
+      "key": "a4475b615077f5322c1d2a747f872dca5448f984",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/smoːl/",
+        "definitions": [
+          "Any part of something that is smaller or slimmer than the rest, now usually with anatomical reference to the back.",
+          "To make little or less.",
+          "To become small; to dwindle.",
+          "Not large or big; insignificant; few in number."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/small-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Not <a rel=\"mw:WikiLink\" href=\"/wiki/large\" title=\"large\">large</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/big\" title=\"big\">big</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/insignificant\" title=\"insignificant\">insignificant</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/few\" title=\"few\">few</a> in <a rel=\"mw:WikiLink\" href=\"/wiki/number\" title=\"number\">number</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/humiliated\" title=\"humiliated\">Humiliated</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/insignificant\" title=\"insignificant\">insignificant</a>.",
+          "Having a small <a rel=\"mw:WikiLink\" href=\"/wiki/penis\" title=\"penis\">penis</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/muscles\" title=\"muscles\">muscles</a>, or other important body parts, regardless of overall body size.",
+          "<span class=\"usage-label-sense\" about=\"#mwt75\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/young\" title=\"young\">Young</a>, as a <a rel=\"mw:WikiLink\" href=\"/wiki/child\" title=\"child\">child</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "get up",
+      "level": "A1",
+      "type": "phrasal verb",
+      "meaning": "leave bed after sleeping",
+      "meaning_fr": "se lever",
+      "example": "I get up at seven every day.",
+      "anki_answer": "se lever",
+      "tags": [
+        "daily"
+      ],
+      "key": "8032a918d73fa12e71c7380924e8790b3ed6235d",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/move\" title=\"move\">move</a> in an <a rel=\"mw:WikiLink\" href=\"/wiki/upward\" title=\"upward\">upward</a> <a rel=\"mw:WikiLink\" href=\"/wiki/direction\" title=\"direction\">direction</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/ascend\" title=\"ascend\">ascend</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/climb\" title=\"climb\">climb</a>.",
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/rise\" title=\"rise\">rise</a> from one's <a rel=\"mw:WikiLink\" href=\"/wiki/bed\" title=\"bed\">bed</a>, usually upon <a rel=\"mw:WikiLink\" href=\"/wiki/wake_up\" title=\"wake up\">waking up</a> in order to begin one's day.",
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/move\" title=\"move\">move</a> from a <a rel=\"mw:WikiLink\" href=\"/wiki/sit\" title=\"sit\">sitting</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/lie\" title=\"lie\">lying</a> <a rel=\"mw:WikiLink\" href=\"/wiki/position\" title=\"position\">position</a> to a <a rel=\"mw:WikiLink\" href=\"/wiki/stand\" title=\"stand\">standing</a> position; to <a rel=\"mw:WikiLink\" href=\"/wiki/stand_up\" title=\"stand up\">stand up</a>.",
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/materialise\" title=\"materialise\">materialise</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/grow\" title=\"grow\">grow</a> <a rel=\"mw:WikiLink\" href=\"/wiki/strong\" title=\"strong\">stronger</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "book",
+      "aliases": [
+        "book",
+        "books"
+      ],
+      "level": "A1",
+      "meaning": "a written work with pages",
+      "meaning_fr": "livre",
+      "period": "General",
+      "theme": "Culture",
+      "example": "The book describes ancient Rome.",
+      "tags": [
+        "culture"
+      ],
+      "key": "f8cb980d7264d04780fd0e129ca7624e23d6a714",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "a4475b615077f5322c1d2a747f872dca5448f984",
+      "kind": "word",
+      "level": "A1",
+      "text": "small",
+      "meaning": "not large in size",
+      "meaning_fr": "petit",
+      "example": "They live in a small flat.",
+      "phonetic": "/smɔːl/",
+      "anki_answer": "petit",
+      "tags": [
+        "size"
+      ]
+    },
+    {
+      "key": "8032a918d73fa12e71c7380924e8790b3ed6235d",
+      "kind": "expression",
+      "level": "A1",
+      "text": "get up",
+      "meaning": "leave bed after sleeping",
+      "meaning_fr": "se lever",
+      "example": "I get up at seven every day.",
+      "phonetic": "",
+      "anki_answer": "se lever",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "f8cb980d7264d04780fd0e129ca7624e23d6a714",
+      "kind": "history",
+      "level": "A1",
+      "text": "book",
+      "meaning": "a written work with pages",
+      "meaning_fr": "livre",
+      "example": "The book describes ancient Rome.",
+      "phonetic": "",
+      "anki_answer": "livre",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "key": "3b5eb42fdefe777e9a8380e06ae21c85abeaf46e",
+      "kind": "word",
+      "level": "A2",
+      "text": "shield",
+      "meaning": "something used to protect against attack",
+      "meaning_fr": "bouclier",
+      "example": "The knight carried a shield.",
+      "phonetic": "/ʃiːld/",
+      "anki_answer": "bouclier",
+      "tags": [
+        "protection"
+      ]
+    },
+    {
+      "key": "bcf02084ae9fb8a1f59cd6a242d53b06f5838e98",
+      "kind": "expression",
+      "level": "A2",
+      "text": "get dressed",
+      "meaning": "put on your clothes",
+      "meaning_fr": "s'habiller",
+      "example": "I get dressed before breakfast.",
+      "phonetic": "",
+      "anki_answer": "s'habiller",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "c593f9d4db19b5c8b8fa8a0325ca257b2470107b",
+      "kind": "history",
+      "level": "A2",
+      "text": "abbey",
+      "meaning": "a building where monks or nuns live",
+      "meaning_fr": "abbaye",
+      "example": "The abbey was rebuilt in stone.",
+      "phonetic": "",
+      "anki_answer": "abbaye",
+      "tags": [
+        "religion"
+      ]
+    },
+    {
+      "key": "c0c1410346064262457872955e7dd1338ac02c4a",
+      "kind": "word",
+      "level": "B1",
+      "text": "sensible",
+      "meaning": "showing good practical judgement",
+      "meaning_fr": "raisonnable",
+      "example": "That is a sensible decision.",
+      "phonetic": "/ˈsensəbl/",
+      "anki_answer": "raisonnable",
+      "tags": [
+        "judgement"
+      ]
+    },
+    {
+      "key": "4f8d5ff08686539244ae799ef2894cd14b012149",
+      "kind": "expression",
+      "level": "B1",
+      "text": "take part in",
+      "meaning": "participate in an activity",
+      "meaning_fr": "participer à",
+      "example": "Students can take part in the contest.",
+      "phonetic": "",
+      "anki_answer": "participer",
+      "tags": [
+        "activities"
+      ]
+    },
+    {
+      "key": "b2bed8df5951f989960d38181c673b5672a39fc7",
+      "kind": "history",
+      "level": "B1",
+      "text": "truce",
+      "meaning": "an agreement to stop fighting",
+      "meaning_fr": "trêve",
+      "example": "A truce was signed in winter.",
+      "phonetic": "",
+      "anki_answer": "trêve",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "9c6f7b1fad49012a89905b1b1c82b392095ce6dd",
+      "kind": "word",
+      "level": "B2",
+      "text": "efficient",
+      "meaning": "working well without waste",
+      "meaning_fr": "efficace",
+      "example": "The new system is more efficient.",
+      "phonetic": "/ɪˈfɪʃnt/",
+      "anki_answer": "efficace",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "17a25d56cc4890d9aa5e8f62b8611ad452b643ed",
+      "kind": "expression",
+      "level": "B2",
+      "text": "piece together",
+      "meaning": "combine clues to understand something",
+      "meaning_fr": "reconstituer",
+      "example": "Police pieced together the events.",
+      "phonetic": "",
+      "anki_answer": "reconstituer",
+      "tags": [
+        "understanding"
+      ]
+    },
+    {
+      "key": "c4c613ea3cc0a75d7c4e55850822096a2f8ca789",
+      "kind": "history",
+      "level": "B2",
+      "text": "excavation",
+      "meaning": "the digging up of ancient remains",
+      "meaning_fr": "fouille",
+      "example": "The excavation revealed a temple.",
+      "phonetic": "",
+      "anki_answer": "fouille",
+      "tags": [
+        "science"
+      ]
+    },
+    {
+      "key": "f48dd117651574ced75304e680038a6e316483bd",
+      "kind": "word",
+      "level": "C1",
+      "text": "perspective",
+      "meaning": "a particular way of seeing something",
+      "meaning_fr": "perspective",
+      "example": "Travel changes your perspective.",
+      "phonetic": "/pərˈspektɪv/",
+      "anki_answer": "perspective",
+      "tags": [
+        "thinking"
+      ]
+    },
+    {
+      "key": "e3ae7afe226ecb2d87a014739f004346da5f2176",
+      "kind": "expression",
+      "level": "C1",
+      "text": "have your work cut out",
+      "meaning": "face a very difficult task",
+      "meaning_fr": "avoir du pain sur la planche",
+      "example": "You have your work cut out with this project.",
+      "phonetic": "",
+      "anki_answer": "pain planche",
+      "tags": [
+        "difficulty"
+      ]
+    },
+    {
+      "key": "990979c33984d25bf3671aa2f127d070335b156c",
+      "kind": "history",
+      "level": "C1",
+      "text": "diplomacy",
+      "meaning": "the management of relations between countries",
+      "meaning_fr": "diplomatie",
+      "example": "Diplomacy prevented another war.",
+      "phonetic": "",
+      "anki_answer": "diplomatie",
+      "tags": [
+        "relations"
+      ]
+    },
+    {
+      "key": "cd2e7b2a6816ed55e8a5599109d4d3de5623fd23",
+      "kind": "word",
+      "level": "C2",
+      "text": "ameliorate",
+      "meaning": "make a bad situation better",
+      "meaning_fr": "améliorer, atténuer",
+      "example": "Reforms failed to ameliorate poverty.",
+      "phonetic": "/əˈmiːliəreɪt/",
+      "anki_answer": "améliorer",
+      "tags": [
+        "improvement"
+      ]
+    },
+    {
+      "key": "be583840d6edd68a5088214619d5d386e4bafa06",
+      "kind": "expression",
+      "level": "C2",
+      "text": "plough a lonely furrow",
+      "meaning": "work alone without support",
+      "meaning_fr": "travailler seul",
+      "example": "The researcher ploughed a lonely furrow for years.",
+      "phonetic": "",
+      "anki_answer": "travailler seul",
+      "tags": [
+        "solitude"
+      ]
+    },
+    {
+      "key": "a025d1c1e569850f6b05f74643ef9965b481f170",
+      "kind": "history",
+      "level": "C2",
+      "text": "anachronism",
+      "meaning": "something belonging to a time other than its context",
+      "meaning_fr": "anachronisme",
+      "example": "The film contained an obvious anachronism.",
+      "phonetic": "",
+      "anki_answer": "anachronisme",
+      "tags": [
+        "culture"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “small” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "bouclier",
+        "efficace",
+        "perspective"
+      ],
+      "answer": "petit",
+      "item_key": "a4475b615077f5322c1d2a747f872dca5448f984"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ up",
+      "options": [
+        "cut",
+        "dressed",
+        "furrow",
+        "get"
+      ],
+      "answer": "get",
+      "item_key": "8032a918d73fa12e71c7380924e8790b3ed6235d"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “book” belong to?",
+      "options": [
+        "Antiquity",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "f8cb980d7264d04780fd0e129ca7624e23d6a714"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “shield” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "bouclier",
+        "efficace",
+        "perspective"
+      ],
+      "answer": "bouclier",
+      "item_key": "3b5eb42fdefe777e9a8380e06ae21c85abeaf46e"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: get ____",
+      "options": [
+        "cut",
+        "dressed",
+        "furrow",
+        "get"
+      ],
+      "answer": "dressed",
+      "item_key": "bcf02084ae9fb8a1f59cd6a242d53b06f5838e98"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “abbey” belong to?",
+      "options": [
+        "Antiquity",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "c593f9d4db19b5c8b8fa8a0325ca257b2470107b"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “sensible” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "bouclier",
+        "efficace",
+        "perspective"
+      ],
+      "answer": "raisonnable",
+      "item_key": "c0c1410346064262457872955e7dd1338ac02c4a"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: ____ part in",
+      "options": [
+        "cut",
+        "dressed",
+        "furrow",
+        "get"
+      ],
+      "answer": "take",
+      "item_key": "4f8d5ff08686539244ae799ef2894cd14b012149"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “truce” belong to?",
+      "options": [
+        "Antiquity",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "b2bed8df5951f989960d38181c673b5672a39fc7"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “efficient” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "bouclier",
+        "efficace",
+        "perspective"
+      ],
+      "answer": "efficace",
+      "item_key": "9c6f7b1fad49012a89905b1b1c82b392095ce6dd"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: piece ____",
+      "options": [
+        "cut",
+        "dressed",
+        "furrow",
+        "get"
+      ],
+      "answer": "together",
+      "item_key": "17a25d56cc4890d9aa5e8f62b8611ad452b643ed"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “excavation” belong to?",
+      "options": [
+        "Antiquity",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Antiquity",
+      "item_key": "c4c613ea3cc0a75d7c4e55850822096a2f8ca789"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “perspective” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "bouclier",
+        "efficace",
+        "perspective"
+      ],
+      "answer": "perspective",
+      "item_key": "f48dd117651574ced75304e680038a6e316483bd"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: have ____ work cut out",
+      "options": [
+        "cut",
+        "dressed",
+        "furrow",
+        "get"
+      ],
+      "answer": "your",
+      "item_key": "e3ae7afe226ecb2d87a014739f004346da5f2176"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “diplomacy” belong to?",
+      "options": [
+        "Antiquity",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Cold War",
+      "item_key": "990979c33984d25bf3671aa2f127d070335b156c"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “ameliorate” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "bouclier",
+        "efficace",
+        "perspective"
+      ],
+      "answer": "améliorer, atténuer",
+      "item_key": "cd2e7b2a6816ed55e8a5599109d4d3de5623fd23"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: ____ a lonely furrow",
+      "options": [
+        "cut",
+        "dressed",
+        "furrow",
+        "get"
+      ],
+      "answer": "plough",
+      "item_key": "be583840d6edd68a5088214619d5d386e4bafa06"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “anachronism” belong to?",
+      "options": [
+        "Antiquity",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "a025d1c1e569850f6b05f74643ef9965b481f170"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 1,
+    "total": 6,
+    "origins": {
+      "adjacent": 1
+    },
+    "source_count": 1,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-02.json"
+  }
+}

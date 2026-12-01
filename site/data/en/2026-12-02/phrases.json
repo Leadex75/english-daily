@@ -1,0 +1,462 @@
+{
+  "A1": {
+    "date": "2026-12-02",
+    "level": "A1",
+    "word": {
+      "text": "small",
+      "level": "A1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/smɔːl/",
+      "meaning": "not large in size",
+      "meaning_fr": "petit",
+      "example": "They live in a small flat.",
+      "anki_answer": "petit",
+      "tags": [
+        "size"
+      ],
+      "key": "a4475b615077f5322c1d2a747f872dca5448f984",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/smoːl/",
+        "definitions": [
+          "Any part of something that is smaller or slimmer than the rest, now usually with anatomical reference to the back.",
+          "To make little or less.",
+          "To become small; to dwindle.",
+          "Not large or big; insignificant; few in number."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/small-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Not <a rel=\"mw:WikiLink\" href=\"/wiki/large\" title=\"large\">large</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/big\" title=\"big\">big</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/insignificant\" title=\"insignificant\">insignificant</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/few\" title=\"few\">few</a> in <a rel=\"mw:WikiLink\" href=\"/wiki/number\" title=\"number\">number</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/humiliated\" title=\"humiliated\">Humiliated</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/insignificant\" title=\"insignificant\">insignificant</a>.",
+          "Having a small <a rel=\"mw:WikiLink\" href=\"/wiki/penis\" title=\"penis\">penis</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/muscles\" title=\"muscles\">muscles</a>, or other important body parts, regardless of overall body size.",
+          "<span class=\"usage-label-sense\" about=\"#mwt75\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/young\" title=\"young\">Young</a>, as a <a rel=\"mw:WikiLink\" href=\"/wiki/child\" title=\"child\">child</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "get up",
+      "level": "A1",
+      "type": "phrasal verb",
+      "meaning": "leave bed after sleeping",
+      "meaning_fr": "se lever",
+      "example": "I get up at seven every day.",
+      "anki_answer": "se lever",
+      "tags": [
+        "daily"
+      ],
+      "key": "8032a918d73fa12e71c7380924e8790b3ed6235d",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/move\" title=\"move\">move</a> in an <a rel=\"mw:WikiLink\" href=\"/wiki/upward\" title=\"upward\">upward</a> <a rel=\"mw:WikiLink\" href=\"/wiki/direction\" title=\"direction\">direction</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/ascend\" title=\"ascend\">ascend</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/climb\" title=\"climb\">climb</a>.",
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/rise\" title=\"rise\">rise</a> from one's <a rel=\"mw:WikiLink\" href=\"/wiki/bed\" title=\"bed\">bed</a>, usually upon <a rel=\"mw:WikiLink\" href=\"/wiki/wake_up\" title=\"wake up\">waking up</a> in order to begin one's day.",
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/move\" title=\"move\">move</a> from a <a rel=\"mw:WikiLink\" href=\"/wiki/sit\" title=\"sit\">sitting</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/lie\" title=\"lie\">lying</a> <a rel=\"mw:WikiLink\" href=\"/wiki/position\" title=\"position\">position</a> to a <a rel=\"mw:WikiLink\" href=\"/wiki/stand\" title=\"stand\">standing</a> position; to <a rel=\"mw:WikiLink\" href=\"/wiki/stand_up\" title=\"stand up\">stand up</a>.",
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/materialise\" title=\"materialise\">materialise</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/grow\" title=\"grow\">grow</a> <a rel=\"mw:WikiLink\" href=\"/wiki/strong\" title=\"strong\">stronger</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "book",
+      "aliases": [
+        "book",
+        "books"
+      ],
+      "level": "A1",
+      "meaning": "a written work with pages",
+      "meaning_fr": "livre",
+      "period": "General",
+      "theme": "Culture",
+      "example": "The book describes ancient Rome.",
+      "tags": [
+        "culture"
+      ],
+      "key": "f8cb980d7264d04780fd0e129ca7624e23d6a714",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-02",
+    "level": "A2",
+    "word": {
+      "text": "shield",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ʃiːld/",
+      "meaning": "something used to protect against attack",
+      "meaning_fr": "bouclier",
+      "example": "The knight carried a shield.",
+      "anki_answer": "bouclier",
+      "tags": [
+        "protection"
+      ],
+      "key": "3b5eb42fdefe777e9a8380e06ae21c85abeaf46e",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ʃiːld/",
+        "definitions": [
+          "Anything that protects or defends; defense; shelter; protection.",
+          "A shape like that of a shield; usually, an inverted triangle with sides that curve inward to form a pointed bottom, commonly used for police identifications and company logos.",
+          "A large expanse of exposed stable Precambrian rock.",
+          "A place with a toilet seat: an outhouse; a lavatory."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/shield-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Anything that <a rel=\"mw:WikiLink\" href=\"/wiki/protect\" title=\"protect\">protects</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/defend\" title=\"defend\">defends</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/defense\" title=\"defense\">defense</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/shelter\" title=\"shelter\">shelter</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/protection\" title=\"protection\">protection</a>.\n<ol><li class=\"mw-empty-elt\"></li><li class=\"senseid\" id=\"English:_Q131559\" data-lang=\"en\" data-id=\"Q131559\" about=\"#mwt51\" typeof=\"mw:Transclusion\">A broad piece of defensive <a rel=\"mw:WikiLink\" href=\"/wiki/armor\" title=\"armor\">armor</a>, held in <a rel=\"mw:WikiLink\" href=\"/wiki/hand\" title=\"hand\">hand</a>, formerly in general use in <a rel=\"mw:WikiLink\" href=\"/wiki/war\" title=\"war\">war</a>, for the <a rel=\"mw:WikiLink\" href=\"/wiki/protection\" title=\"protection\">protection</a> of the <a rel=\"mw:WikiLink\" href=\"/wiki/body\" title=\"body\">body</a>.\n</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt56\" typeof=\"mw:Transclusion\"></span> One who protects or defends.\n</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt59\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/featherless\" title=\"featherless\">featherless</a>, flat, fleshy <a rel=\"mw:WikiLink\" href=\"/wiki/protuberance\" title=\"protuberance\">protuberance</a> on the head; a <span class=\"new\">frontal shield</span>.</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt60\" typeof=\"mw:Transclusion\"></span> A flattish <a rel=\"mw:WikiLink\" href=\"/wiki/patch\" title=\"patch\">patch</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/iridescent\" title=\"iridescent\">iridescent</a> feathers.</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt61\" typeof=\"mw:Transclusion\"></span> A heavily hardened, <a rel=\"mw:WikiLink\" href=\"/wiki/protective\" title=\"protective\">protective</a> plate on an insect's <a rel=\"mw:WikiLink\" href=\"/wiki/exoskeleton\" title=\"exoskeleton\">exoskeleton</a> that covers part of its body.</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt62\" typeof=\"mw:Transclusion\"></span> In <a rel=\"mw:WikiLink\" href=\"/wiki/lichen\" title=\"lichen\">lichens</a>, a hardened cup or disk surrounded by a rim and containing the <a rel=\"mw:WikiLink\" href=\"/wiki/fructification\" title=\"fructification\">fructification</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/asci\" title=\"asci\">asci</a>.</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt63\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/framework\" title=\"framework\">framework</a> used to protect workmen in making an <a rel=\"mw:WikiLink\" href=\"/wiki/adit\" title=\"adit\">adit</a> under ground, and capable of being pushed along as <a rel=\"mw:WikiLink\" href=\"/wiki/excavation\" title=\"excavation\">excavation</a> progresses.\n</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt65\" typeof=\"mw:Transclusion\"></span> A field of energy that protects or defends.\n</li></ol>",
+          "A broad piece of defensive <a rel=\"mw:WikiLink\" href=\"/wiki/armor\" title=\"armor\">armor</a>, held in <a rel=\"mw:WikiLink\" href=\"/wiki/hand\" title=\"hand\">hand</a>, formerly in general use in <a rel=\"mw:WikiLink\" href=\"/wiki/war\" title=\"war\">war</a>, for the <a rel=\"mw:WikiLink\" href=\"/wiki/protection\" title=\"protection\">protection</a> of the <a rel=\"mw:WikiLink\" href=\"/wiki/body\" title=\"body\">body</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt56\" typeof=\"mw:Transclusion\"></span> One who protects or defends.",
+          "<span class=\"usage-label-sense\" about=\"#mwt59\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/featherless\" title=\"featherless\">featherless</a>, flat, fleshy <a rel=\"mw:WikiLink\" href=\"/wiki/protuberance\" title=\"protuberance\">protuberance</a> on the head; a <span class=\"new\">frontal shield</span>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "get dressed",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "put on your clothes",
+      "meaning_fr": "s'habiller",
+      "example": "I get dressed before breakfast.",
+      "anki_answer": "s'habiller",
+      "tags": [
+        "daily"
+      ],
+      "key": "bcf02084ae9fb8a1f59cd6a242d53b06f5838e98",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/dress\" title=\"dress\">dress</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/put_on\" title=\"put on\">put on</a> <a rel=\"mw:WikiLink\" href=\"/wiki/clothes\" title=\"clothes\">clothes</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/clothe\" title=\"clothe\">clothe</a> oneself."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "abbey",
+      "aliases": [
+        "abbey",
+        "abbeys"
+      ],
+      "level": "A2",
+      "meaning": "a building where monks or nuns live",
+      "meaning_fr": "abbaye",
+      "period": "Middle Ages",
+      "theme": "Religion",
+      "example": "The abbey was rebuilt in stone.",
+      "tags": [
+        "religion"
+      ],
+      "key": "c593f9d4db19b5c8b8fa8a0325ca257b2470107b",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-02",
+    "level": "B1",
+    "word": {
+      "text": "sensible",
+      "level": "B1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈsensəbl/",
+      "meaning": "showing good practical judgement",
+      "meaning_fr": "raisonnable",
+      "example": "That is a sensible decision.",
+      "anki_answer": "raisonnable",
+      "tags": [
+        "judgement"
+      ],
+      "key": "c0c1410346064262457872955e7dd1338ac02c4a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈsen.sə.bl̩/",
+        "definitions": [
+          "Sensation; sensibility.",
+          "That which impresses itself on the senses; anything perceptible.",
+          "That which has sensibility; a sensitive being.",
+          "Perceptible by the senses."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/sensible-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/act\" title=\"act\">Acting</a> with or <a rel=\"mw:WikiLink\" href=\"/wiki/show\" title=\"show\">showing</a> good sense; able to make good <a rel=\"mw:WikiLink\" href=\"/wiki/judgement\" title=\"judgement\">judgements</a> based on <a rel=\"mw:WikiLink\" href=\"/wiki/reason\" title=\"reason\">reason</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/wisdom\" title=\"wisdom\">wisdom</a>, or reflecting such ability.",
+          "Characterized more by <a rel=\"mw:WikiLink\" href=\"/wiki/usefulness\" title=\"usefulness\">usefulness</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/practicality\" title=\"practicality\">practicality</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/comfort\" title=\"comfort\">comfort</a> than by <a rel=\"mw:WikiLink\" href=\"/wiki/attractiveness\" title=\"attractiveness\">attractiveness</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/formality\" title=\"formality\">formality</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/fashionableness\" title=\"fashionableness\">fashionableness</a>, especially of <a rel=\"mw:WikiLink\" href=\"/wiki/clothing\" title=\"clothing\">clothing</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt19\" typeof=\"mw:Transclusion\"></span> Able to be <a rel=\"mw:WikiLink\" href=\"/wiki/sense#Verb\" title=\"sense\">sensed</a> by the <a rel=\"mw:WikiLink\" href=\"/wiki/sense#Noun\" title=\"sense\">senses</a> or the <a rel=\"mw:WikiLink\" href=\"/wiki/psyche#Noun\" title=\"psyche\">psyche</a>; able to be <a rel=\"mw:WikiLink\" href=\"/wiki/perceive#Verb\" title=\"perceive\">perceived</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt28\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/able\" title=\"able\">Able</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/feel\" title=\"feel\">feel</a> or perceive."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "take part in",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "participate in an activity",
+      "meaning_fr": "participer à",
+      "example": "Students can take part in the contest.",
+      "anki_answer": "participer",
+      "tags": [
+        "activities"
+      ],
+      "key": "4f8d5ff08686539244ae799ef2894cd14b012149",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "truce",
+      "aliases": [
+        "truce",
+        "truces"
+      ],
+      "level": "B1",
+      "meaning": "an agreement to stop fighting",
+      "meaning_fr": "trêve",
+      "period": "General",
+      "theme": "War",
+      "example": "A truce was signed in winter.",
+      "tags": [
+        "war"
+      ],
+      "key": "b2bed8df5951f989960d38181c673b5672a39fc7",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-02",
+    "level": "B2",
+    "word": {
+      "text": "efficient",
+      "level": "B2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ɪˈfɪʃnt/",
+      "meaning": "working well without waste",
+      "meaning_fr": "efficace",
+      "example": "The new system is more efficient.",
+      "anki_answer": "efficace",
+      "tags": [
+        "work"
+      ],
+      "key": "9c6f7b1fad49012a89905b1b1c82b392095ce6dd",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/əˈfɪʃənt/",
+        "definitions": [
+          "A cause; something that causes an effect",
+          "Making good, thorough, or careful use of resources; not consuming extra. Especially, making good use of time or energy",
+          "Expressing the proportion of consumed energy that was successfully used in a process; the ratio of useful output to total input",
+          "Causing effects, producing results; bringing into being; initiating change (rare except in philosophical and legal expression efficient cause = causative factor or agent)"
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/efficient-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Making good, <a rel=\"mw:WikiLink\" href=\"/wiki/thorough\" title=\"thorough\">thorough</a>, or careful use of <a rel=\"mw:WikiLink\" href=\"/wiki/resources\" title=\"resources\">resources</a>; not <a rel=\"mw:WikiLink\" href=\"/wiki/consuming\" title=\"consuming\">consuming</a> extra. Especially, making good use of <a rel=\"mw:WikiLink\" href=\"/wiki/time\" title=\"time\">time</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/energy\" title=\"energy\">energy</a>.",
+          "Expressing the <a rel=\"mw:WikiLink\" href=\"/wiki/proportion\" title=\"proportion\">proportion</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/consumed\" title=\"consumed\">consumed</a> <a rel=\"mw:WikiLink\" href=\"/wiki/energy\" title=\"energy\">energy</a> that was successfully used in a process; the ratio of useful output to total input.",
+          "Causing effects, producing results; bringing into being; initiating <a rel=\"mw:WikiLink\" href=\"/wiki/change\" title=\"change\">change</a> (rare except in philosophical and legal expression <i><a rel=\"mw:WikiLink\" href=\"/wiki/efficient_cause\" title=\"efficient cause\">efficient cause</a></i> = <a rel=\"mw:WikiLink\" href=\"/wiki/causative\" title=\"causative\">causative</a> <a rel=\"mw:WikiLink\" href=\"/wiki/factor\" title=\"factor\">factor</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/agent\" title=\"agent\">agent</a>).",
+          "<span class=\"usage-label-sense\" about=\"#mwt23\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/effective\" title=\"effective\">effective</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/efficacious\" title=\"efficacious\">efficacious</a>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "piece together",
+      "level": "B2",
+      "type": "phrasal verb",
+      "meaning": "combine clues to understand something",
+      "meaning_fr": "reconstituer",
+      "example": "Police pieced together the events.",
+      "anki_answer": "reconstituer",
+      "tags": [
+        "understanding"
+      ],
+      "key": "17a25d56cc4890d9aa5e8f62b8611ad452b643ed",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/physically\" title=\"physically\">physically</a> <a rel=\"mw:WikiLink\" href=\"/wiki/assemble\" title=\"assemble\">assemble</a> (or <a rel=\"mw:WikiLink\" href=\"/wiki/reassemble\" title=\"reassemble\">reassemble</a>) from <a rel=\"mw:WikiLink\" href=\"/wiki/fragment\" title=\"fragment\">fragments</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/piece\" title=\"piece\">pieces</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt8\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/reconstruct\" title=\"reconstruct\">reconstruct</a> an event or goal from <a rel=\"mw:WikiLink\" href=\"/wiki/incomplete\" title=\"incomplete\">incomplete</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/flawed\" title=\"flawed\">flawed</a> elements."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "excavation",
+      "aliases": [
+        "excavation",
+        "excavations"
+      ],
+      "level": "B2",
+      "meaning": "the digging up of ancient remains",
+      "meaning_fr": "fouille",
+      "period": "Antiquity",
+      "theme": "Science",
+      "example": "The excavation revealed a temple.",
+      "tags": [
+        "science"
+      ],
+      "key": "c4c613ea3cc0a75d7c4e55850822096a2f8ca789",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-02",
+    "level": "C1",
+    "word": {
+      "text": "perspective",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/pərˈspektɪv/",
+      "meaning": "a particular way of seeing something",
+      "meaning_fr": "perspective",
+      "example": "Travel changes your perspective.",
+      "anki_answer": "perspective",
+      "tags": [
+        "thinking"
+      ],
+      "key": "f48dd117651574ced75304e680038a6e316483bd",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/pɚˈspɛktɪv/",
+        "definitions": [
+          "A view, vista or outlook.",
+          "The appearance of depth in objects, especially as perceived using binocular vision.",
+          "The technique of representing three-dimensional objects on a two-dimensional surface.",
+          "An artwork that represents three-dimensional objects in this way."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/perspective-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/view\" title=\"view\">view</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/vista\" title=\"vista\">vista</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/outlook\" title=\"outlook\">outlook</a>.",
+          "The <a rel=\"mw:WikiLink\" href=\"/wiki/appearance\" title=\"appearance\">appearance</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/depth\" title=\"depth\">depth</a> in <a rel=\"mw:WikiLink\" href=\"/wiki/object\" title=\"object\">objects</a>, especially as <a rel=\"mw:WikiLink\" href=\"/wiki/perceive\" title=\"perceive\">perceived</a> using <a rel=\"mw:WikiLink\" href=\"/wiki/binocular\" title=\"binocular\">binocular</a> vision.",
+          "The <a rel=\"mw:WikiLink\" href=\"/wiki/technique\" title=\"technique\">technique</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/representing\" title=\"representing\">representing</a> <a rel=\"mw:WikiLink\" href=\"/wiki/three-dimensional\" title=\"three-dimensional\">three-dimensional</a> objects on a <a rel=\"mw:WikiLink\" href=\"/wiki/two-dimensional\" title=\"two-dimensional\">two-dimensional</a> <a rel=\"mw:WikiLink\" href=\"/wiki/surface\" title=\"surface\">surface</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt18\" typeof=\"mw:Transclusion\"></span> An <a rel=\"mw:WikiLink\" href=\"/wiki/artwork\" title=\"artwork\">artwork</a> that represents three-dimensional objects in this way."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "have your work cut out",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "face a very difficult task",
+      "meaning_fr": "avoir du pain sur la planche",
+      "example": "You have your work cut out with this project.",
+      "anki_answer": "pain planche",
+      "tags": [
+        "difficulty"
+      ],
+      "key": "e3ae7afe226ecb2d87a014739f004346da5f2176",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "diplomacy",
+      "aliases": [
+        "diplomacy",
+        "diplomatic relations"
+      ],
+      "level": "C1",
+      "meaning": "the management of relations between countries",
+      "meaning_fr": "diplomatie",
+      "period": "Cold War",
+      "theme": "Politics",
+      "example": "Diplomacy prevented another war.",
+      "tags": [
+        "relations"
+      ],
+      "key": "990979c33984d25bf3671aa2f127d070335b156c",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-02",
+    "level": "C2",
+    "word": {
+      "text": "ameliorate",
+      "level": "C2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/əˈmiːliəreɪt/",
+      "meaning": "make a bad situation better",
+      "meaning_fr": "améliorer, atténuer",
+      "example": "Reforms failed to ameliorate poverty.",
+      "anki_answer": "améliorer",
+      "tags": [
+        "improvement"
+      ],
+      "key": "cd2e7b2a6816ed55e8a5599109d4d3de5623fd23",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/əˈmiːli.əɹeɪt/",
+        "definitions": [
+          "To make better, or improve, something perceived to be in a negative condition.",
+          "To become better; improve."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/ameliorate-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> To make <a rel=\"mw:WikiLink\" href=\"/wiki/better\" title=\"better\">better</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/improve\" title=\"improve\">improve</a>, something perceived to be in a negative condition.",
+          "<span class=\"usage-label-sense\" about=\"#mwt18\" typeof=\"mw:Transclusion\"></span> To become better; <a rel=\"mw:WikiLink\" href=\"/wiki/improve\" title=\"improve\">improve</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "plough a lonely furrow",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "work alone without support",
+      "meaning_fr": "travailler seul",
+      "example": "The researcher ploughed a lonely furrow for years.",
+      "anki_answer": "travailler seul",
+      "tags": [
+        "solitude"
+      ],
+      "key": "be583840d6edd68a5088214619d5d386e4bafa06",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt2\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/carry_out\" title=\"carry out\">carry out</a> an <a rel=\"mw:WikiLink\" href=\"/wiki/action\" title=\"action\">action</a> in <a rel=\"mw:WikiLink\" href=\"/wiki/isolation\" title=\"isolation\">isolation</a>, or in an <a rel=\"mw:WikiLink\" href=\"/wiki/original\" title=\"original\">original</a> <a rel=\"mw:WikiLink\" href=\"/wiki/way\" title=\"way\">way</a>, without any <a rel=\"mw:WikiLink\" href=\"/wiki/help\" title=\"help\">help</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/support\" title=\"support\">support</a> from others."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "anachronism",
+      "aliases": [
+        "anachronism",
+        "anachronisms"
+      ],
+      "level": "C2",
+      "meaning": "something belonging to a time other than its context",
+      "meaning_fr": "anachronisme",
+      "period": "General",
+      "theme": "Culture",
+      "example": "The film contained an obvious anachronism.",
+      "tags": [
+        "culture"
+      ],
+      "key": "a025d1c1e569850f6b05f74643ef9965b481f170",
+      "kind": "history"
+    }
+  }
+}

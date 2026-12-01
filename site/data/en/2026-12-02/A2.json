@@ -1,0 +1,749 @@
+{
+  "date": "2026-12-02",
+  "lang": "en",
+  "level": "A2",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 37,
+        "title": "Sandra Bullock, Anthony Hopkins and more pay tribute to Michael Caine: ‘He was a god in my house’",
+        "source": "The Guardian - Culture",
+        "source_id": "guardian_culture",
+        "category": "culture",
+        "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-tributes",
+        "published_at": "2026-12-01T21:38:42",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 2395,
+        "duration_sec": null,
+        "body_text": "Tributes have poured in for Michael Caine, the legendary British actor who has died at the age of 93.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "28aaa168825fd603accd60346e4d7947cd9b0a83",
+        "summary": "Andrew Lloyd Webber, Mia Farrow and the Muppets remember celebrated British actor, who has died aged 93 Peter Bradshaw on how Caine turned his charisma into an unmistakable movie brand Michael Caine – A life in pictures Michael Caine obituary Tributes have poured in for Michael Caine , the legendary British actor who has died at the age of 93. News of his death was confirmed by his family to Deadline, who wrote: “It is with great sadness we share the news that Sir Michael Caine died peacefully this morning; at home, surrounded by his family – his beloved wife, Shakira, his children and grandchildren, all of whom he loved so very much.”",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Sandra Bullock, Anthony Hopkins and more pay tribute to Michael Caine: ‘He was a god in my house’ — The Guardian - Culture",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/culture/rss",
+        "reading_time_min": 12
+      },
+      "audio": {
+        "id": 1750836875,
+        "title": "Aesop's Fables, Volume 09 (Fables 201-225) - The Pack Ass, The Wild Ass and The Lion",
+        "source": "LibriVox (culture)",
+        "source_id": "librivox_culture",
+        "category": "culture",
+        "url": "https://librivox.org/aesops-fables-volume-9-fables-201-225/",
+        "published_at": "2026-11-23T15:43:40",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 65,
+        "duration_sec": 84,
+        "body_text": null,
+        "audio_url": "https://archive.org/download/aesop_fables_volume_nine_librivox/fables_09_01_aesop_64kb.mp3",
+        "description": "Aesop's Fables, Volume 09 (Fables 201-225) by . Dating back to the 6th century BC, Aesop's Fables tell universal truths through the use of simple allegories that are easily understood. Though almost nothing is known of Aesop himself, and some scholars question whether he existed at all, these stories stand as timeless classics known in almost every culture in the world. This is volume 9 of 12. (Su",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "0285ef6247b3f2f20fa234bf853df5c94918d377",
+        "summary": "Aesop's Fables, Volume 09 (Fables 201-225) by . Dating back to the 6th century BC, Aesop's Fables tell universal truths through the use of simple allegories that are easily understood. Though almost nothing is known of Aesop himself, and some scholars question whether he existed at all, these stories stand as timeless classics known in almost every culture in the world. This is volume 9 of 12. (Su",
+        "origin": "adjacent",
+        "badges": [
+          "Reserve · LibriVox (culture)",
+          "Closest level: B1",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Aesop's Fables, Volume 09 (Fables 201-225) - The Pack Ass, The Wild Ass and The Lion — LibriVox (culture)",
+        "duration_formatted": "1:24",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-02",
+    "level": "A2",
+    "word": {
+      "text": "shield",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ʃiːld/",
+      "meaning": "something used to protect against attack",
+      "meaning_fr": "bouclier",
+      "example": "The knight carried a shield.",
+      "anki_answer": "bouclier",
+      "tags": [
+        "protection"
+      ],
+      "key": "3b5eb42fdefe777e9a8380e06ae21c85abeaf46e",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ʃiːld/",
+        "definitions": [
+          "Anything that protects or defends; defense; shelter; protection.",
+          "A shape like that of a shield; usually, an inverted triangle with sides that curve inward to form a pointed bottom, commonly used for police identifications and company logos.",
+          "A large expanse of exposed stable Precambrian rock.",
+          "A place with a toilet seat: an outhouse; a lavatory."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/shield-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Anything that <a rel=\"mw:WikiLink\" href=\"/wiki/protect\" title=\"protect\">protects</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/defend\" title=\"defend\">defends</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/defense\" title=\"defense\">defense</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/shelter\" title=\"shelter\">shelter</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/protection\" title=\"protection\">protection</a>.\n<ol><li class=\"mw-empty-elt\"></li><li class=\"senseid\" id=\"English:_Q131559\" data-lang=\"en\" data-id=\"Q131559\" about=\"#mwt51\" typeof=\"mw:Transclusion\">A broad piece of defensive <a rel=\"mw:WikiLink\" href=\"/wiki/armor\" title=\"armor\">armor</a>, held in <a rel=\"mw:WikiLink\" href=\"/wiki/hand\" title=\"hand\">hand</a>, formerly in general use in <a rel=\"mw:WikiLink\" href=\"/wiki/war\" title=\"war\">war</a>, for the <a rel=\"mw:WikiLink\" href=\"/wiki/protection\" title=\"protection\">protection</a> of the <a rel=\"mw:WikiLink\" href=\"/wiki/body\" title=\"body\">body</a>.\n</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt56\" typeof=\"mw:Transclusion\"></span> One who protects or defends.\n</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt59\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/featherless\" title=\"featherless\">featherless</a>, flat, fleshy <a rel=\"mw:WikiLink\" href=\"/wiki/protuberance\" title=\"protuberance\">protuberance</a> on the head; a <span class=\"new\">frontal shield</span>.</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt60\" typeof=\"mw:Transclusion\"></span> A flattish <a rel=\"mw:WikiLink\" href=\"/wiki/patch\" title=\"patch\">patch</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/iridescent\" title=\"iridescent\">iridescent</a> feathers.</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt61\" typeof=\"mw:Transclusion\"></span> A heavily hardened, <a rel=\"mw:WikiLink\" href=\"/wiki/protective\" title=\"protective\">protective</a> plate on an insect's <a rel=\"mw:WikiLink\" href=\"/wiki/exoskeleton\" title=\"exoskeleton\">exoskeleton</a> that covers part of its body.</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt62\" typeof=\"mw:Transclusion\"></span> In <a rel=\"mw:WikiLink\" href=\"/wiki/lichen\" title=\"lichen\">lichens</a>, a hardened cup or disk surrounded by a rim and containing the <a rel=\"mw:WikiLink\" href=\"/wiki/fructification\" title=\"fructification\">fructification</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/asci\" title=\"asci\">asci</a>.</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt63\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/framework\" title=\"framework\">framework</a> used to protect workmen in making an <a rel=\"mw:WikiLink\" href=\"/wiki/adit\" title=\"adit\">adit</a> under ground, and capable of being pushed along as <a rel=\"mw:WikiLink\" href=\"/wiki/excavation\" title=\"excavation\">excavation</a> progresses.\n</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt65\" typeof=\"mw:Transclusion\"></span> A field of energy that protects or defends.\n</li></ol>",
+          "A broad piece of defensive <a rel=\"mw:WikiLink\" href=\"/wiki/armor\" title=\"armor\">armor</a>, held in <a rel=\"mw:WikiLink\" href=\"/wiki/hand\" title=\"hand\">hand</a>, formerly in general use in <a rel=\"mw:WikiLink\" href=\"/wiki/war\" title=\"war\">war</a>, for the <a rel=\"mw:WikiLink\" href=\"/wiki/protection\" title=\"protection\">protection</a> of the <a rel=\"mw:WikiLink\" href=\"/wiki/body\" title=\"body\">body</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt56\" typeof=\"mw:Transclusion\"></span> One who protects or defends.",
+          "<span class=\"usage-label-sense\" about=\"#mwt59\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/featherless\" title=\"featherless\">featherless</a>, flat, fleshy <a rel=\"mw:WikiLink\" href=\"/wiki/protuberance\" title=\"protuberance\">protuberance</a> on the head; a <span class=\"new\">frontal shield</span>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "get dressed",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "put on your clothes",
+      "meaning_fr": "s'habiller",
+      "example": "I get dressed before breakfast.",
+      "anki_answer": "s'habiller",
+      "tags": [
+        "daily"
+      ],
+      "key": "bcf02084ae9fb8a1f59cd6a242d53b06f5838e98",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/dress\" title=\"dress\">dress</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/put_on\" title=\"put on\">put on</a> <a rel=\"mw:WikiLink\" href=\"/wiki/clothes\" title=\"clothes\">clothes</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/clothe\" title=\"clothe\">clothe</a> oneself."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "abbey",
+      "aliases": [
+        "abbey",
+        "abbeys"
+      ],
+      "level": "A2",
+      "meaning": "a building where monks or nuns live",
+      "meaning_fr": "abbaye",
+      "period": "Middle Ages",
+      "theme": "Religion",
+      "example": "The abbey was rebuilt in stone.",
+      "tags": [
+        "religion"
+      ],
+      "key": "c593f9d4db19b5c8b8fa8a0325ca257b2470107b",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "a4475b615077f5322c1d2a747f872dca5448f984",
+      "kind": "word",
+      "level": "A1",
+      "text": "small",
+      "meaning": "not large in size",
+      "meaning_fr": "petit",
+      "example": "They live in a small flat.",
+      "phonetic": "/smɔːl/",
+      "anki_answer": "petit",
+      "tags": [
+        "size"
+      ]
+    },
+    {
+      "key": "8032a918d73fa12e71c7380924e8790b3ed6235d",
+      "kind": "expression",
+      "level": "A1",
+      "text": "get up",
+      "meaning": "leave bed after sleeping",
+      "meaning_fr": "se lever",
+      "example": "I get up at seven every day.",
+      "phonetic": "",
+      "anki_answer": "se lever",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "f8cb980d7264d04780fd0e129ca7624e23d6a714",
+      "kind": "history",
+      "level": "A1",
+      "text": "book",
+      "meaning": "a written work with pages",
+      "meaning_fr": "livre",
+      "example": "The book describes ancient Rome.",
+      "phonetic": "",
+      "anki_answer": "livre",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "key": "3b5eb42fdefe777e9a8380e06ae21c85abeaf46e",
+      "kind": "word",
+      "level": "A2",
+      "text": "shield",
+      "meaning": "something used to protect against attack",
+      "meaning_fr": "bouclier",
+      "example": "The knight carried a shield.",
+      "phonetic": "/ʃiːld/",
+      "anki_answer": "bouclier",
+      "tags": [
+        "protection"
+      ]
+    },
+    {
+      "key": "bcf02084ae9fb8a1f59cd6a242d53b06f5838e98",
+      "kind": "expression",
+      "level": "A2",
+      "text": "get dressed",
+      "meaning": "put on your clothes",
+      "meaning_fr": "s'habiller",
+      "example": "I get dressed before breakfast.",
+      "phonetic": "",
+      "anki_answer": "s'habiller",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "c593f9d4db19b5c8b8fa8a0325ca257b2470107b",
+      "kind": "history",
+      "level": "A2",
+      "text": "abbey",
+      "meaning": "a building where monks or nuns live",
+      "meaning_fr": "abbaye",
+      "example": "The abbey was rebuilt in stone.",
+      "phonetic": "",
+      "anki_answer": "abbaye",
+      "tags": [
+        "religion"
+      ]
+    },
+    {
+      "key": "c0c1410346064262457872955e7dd1338ac02c4a",
+      "kind": "word",
+      "level": "B1",
+      "text": "sensible",
+      "meaning": "showing good practical judgement",
+      "meaning_fr": "raisonnable",
+      "example": "That is a sensible decision.",
+      "phonetic": "/ˈsensəbl/",
+      "anki_answer": "raisonnable",
+      "tags": [
+        "judgement"
+      ]
+    },
+    {
+      "key": "4f8d5ff08686539244ae799ef2894cd14b012149",
+      "kind": "expression",
+      "level": "B1",
+      "text": "take part in",
+      "meaning": "participate in an activity",
+      "meaning_fr": "participer à",
+      "example": "Students can take part in the contest.",
+      "phonetic": "",
+      "anki_answer": "participer",
+      "tags": [
+        "activities"
+      ]
+    },
+    {
+      "key": "b2bed8df5951f989960d38181c673b5672a39fc7",
+      "kind": "history",
+      "level": "B1",
+      "text": "truce",
+      "meaning": "an agreement to stop fighting",
+      "meaning_fr": "trêve",
+      "example": "A truce was signed in winter.",
+      "phonetic": "",
+      "anki_answer": "trêve",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "9c6f7b1fad49012a89905b1b1c82b392095ce6dd",
+      "kind": "word",
+      "level": "B2",
+      "text": "efficient",
+      "meaning": "working well without waste",
+      "meaning_fr": "efficace",
+      "example": "The new system is more efficient.",
+      "phonetic": "/ɪˈfɪʃnt/",
+      "anki_answer": "efficace",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "17a25d56cc4890d9aa5e8f62b8611ad452b643ed",
+      "kind": "expression",
+      "level": "B2",
+      "text": "piece together",
+      "meaning": "combine clues to understand something",
+      "meaning_fr": "reconstituer",
+      "example": "Police pieced together the events.",
+      "phonetic": "",
+      "anki_answer": "reconstituer",
+      "tags": [
+        "understanding"
+      ]
+    },
+    {
+      "key": "c4c613ea3cc0a75d7c4e55850822096a2f8ca789",
+      "kind": "history",
+      "level": "B2",
+      "text": "excavation",
+      "meaning": "the digging up of ancient remains",
+      "meaning_fr": "fouille",
+      "example": "The excavation revealed a temple.",
+      "phonetic": "",
+      "anki_answer": "fouille",
+      "tags": [
+        "science"
+      ]
+    },
+    {
+      "key": "f48dd117651574ced75304e680038a6e316483bd",
+      "kind": "word",
+      "level": "C1",
+      "text": "perspective",
+      "meaning": "a particular way of seeing something",
+      "meaning_fr": "perspective",
+      "example": "Travel changes your perspective.",
+      "phonetic": "/pərˈspektɪv/",
+      "anki_answer": "perspective",
+      "tags": [
+        "thinking"
+      ]
+    },
+    {
+      "key": "e3ae7afe226ecb2d87a014739f004346da5f2176",
+      "kind": "expression",
+      "level": "C1",
+      "text": "have your work cut out",
+      "meaning": "face a very difficult task",
+      "meaning_fr": "avoir du pain sur la planche",
+      "example": "You have your work cut out with this project.",
+      "phonetic": "",
+      "anki_answer": "pain planche",
+      "tags": [
+        "difficulty"
+      ]
+    },
+    {
+      "key": "990979c33984d25bf3671aa2f127d070335b156c",
+      "kind": "history",
+      "level": "C1",
+      "text": "diplomacy",
+      "meaning": "the management of relations between countries",
+      "meaning_fr": "diplomatie",
+      "example": "Diplomacy prevented another war.",
+      "phonetic": "",
+      "anki_answer": "diplomatie",
+      "tags": [
+        "relations"
+      ]
+    },
+    {
+      "key": "cd2e7b2a6816ed55e8a5599109d4d3de5623fd23",
+      "kind": "word",
+      "level": "C2",
+      "text": "ameliorate",
+      "meaning": "make a bad situation better",
+      "meaning_fr": "améliorer, atténuer",
+      "example": "Reforms failed to ameliorate poverty.",
+      "phonetic": "/əˈmiːliəreɪt/",
+      "anki_answer": "améliorer",
+      "tags": [
+        "improvement"
+      ]
+    },
+    {
+      "key": "be583840d6edd68a5088214619d5d386e4bafa06",
+      "kind": "expression",
+      "level": "C2",
+      "text": "plough a lonely furrow",
+      "meaning": "work alone without support",
+      "meaning_fr": "travailler seul",
+      "example": "The researcher ploughed a lonely furrow for years.",
+      "phonetic": "",
+      "anki_answer": "travailler seul",
+      "tags": [
+        "solitude"
+      ]
+    },
+    {
+      "key": "a025d1c1e569850f6b05f74643ef9965b481f170",
+      "kind": "history",
+      "level": "C2",
+      "text": "anachronism",
+      "meaning": "something belonging to a time other than its context",
+      "meaning_fr": "anachronisme",
+      "example": "The film contained an obvious anachronism.",
+      "phonetic": "",
+      "anki_answer": "anachronisme",
+      "tags": [
+        "culture"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “small” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "bouclier",
+        "efficace",
+        "perspective"
+      ],
+      "answer": "petit",
+      "item_key": "a4475b615077f5322c1d2a747f872dca5448f984"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ up",
+      "options": [
+        "cut",
+        "dressed",
+        "furrow",
+        "get"
+      ],
+      "answer": "get",
+      "item_key": "8032a918d73fa12e71c7380924e8790b3ed6235d"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “book” belong to?",
+      "options": [
+        "Antiquity",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "f8cb980d7264d04780fd0e129ca7624e23d6a714"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “shield” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "bouclier",
+        "efficace",
+        "perspective"
+      ],
+      "answer": "bouclier",
+      "item_key": "3b5eb42fdefe777e9a8380e06ae21c85abeaf46e"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: get ____",
+      "options": [
+        "cut",
+        "dressed",
+        "furrow",
+        "get"
+      ],
+      "answer": "dressed",
+      "item_key": "bcf02084ae9fb8a1f59cd6a242d53b06f5838e98"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “abbey” belong to?",
+      "options": [
+        "Antiquity",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "c593f9d4db19b5c8b8fa8a0325ca257b2470107b"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “sensible” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "bouclier",
+        "efficace",
+        "perspective"
+      ],
+      "answer": "raisonnable",
+      "item_key": "c0c1410346064262457872955e7dd1338ac02c4a"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: ____ part in",
+      "options": [
+        "cut",
+        "dressed",
+        "furrow",
+        "get"
+      ],
+      "answer": "take",
+      "item_key": "4f8d5ff08686539244ae799ef2894cd14b012149"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “truce” belong to?",
+      "options": [
+        "Antiquity",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "b2bed8df5951f989960d38181c673b5672a39fc7"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “efficient” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "bouclier",
+        "efficace",
+        "perspective"
+      ],
+      "answer": "efficace",
+      "item_key": "9c6f7b1fad49012a89905b1b1c82b392095ce6dd"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: piece ____",
+      "options": [
+        "cut",
+        "dressed",
+        "furrow",
+        "get"
+      ],
+      "answer": "together",
+      "item_key": "17a25d56cc4890d9aa5e8f62b8611ad452b643ed"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “excavation” belong to?",
+      "options": [
+        "Antiquity",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Antiquity",
+      "item_key": "c4c613ea3cc0a75d7c4e55850822096a2f8ca789"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “perspective” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "bouclier",
+        "efficace",
+        "perspective"
+      ],
+      "answer": "perspective",
+      "item_key": "f48dd117651574ced75304e680038a6e316483bd"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: have ____ work cut out",
+      "options": [
+        "cut",
+        "dressed",
+        "furrow",
+        "get"
+      ],
+      "answer": "your",
+      "item_key": "e3ae7afe226ecb2d87a014739f004346da5f2176"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “diplomacy” belong to?",
+      "options": [
+        "Antiquity",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Cold War",
+      "item_key": "990979c33984d25bf3671aa2f127d070335b156c"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “ameliorate” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "bouclier",
+        "efficace",
+        "perspective"
+      ],
+      "answer": "améliorer, atténuer",
+      "item_key": "cd2e7b2a6816ed55e8a5599109d4d3de5623fd23"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: ____ a lonely furrow",
+      "options": [
+        "cut",
+        "dressed",
+        "furrow",
+        "get"
+      ],
+      "answer": "plough",
+      "item_key": "be583840d6edd68a5088214619d5d386e4bafa06"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “anachronism” belong to?",
+      "options": [
+        "Antiquity",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "a025d1c1e569850f6b05f74643ef9965b481f170"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "adjacent": 2
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-02.json"
+  }
+}

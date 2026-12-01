@@ -1,0 +1,350 @@
+{
+  "A1": {
+    "date": "2026-12-02",
+    "level": "A1",
+    "word": {
+      "text": "escuela",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/esˈkwela/",
+      "meaning": "un lugar donde los niños aprenden",
+      "meaning_fr": "école",
+      "example": "La escuela abre a las ocho.",
+      "anki_answer": "escuela",
+      "tags": [
+        "educación"
+      ],
+      "key": "059ffeb30b05764c590c8b75da4b1f042ad3b32d",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "levantarse",
+      "level": "A1",
+      "type": "phrasal verb",
+      "meaning": "salir de la cama",
+      "meaning_fr": "se lever",
+      "example": "Me levanto a las siete.",
+      "anki_answer": "levantarse",
+      "tags": [
+        "diario"
+      ],
+      "key": "46524555d0668e45c16f64019488719a5c2819f7",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "espada",
+      "aliases": [
+        "espada",
+        "espadas"
+      ],
+      "level": "A1",
+      "meaning": "un arma con hoja larga",
+      "meaning_fr": "épée",
+      "period": "Edad Media",
+      "theme": "Guerra",
+      "example": "La espada colgaba en la pared.",
+      "tags": [
+        "armas"
+      ],
+      "key": "a2cc2344bef900db755643dced347ebd9dabb123",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-02",
+    "level": "A2",
+    "word": {
+      "text": "tiempo",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈtjempo/",
+      "meaning": "las condiciones del exterior, como la lluvia o el sol",
+      "meaning_fr": "temps",
+      "example": "Hoy hace buen tiempo.",
+      "anki_answer": "tiempo",
+      "tags": [
+        "naturaleza"
+      ],
+      "key": "43c28b0b9a1d311fd58bc917b15d91d9a6556521",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "volver a",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "hacer de nuevo algo",
+      "meaning_fr": "recommencer",
+      "example": "Vuelve a leer la frase.",
+      "anki_answer": "volver a",
+      "tags": [
+        "repetición"
+      ],
+      "key": "c405d94e78f41b01d36ccc00ce39b8eaf7703ee2",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "abadía",
+      "aliases": [
+        "abadía",
+        "abadías"
+      ],
+      "level": "A2",
+      "meaning": "un edificio donde viven monjes o monjas",
+      "meaning_fr": "abbaye",
+      "period": "Edad Media",
+      "theme": "Religión",
+      "example": "La abadía se reconstruyó en piedra.",
+      "tags": [
+        "religión"
+      ],
+      "key": "60509dd5a52fd9d17a8ae96f490c6b5fb73e4d7d",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-02",
+    "level": "B1",
+    "word": {
+      "text": "tregua",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈtɾeɣwa/",
+      "meaning": "un acuerdo para dejar de luchar",
+      "meaning_fr": "trêve",
+      "example": "Firmaron una tregua en invierno.",
+      "anki_answer": "tregua",
+      "tags": [
+        "historia"
+      ],
+      "key": "11f80499a137897ae9c444c954f06e925bc4d878",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "tomar una decisión",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "decidir algo",
+      "meaning_fr": "prendre une décision",
+      "example": "Tomaron una decisión difícil.",
+      "anki_answer": "tomar una decisión",
+      "tags": [
+        "decisiones"
+      ],
+      "key": "b085a51e06cadbf09c1bcfa8e5a7d7c84199374f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "dinastía",
+      "aliases": [
+        "dinastía",
+        "dinastías"
+      ],
+      "level": "B1",
+      "meaning": "una sucesión de gobernantes de una familia",
+      "meaning_fr": "dynastie",
+      "period": "Edad Media",
+      "theme": "Política",
+      "example": "La dinastía duró tres siglos.",
+      "tags": [
+        "política"
+      ],
+      "key": "3f7e5f91a272c59740037269ba7a87f89983780b",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-02",
+    "level": "B2",
+    "word": {
+      "text": "censo",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈθenso/",
+      "meaning": "un recuento oficial de la población",
+      "meaning_fr": "recensement",
+      "example": "El censo incluía a todas las familias.",
+      "anki_answer": "censo",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "23a4f220ec09cd7bb4490f8a15414e709ad71026",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "transformarse en",
+      "level": "B2",
+      "type": "phrasal verb",
+      "meaning": "convertirse en otra cosa",
+      "meaning_fr": "se transformer en",
+      "example": "El taller se transformó en una fábrica.",
+      "anki_answer": "transformarse en",
+      "tags": [
+        "cambio"
+      ],
+      "key": "6c6052c420fc446affc9266c38ebe39b41752fb8",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "ilustración",
+      "aliases": [
+        "ilustración",
+        "ilustraciones"
+      ],
+      "level": "B2",
+      "meaning": "un movimiento del siglo XVIII centrado en la razón",
+      "meaning_fr": "Lumières",
+      "period": "Edad Moderna",
+      "theme": "Cultura",
+      "example": "La ilustración impulsó el debate público.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "d0bf4a899f53c7b4148219f70ce7813a4a768882",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-02",
+    "level": "C1",
+    "word": {
+      "text": "trinchera",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/tɾinˈtʃeɾa/",
+      "meaning": "una zanja larga usada como defensa",
+      "meaning_fr": "tranchée",
+      "example": "Los soldados vivían en trincheras embarradas.",
+      "anki_answer": "trinchera",
+      "tags": [
+        "historia"
+      ],
+      "key": "5443a564190cf200720427921046041b69386c47",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "romper con el pasado",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "separarse de una tradición anterior",
+      "meaning_fr": "rompre avec le passé",
+      "example": "La reforma rompió con el pasado.",
+      "anki_answer": "romper con el pasado",
+      "tags": [
+        "cambio"
+      ],
+      "key": "2cf32ec50b347cd872ac70d8dc3cd84cd379b9a8",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "historiografía",
+      "aliases": [
+        "historiografía",
+        "historiografia"
+      ],
+      "level": "C1",
+      "meaning": "el estudio de cómo se ha escrito la historia",
+      "meaning_fr": "historiographie",
+      "period": "Contemporáneo",
+      "theme": "Cultura",
+      "example": "La historiografía revisó el episodio.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "983a1a1aa10981199ec291dc4c93979d7318deb9",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-02",
+    "level": "C2",
+    "word": {
+      "text": "anacronismo",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/anaˈkɾonismo/",
+      "meaning": "algo que pertenece a una época distinta de su contexto",
+      "meaning_fr": "anachronisme",
+      "example": "La película tenía un anacronismo evidente.",
+      "anki_answer": "anacronismo",
+      "tags": [
+        "cultura"
+      ],
+      "key": "3a07c2f5922c901783a32400f48ff25afec13b32",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "trazar una línea de continuidad",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "señalar un vínculo a lo largo del tiempo",
+      "meaning_fr": "tracer une ligne de continuité",
+      "example": "Trazaron una línea de continuidad.",
+      "anki_answer": "trazar una línea de continuidad",
+      "tags": [
+        "historia"
+      ],
+      "key": "3465a4f3e67389b711361c669654ae5ebe9cea5e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "archivístico",
+      "aliases": [
+        "archivístico",
+        "archivistica"
+      ],
+      "level": "C2",
+      "meaning": "relativo a los documentos conservados en un archivo",
+      "meaning_fr": "archivistique",
+      "period": "Contemporáneo",
+      "theme": "Cultura",
+      "example": "El fondo archivístico se restauró.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "31c6c57ce1a1fb52a673e0fcd111c19ab7f1f917",
+      "kind": "history"
+    }
+  }
+}

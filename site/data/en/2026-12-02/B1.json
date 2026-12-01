@@ -1,0 +1,905 @@
+{
+  "date": "2026-12-02",
+  "lang": "en",
+  "level": "B1",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 24,
+        "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
+        "source": "BBC News - World",
+        "source_id": "bbc_news_world",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-01T14:11:21",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 949,
+        "duration_sec": null,
+        "body_text": "Defence lawyers for former Philippine President Rodrigo Duterte have sought to dismiss accusations that a death squad operated in the city where he was once mayor. At his trial before the International Criminal Court (ICC) in The Hague, they said the Davao Death Squad was \"non-existent and existed in local folklore\".",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "2cac20e961b680d8c1498bd0e7e2d4f8763984e4",
+        "summary": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Ex-president Duterte defence dismiss death squad accusations as 'folklore' — BBC News - World",
+        "duration_formatted": "",
+        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "reading_time_min": 5
+      },
+      "audio": {
+        "id": 3,
+        "title": "6pm ET, December 01 | The latest headlines from NPR",
+        "source": "NPR News Now",
+        "source_id": "npr_news_now",
+        "category": "news",
+        "url": "",
+        "published_at": "2026-12-01T23:09:35",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 23,
+        "duration_sec": 280,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/b3026e7d-f217-4fac-be79-da35630617a1/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_cF9mX3NraXA9aSAg_6d99e352880294639182929619ebd50b_4587136.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=b3026e7d-f217-4fac-be79-da35630617a1&feed=O9WlY7a5&t=podcast&e=nx-s1-20261201-1800-long&p=500005&d=280&size=4586729&hash_redirect=1&x-total-bytes=4587136&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_334__35faaf1cc6e611234fb8c264e231bd9c2be37874",
+        "description": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "10538149d7a7ec0b73215dc638e677efddaec32c",
+        "summary": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "6pm ET, December 01 | The latest headlines from NPR — NPR News Now",
+        "duration_formatted": "4:40",
+        "source_url": "https://feeds.npr.org/500005/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": null,
+      "audio": {
+        "id": 1364005647,
+        "title": "Aesop's Fables, Volume 07 (Fables 151-175) - The Wolf and The Shepherd",
+        "source": "LibriVox (culture)",
+        "source_id": "librivox_culture",
+        "category": "culture",
+        "url": "https://librivox.org/aesops-fables-volume-7-fables-151-175/",
+        "published_at": "2026-11-23T15:43:38",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B1",
+        "word_count": 65,
+        "duration_sec": 71,
+        "body_text": null,
+        "audio_url": "https://archive.org/download/aesop_fables_volume_seven_librivox/fables_07_02_aesop_64kb.mp3",
+        "description": "Aesop's Fables, Volume 07 (Fables 151-175) by . Dating back to the 6th century BC, Aesop's Fables tell universal truths through the use of simple allegories that are easily understood. Though almost nothing is known of Aesop himself, and some scholars question whether he existed at all, these stories stand as timeless classics known in almost every culture in the world. This is volume 7 of 12. (Su",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "2e2274485bcf284d6ab327cf15b061087537c4b4",
+        "summary": "Aesop's Fables, Volume 07 (Fables 151-175) by . Dating back to the 6th century BC, Aesop's Fables tell universal truths through the use of simple allegories that are easily understood. Though almost nothing is known of Aesop himself, and some scholars question whether he existed at all, these stories stand as timeless classics known in almost every culture in the world. This is volume 7 of 12. (Su",
+        "origin": "reserve",
+        "badges": [
+          "Reserve · LibriVox (culture)",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Aesop's Fables, Volume 07 (Fables 151-175) - The Wolf and The Shepherd — LibriVox (culture)",
+        "duration_formatted": "1:11",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": {
+        "id": 60,
+        "title": "On this day: 02 December",
+        "source": "Wikipedia On this day",
+        "source_id": "wikipedia_onthisday",
+        "category": "history",
+        "url": "https://en.wikipedia.org/wiki/December_02",
+        "published_at": "2026-12-02T00:00:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 86,
+        "duration_sec": null,
+        "body_text": "2020 — Cannabis is removed from the list of most dangerous drugs of the international drug control treaty by the UN Commission on Narcotic Drugs.\n\n2016 — Thirty-six people die in a fire at a converted Oakland, California, warehouse serving as an artist collective.\n\n2015 — San Bernardino attack: Syed Rizwan Farook and Tashfeen Malik kill 14 people and wound 22 at the Inland Regional Center in San Bernardino, California.\n\n2001 — Enron files for Chapter 11 bankruptcy.\n\n1999 — The United Kingdom devolves political power in Northern Ireland to the Northern Ireland Executive following the Good Friday Agreement.",
+        "audio_url": null,
+        "description": null,
+        "license": "cc_by_sa",
+        "attribution": "Wikipedia, CC BY-SA 4.0",
+        "truncated": false,
+        "guid_hash": "2be266e0e14d2890a37e81ac30139497bddc257e",
+        "summary": "2020 — Cannabis is removed from the list of most dangerous drugs of the international drug control treaty by the UN Commission on Narcotic Drugs.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [
+          "General"
+        ],
+        "themes": [
+          "War"
+        ],
+        "history_terms": [
+          {
+            "text": "treaty",
+            "aliases": [
+              "treaty",
+              "agreement"
+            ],
+            "level": "A2",
+            "meaning": "a formal agreement between countries",
+            "meaning_fr": "traité",
+            "period": "General",
+            "theme": "War",
+            "example": "They signed a treaty after the war.",
+            "tags": [
+              "diplomacy"
+            ]
+          },
+          {
+            "text": "invasion",
+            "aliases": [
+              "invasion",
+              "attack"
+            ],
+            "level": "B1",
+            "meaning": "an attack by an army entering another land",
+            "meaning_fr": "invasion",
+            "period": "General",
+            "theme": "War",
+            "example": "The invasion began in spring.",
+            "tags": [
+              "conflict"
+            ]
+          }
+        ],
+        "alt_text": "On this day: 02 December — Wikipedia On this day",
+        "duration_formatted": "",
+        "source_url": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/events/MM/DD",
+        "reading_time_min": 1
+      },
+      "audio": {
+        "id": 1186106143,
+        "title": "Uncle Tom's Cabin - Chapter 2",
+        "source": "LibriVox (history & biography)",
+        "source_id": "librivox_history",
+        "category": "history",
+        "url": "https://librivox.org/uncle-toms-cabin-by-harriet-beecher-stowe/",
+        "published_at": "2026-12-01T23:30:09",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 216,
+        "duration_sec": 465,
+        "body_text": null,
+        "audio_url": "https://www.archive.org/download/uncle_toms_cabin_librivox/uncletom_02_stowe_64kb.mp3",
+        "description": "Uncle Tom's Cabin by . Among the most “banned” books in the United States, Uncle Tom’s Cabin; or, Life Among the Lowly is a novel by American author Harriet Beecher Stowe which treats slavery as a central theme. Stowe was a Connecticut-born teacher at the Hartford Female Academy and an active abolitionist. The novel is believed to have had a profound effect on the North’s view of slavery. In fact,",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "4fef6b112b07e3ef65c8a63596e16e5f62dac4d2",
+        "summary": "Uncle Tom's Cabin by . Among the most “banned” books in the United States, Uncle Tom’s Cabin; or, Life Among the Lowly is a novel by American author Harriet Beecher Stowe which treats slavery as a central theme. Stowe was a Connecticut-born teacher at the Hartford Female Academy and an active abolitionist. The novel is believed to have had a profound effect on the North’s view of slavery. In fact,",
+        "origin": "adjacent",
+        "badges": [
+          "Reserve · LibriVox (history & biography)",
+          "Closest level: B2"
+        ],
+        "periods": [
+          "General"
+        ],
+        "themes": [
+          "Culture"
+        ],
+        "history_terms": [
+          {
+            "text": "book",
+            "aliases": [
+              "book",
+              "books"
+            ],
+            "level": "A1",
+            "meaning": "a written work with pages",
+            "meaning_fr": "livre",
+            "period": "General",
+            "theme": "Culture",
+            "example": "The book describes ancient Rome.",
+            "tags": [
+              "culture"
+            ]
+          }
+        ],
+        "alt_text": "Uncle Tom's Cabin - Chapter 2 — LibriVox (history & biography)",
+        "duration_formatted": "7:45",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
+    }
+  },
+  "phrase": {
+    "date": "2026-12-02",
+    "level": "B1",
+    "word": {
+      "text": "sensible",
+      "level": "B1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈsensəbl/",
+      "meaning": "showing good practical judgement",
+      "meaning_fr": "raisonnable",
+      "example": "That is a sensible decision.",
+      "anki_answer": "raisonnable",
+      "tags": [
+        "judgement"
+      ],
+      "key": "c0c1410346064262457872955e7dd1338ac02c4a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈsen.sə.bl̩/",
+        "definitions": [
+          "Sensation; sensibility.",
+          "That which impresses itself on the senses; anything perceptible.",
+          "That which has sensibility; a sensitive being.",
+          "Perceptible by the senses."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/sensible-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/act\" title=\"act\">Acting</a> with or <a rel=\"mw:WikiLink\" href=\"/wiki/show\" title=\"show\">showing</a> good sense; able to make good <a rel=\"mw:WikiLink\" href=\"/wiki/judgement\" title=\"judgement\">judgements</a> based on <a rel=\"mw:WikiLink\" href=\"/wiki/reason\" title=\"reason\">reason</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/wisdom\" title=\"wisdom\">wisdom</a>, or reflecting such ability.",
+          "Characterized more by <a rel=\"mw:WikiLink\" href=\"/wiki/usefulness\" title=\"usefulness\">usefulness</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/practicality\" title=\"practicality\">practicality</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/comfort\" title=\"comfort\">comfort</a> than by <a rel=\"mw:WikiLink\" href=\"/wiki/attractiveness\" title=\"attractiveness\">attractiveness</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/formality\" title=\"formality\">formality</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/fashionableness\" title=\"fashionableness\">fashionableness</a>, especially of <a rel=\"mw:WikiLink\" href=\"/wiki/clothing\" title=\"clothing\">clothing</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt19\" typeof=\"mw:Transclusion\"></span> Able to be <a rel=\"mw:WikiLink\" href=\"/wiki/sense#Verb\" title=\"sense\">sensed</a> by the <a rel=\"mw:WikiLink\" href=\"/wiki/sense#Noun\" title=\"sense\">senses</a> or the <a rel=\"mw:WikiLink\" href=\"/wiki/psyche#Noun\" title=\"psyche\">psyche</a>; able to be <a rel=\"mw:WikiLink\" href=\"/wiki/perceive#Verb\" title=\"perceive\">perceived</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt28\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/able\" title=\"able\">Able</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/feel\" title=\"feel\">feel</a> or perceive."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "take part in",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "participate in an activity",
+      "meaning_fr": "participer à",
+      "example": "Students can take part in the contest.",
+      "anki_answer": "participer",
+      "tags": [
+        "activities"
+      ],
+      "key": "4f8d5ff08686539244ae799ef2894cd14b012149",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "truce",
+      "aliases": [
+        "truce",
+        "truces"
+      ],
+      "level": "B1",
+      "meaning": "an agreement to stop fighting",
+      "meaning_fr": "trêve",
+      "period": "General",
+      "theme": "War",
+      "example": "A truce was signed in winter.",
+      "tags": [
+        "war"
+      ],
+      "key": "b2bed8df5951f989960d38181c673b5672a39fc7",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "a4475b615077f5322c1d2a747f872dca5448f984",
+      "kind": "word",
+      "level": "A1",
+      "text": "small",
+      "meaning": "not large in size",
+      "meaning_fr": "petit",
+      "example": "They live in a small flat.",
+      "phonetic": "/smɔːl/",
+      "anki_answer": "petit",
+      "tags": [
+        "size"
+      ]
+    },
+    {
+      "key": "8032a918d73fa12e71c7380924e8790b3ed6235d",
+      "kind": "expression",
+      "level": "A1",
+      "text": "get up",
+      "meaning": "leave bed after sleeping",
+      "meaning_fr": "se lever",
+      "example": "I get up at seven every day.",
+      "phonetic": "",
+      "anki_answer": "se lever",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "f8cb980d7264d04780fd0e129ca7624e23d6a714",
+      "kind": "history",
+      "level": "A1",
+      "text": "book",
+      "meaning": "a written work with pages",
+      "meaning_fr": "livre",
+      "example": "The book describes ancient Rome.",
+      "phonetic": "",
+      "anki_answer": "livre",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "key": "3b5eb42fdefe777e9a8380e06ae21c85abeaf46e",
+      "kind": "word",
+      "level": "A2",
+      "text": "shield",
+      "meaning": "something used to protect against attack",
+      "meaning_fr": "bouclier",
+      "example": "The knight carried a shield.",
+      "phonetic": "/ʃiːld/",
+      "anki_answer": "bouclier",
+      "tags": [
+        "protection"
+      ]
+    },
+    {
+      "key": "bcf02084ae9fb8a1f59cd6a242d53b06f5838e98",
+      "kind": "expression",
+      "level": "A2",
+      "text": "get dressed",
+      "meaning": "put on your clothes",
+      "meaning_fr": "s'habiller",
+      "example": "I get dressed before breakfast.",
+      "phonetic": "",
+      "anki_answer": "s'habiller",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "c593f9d4db19b5c8b8fa8a0325ca257b2470107b",
+      "kind": "history",
+      "level": "A2",
+      "text": "abbey",
+      "meaning": "a building where monks or nuns live",
+      "meaning_fr": "abbaye",
+      "example": "The abbey was rebuilt in stone.",
+      "phonetic": "",
+      "anki_answer": "abbaye",
+      "tags": [
+        "religion"
+      ]
+    },
+    {
+      "key": "c0c1410346064262457872955e7dd1338ac02c4a",
+      "kind": "word",
+      "level": "B1",
+      "text": "sensible",
+      "meaning": "showing good practical judgement",
+      "meaning_fr": "raisonnable",
+      "example": "That is a sensible decision.",
+      "phonetic": "/ˈsensəbl/",
+      "anki_answer": "raisonnable",
+      "tags": [
+        "judgement"
+      ]
+    },
+    {
+      "key": "4f8d5ff08686539244ae799ef2894cd14b012149",
+      "kind": "expression",
+      "level": "B1",
+      "text": "take part in",
+      "meaning": "participate in an activity",
+      "meaning_fr": "participer à",
+      "example": "Students can take part in the contest.",
+      "phonetic": "",
+      "anki_answer": "participer",
+      "tags": [
+        "activities"
+      ]
+    },
+    {
+      "key": "b2bed8df5951f989960d38181c673b5672a39fc7",
+      "kind": "history",
+      "level": "B1",
+      "text": "truce",
+      "meaning": "an agreement to stop fighting",
+      "meaning_fr": "trêve",
+      "example": "A truce was signed in winter.",
+      "phonetic": "",
+      "anki_answer": "trêve",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "9c6f7b1fad49012a89905b1b1c82b392095ce6dd",
+      "kind": "word",
+      "level": "B2",
+      "text": "efficient",
+      "meaning": "working well without waste",
+      "meaning_fr": "efficace",
+      "example": "The new system is more efficient.",
+      "phonetic": "/ɪˈfɪʃnt/",
+      "anki_answer": "efficace",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "17a25d56cc4890d9aa5e8f62b8611ad452b643ed",
+      "kind": "expression",
+      "level": "B2",
+      "text": "piece together",
+      "meaning": "combine clues to understand something",
+      "meaning_fr": "reconstituer",
+      "example": "Police pieced together the events.",
+      "phonetic": "",
+      "anki_answer": "reconstituer",
+      "tags": [
+        "understanding"
+      ]
+    },
+    {
+      "key": "c4c613ea3cc0a75d7c4e55850822096a2f8ca789",
+      "kind": "history",
+      "level": "B2",
+      "text": "excavation",
+      "meaning": "the digging up of ancient remains",
+      "meaning_fr": "fouille",
+      "example": "The excavation revealed a temple.",
+      "phonetic": "",
+      "anki_answer": "fouille",
+      "tags": [
+        "science"
+      ]
+    },
+    {
+      "key": "f48dd117651574ced75304e680038a6e316483bd",
+      "kind": "word",
+      "level": "C1",
+      "text": "perspective",
+      "meaning": "a particular way of seeing something",
+      "meaning_fr": "perspective",
+      "example": "Travel changes your perspective.",
+      "phonetic": "/pərˈspektɪv/",
+      "anki_answer": "perspective",
+      "tags": [
+        "thinking"
+      ]
+    },
+    {
+      "key": "e3ae7afe226ecb2d87a014739f004346da5f2176",
+      "kind": "expression",
+      "level": "C1",
+      "text": "have your work cut out",
+      "meaning": "face a very difficult task",
+      "meaning_fr": "avoir du pain sur la planche",
+      "example": "You have your work cut out with this project.",
+      "phonetic": "",
+      "anki_answer": "pain planche",
+      "tags": [
+        "difficulty"
+      ]
+    },
+    {
+      "key": "990979c33984d25bf3671aa2f127d070335b156c",
+      "kind": "history",
+      "level": "C1",
+      "text": "diplomacy",
+      "meaning": "the management of relations between countries",
+      "meaning_fr": "diplomatie",
+      "example": "Diplomacy prevented another war.",
+      "phonetic": "",
+      "anki_answer": "diplomatie",
+      "tags": [
+        "relations"
+      ]
+    },
+    {
+      "key": "cd2e7b2a6816ed55e8a5599109d4d3de5623fd23",
+      "kind": "word",
+      "level": "C2",
+      "text": "ameliorate",
+      "meaning": "make a bad situation better",
+      "meaning_fr": "améliorer, atténuer",
+      "example": "Reforms failed to ameliorate poverty.",
+      "phonetic": "/əˈmiːliəreɪt/",
+      "anki_answer": "améliorer",
+      "tags": [
+        "improvement"
+      ]
+    },
+    {
+      "key": "be583840d6edd68a5088214619d5d386e4bafa06",
+      "kind": "expression",
+      "level": "C2",
+      "text": "plough a lonely furrow",
+      "meaning": "work alone without support",
+      "meaning_fr": "travailler seul",
+      "example": "The researcher ploughed a lonely furrow for years.",
+      "phonetic": "",
+      "anki_answer": "travailler seul",
+      "tags": [
+        "solitude"
+      ]
+    },
+    {
+      "key": "a025d1c1e569850f6b05f74643ef9965b481f170",
+      "kind": "history",
+      "level": "C2",
+      "text": "anachronism",
+      "meaning": "something belonging to a time other than its context",
+      "meaning_fr": "anachronisme",
+      "example": "The film contained an obvious anachronism.",
+      "phonetic": "",
+      "anki_answer": "anachronisme",
+      "tags": [
+        "culture"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “small” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "bouclier",
+        "efficace",
+        "perspective"
+      ],
+      "answer": "petit",
+      "item_key": "a4475b615077f5322c1d2a747f872dca5448f984"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ up",
+      "options": [
+        "cut",
+        "dressed",
+        "furrow",
+        "get"
+      ],
+      "answer": "get",
+      "item_key": "8032a918d73fa12e71c7380924e8790b3ed6235d"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “book” belong to?",
+      "options": [
+        "Antiquity",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "f8cb980d7264d04780fd0e129ca7624e23d6a714"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “shield” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "bouclier",
+        "efficace",
+        "perspective"
+      ],
+      "answer": "bouclier",
+      "item_key": "3b5eb42fdefe777e9a8380e06ae21c85abeaf46e"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: get ____",
+      "options": [
+        "cut",
+        "dressed",
+        "furrow",
+        "get"
+      ],
+      "answer": "dressed",
+      "item_key": "bcf02084ae9fb8a1f59cd6a242d53b06f5838e98"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “abbey” belong to?",
+      "options": [
+        "Antiquity",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "c593f9d4db19b5c8b8fa8a0325ca257b2470107b"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “sensible” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "bouclier",
+        "efficace",
+        "perspective"
+      ],
+      "answer": "raisonnable",
+      "item_key": "c0c1410346064262457872955e7dd1338ac02c4a"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: ____ part in",
+      "options": [
+        "cut",
+        "dressed",
+        "furrow",
+        "get"
+      ],
+      "answer": "take",
+      "item_key": "4f8d5ff08686539244ae799ef2894cd14b012149"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “truce” belong to?",
+      "options": [
+        "Antiquity",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "b2bed8df5951f989960d38181c673b5672a39fc7"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “efficient” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "bouclier",
+        "efficace",
+        "perspective"
+      ],
+      "answer": "efficace",
+      "item_key": "9c6f7b1fad49012a89905b1b1c82b392095ce6dd"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: piece ____",
+      "options": [
+        "cut",
+        "dressed",
+        "furrow",
+        "get"
+      ],
+      "answer": "together",
+      "item_key": "17a25d56cc4890d9aa5e8f62b8611ad452b643ed"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “excavation” belong to?",
+      "options": [
+        "Antiquity",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Antiquity",
+      "item_key": "c4c613ea3cc0a75d7c4e55850822096a2f8ca789"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “perspective” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "bouclier",
+        "efficace",
+        "perspective"
+      ],
+      "answer": "perspective",
+      "item_key": "f48dd117651574ced75304e680038a6e316483bd"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: have ____ work cut out",
+      "options": [
+        "cut",
+        "dressed",
+        "furrow",
+        "get"
+      ],
+      "answer": "your",
+      "item_key": "e3ae7afe226ecb2d87a014739f004346da5f2176"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “diplomacy” belong to?",
+      "options": [
+        "Antiquity",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Cold War",
+      "item_key": "990979c33984d25bf3671aa2f127d070335b156c"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “ameliorate” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "bouclier",
+        "efficace",
+        "perspective"
+      ],
+      "answer": "améliorer, atténuer",
+      "item_key": "cd2e7b2a6816ed55e8a5599109d4d3de5623fd23"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: ____ a lonely furrow",
+      "options": [
+        "cut",
+        "dressed",
+        "furrow",
+        "get"
+      ],
+      "answer": "plough",
+      "item_key": "be583840d6edd68a5088214619d5d386e4bafa06"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “anachronism” belong to?",
+      "options": [
+        "Antiquity",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "a025d1c1e569850f6b05f74643ef9965b481f170"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 5,
+    "total": 6,
+    "origins": {
+      "reserve": 1,
+      "adjacent": 4
+    },
+    "source_count": 5,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [
+      "General"
+    ],
+    "history_themes": [
+      "Culture",
+      "War"
+    ],
+    "search_path": "./data/en/search/2026-12-02.json"
+  }
+}

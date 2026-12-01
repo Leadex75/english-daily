@@ -1,0 +1,721 @@
+{
+  "date": "2026-12-02",
+  "lang": "es",
+  "level": "A2",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": {
+        "id": 1899962793,
+        "title": "1805. La Alborada de Medellín",
+        "source": "Charlas Hispanas",
+        "source_id": "es_charlas_hispanas",
+        "category": "news",
+        "url": "https://charlashispanas.com/1805-la-alborada-de-medellin/?utm_source=rss&utm_medium=rss&utm_campaign=1805-la-alborada-de-medellin",
+        "published_at": "2026-12-01T19:35:39",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 19,
+        "duration_sec": 715,
+        "body_text": null,
+        "audio_url": "https://content.blubrry.com/charlashispanas/Episodio_1805-La_alborada_mezcla.mp3",
+        "description": "El día de hoy charlaremos sobre la Alborada, la manera en que Medellín le da la bienvenida a diciembre.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "1fedcc7b323623216d03963a85a66bb23c0b7598",
+        "summary": "El día de hoy charlaremos sobre la Alborada, la manera en que Medellín le da la bienvenida a diciembre.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "1805. La Alborada de Medellín — Charlas Hispanas",
+        "duration_formatted": "11:55",
+        "source_url": "https://charlashispanas.com/feed/podcast/",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": null,
+      "audio": {
+        "id": 1899962798,
+        "title": "Me comí la pizza. ¿por qué decimos \"me\"? - Ep 432",
+        "source": "How to Spanish",
+        "source_id": "es_how_to_spanish",
+        "category": "culture",
+        "url": "https://podcasters.spotify.com/pod/show/david-gugolastico/episodes/Me-com-la-pizza--por-qu-decimos-me----Ep-432-e3t814s",
+        "published_at": "2026-11-30T11:25:00",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 184,
+        "duration_sec": 1415,
+        "body_text": null,
+        "audio_url": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-10-29/437937547-44100-2-5ebf914393ecd8.mp3",
+        "description": "Hay cosas del español que nadie te enseña en la escuela pero que los nativos usamos todo el tiempo. Este episodio es sobre una de esas cosas: los dativos. Esas palabritas me, te, se que agregamos a frases donde gramaticalmente no hacen falta, pero que dicen muchísimo más de lo que parece. Este episodio es de esos que te cambian la manera de escuchar el español. Te lo prometemos. 20% OFF BLACK FRIDAY - BF2026 Join 🌮La Taquería 🌮 ⁠https://community.howtospanishpodcast.com⁠ the community we built for Spanish learners. Practice speaking almost every day of the week, meet like-minded people and make Spanish truly part of your life! + the transcript and vocab guide for each episode are there too! 😎 We have an app (personalized Spanish plans + access to all our courses) ⁠https://studio.com/howtospanishpodcast⁠ 🇲🇽🇺🇸 Raising Bilingual kids? ⁠https://www.theraisingbilinguals.com⁠ 🔸ABOUT US🔸 Our purpose is to SERVE others by teaching them REAL-LIFE and clean SPANISH that they can actually use. As Christians, we try to honor God in everything we do and say and in the way we treat others. Welcome to our community!",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "e91706aeb7d405b8c13acfb4ddd6dbef0ba80ded",
+        "summary": "Hay cosas del español que nadie te enseña en la escuela pero que los nativos usamos todo el tiempo. Este episodio es sobre una de esas cosas: los dativos. Esas palabritas me, te, se que agregamos a frases donde gramaticalmente no hacen falta, pero que dicen muchísimo más de lo que parece. Este episodio es de esos que te cambian la manera de escuchar el español. Te lo prometemos. 20% OFF BLACK FRIDAY - BF2026 Join 🌮La Taquería 🌮 ⁠https://community.howtospanishpodcast.com⁠ the community we built for Spanish learners. Practice speaking almost every day of the week, meet like-minded people and make Spanish truly part of your life! + the transcript and vocab guide for each episode are there too! 😎 We have an app (personalized Spanish plans + access to all our courses) ⁠https://studio.com/howtospanishpodcast⁠ 🇲🇽🇺🇸 Raising Bilingual kids? ⁠https://www.theraisingbilinguals.com⁠ 🔸ABOUT US🔸 Our purpose is to SERVE others by teaching them REAL-LIFE and clean SPANISH that they can actually use. As Christians, we try to honor God in everything we do and say and in the way we treat others. Welcome to our community!",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Me comí la pizza. ¿por qué decimos \"me\"? - Ep 432 — How to Spanish",
+        "duration_formatted": "23:35",
+        "source_url": "https://anchor.fm/s/10594f934/podcast/rss",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-02",
+    "level": "A2",
+    "word": {
+      "text": "tiempo",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈtjempo/",
+      "meaning": "las condiciones del exterior, como la lluvia o el sol",
+      "meaning_fr": "temps",
+      "example": "Hoy hace buen tiempo.",
+      "anki_answer": "tiempo",
+      "tags": [
+        "naturaleza"
+      ],
+      "key": "43c28b0b9a1d311fd58bc917b15d91d9a6556521",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "volver a",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "hacer de nuevo algo",
+      "meaning_fr": "recommencer",
+      "example": "Vuelve a leer la frase.",
+      "anki_answer": "volver a",
+      "tags": [
+        "repetición"
+      ],
+      "key": "c405d94e78f41b01d36ccc00ce39b8eaf7703ee2",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "abadía",
+      "aliases": [
+        "abadía",
+        "abadías"
+      ],
+      "level": "A2",
+      "meaning": "un edificio donde viven monjes o monjas",
+      "meaning_fr": "abbaye",
+      "period": "Edad Media",
+      "theme": "Religión",
+      "example": "La abadía se reconstruyó en piedra.",
+      "tags": [
+        "religión"
+      ],
+      "key": "60509dd5a52fd9d17a8ae96f490c6b5fb73e4d7d",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "059ffeb30b05764c590c8b75da4b1f042ad3b32d",
+      "kind": "word",
+      "level": "A1",
+      "text": "escuela",
+      "meaning": "un lugar donde los niños aprenden",
+      "meaning_fr": "école",
+      "example": "La escuela abre a las ocho.",
+      "phonetic": "/esˈkwela/",
+      "anki_answer": "escuela",
+      "tags": [
+        "educación"
+      ]
+    },
+    {
+      "key": "46524555d0668e45c16f64019488719a5c2819f7",
+      "kind": "expression",
+      "level": "A1",
+      "text": "levantarse",
+      "meaning": "salir de la cama",
+      "meaning_fr": "se lever",
+      "example": "Me levanto a las siete.",
+      "phonetic": "",
+      "anki_answer": "levantarse",
+      "tags": [
+        "diario"
+      ]
+    },
+    {
+      "key": "a2cc2344bef900db755643dced347ebd9dabb123",
+      "kind": "history",
+      "level": "A1",
+      "text": "espada",
+      "meaning": "un arma con hoja larga",
+      "meaning_fr": "épée",
+      "example": "La espada colgaba en la pared.",
+      "phonetic": "",
+      "anki_answer": "épée",
+      "tags": [
+        "armas"
+      ]
+    },
+    {
+      "key": "43c28b0b9a1d311fd58bc917b15d91d9a6556521",
+      "kind": "word",
+      "level": "A2",
+      "text": "tiempo",
+      "meaning": "las condiciones del exterior, como la lluvia o el sol",
+      "meaning_fr": "temps",
+      "example": "Hoy hace buen tiempo.",
+      "phonetic": "/ˈtjempo/",
+      "anki_answer": "tiempo",
+      "tags": [
+        "naturaleza"
+      ]
+    },
+    {
+      "key": "c405d94e78f41b01d36ccc00ce39b8eaf7703ee2",
+      "kind": "expression",
+      "level": "A2",
+      "text": "volver a",
+      "meaning": "hacer de nuevo algo",
+      "meaning_fr": "recommencer",
+      "example": "Vuelve a leer la frase.",
+      "phonetic": "",
+      "anki_answer": "volver a",
+      "tags": [
+        "repetición"
+      ]
+    },
+    {
+      "key": "60509dd5a52fd9d17a8ae96f490c6b5fb73e4d7d",
+      "kind": "history",
+      "level": "A2",
+      "text": "abadía",
+      "meaning": "un edificio donde viven monjes o monjas",
+      "meaning_fr": "abbaye",
+      "example": "La abadía se reconstruyó en piedra.",
+      "phonetic": "",
+      "anki_answer": "abbaye",
+      "tags": [
+        "religión"
+      ]
+    },
+    {
+      "key": "11f80499a137897ae9c444c954f06e925bc4d878",
+      "kind": "word",
+      "level": "B1",
+      "text": "tregua",
+      "meaning": "un acuerdo para dejar de luchar",
+      "meaning_fr": "trêve",
+      "example": "Firmaron una tregua en invierno.",
+      "phonetic": "/ˈtɾeɣwa/",
+      "anki_answer": "tregua",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "b085a51e06cadbf09c1bcfa8e5a7d7c84199374f",
+      "kind": "expression",
+      "level": "B1",
+      "text": "tomar una decisión",
+      "meaning": "decidir algo",
+      "meaning_fr": "prendre une décision",
+      "example": "Tomaron una decisión difícil.",
+      "phonetic": "",
+      "anki_answer": "tomar una decisión",
+      "tags": [
+        "decisiones"
+      ]
+    },
+    {
+      "key": "3f7e5f91a272c59740037269ba7a87f89983780b",
+      "kind": "history",
+      "level": "B1",
+      "text": "dinastía",
+      "meaning": "una sucesión de gobernantes de una familia",
+      "meaning_fr": "dynastie",
+      "example": "La dinastía duró tres siglos.",
+      "phonetic": "",
+      "anki_answer": "dynastie",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "23a4f220ec09cd7bb4490f8a15414e709ad71026",
+      "kind": "word",
+      "level": "B2",
+      "text": "censo",
+      "meaning": "un recuento oficial de la población",
+      "meaning_fr": "recensement",
+      "example": "El censo incluía a todas las familias.",
+      "phonetic": "/ˈθenso/",
+      "anki_answer": "censo",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "6c6052c420fc446affc9266c38ebe39b41752fb8",
+      "kind": "expression",
+      "level": "B2",
+      "text": "transformarse en",
+      "meaning": "convertirse en otra cosa",
+      "meaning_fr": "se transformer en",
+      "example": "El taller se transformó en una fábrica.",
+      "phonetic": "",
+      "anki_answer": "transformarse en",
+      "tags": [
+        "cambio"
+      ]
+    },
+    {
+      "key": "d0bf4a899f53c7b4148219f70ce7813a4a768882",
+      "kind": "history",
+      "level": "B2",
+      "text": "ilustración",
+      "meaning": "un movimiento del siglo XVIII centrado en la razón",
+      "meaning_fr": "Lumières",
+      "example": "La ilustración impulsó el debate público.",
+      "phonetic": "",
+      "anki_answer": "Lumières",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "5443a564190cf200720427921046041b69386c47",
+      "kind": "word",
+      "level": "C1",
+      "text": "trinchera",
+      "meaning": "una zanja larga usada como defensa",
+      "meaning_fr": "tranchée",
+      "example": "Los soldados vivían en trincheras embarradas.",
+      "phonetic": "/tɾinˈtʃeɾa/",
+      "anki_answer": "trinchera",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "2cf32ec50b347cd872ac70d8dc3cd84cd379b9a8",
+      "kind": "expression",
+      "level": "C1",
+      "text": "romper con el pasado",
+      "meaning": "separarse de una tradición anterior",
+      "meaning_fr": "rompre avec le passé",
+      "example": "La reforma rompió con el pasado.",
+      "phonetic": "",
+      "anki_answer": "romper con el pasado",
+      "tags": [
+        "cambio"
+      ]
+    },
+    {
+      "key": "983a1a1aa10981199ec291dc4c93979d7318deb9",
+      "kind": "history",
+      "level": "C1",
+      "text": "historiografía",
+      "meaning": "el estudio de cómo se ha escrito la historia",
+      "meaning_fr": "historiographie",
+      "example": "La historiografía revisó el episodio.",
+      "phonetic": "",
+      "anki_answer": "historiographie",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "3a07c2f5922c901783a32400f48ff25afec13b32",
+      "kind": "word",
+      "level": "C2",
+      "text": "anacronismo",
+      "meaning": "algo que pertenece a una época distinta de su contexto",
+      "meaning_fr": "anachronisme",
+      "example": "La película tenía un anacronismo evidente.",
+      "phonetic": "/anaˈkɾonismo/",
+      "anki_answer": "anacronismo",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "3465a4f3e67389b711361c669654ae5ebe9cea5e",
+      "kind": "expression",
+      "level": "C2",
+      "text": "trazar una línea de continuidad",
+      "meaning": "señalar un vínculo a lo largo del tiempo",
+      "meaning_fr": "tracer une ligne de continuité",
+      "example": "Trazaron una línea de continuidad.",
+      "phonetic": "",
+      "anki_answer": "trazar una línea de continuidad",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "31c6c57ce1a1fb52a673e0fcd111c19ab7f1f917",
+      "kind": "history",
+      "level": "C2",
+      "text": "archivístico",
+      "meaning": "relativo a los documentos conservados en un archivo",
+      "meaning_fr": "archivistique",
+      "example": "El fondo archivístico se restauró.",
+      "phonetic": "",
+      "anki_answer": "archivistique",
+      "tags": [
+        "cultura"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “escuela”?",
+      "options": [
+        "anachronisme",
+        "recensement",
+        "temps",
+        "tranchée"
+      ],
+      "answer": "école",
+      "item_key": "059ffeb30b05764c590c8b75da4b1f042ad3b32d"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: ____",
+      "options": [
+        "continuidad",
+        "decisión",
+        "levantarse",
+        "línea"
+      ],
+      "answer": "levantarse",
+      "item_key": "46524555d0668e45c16f64019488719a5c2819f7"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “espada”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna"
+      ],
+      "answer": "Edad Media",
+      "item_key": "a2cc2344bef900db755643dced347ebd9dabb123"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “tiempo”?",
+      "options": [
+        "anachronisme",
+        "recensement",
+        "temps",
+        "tranchée"
+      ],
+      "answer": "temps",
+      "item_key": "43c28b0b9a1d311fd58bc917b15d91d9a6556521"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: ____ a",
+      "options": [
+        "continuidad",
+        "decisión",
+        "levantarse",
+        "línea"
+      ],
+      "answer": "volver",
+      "item_key": "c405d94e78f41b01d36ccc00ce39b8eaf7703ee2"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “abadía”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna"
+      ],
+      "answer": "Edad Media",
+      "item_key": "60509dd5a52fd9d17a8ae96f490c6b5fb73e4d7d"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “tregua”?",
+      "options": [
+        "anachronisme",
+        "recensement",
+        "temps",
+        "tranchée"
+      ],
+      "answer": "trêve",
+      "item_key": "11f80499a137897ae9c444c954f06e925bc4d878"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: tomar una ____",
+      "options": [
+        "continuidad",
+        "decisión",
+        "levantarse",
+        "línea"
+      ],
+      "answer": "decisión",
+      "item_key": "b085a51e06cadbf09c1bcfa8e5a7d7c84199374f"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “dinastía”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna"
+      ],
+      "answer": "Edad Media",
+      "item_key": "3f7e5f91a272c59740037269ba7a87f89983780b"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “censo”?",
+      "options": [
+        "anachronisme",
+        "recensement",
+        "temps",
+        "tranchée"
+      ],
+      "answer": "recensement",
+      "item_key": "23a4f220ec09cd7bb4490f8a15414e709ad71026"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: ____ en",
+      "options": [
+        "continuidad",
+        "decisión",
+        "levantarse",
+        "línea"
+      ],
+      "answer": "transformarse",
+      "item_key": "6c6052c420fc446affc9266c38ebe39b41752fb8"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “ilustración”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna"
+      ],
+      "answer": "Edad Moderna",
+      "item_key": "d0bf4a899f53c7b4148219f70ce7813a4a768882"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “trinchera”?",
+      "options": [
+        "anachronisme",
+        "recensement",
+        "temps",
+        "tranchée"
+      ],
+      "answer": "tranchée",
+      "item_key": "5443a564190cf200720427921046041b69386c47"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ con el pasado",
+      "options": [
+        "continuidad",
+        "decisión",
+        "levantarse",
+        "línea"
+      ],
+      "answer": "romper",
+      "item_key": "2cf32ec50b347cd872ac70d8dc3cd84cd379b9a8"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “historiografía”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna"
+      ],
+      "answer": "Contemporáneo",
+      "item_key": "983a1a1aa10981199ec291dc4c93979d7318deb9"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “anacronismo”?",
+      "options": [
+        "anachronisme",
+        "recensement",
+        "temps",
+        "tranchée"
+      ],
+      "answer": "anachronisme",
+      "item_key": "3a07c2f5922c901783a32400f48ff25afec13b32"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: trazar una línea de ____",
+      "options": [
+        "continuidad",
+        "decisión",
+        "levantarse",
+        "línea"
+      ],
+      "answer": "continuidad",
+      "item_key": "3465a4f3e67389b711361c669654ae5ebe9cea5e"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “archivístico”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna"
+      ],
+      "answer": "Contemporáneo",
+      "item_key": "31c6c57ce1a1fb52a673e0fcd111c19ab7f1f917"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "adjacent": 2
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-02.json"
+  }
+}

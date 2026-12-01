@@ -1978,5 +1978,16 @@
     "url_rss": "https://librivox.org/rss/216",
     "fetched_at": "2026-11-29T13:59:56",
     "level_method": "source"
+  },
+  "75": {
+    "title": "Uncle Tom's Cabin",
+    "author": "",
+    "gutenberg_id": "203",
+    "genre": "Historical Fiction",
+    "level": "B2",
+    "score": 0.493,
+    "url_rss": "https://librivox.org/rss/75",
+    "fetched_at": "2026-12-01T23:30:09",
+    "level_method": "source"
   }
 }
