@@ -1,0 +1,726 @@
+{
+  "date": "2026-12-03",
+  "lang": "es",
+  "level": "C2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 1899962790,
+        "title": "Detienen a la esposa del expresidente de Paraguay Santiago Peña e imputan a ambos por lavado de dinero y enriquecimiento ilícito",
+        "source": "BBC Mundo (texto)",
+        "source_id": "es_bbc_mundo_text",
+        "category": "news",
+        "url": "https://www.bbc.com/mundo/articles/c6y4jx8m4mj0o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T22:54:30",
+        "level": "C2",
+        "slot_level": "C2",
+        "source_level": "C2",
+        "word_count": 761,
+        "duration_sec": null,
+        "body_text": "Detienen a la esposa del expresidente de Paraguay Santiago Peña e imputan a ambos por lavado de dinero y enriquecimiento ilícito La Fiscalía de Paraguay imputó este miércoles a Leticia Ocampos, esposa del expresidente Santiago Peña, como presunta coautora de lavado de dinero y cómplice de enriquecimiento ilícito.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "55c083b3b872beff039956114b5beac05ecc8561",
+        "summary": "Los fiscales investigan siete pagos en efectivo por un total de unos US$350.000 que el matrimonio habría hecho para decorar y amueblar su casa de verano.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Detienen a la esposa del expresidente de Paraguay Santiago Peña e imputan a ambos por lavado de dinero y enriquecimiento ilícito — BBC Mundo (texto)",
+        "duration_formatted": "",
+        "source_url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+        "reading_time_min": 4
+      },
+      "audio": null
+    },
+    "culture": {
+      "text": null,
+      "audio": {
+        "id": 1899962823,
+        "title": "El Ojo Crítico - Santiago Lorenzo presenta “Contenta”",
+        "source": "RNE El ojo crítico",
+        "source_id": "es_rne_el_ojo_critico",
+        "category": "culture",
+        "url": "https://www.rtve.es/play/audios/el-ojo-critico/santiago-lorenzo-presenta-contenta/17341679/",
+        "published_at": "2026-12-02T17:00:49",
+        "level": "C2",
+        "slot_level": "C2",
+        "source_level": "C1",
+        "word_count": 350,
+        "duration_sec": 2786,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_SELOJO/mp3/3/5/1796229183153.mp3?idasset=17341679&download-token=1796273363_0xa8d625355e71614961f5e29e5873820debe071c6",
+        "description": "Rendimos homenaje a Michael Caine , fallecido a los 93 años, una de las figuras más emblemáticas del cine británico, que deja tras de sí una trayectoria de más de 150 películas. Conocemos las reacciones en el Reino Unido ante la pérdida del actor. Conversamos con el escritor, guionista y cineasta Santiago Lorenzo , que regresa a las librerías con “Contenta” , su nueva novela publicada por Blackie Books. A través de Cecilia, su primera protagonista femenina, el autor explora con humor y una mirada socarrona la vida cotidiana, el aburrimiento, la precariedad, el duelo y las estrategias de supervivencia de la gente corriente. Un encargo audiovisual llevará a su protagonista hasta Mardones, un pueblo ficticio que se convierte en escenario de las contradicciones de nuestra existencia. Viajamos al monasterio de Sijena, en Huesca, donde las pinturas profanas medievales han regresado después de 66 años fuera de su lugar de origen. También celebramos el reconocimiento de la jota como Patrimonio Cultural Inmaterial de la Humanidad por la UNESCO . Felicitamos a nuestra colaboradora Laura Fernández, distinguida con el Premio Zenda Infantil y Juvenil por “Diminuta casa encantada”. Unos galardones que también reconocen a Pol Guasch por “Reliquia” y a Lucía Solla Sobral por “Comerás flores”, ambos premiados anteriormente por El Ojo Crítico, y que conceden su Premio de Honor a Manuel Vicent. Con Inko Martín repasamos las próximas citas de la Orquesta y Coro de RTVE, que actúa los días 3 y 4 de diciembre en Cáceres bajo la dirección de Marc Korovitch. De la mano de Pedro Torrijos viajamos a Viena para descubrir sus seis torres antiaéreas construidas durante el régimen nazi. Un recorrido por estas monumentales estructuras de hormigón que nos invita a reflexionar sobre la memoria histórica, la arquitectura y la convivencia de las ciudades con su pasado. Nos acercamos a “Fausto. Hecho, no dicho”, la propuesta escénica del dramaturgo y director italiano Romeo Castellucci que llega al Fe",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "dacbda0cb8d336339276c28dc0e00cac040d535c",
+        "summary": "Rendimos homenaje a Michael Caine , fallecido a los 93 años, una de las figuras más emblemáticas del cine británico, que deja tras de sí una trayectoria de más de 150 películas. Conocemos las reacciones en el Reino Unido ante la pérdida del actor. Conversamos con el escritor, guionista y cineasta Santiago Lorenzo , que regresa a las librerías con “Contenta” , su nueva novela publicada por Blackie Books. A través de Cecilia, su primera protagonista femenina, el autor explora con humor y una mirada socarrona la vida cotidiana, el aburrimiento, la precariedad, el duelo y las estrategias de supervivencia de la gente corriente. Un encargo audiovisual llevará a su protagonista hasta Mardones, un pueblo ficticio que se convierte en escenario de las contradicciones de nuestra existencia. Viajamos al monasterio de Sijena, en Huesca, donde las pinturas profanas medievales han regresado después de 66 años fuera de su lugar de origen. También celebramos el reconocimiento de la jota como Patrimonio Cultural Inmaterial de la Humanidad por la UNESCO . Felicitamos a nuestra colaboradora Laura Fernández, distinguida con el Premio Zenda Infantil y Juvenil por “Diminuta casa encantada”. Unos galardones que también reconocen a Pol Guasch por “Reliquia” y a Lucía Solla Sobral por “Comerás flores”, ambos premiados anteriormente por El Ojo Crítico, y que conceden su Premio de Honor a Manuel Vicent. Con Inko Martín repasamos las próximas citas de la Orquesta y Coro de RTVE, que actúa los días 3 y 4 de diciembre en Cáceres bajo la dirección de Marc Korovitch. De la mano de Pedro Torrijos viajamos a Viena para descubrir sus seis torres antiaéreas construidas durante el régimen nazi. Un recorrido por estas monumentales estructuras de hormigón que nos invita a reflexionar sobre la memoria histórica, la arquitectura y la convivencia de las ciudades con su pasado. Nos acercamos a “Fausto. Hecho, no dicho”, la propuesta escénica del dramaturgo y director italiano Romeo Castellucci que llega al Fe",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: C1",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "El Ojo Crítico - Santiago Lorenzo presenta “Contenta” — RNE El ojo crítico",
+        "duration_formatted": "46:26",
+        "source_url": "https://www.rtve.es/api/programas/1957/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-03",
+    "level": "C2",
+    "word": {
+      "text": "ontología",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ontoɾoˈχia/",
+      "meaning": "la rama de la filosofía que estudia la existencia",
+      "meaning_fr": "ontologie",
+      "example": "La ontología del pasado cambió con la modernidad.",
+      "anki_answer": "ontología",
+      "tags": [
+        "cultura"
+      ],
+      "key": "6541e95d8dc2b3b6dc6be892486d6dee86183e5d",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "reivindicar una genealogía",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "reclamar una línea de ascendencia",
+      "meaning_fr": "revendiquer une généalogie",
+      "example": "Reivindicaron una genealogía medieval.",
+      "anki_answer": "reivindicar una genealogía",
+      "tags": [
+        "historia"
+      ],
+      "key": "e1e4f0da59d611b1c916555952047434342770d4",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "metarrelato",
+      "aliases": [
+        "metarrelato",
+        "metarrelatos"
+      ],
+      "level": "C2",
+      "meaning": "una narrativa global que explica el pasado",
+      "meaning_fr": "métarécit",
+      "period": "Contemporáneo",
+      "theme": "Cultura",
+      "example": "Rechazaron el metarrelato nacional.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "1de3c2244bfca436a3ce86f5b25cbfc8e09176d0",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "43ff409a97579de41f26defe87c8c61c0fd9709d",
+      "kind": "word",
+      "level": "A1",
+      "text": "silla",
+      "meaning": "un asiento para una persona",
+      "meaning_fr": "chaise",
+      "example": "Siéntate en esta silla.",
+      "phonetic": "/ˈsiʝa/",
+      "anki_answer": "silla",
+      "tags": [
+        "hogar"
+      ]
+    },
+    {
+      "key": "3ae271b92cafb2d445d31d42f28d8c799bab94a9",
+      "kind": "expression",
+      "level": "A1",
+      "text": "por la mañana",
+      "meaning": "en las primeras horas del día",
+      "meaning_fr": "le matin",
+      "example": "Estudio por la mañana.",
+      "phonetic": "",
+      "anki_answer": "por la mañana",
+      "tags": [
+        "tiempo"
+      ]
+    },
+    {
+      "key": "854d7f1f4c4ed40db9bd1b8bfb6205eefa082f26",
+      "kind": "history",
+      "level": "A1",
+      "text": "reina",
+      "meaning": "una mujer que gobierna un reino",
+      "meaning_fr": "reine",
+      "example": "La reina mandó construir el puente.",
+      "phonetic": "",
+      "anki_answer": "reine",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "35b70e8f8dd3f6ebe987067a4873aaf405342ead",
+      "kind": "word",
+      "level": "A2",
+      "text": "fuerte",
+      "meaning": "que tiene gran fuerza física",
+      "meaning_fr": "fort",
+      "example": "Es lo bastante fuerte para levantarlo.",
+      "phonetic": "/ˈfweɾte/",
+      "anki_answer": "fuerte",
+      "tags": [
+        "fuerza"
+      ]
+    },
+    {
+      "key": "86d4e16186d3c5d67ecfe03fda55de98803c6c47",
+      "kind": "expression",
+      "level": "A2",
+      "text": "dar un paseo",
+      "meaning": "caminar sin prisa",
+      "meaning_fr": "faire une promenade",
+      "example": "Dimos un paseo por el parque.",
+      "phonetic": "",
+      "anki_answer": "dar un paseo",
+      "tags": [
+        "movimiento"
+      ]
+    },
+    {
+      "key": "c7de9cadd6cdddf957c0a332e9d4476f133d57ff",
+      "kind": "history",
+      "level": "A2",
+      "text": "viaje",
+      "meaning": "el acto de ir a otro lugar",
+      "meaning_fr": "voyage",
+      "example": "El viaje duró varias semanas.",
+      "phonetic": "",
+      "anki_answer": "voyage",
+      "tags": [
+        "viajes"
+      ]
+    },
+    {
+      "key": "a8bbb0f2c7fd2bef8f0f851b6abbe2f7707536b5",
+      "kind": "word",
+      "level": "B1",
+      "text": "pintor",
+      "meaning": "una persona que pinta cuadros",
+      "meaning_fr": "peintre",
+      "example": "El pintor preparó el lienzo.",
+      "phonetic": "/pinˈtoɾ/",
+      "anki_answer": "pintor",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "169c51afd3ec85ccfcb54b60324a0b7a1c88d10e",
+      "kind": "expression",
+      "level": "B1",
+      "text": "echar un vistazo",
+      "meaning": "mirar algo rápidamente",
+      "meaning_fr": "jeter un œil",
+      "example": "Echa un vistazo al mapa.",
+      "phonetic": "",
+      "anki_answer": "echar un vistazo",
+      "tags": [
+        "observación"
+      ]
+    },
+    {
+      "key": "8da214393c06519f4555fc0553c25f083d0c1f5e",
+      "kind": "history",
+      "level": "B1",
+      "text": "tregua",
+      "meaning": "un acuerdo para dejar de combatir",
+      "meaning_fr": "trêve",
+      "example": "Firmaron una tregua en invierno.",
+      "phonetic": "",
+      "anki_answer": "trêve",
+      "tags": [
+        "guerra"
+      ]
+    },
+    {
+      "key": "3f5f6dc2292a8f5d84b05fd4b7d7fd423f910961",
+      "kind": "word",
+      "level": "B2",
+      "text": "fábrica",
+      "meaning": "un edificio donde se fabrican productos",
+      "meaning_fr": "usine",
+      "example": "La fábrica empleaba a cientos de personas.",
+      "phonetic": "/ˈfaβɾika/",
+      "anki_answer": "fábrica",
+      "tags": [
+        "trabajo"
+      ]
+    },
+    {
+      "key": "35510d6c43671a726ab6ede91b2568c9e05abc09",
+      "kind": "expression",
+      "level": "B2",
+      "text": "desempeñar un papel",
+      "meaning": "tener una función en un proceso",
+      "meaning_fr": "jouer un rôle",
+      "example": "El puerto desempeñó un papel clave.",
+      "phonetic": "",
+      "anki_answer": "desempeñar un papel",
+      "tags": [
+        "función"
+      ]
+    },
+    {
+      "key": "617125bdc3ccfa0bbad28e1ba51a0b581a40e8a2",
+      "kind": "history",
+      "level": "B2",
+      "text": "monarquía",
+      "meaning": "un sistema gobernado por un rey o una reina",
+      "meaning_fr": "monarchie",
+      "example": "La monarquía perdió poder en 1789.",
+      "phonetic": "",
+      "anki_answer": "monarchie",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "2cde00f85576e5aa08b318275500ad3eed616574",
+      "kind": "word",
+      "level": "C1",
+      "text": "mandato",
+      "meaning": "la autoridad para gobernar un territorio concedida por un organismo internacional",
+      "meaning_fr": "mandat",
+      "example": "La Sociedad de Naciones emitió un mandato.",
+      "phonetic": "/manˈdaðo/",
+      "anki_answer": "mandato",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "74df0421110a193e49b137108a42d0706c6801f2",
+      "kind": "expression",
+      "level": "C1",
+      "text": "articular un discurso",
+      "meaning": "organizar un mensaje coherente",
+      "meaning_fr": "articuler un discours",
+      "example": "Articuló un discurso histórico.",
+      "phonetic": "",
+      "anki_answer": "articular un discurso",
+      "tags": [
+        "comunicación"
+      ]
+    },
+    {
+      "key": "d4390f5c6e1bfd233ff01b32efcfa5e5707eaad8",
+      "kind": "history",
+      "level": "C1",
+      "text": "cronología",
+      "meaning": "la ordenación de hechos en el tiempo",
+      "meaning_fr": "chronologie",
+      "example": "La cronología se apoyaba en monedas.",
+      "phonetic": "",
+      "anki_answer": "chronologie",
+      "tags": [
+        "tiempo"
+      ]
+    },
+    {
+      "key": "6541e95d8dc2b3b6dc6be892486d6dee86183e5d",
+      "kind": "word",
+      "level": "C2",
+      "text": "ontología",
+      "meaning": "la rama de la filosofía que estudia la existencia",
+      "meaning_fr": "ontologie",
+      "example": "La ontología del pasado cambió con la modernidad.",
+      "phonetic": "/ontoɾoˈχia/",
+      "anki_answer": "ontología",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "e1e4f0da59d611b1c916555952047434342770d4",
+      "kind": "expression",
+      "level": "C2",
+      "text": "reivindicar una genealogía",
+      "meaning": "reclamar una línea de ascendencia",
+      "meaning_fr": "revendiquer une généalogie",
+      "example": "Reivindicaron una genealogía medieval.",
+      "phonetic": "",
+      "anki_answer": "reivindicar una genealogía",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "1de3c2244bfca436a3ce86f5b25cbfc8e09176d0",
+      "kind": "history",
+      "level": "C2",
+      "text": "metarrelato",
+      "meaning": "una narrativa global que explica el pasado",
+      "meaning_fr": "métarécit",
+      "example": "Rechazaron el metarrelato nacional.",
+      "phonetic": "",
+      "anki_answer": "métarécit",
+      "tags": [
+        "cultura"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “silla”?",
+      "options": [
+        "chaise",
+        "fort",
+        "mandat",
+        "ontologie"
+      ],
+      "answer": "chaise",
+      "item_key": "43ff409a97579de41f26defe87c8c61c0fd9709d"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: por la ____",
+      "options": [
+        "articular",
+        "dar",
+        "desempeñar",
+        "discurso"
+      ],
+      "answer": "mañana",
+      "item_key": "3ae271b92cafb2d445d31d42f28d8c799bab94a9"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “reina”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "Edad Media",
+      "item_key": "854d7f1f4c4ed40db9bd1b8bfb6205eefa082f26"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “fuerte”?",
+      "options": [
+        "chaise",
+        "fort",
+        "mandat",
+        "ontologie"
+      ],
+      "answer": "fort",
+      "item_key": "35b70e8f8dd3f6ebe987067a4873aaf405342ead"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: dar un ____",
+      "options": [
+        "articular",
+        "dar",
+        "desempeñar",
+        "discurso"
+      ],
+      "answer": "paseo",
+      "item_key": "86d4e16186d3c5d67ecfe03fda55de98803c6c47"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “viaje”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "Edad Moderna",
+      "item_key": "c7de9cadd6cdddf957c0a332e9d4476f133d57ff"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “pintor”?",
+      "options": [
+        "chaise",
+        "fort",
+        "mandat",
+        "ontologie"
+      ],
+      "answer": "peintre",
+      "item_key": "a8bbb0f2c7fd2bef8f0f851b6abbe2f7707536b5"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: echar un ____",
+      "options": [
+        "articular",
+        "dar",
+        "desempeñar",
+        "discurso"
+      ],
+      "answer": "vistazo",
+      "item_key": "169c51afd3ec85ccfcb54b60324a0b7a1c88d10e"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “tregua”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "8da214393c06519f4555fc0553c25f083d0c1f5e"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “fábrica”?",
+      "options": [
+        "chaise",
+        "fort",
+        "mandat",
+        "ontologie"
+      ],
+      "answer": "usine",
+      "item_key": "3f5f6dc2292a8f5d84b05fd4b7d7fd423f910961"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: ____ un papel",
+      "options": [
+        "articular",
+        "dar",
+        "desempeñar",
+        "discurso"
+      ],
+      "answer": "desempeñar",
+      "item_key": "35510d6c43671a726ab6ede91b2568c9e05abc09"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “monarquía”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "Edad Moderna",
+      "item_key": "617125bdc3ccfa0bbad28e1ba51a0b581a40e8a2"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “mandato”?",
+      "options": [
+        "chaise",
+        "fort",
+        "mandat",
+        "ontologie"
+      ],
+      "answer": "mandat",
+      "item_key": "2cde00f85576e5aa08b318275500ad3eed616574"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ un discurso",
+      "options": [
+        "articular",
+        "dar",
+        "desempeñar",
+        "discurso"
+      ],
+      "answer": "articular",
+      "item_key": "74df0421110a193e49b137108a42d0706c6801f2"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “cronología”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "d4390f5c6e1bfd233ff01b32efcfa5e5707eaad8"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “ontología”?",
+      "options": [
+        "chaise",
+        "fort",
+        "mandat",
+        "ontologie"
+      ],
+      "answer": "ontologie",
+      "item_key": "6541e95d8dc2b3b6dc6be892486d6dee86183e5d"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: ____ una genealogía",
+      "options": [
+        "articular",
+        "dar",
+        "desempeñar",
+        "discurso"
+      ],
+      "answer": "reivindicar",
+      "item_key": "e1e4f0da59d611b1c916555952047434342770d4"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “metarrelato”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "Contemporáneo",
+      "item_key": "1de3c2244bfca436a3ce86f5b25cbfc8e09176d0"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "adjacent": 1,
+      "fresh": 1
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-03.json"
+  }
+}

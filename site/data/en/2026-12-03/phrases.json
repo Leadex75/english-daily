@@ -1,0 +1,451 @@
+{
+  "A1": {
+    "date": "2026-12-03",
+    "level": "A1",
+    "word": {
+      "text": "green",
+      "level": "A1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ɡriːn/",
+      "meaning": "the colour of grass",
+      "meaning_fr": "vert",
+      "example": "She wore a green coat.",
+      "anki_answer": "vert",
+      "tags": [
+        "colours"
+      ],
+      "key": "51a6efc555ed871c9d6363417871684133b115ad",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ɡɹiːn/",
+        "definitions": [
+          "Having green as its color.",
+          "(of people) Sickly, unwell.",
+          "Unripe, said of certain fruits that change color when they ripen.",
+          "(of people) Inexperienced."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/green-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "The <a rel=\"mw:WikiLink\" href=\"/wiki/color\" title=\"color\">color</a> of grass and leaves; a <a rel=\"mw:WikiLink\" href=\"/wiki/primary\" title=\"primary\">primary</a> <a rel=\"mw:WikiLink\" href=\"/wiki/additive\" title=\"additive\">additive</a> color midway between <a rel=\"mw:WikiLink\" href=\"/wiki/yellow\" title=\"yellow\">yellow</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/blue\" title=\"blue\">blue</a> which is evoked by light between roughly 495–570 nm.",
+          "<span class=\"usage-label-sense\"></span> A member of a <a rel=\"mw:WikiLink\" href=\"/wiki/green_party\" title=\"green party\">green party</a>; an <a rel=\"mw:WikiLink\" href=\"/wiki/environmentalist\" title=\"environmentalist\">environmentalist</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt56\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/putting_green\" title=\"putting green\">putting green</a>, the part of a <a rel=\"mw:WikiLink\" href=\"/wiki/golf_course\" title=\"golf course\">golf course</a> near the hole.",
+          "<span class=\"usage-label-sense\" about=\"#mwt59\" typeof=\"mw:Transclusion\"></span> The surface upon which <a rel=\"mw:WikiLink\" href=\"/wiki/bowls\" title=\"bowls\">bowls</a> is <!--not \"are\": bowls is a sport--> played."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "play football",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "take part in a football game",
+      "meaning_fr": "jouer au football",
+      "example": "The boys play football on Saturday.",
+      "anki_answer": "jouer football",
+      "tags": [
+        "sport"
+      ],
+      "key": "f60a4d563e559a66da71d2b26478e1c9761e1fd2",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "road",
+      "aliases": [
+        "road",
+        "roads"
+      ],
+      "level": "A1",
+      "meaning": "a route for travelling between places",
+      "meaning_fr": "route",
+      "period": "Antiquity",
+      "theme": "Society",
+      "example": "The old road crossed the mountains.",
+      "tags": [
+        "places"
+      ],
+      "key": "05a9f0450ca7cd4417b9176f00c6705399b8c594",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-03",
+    "level": "A2",
+    "word": {
+      "text": "heavy",
+      "level": "A2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈhevi/",
+      "meaning": "weighing a lot",
+      "meaning_fr": "lourd",
+      "example": "This box is too heavy.",
+      "anki_answer": "lourd",
+      "tags": [
+        "weight"
+      ],
+      "key": "1f24eef38819ef0b1201213b5f53075bb33f203e",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈhe.vi/",
+        "definitions": [
+          "A villain or bad guy; the one responsible for evil or aggressive acts.",
+          "A doorman, bouncer or bodyguard.",
+          "A large multi-engined aircraft. (The term heavy normally follows the call-sign when used by air traffic controllers.)",
+          "(often with \"up\") To make heavier."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/heavy-1-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt36\" typeof=\"mw:Transclusion\"></span> Having great <a rel=\"mw:WikiLink\" href=\"/wiki/weight\" title=\"weight\">weight</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt42\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/heavyset#Adjective\" title=\"heavyset\">Heavyset</a>: <a rel=\"mw:WikiLink\" href=\"/wiki/overweight#Adjective\" title=\"overweight\">overweight</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt44\" typeof=\"mw:Transclusion\"></span> <span class=\"Latn\" lang=\"en\" about=\"#mwt45\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/serious#English\" title=\"serious\">Serious</a></span>, <a rel=\"mw:WikiLink\" href=\"/wiki/somber\" title=\"somber\">somber</a>.",
+          "Not easy to <a rel=\"mw:WikiLink\" href=\"/wiki/bear\" title=\"bear\">bear</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/burdensome\" title=\"burdensome\">burdensome</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/oppressive\" title=\"oppressive\">oppressive</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be busy with",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "have a lot to do concerning something",
+      "meaning_fr": "être occupé par",
+      "example": "He is busy with his homework.",
+      "anki_answer": "occupé",
+      "tags": [
+        "work"
+      ],
+      "key": "fd108c69c1d35479f727dd2fe867ff8c49b4c23a",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "museum",
+      "aliases": [
+        "museum",
+        "gallery"
+      ],
+      "level": "A2",
+      "meaning": "a place where historical objects are shown",
+      "meaning_fr": "musée",
+      "period": "Contemporary",
+      "theme": "Culture",
+      "example": "The museum opens at ten.",
+      "tags": [
+        "places"
+      ],
+      "key": "ad0c302b08e8e6057dfd2f148d5e6f98bbd72718",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-03",
+    "level": "B1",
+    "word": {
+      "text": "passenger",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈpæsɪndʒər/",
+      "meaning": "a person travelling in a vehicle",
+      "meaning_fr": "passager",
+      "example": "All passengers must fasten seat belts.",
+      "anki_answer": "passager",
+      "tags": [
+        "travel"
+      ],
+      "key": "f3e15411090bf8abd59586aa57d3cdf4a3b073cb",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈpæsənd͡ʒə/",
+        "definitions": [
+          "One who rides or travels in a vehicle, but who does not operate it and is not a member of the crew.",
+          "A young hunting bird that can fly and is taken while it is still in its first year.",
+          "A passer-by; a wayfarer.",
+          "To ride as a passenger in a vehicle."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/passenger-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "One who <a rel=\"mw:WikiLink\" href=\"/wiki/rides\" title=\"rides\">rides</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/travels\" title=\"travels\">travels</a> in a <a rel=\"mw:WikiLink\" href=\"/wiki/vehicle\" title=\"vehicle\">vehicle</a>, but who does not operate it and is not a member of the <a rel=\"mw:WikiLink\" href=\"/wiki/crew\" title=\"crew\">crew</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> Somebody in a <a rel=\"mw:WikiLink\" href=\"/wiki/team\" title=\"team\">team</a> who does not do their <a rel=\"mw:WikiLink\" href=\"/wiki/fair\" title=\"fair\">fair</a> <a rel=\"mw:WikiLink\" href=\"/wiki/share\" title=\"share\">share</a> of the <a rel=\"mw:WikiLink\" href=\"/wiki/work\" title=\"work\">work</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt11\" typeof=\"mw:Transclusion\"></span> A young <a rel=\"mw:WikiLink\" href=\"/wiki/hunting\" title=\"hunting\">hunting</a> <a rel=\"mw:WikiLink\" href=\"/wiki/bird\" title=\"bird\">bird</a> that can fly and is taken while it is still in its first year.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/migratory_bird\" title=\"migratory bird\">migratory bird</a>, a <a rel=\"mw:WikiLink\" href=\"/wiki/bird_of_passage\" title=\"bird of passage\">bird of passage</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "run into",
+      "level": "B1",
+      "type": "phrasal verb",
+      "meaning": "meet someone by chance",
+      "meaning_fr": "tomber sur, rencontrer par hasard",
+      "example": "I ran into an old friend downtown.",
+      "anki_answer": "rencontrer",
+      "tags": [
+        "social"
+      ],
+      "key": "9b6335756d445e95607ed8cc2929c7189e096e9c",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/enter\" title=\"enter\">enter</a> by <a rel=\"mw:WikiLink\" href=\"/wiki/run\" title=\"run\">running</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt7\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/collide\" title=\"collide\">collide</a> with.",
+          "<span class=\"usage-label-sense\" about=\"#mwt11\" typeof=\"mw:Transclusion\"></span> To cause to collide with.",
+          "<span class=\"usage-label-sense\" about=\"#mwt13\" typeof=\"mw:Transclusion\"></span> To unexpectedly <a rel=\"mw:WikiLink\" href=\"/wiki/encounter\" title=\"encounter\">encounter</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/meet\" title=\"meet\">meet</a> someone or something (literally or figuratively)."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "migration",
+      "aliases": [
+        "migration",
+        "migrations"
+      ],
+      "level": "B1",
+      "meaning": "movement of people to another place",
+      "meaning_fr": "migration",
+      "period": "General",
+      "theme": "Society",
+      "example": "Migration changed the cities.",
+      "tags": [
+        "society"
+      ],
+      "key": "805b14216c9e92517697bc8453c108f325ffd5da",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-03",
+    "level": "B2",
+    "word": {
+      "text": "implement",
+      "level": "B2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ˈɪmplɪment/",
+      "meaning": "put a plan or decision into effect",
+      "meaning_fr": "mettre en œuvre",
+      "example": "The school will implement the new policy.",
+      "anki_answer": "mettre en œuvre",
+      "tags": [
+        "work"
+      ],
+      "key": "996e38eff776cbb5a6df9f74fa6b58ad41e3429c",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈɪmpləmənt/",
+        "definitions": [
+          "A tool or instrument for working with."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/implement-1-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/bring_about\" title=\"bring about\">bring about</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/put_into_practice\" title=\"put into practice\">put into practice</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/carry_out\" title=\"carry out\">carry out</a>.",
+          "<span class=\"usage-label-sense\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/realize#English:_make_real\" title=\"realize\">realize</a> a <a rel=\"mw:WikiLink\" href=\"/wiki/technical\" title=\"technical\">technical</a> <a rel=\"mw:WikiLink\" href=\"/wiki/specification\" title=\"specification\">specification</a>, e.g. of an <a rel=\"mw:WikiLink\" href=\"/wiki/algorithm\" title=\"algorithm\">algorithm</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/interface\" title=\"interface\">interface</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/protocol\" title=\"protocol\">protocol</a>.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/tool\" title=\"tool\">tool</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/instrument\" title=\"instrument\">instrument</a> for <a rel=\"mw:WikiLink\" href=\"/wiki/work\" title=\"work\">working</a> with."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "draw the line",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "set a limit to what you accept",
+      "meaning_fr": "fixer une limite",
+      "example": "I draw the line at working Sundays.",
+      "anki_answer": "limite",
+      "tags": [
+        "limits"
+      ],
+      "key": "cc76dd6005cbf072572bafdc04ca7d925a40dcc7",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To set a <a rel=\"mw:WikiLink\" href=\"/wiki/boundary\" title=\"boundary\">boundary</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/rule\" title=\"rule\">rule</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/limit\" title=\"limit\">limit</a>, especially on what one will <a rel=\"mw:WikiLink\" href=\"/wiki/tolerate\" title=\"tolerate\">tolerate</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "railway",
+      "aliases": [
+        "railway",
+        "railroads",
+        "railroad"
+      ],
+      "level": "B2",
+      "meaning": "a track for trains",
+      "meaning_fr": "chemin de fer",
+      "period": "19th century",
+      "theme": "Economy",
+      "example": "The railway reached the coast.",
+      "tags": [
+        "travel"
+      ],
+      "key": "3d977b83d28f9111659d6c23f89b2b36fc115b5f",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-03",
+    "level": "C1",
+    "word": {
+      "text": "mitigate",
+      "level": "C1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ˈmɪtɪɡeɪt/",
+      "meaning": "make something bad less severe",
+      "meaning_fr": "atténuer",
+      "example": "Trees can mitigate flooding.",
+      "anki_answer": "atténuer",
+      "tags": [
+        "reduction"
+      ],
+      "key": "e7032623bdb06d7a92f635d65142e169d6dd1557",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈmɪt.ɪ.ɡeɪt/",
+        "definitions": [
+          "To reduce, lessen, or decrease; to make less severe or easier to bear.",
+          "To downplay."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/mitigate-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/reduce\" title=\"reduce\">reduce</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/lessen\" title=\"lessen\">lessen</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/decrease\" title=\"decrease\">decrease</a> and thereby to make less <a rel=\"mw:WikiLink\" href=\"/wiki/severe\" title=\"severe\">severe</a> or easier to <a rel=\"mw:WikiLink\" href=\"/wiki/bear\" title=\"bear\">bear</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt30\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/downplay\" title=\"downplay\">downplay</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt31\" typeof=\"mw:Transclusion\"></span> To give <a rel=\"mw:WikiLink\" href=\"/wiki/force\" title=\"force\">force</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/effect\" title=\"effect\">effect</a> toward preventing a <a rel=\"mw:WikiLink\" href=\"/wiki/problem\" title=\"problem\">problem</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt139\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/mitigated\" title=\"mitigated\">Mitigated</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/alleviated\" title=\"alleviated\">alleviated</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "a blessing in disguise",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "something bad that leads to a good result",
+      "meaning_fr": "un mal pour un bien",
+      "example": "Losing that job was a blessing in disguise.",
+      "anki_answer": "mal pour bien",
+      "tags": [
+        "fortune"
+      ],
+      "key": "b4435623a79f4ce712d5efa31060548fdd77ae5d",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "colonization",
+      "aliases": [
+        "colonization",
+        "colonisation"
+      ],
+      "level": "C1",
+      "meaning": "the process of taking control of another land",
+      "meaning_fr": "colonisation",
+      "period": "19th century",
+      "theme": "Empire",
+      "example": "Colonization changed trade routes.",
+      "tags": [
+        "empire"
+      ],
+      "key": "088d21ccab74602bcaa33d5e3521e37a29892482",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-03",
+    "level": "C2",
+    "word": {
+      "text": "proscribe",
+      "level": "C2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/proʊˈskraɪb/",
+      "meaning": "forbid something officially",
+      "meaning_fr": "proscrire",
+      "example": "The law proscribes public smoking.",
+      "anki_answer": "proscrire",
+      "tags": [
+        "rules"
+      ],
+      "key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈpɹəʊˌskɹaɪb/",
+        "definitions": [
+          "To forbid or prohibit.",
+          "To denounce.",
+          "To banish or exclude."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt15\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/forbid\" title=\"forbid\">forbid</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/prohibit\" title=\"prohibit\">prohibit</a>.",
+          "<span class=\"usage-label-sense\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/denounce\" title=\"denounce\">denounce</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/banish\" title=\"banish\">banish</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/exclude\" title=\"exclude\">exclude</a>.",
+          "<span class=\"form-of-definition use-with-mention\" about=\"#mwt108\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#second_person\" title=\"Appendix:Glossary\">second-person</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#singular_number\" title=\"Appendix:Glossary\">singular</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#present_tense\" title=\"Appendix:Glossary\">present</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#active_voice\" title=\"Appendix:Glossary\">active</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#imperative_mood\" title=\"Appendix:Glossary\">imperative</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"la\"><a rel=\"mw:WikiLink\" href=\"/wiki/proscribo#Latin\" title=\"proscribo\">prōscrībō</a></i></span></span>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be on tenterhooks",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "be anxious while waiting",
+      "meaning_fr": "être sur des charbons ardents",
+      "example": "We were on tenterhooks until the results came.",
+      "anki_answer": "charbons ardents",
+      "tags": [
+        "anxiety"
+      ],
+      "key": "94963d1497fb27fc2e6ceb0b972f8b06a40b1259",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "decolonization",
+      "aliases": [
+        "decolonization",
+        "decolonisation"
+      ],
+      "level": "C2",
+      "meaning": "the process by which colonies become independent",
+      "meaning_fr": "décolonisation",
+      "period": "Cold War",
+      "theme": "Empire",
+      "example": "Decolonization reshaped the map.",
+      "tags": [
+        "politics"
+      ],
+      "key": "59223baab11fde792a4791591b70262c6c82bd0f",
+      "kind": "history"
+    }
+  }
+}

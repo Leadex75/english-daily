@@ -1,0 +1,758 @@
+{
+  "date": "2026-12-03",
+  "lang": "es",
+  "level": "B2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 1899962787,
+        "title": "De \"Digger\" a \"Supergirl\": 10 de los mayores fracasos cinematográficos de 2026",
+        "source": "BBC Mundo (texto)",
+        "source_id": "es_bbc_mundo_text",
+        "category": "news",
+        "url": "https://www.bbc.com/mundo/articles/crx205p4ed5vo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T12:09:46",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 2096,
+        "duration_sec": null,
+        "body_text": "De \"Digger\" a \"Supergirl\": 10 de los mayores fracasos cinematográficos de 2026 - Autor, Nicholas Barber - Título del autor, BBC Culture - Fecha de publicación - Tiempo de lectura: 9 min Desde la estrafalaria sátira sobre el cambio climático protagonizada por Tom Cruise hasta el último tropiezo del universo de superhéroes de DC…",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "3f5108fb2f39f73ea1d8ba8d0b8d4dd46392db08",
+        "summary": "Ni Tom Cruise, ni los superhéroes de DC, ni una nueva aventura de Star Wars lograron atraer al público que se esperaba. ¿Qué falló?",
+        "origin": "fresh",
+        "badges": [
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "De \"Digger\" a \"Supergirl\": 10 de los mayores fracasos cinematográficos de 2026 — BBC Mundo (texto)",
+        "duration_formatted": "",
+        "source_url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+        "reading_time_min": 11
+      },
+      "audio": {
+        "id": 1899962803,
+        "title": "24 Horas - Mirada al mundo con Agus Morales / El diario del corresponsal de Antonio Delgado - 02/12/26",
+        "source": "RNE 24 horas",
+        "source_id": "es_rne_24_horas",
+        "category": "news",
+        "url": "https://www.rtve.es/play/audios/24-horas/mirada-mundo-agus-morales-diario-del-corresponsal-antonio-delgado-02-12-26/17342039/",
+        "published_at": "2026-12-02T20:30:00",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 1,
+        "duration_sec": 1802,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_S24HOR/mp3/4/5/1796246640954.mp3?idasset=17342039&download-token=1796273337_0xad37506fe2d06e80fb08c4e4a07dcd48b7855fbe",
+        "description": "null",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "0f3b699e658ee1a580dc8aca8ebf1277e33606f4",
+        "summary": "null",
+        "origin": "fresh",
+        "badges": [
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "24 Horas - Mirada al mundo con Agus Morales / El diario del corresponsal de Antonio Delgado - 02/12/26 — RNE 24 horas",
+        "duration_formatted": "30:02",
+        "source_url": "https://www.rtve.es/api/programas/1871/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": null,
+      "audio": {
+        "id": 1899962819,
+        "title": "No es un día cualquiera - Tercera hora - 29/11/26",
+        "source": "RNE No es un día cualquiera",
+        "source_id": "es_rne_no_es_un_dia_cualquiera",
+        "category": "culture",
+        "url": "https://www.rtve.es/play/audios/no-es-un-dia-cualquiera/tercera-hora-29-11-26/17335897/",
+        "published_at": "2026-11-29T09:05:00",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 1,
+        "duration_sec": 3178,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_SNOESU/mp3/0/2/1795946627720.mp3?idasset=17335897&download-token=1796273358_0xf50a00bc8811f8b00811a26ec4a4d2b9f18c6a59",
+        "description": "null",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "1490fe866b914f4a3973fe25636fffbb2a44583e",
+        "summary": "null",
+        "origin": "fresh",
+        "badges": [
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "No es un día cualquiera - Tercera hora - 29/11/26 — RNE No es un día cualquiera",
+        "duration_formatted": "52:58",
+        "source_url": "https://www.rtve.es/api/programas/2054/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-03",
+    "level": "B2",
+    "word": {
+      "text": "fábrica",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈfaβɾika/",
+      "meaning": "un edificio donde se fabrican productos",
+      "meaning_fr": "usine",
+      "example": "La fábrica empleaba a cientos de personas.",
+      "anki_answer": "fábrica",
+      "tags": [
+        "trabajo"
+      ],
+      "key": "3f5f6dc2292a8f5d84b05fd4b7d7fd423f910961",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "desempeñar un papel",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "tener una función en un proceso",
+      "meaning_fr": "jouer un rôle",
+      "example": "El puerto desempeñó un papel clave.",
+      "anki_answer": "desempeñar un papel",
+      "tags": [
+        "función"
+      ],
+      "key": "35510d6c43671a726ab6ede91b2568c9e05abc09",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "monarquía",
+      "aliases": [
+        "monarquía",
+        "monarquías"
+      ],
+      "level": "B2",
+      "meaning": "un sistema gobernado por un rey o una reina",
+      "meaning_fr": "monarchie",
+      "period": "Edad Moderna",
+      "theme": "Política",
+      "example": "La monarquía perdió poder en 1789.",
+      "tags": [
+        "política"
+      ],
+      "key": "617125bdc3ccfa0bbad28e1ba51a0b581a40e8a2",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "43ff409a97579de41f26defe87c8c61c0fd9709d",
+      "kind": "word",
+      "level": "A1",
+      "text": "silla",
+      "meaning": "un asiento para una persona",
+      "meaning_fr": "chaise",
+      "example": "Siéntate en esta silla.",
+      "phonetic": "/ˈsiʝa/",
+      "anki_answer": "silla",
+      "tags": [
+        "hogar"
+      ]
+    },
+    {
+      "key": "3ae271b92cafb2d445d31d42f28d8c799bab94a9",
+      "kind": "expression",
+      "level": "A1",
+      "text": "por la mañana",
+      "meaning": "en las primeras horas del día",
+      "meaning_fr": "le matin",
+      "example": "Estudio por la mañana.",
+      "phonetic": "",
+      "anki_answer": "por la mañana",
+      "tags": [
+        "tiempo"
+      ]
+    },
+    {
+      "key": "854d7f1f4c4ed40db9bd1b8bfb6205eefa082f26",
+      "kind": "history",
+      "level": "A1",
+      "text": "reina",
+      "meaning": "una mujer que gobierna un reino",
+      "meaning_fr": "reine",
+      "example": "La reina mandó construir el puente.",
+      "phonetic": "",
+      "anki_answer": "reine",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "35b70e8f8dd3f6ebe987067a4873aaf405342ead",
+      "kind": "word",
+      "level": "A2",
+      "text": "fuerte",
+      "meaning": "que tiene gran fuerza física",
+      "meaning_fr": "fort",
+      "example": "Es lo bastante fuerte para levantarlo.",
+      "phonetic": "/ˈfweɾte/",
+      "anki_answer": "fuerte",
+      "tags": [
+        "fuerza"
+      ]
+    },
+    {
+      "key": "86d4e16186d3c5d67ecfe03fda55de98803c6c47",
+      "kind": "expression",
+      "level": "A2",
+      "text": "dar un paseo",
+      "meaning": "caminar sin prisa",
+      "meaning_fr": "faire une promenade",
+      "example": "Dimos un paseo por el parque.",
+      "phonetic": "",
+      "anki_answer": "dar un paseo",
+      "tags": [
+        "movimiento"
+      ]
+    },
+    {
+      "key": "c7de9cadd6cdddf957c0a332e9d4476f133d57ff",
+      "kind": "history",
+      "level": "A2",
+      "text": "viaje",
+      "meaning": "el acto de ir a otro lugar",
+      "meaning_fr": "voyage",
+      "example": "El viaje duró varias semanas.",
+      "phonetic": "",
+      "anki_answer": "voyage",
+      "tags": [
+        "viajes"
+      ]
+    },
+    {
+      "key": "a8bbb0f2c7fd2bef8f0f851b6abbe2f7707536b5",
+      "kind": "word",
+      "level": "B1",
+      "text": "pintor",
+      "meaning": "una persona que pinta cuadros",
+      "meaning_fr": "peintre",
+      "example": "El pintor preparó el lienzo.",
+      "phonetic": "/pinˈtoɾ/",
+      "anki_answer": "pintor",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "169c51afd3ec85ccfcb54b60324a0b7a1c88d10e",
+      "kind": "expression",
+      "level": "B1",
+      "text": "echar un vistazo",
+      "meaning": "mirar algo rápidamente",
+      "meaning_fr": "jeter un œil",
+      "example": "Echa un vistazo al mapa.",
+      "phonetic": "",
+      "anki_answer": "echar un vistazo",
+      "tags": [
+        "observación"
+      ]
+    },
+    {
+      "key": "8da214393c06519f4555fc0553c25f083d0c1f5e",
+      "kind": "history",
+      "level": "B1",
+      "text": "tregua",
+      "meaning": "un acuerdo para dejar de combatir",
+      "meaning_fr": "trêve",
+      "example": "Firmaron una tregua en invierno.",
+      "phonetic": "",
+      "anki_answer": "trêve",
+      "tags": [
+        "guerra"
+      ]
+    },
+    {
+      "key": "3f5f6dc2292a8f5d84b05fd4b7d7fd423f910961",
+      "kind": "word",
+      "level": "B2",
+      "text": "fábrica",
+      "meaning": "un edificio donde se fabrican productos",
+      "meaning_fr": "usine",
+      "example": "La fábrica empleaba a cientos de personas.",
+      "phonetic": "/ˈfaβɾika/",
+      "anki_answer": "fábrica",
+      "tags": [
+        "trabajo"
+      ]
+    },
+    {
+      "key": "35510d6c43671a726ab6ede91b2568c9e05abc09",
+      "kind": "expression",
+      "level": "B2",
+      "text": "desempeñar un papel",
+      "meaning": "tener una función en un proceso",
+      "meaning_fr": "jouer un rôle",
+      "example": "El puerto desempeñó un papel clave.",
+      "phonetic": "",
+      "anki_answer": "desempeñar un papel",
+      "tags": [
+        "función"
+      ]
+    },
+    {
+      "key": "617125bdc3ccfa0bbad28e1ba51a0b581a40e8a2",
+      "kind": "history",
+      "level": "B2",
+      "text": "monarquía",
+      "meaning": "un sistema gobernado por un rey o una reina",
+      "meaning_fr": "monarchie",
+      "example": "La monarquía perdió poder en 1789.",
+      "phonetic": "",
+      "anki_answer": "monarchie",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "2cde00f85576e5aa08b318275500ad3eed616574",
+      "kind": "word",
+      "level": "C1",
+      "text": "mandato",
+      "meaning": "la autoridad para gobernar un territorio concedida por un organismo internacional",
+      "meaning_fr": "mandat",
+      "example": "La Sociedad de Naciones emitió un mandato.",
+      "phonetic": "/manˈdaðo/",
+      "anki_answer": "mandato",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "74df0421110a193e49b137108a42d0706c6801f2",
+      "kind": "expression",
+      "level": "C1",
+      "text": "articular un discurso",
+      "meaning": "organizar un mensaje coherente",
+      "meaning_fr": "articuler un discours",
+      "example": "Articuló un discurso histórico.",
+      "phonetic": "",
+      "anki_answer": "articular un discurso",
+      "tags": [
+        "comunicación"
+      ]
+    },
+    {
+      "key": "d4390f5c6e1bfd233ff01b32efcfa5e5707eaad8",
+      "kind": "history",
+      "level": "C1",
+      "text": "cronología",
+      "meaning": "la ordenación de hechos en el tiempo",
+      "meaning_fr": "chronologie",
+      "example": "La cronología se apoyaba en monedas.",
+      "phonetic": "",
+      "anki_answer": "chronologie",
+      "tags": [
+        "tiempo"
+      ]
+    },
+    {
+      "key": "6541e95d8dc2b3b6dc6be892486d6dee86183e5d",
+      "kind": "word",
+      "level": "C2",
+      "text": "ontología",
+      "meaning": "la rama de la filosofía que estudia la existencia",
+      "meaning_fr": "ontologie",
+      "example": "La ontología del pasado cambió con la modernidad.",
+      "phonetic": "/ontoɾoˈχia/",
+      "anki_answer": "ontología",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "e1e4f0da59d611b1c916555952047434342770d4",
+      "kind": "expression",
+      "level": "C2",
+      "text": "reivindicar una genealogía",
+      "meaning": "reclamar una línea de ascendencia",
+      "meaning_fr": "revendiquer une généalogie",
+      "example": "Reivindicaron una genealogía medieval.",
+      "phonetic": "",
+      "anki_answer": "reivindicar una genealogía",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "1de3c2244bfca436a3ce86f5b25cbfc8e09176d0",
+      "kind": "history",
+      "level": "C2",
+      "text": "metarrelato",
+      "meaning": "una narrativa global que explica el pasado",
+      "meaning_fr": "métarécit",
+      "example": "Rechazaron el metarrelato nacional.",
+      "phonetic": "",
+      "anki_answer": "métarécit",
+      "tags": [
+        "cultura"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “silla”?",
+      "options": [
+        "chaise",
+        "fort",
+        "mandat",
+        "ontologie"
+      ],
+      "answer": "chaise",
+      "item_key": "43ff409a97579de41f26defe87c8c61c0fd9709d"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: por la ____",
+      "options": [
+        "articular",
+        "dar",
+        "desempeñar",
+        "discurso"
+      ],
+      "answer": "mañana",
+      "item_key": "3ae271b92cafb2d445d31d42f28d8c799bab94a9"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “reina”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "Edad Media",
+      "item_key": "854d7f1f4c4ed40db9bd1b8bfb6205eefa082f26"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “fuerte”?",
+      "options": [
+        "chaise",
+        "fort",
+        "mandat",
+        "ontologie"
+      ],
+      "answer": "fort",
+      "item_key": "35b70e8f8dd3f6ebe987067a4873aaf405342ead"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: dar un ____",
+      "options": [
+        "articular",
+        "dar",
+        "desempeñar",
+        "discurso"
+      ],
+      "answer": "paseo",
+      "item_key": "86d4e16186d3c5d67ecfe03fda55de98803c6c47"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “viaje”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "Edad Moderna",
+      "item_key": "c7de9cadd6cdddf957c0a332e9d4476f133d57ff"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “pintor”?",
+      "options": [
+        "chaise",
+        "fort",
+        "mandat",
+        "ontologie"
+      ],
+      "answer": "peintre",
+      "item_key": "a8bbb0f2c7fd2bef8f0f851b6abbe2f7707536b5"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: echar un ____",
+      "options": [
+        "articular",
+        "dar",
+        "desempeñar",
+        "discurso"
+      ],
+      "answer": "vistazo",
+      "item_key": "169c51afd3ec85ccfcb54b60324a0b7a1c88d10e"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “tregua”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "8da214393c06519f4555fc0553c25f083d0c1f5e"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “fábrica”?",
+      "options": [
+        "chaise",
+        "fort",
+        "mandat",
+        "ontologie"
+      ],
+      "answer": "usine",
+      "item_key": "3f5f6dc2292a8f5d84b05fd4b7d7fd423f910961"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: ____ un papel",
+      "options": [
+        "articular",
+        "dar",
+        "desempeñar",
+        "discurso"
+      ],
+      "answer": "desempeñar",
+      "item_key": "35510d6c43671a726ab6ede91b2568c9e05abc09"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “monarquía”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "Edad Moderna",
+      "item_key": "617125bdc3ccfa0bbad28e1ba51a0b581a40e8a2"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “mandato”?",
+      "options": [
+        "chaise",
+        "fort",
+        "mandat",
+        "ontologie"
+      ],
+      "answer": "mandat",
+      "item_key": "2cde00f85576e5aa08b318275500ad3eed616574"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ un discurso",
+      "options": [
+        "articular",
+        "dar",
+        "desempeñar",
+        "discurso"
+      ],
+      "answer": "articular",
+      "item_key": "74df0421110a193e49b137108a42d0706c6801f2"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “cronología”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "d4390f5c6e1bfd233ff01b32efcfa5e5707eaad8"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “ontología”?",
+      "options": [
+        "chaise",
+        "fort",
+        "mandat",
+        "ontologie"
+      ],
+      "answer": "ontologie",
+      "item_key": "6541e95d8dc2b3b6dc6be892486d6dee86183e5d"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: ____ una genealogía",
+      "options": [
+        "articular",
+        "dar",
+        "desempeñar",
+        "discurso"
+      ],
+      "answer": "reivindicar",
+      "item_key": "e1e4f0da59d611b1c916555952047434342770d4"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “metarrelato”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "Contemporáneo",
+      "item_key": "1de3c2244bfca436a3ce86f5b25cbfc8e09176d0"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 3,
+    "total": 6,
+    "origins": {
+      "fresh": 3
+    },
+    "source_count": 3,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-03.json"
+  }
+}

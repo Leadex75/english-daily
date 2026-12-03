@@ -1,0 +1,350 @@
+{
+  "A1": {
+    "date": "2026-12-03",
+    "level": "A1",
+    "word": {
+      "text": "silla",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈsiʝa/",
+      "meaning": "un asiento para una persona",
+      "meaning_fr": "chaise",
+      "example": "Siéntate en esta silla.",
+      "anki_answer": "silla",
+      "tags": [
+        "hogar"
+      ],
+      "key": "43ff409a97579de41f26defe87c8c61c0fd9709d",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "por la mañana",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "en las primeras horas del día",
+      "meaning_fr": "le matin",
+      "example": "Estudio por la mañana.",
+      "anki_answer": "por la mañana",
+      "tags": [
+        "tiempo"
+      ],
+      "key": "3ae271b92cafb2d445d31d42f28d8c799bab94a9",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "reina",
+      "aliases": [
+        "reina",
+        "reinas"
+      ],
+      "level": "A1",
+      "meaning": "una mujer que gobierna un reino",
+      "meaning_fr": "reine",
+      "period": "Edad Media",
+      "theme": "Política",
+      "example": "La reina mandó construir el puente.",
+      "tags": [
+        "política"
+      ],
+      "key": "854d7f1f4c4ed40db9bd1b8bfb6205eefa082f26",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-03",
+    "level": "A2",
+    "word": {
+      "text": "fuerte",
+      "level": "A2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈfweɾte/",
+      "meaning": "que tiene gran fuerza física",
+      "meaning_fr": "fort",
+      "example": "Es lo bastante fuerte para levantarlo.",
+      "anki_answer": "fuerte",
+      "tags": [
+        "fuerza"
+      ],
+      "key": "35b70e8f8dd3f6ebe987067a4873aaf405342ead",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "dar un paseo",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "caminar sin prisa",
+      "meaning_fr": "faire une promenade",
+      "example": "Dimos un paseo por el parque.",
+      "anki_answer": "dar un paseo",
+      "tags": [
+        "movimiento"
+      ],
+      "key": "86d4e16186d3c5d67ecfe03fda55de98803c6c47",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "viaje",
+      "aliases": [
+        "viaje",
+        "viajes"
+      ],
+      "level": "A2",
+      "meaning": "el acto de ir a otro lugar",
+      "meaning_fr": "voyage",
+      "period": "Edad Moderna",
+      "theme": "Sociedad",
+      "example": "El viaje duró varias semanas.",
+      "tags": [
+        "viajes"
+      ],
+      "key": "c7de9cadd6cdddf957c0a332e9d4476f133d57ff",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-03",
+    "level": "B1",
+    "word": {
+      "text": "pintor",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/pinˈtoɾ/",
+      "meaning": "una persona que pinta cuadros",
+      "meaning_fr": "peintre",
+      "example": "El pintor preparó el lienzo.",
+      "anki_answer": "pintor",
+      "tags": [
+        "cultura"
+      ],
+      "key": "a8bbb0f2c7fd2bef8f0f851b6abbe2f7707536b5",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "echar un vistazo",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "mirar algo rápidamente",
+      "meaning_fr": "jeter un œil",
+      "example": "Echa un vistazo al mapa.",
+      "anki_answer": "echar un vistazo",
+      "tags": [
+        "observación"
+      ],
+      "key": "169c51afd3ec85ccfcb54b60324a0b7a1c88d10e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "tregua",
+      "aliases": [
+        "tregua",
+        "treguas"
+      ],
+      "level": "B1",
+      "meaning": "un acuerdo para dejar de combatir",
+      "meaning_fr": "trêve",
+      "period": "General",
+      "theme": "Guerra",
+      "example": "Firmaron una tregua en invierno.",
+      "tags": [
+        "guerra"
+      ],
+      "key": "8da214393c06519f4555fc0553c25f083d0c1f5e",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-03",
+    "level": "B2",
+    "word": {
+      "text": "fábrica",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈfaβɾika/",
+      "meaning": "un edificio donde se fabrican productos",
+      "meaning_fr": "usine",
+      "example": "La fábrica empleaba a cientos de personas.",
+      "anki_answer": "fábrica",
+      "tags": [
+        "trabajo"
+      ],
+      "key": "3f5f6dc2292a8f5d84b05fd4b7d7fd423f910961",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "desempeñar un papel",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "tener una función en un proceso",
+      "meaning_fr": "jouer un rôle",
+      "example": "El puerto desempeñó un papel clave.",
+      "anki_answer": "desempeñar un papel",
+      "tags": [
+        "función"
+      ],
+      "key": "35510d6c43671a726ab6ede91b2568c9e05abc09",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "monarquía",
+      "aliases": [
+        "monarquía",
+        "monarquías"
+      ],
+      "level": "B2",
+      "meaning": "un sistema gobernado por un rey o una reina",
+      "meaning_fr": "monarchie",
+      "period": "Edad Moderna",
+      "theme": "Política",
+      "example": "La monarquía perdió poder en 1789.",
+      "tags": [
+        "política"
+      ],
+      "key": "617125bdc3ccfa0bbad28e1ba51a0b581a40e8a2",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-03",
+    "level": "C1",
+    "word": {
+      "text": "mandato",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/manˈdaðo/",
+      "meaning": "la autoridad para gobernar un territorio concedida por un organismo internacional",
+      "meaning_fr": "mandat",
+      "example": "La Sociedad de Naciones emitió un mandato.",
+      "anki_answer": "mandato",
+      "tags": [
+        "política"
+      ],
+      "key": "2cde00f85576e5aa08b318275500ad3eed616574",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "articular un discurso",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "organizar un mensaje coherente",
+      "meaning_fr": "articuler un discours",
+      "example": "Articuló un discurso histórico.",
+      "anki_answer": "articular un discurso",
+      "tags": [
+        "comunicación"
+      ],
+      "key": "74df0421110a193e49b137108a42d0706c6801f2",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "cronología",
+      "aliases": [
+        "cronología",
+        "cronologias"
+      ],
+      "level": "C1",
+      "meaning": "la ordenación de hechos en el tiempo",
+      "meaning_fr": "chronologie",
+      "period": "General",
+      "theme": "Ciencia",
+      "example": "La cronología se apoyaba en monedas.",
+      "tags": [
+        "tiempo"
+      ],
+      "key": "d4390f5c6e1bfd233ff01b32efcfa5e5707eaad8",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-03",
+    "level": "C2",
+    "word": {
+      "text": "ontología",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ontoɾoˈχia/",
+      "meaning": "la rama de la filosofía que estudia la existencia",
+      "meaning_fr": "ontologie",
+      "example": "La ontología del pasado cambió con la modernidad.",
+      "anki_answer": "ontología",
+      "tags": [
+        "cultura"
+      ],
+      "key": "6541e95d8dc2b3b6dc6be892486d6dee86183e5d",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "reivindicar una genealogía",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "reclamar una línea de ascendencia",
+      "meaning_fr": "revendiquer une généalogie",
+      "example": "Reivindicaron una genealogía medieval.",
+      "anki_answer": "reivindicar una genealogía",
+      "tags": [
+        "historia"
+      ],
+      "key": "e1e4f0da59d611b1c916555952047434342770d4",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "metarrelato",
+      "aliases": [
+        "metarrelato",
+        "metarrelatos"
+      ],
+      "level": "C2",
+      "meaning": "una narrativa global que explica el pasado",
+      "meaning_fr": "métarécit",
+      "period": "Contemporáneo",
+      "theme": "Cultura",
+      "example": "Rechazaron el metarrelato nacional.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "1de3c2244bfca436a3ce86f5b25cbfc8e09176d0",
+      "kind": "history"
+    }
+  }
+}

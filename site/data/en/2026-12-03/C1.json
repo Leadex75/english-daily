@@ -1,0 +1,796 @@
+{
+  "date": "2026-12-03",
+  "lang": "en",
+  "level": "C1",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 29,
+        "title": "Milan’s La Scala to drop blackface from Otello for first time in its history",
+        "source": "The Guardian - World news",
+        "source_id": "guardian_world",
+        "category": "news",
+        "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
+        "published_at": "2026-12-02T07:00:25",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 553,
+        "duration_sec": null,
+        "body_text": "Milan’s prestigious La Scala will break with tradition by abandoning blackface in Otello when the Giuseppe Verdi opera opens the season next week. It is the first time La Scala has dispensed with blackface in the title role of the opera since it debuted at the theatre in 1887.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "94ffc56a2aadcac922b98c0130153e38ab3a54f6",
+        "summary": "Decision to abandon practice in new production of Verdi’s opera reignites debate in Italy Milan’s prestigious La Scala will break with tradition by abandoning blackface in Otello when the Giuseppe Verdi opera opens the season next week. It is the first time La Scala has dispensed with blackface in the title role of the opera since it debuted at the theatre in 1887.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Milan’s La Scala to drop blackface from Otello for first time in its history — The Guardian - World news",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/world/rss",
+        "reading_time_min": 3
+      },
+      "audio": {
+        "id": 6,
+        "title": "Nvidia CEO Jensen Huang's Testimony, California Storm, Warren Buffet Remembered",
+        "source": "NPR Up First",
+        "source_id": "npr_up_first",
+        "category": "news",
+        "url": "https://www.npr.org/2026/12/02/nx-s1-6061672/nvidia-ceo-jensen-huangs-testimony-california-storm-warren-buffet-remembered",
+        "published_at": "2026-12-02T10:59:26",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 79,
+        "duration_sec": 765,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/dc0357f0-db57-4417-8eac-26d443908362/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_f1741907d73c70a258538f4609d2fe37_14210223.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=dc0357f0-db57-4417-8eac-26d443908362&feed=HMwRVgVt&t=podcast&e=nx-s1-6061672&p=510318&d=765&size=12256280&hash_redirect=1&x-total-bytes=14210223&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_336__8d66f8def0dd7bbdad311ca56e75c9ce7e11c886",
+        "description": "Nvidia CEO Jensen Huang faced nearly twelve hours of questioning on Capitol Hill, as lawmakers signal their national security investigation could extend to members of the Trump administration. One person is presumed dead and dozens have been rescued after a slow-moving storm triggered widespread flooding across Southern California, with concerns about mudslides in areas still recovering from wildfires. Legendary investor Warren Buffett has died at age 96, leaving behind a business empire and generations of investors who followed his philosophy.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "6489e09f784350c4d3b568e9390b28bba456c3d7",
+        "summary": "Nvidia CEO Jensen Huang faced nearly twelve hours of questioning on Capitol Hill, as lawmakers signal their national security investigation could extend to members of the Trump administration. One person is presumed dead and dozens have been rescued after a slow-moving storm triggered widespread flooding across Southern California, with concerns about mudslides in areas still recovering from wildfires. Legendary investor Warren Buffett has died at age 96, leaving behind a business empire and generations of investors who followed his philosophy.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Nvidia CEO Jensen Huang's Testimony, California Storm, Warren Buffet Remembered — NPR Up First",
+        "duration_formatted": "12:45",
+        "source_url": "https://feeds.npr.org/510318/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": {
+        "id": 56,
+        "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
+        "source": "The Guardian - Science",
+        "source_id": "guardian_science",
+        "category": "culture",
+        "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
+        "published_at": "2026-12-02T06:00:25",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 497,
+        "duration_sec": null,
+        "body_text": "Thousands of patients in England are to be offered a world-first AI test that can predict the risk of heart attacks a decade in advance. Guidance published on Wednesday by the National Institute for Health and Care Excellence (Nice) recommends the use of the AI tool, CaRi-Heart, for everyone who undergoes a cardiac CT scan after experiencing chest pain.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "3cc5d36d7ff04c63361129819116551f48d12478",
+        "summary": "World-first technology that detects hidden signs of inflammation in coronary arteries could help prevent thousands of deaths Thousands of patients in England are to be offered a world-first AI test that can predict the risk of heart attacks a decade in advance. Guidance published on Wednesday by the National Institute for Health and Care Excellence (Nice) recommends the use of the AI tool, CaRi-Heart, for everyone who undergoes a cardiac CT scan after experiencing chest pain.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance — The Guardian - Science",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/science/rss",
+        "reading_time_min": 3
+      },
+      "audio": {
+        "id": 13,
+        "title": "Could we treat cancer with personalized vaccines?",
+        "source": "NPR Short Wave",
+        "source_id": "npr_short_wave",
+        "category": "culture",
+        "url": "https://www.npr.org/2026/12/02/nx-s1-6036788/cancer-vaccine-science-medicine",
+        "published_at": "2026-12-02T08:00:00",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 74,
+        "duration_sec": 700,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/21103fa0-dc97-48fa-9c08-053ee0950167/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_4e41e57c55dca40c922458173c05cd5e_13938968.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=21103fa0-dc97-48fa-9c08-053ee0950167&feed=F0qJcgXZ&t=podcast&e=nx-s1-6036788&p=510351&d=700&size=11203857&hash_redirect=1&x-total-bytes=13938968&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_336__a264545bca3b81863f3439cfc241c27446f4f6f3",
+        "description": "It sounds futuristic, almost delusional: a vaccine that could cure cancer. But thanks to new mRNA breakthroughs, a handful of promising experimental trials and newfound investor support, that could be our new reality. NPR’s consumer health correspondent Yuki Noguchi explains what’s shifted in the science… and why doctors and patients alike are hopeful about this new medical technology. Interested in more discoveries in science and medicine? Email us your question at shortwave@npr.org .",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "884564ddd5cd9324843dc74240e904c0e074342a",
+        "summary": "It sounds futuristic, almost delusional: a vaccine that could cure cancer. But thanks to new mRNA breakthroughs, a handful of promising experimental trials and newfound investor support, that could be our new reality. NPR’s consumer health correspondent Yuki Noguchi explains what’s shifted in the science… and why doctors and patients alike are hopeful about this new medical technology. Interested in more discoveries in science and medicine? Email us your question at shortwave@npr.org .",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Could we treat cancer with personalized vaccines? — NPR Short Wave",
+        "duration_formatted": "11:40",
+        "source_url": "https://feeds.npr.org/510351/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-03",
+    "level": "C1",
+    "word": {
+      "text": "mitigate",
+      "level": "C1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ˈmɪtɪɡeɪt/",
+      "meaning": "make something bad less severe",
+      "meaning_fr": "atténuer",
+      "example": "Trees can mitigate flooding.",
+      "anki_answer": "atténuer",
+      "tags": [
+        "reduction"
+      ],
+      "key": "e7032623bdb06d7a92f635d65142e169d6dd1557",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈmɪt.ɪ.ɡeɪt/",
+        "definitions": [
+          "To reduce, lessen, or decrease; to make less severe or easier to bear.",
+          "To downplay."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/mitigate-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/reduce\" title=\"reduce\">reduce</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/lessen\" title=\"lessen\">lessen</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/decrease\" title=\"decrease\">decrease</a> and thereby to make less <a rel=\"mw:WikiLink\" href=\"/wiki/severe\" title=\"severe\">severe</a> or easier to <a rel=\"mw:WikiLink\" href=\"/wiki/bear\" title=\"bear\">bear</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt30\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/downplay\" title=\"downplay\">downplay</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt31\" typeof=\"mw:Transclusion\"></span> To give <a rel=\"mw:WikiLink\" href=\"/wiki/force\" title=\"force\">force</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/effect\" title=\"effect\">effect</a> toward preventing a <a rel=\"mw:WikiLink\" href=\"/wiki/problem\" title=\"problem\">problem</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt139\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/mitigated\" title=\"mitigated\">Mitigated</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/alleviated\" title=\"alleviated\">alleviated</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "a blessing in disguise",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "something bad that leads to a good result",
+      "meaning_fr": "un mal pour un bien",
+      "example": "Losing that job was a blessing in disguise.",
+      "anki_answer": "mal pour bien",
+      "tags": [
+        "fortune"
+      ],
+      "key": "b4435623a79f4ce712d5efa31060548fdd77ae5d",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "colonization",
+      "aliases": [
+        "colonization",
+        "colonisation"
+      ],
+      "level": "C1",
+      "meaning": "the process of taking control of another land",
+      "meaning_fr": "colonisation",
+      "period": "19th century",
+      "theme": "Empire",
+      "example": "Colonization changed trade routes.",
+      "tags": [
+        "empire"
+      ],
+      "key": "088d21ccab74602bcaa33d5e3521e37a29892482",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "51a6efc555ed871c9d6363417871684133b115ad",
+      "kind": "word",
+      "level": "A1",
+      "text": "green",
+      "meaning": "the colour of grass",
+      "meaning_fr": "vert",
+      "example": "She wore a green coat.",
+      "phonetic": "/ɡriːn/",
+      "anki_answer": "vert",
+      "tags": [
+        "colours"
+      ]
+    },
+    {
+      "key": "f60a4d563e559a66da71d2b26478e1c9761e1fd2",
+      "kind": "expression",
+      "level": "A1",
+      "text": "play football",
+      "meaning": "take part in a football game",
+      "meaning_fr": "jouer au football",
+      "example": "The boys play football on Saturday.",
+      "phonetic": "",
+      "anki_answer": "jouer football",
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "key": "05a9f0450ca7cd4417b9176f00c6705399b8c594",
+      "kind": "history",
+      "level": "A1",
+      "text": "road",
+      "meaning": "a route for travelling between places",
+      "meaning_fr": "route",
+      "example": "The old road crossed the mountains.",
+      "phonetic": "",
+      "anki_answer": "route",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "1f24eef38819ef0b1201213b5f53075bb33f203e",
+      "kind": "word",
+      "level": "A2",
+      "text": "heavy",
+      "meaning": "weighing a lot",
+      "meaning_fr": "lourd",
+      "example": "This box is too heavy.",
+      "phonetic": "/ˈhevi/",
+      "anki_answer": "lourd",
+      "tags": [
+        "weight"
+      ]
+    },
+    {
+      "key": "fd108c69c1d35479f727dd2fe867ff8c49b4c23a",
+      "kind": "expression",
+      "level": "A2",
+      "text": "be busy with",
+      "meaning": "have a lot to do concerning something",
+      "meaning_fr": "être occupé par",
+      "example": "He is busy with his homework.",
+      "phonetic": "",
+      "anki_answer": "occupé",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "ad0c302b08e8e6057dfd2f148d5e6f98bbd72718",
+      "kind": "history",
+      "level": "A2",
+      "text": "museum",
+      "meaning": "a place where historical objects are shown",
+      "meaning_fr": "musée",
+      "example": "The museum opens at ten.",
+      "phonetic": "",
+      "anki_answer": "musée",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "f3e15411090bf8abd59586aa57d3cdf4a3b073cb",
+      "kind": "word",
+      "level": "B1",
+      "text": "passenger",
+      "meaning": "a person travelling in a vehicle",
+      "meaning_fr": "passager",
+      "example": "All passengers must fasten seat belts.",
+      "phonetic": "/ˈpæsɪndʒər/",
+      "anki_answer": "passager",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "key": "9b6335756d445e95607ed8cc2929c7189e096e9c",
+      "kind": "expression",
+      "level": "B1",
+      "text": "run into",
+      "meaning": "meet someone by chance",
+      "meaning_fr": "tomber sur, rencontrer par hasard",
+      "example": "I ran into an old friend downtown.",
+      "phonetic": "",
+      "anki_answer": "rencontrer",
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "key": "805b14216c9e92517697bc8453c108f325ffd5da",
+      "kind": "history",
+      "level": "B1",
+      "text": "migration",
+      "meaning": "movement of people to another place",
+      "meaning_fr": "migration",
+      "example": "Migration changed the cities.",
+      "phonetic": "",
+      "anki_answer": "migration",
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "key": "996e38eff776cbb5a6df9f74fa6b58ad41e3429c",
+      "kind": "word",
+      "level": "B2",
+      "text": "implement",
+      "meaning": "put a plan or decision into effect",
+      "meaning_fr": "mettre en œuvre",
+      "example": "The school will implement the new policy.",
+      "phonetic": "/ˈɪmplɪment/",
+      "anki_answer": "mettre en œuvre",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "cc76dd6005cbf072572bafdc04ca7d925a40dcc7",
+      "kind": "expression",
+      "level": "B2",
+      "text": "draw the line",
+      "meaning": "set a limit to what you accept",
+      "meaning_fr": "fixer une limite",
+      "example": "I draw the line at working Sundays.",
+      "phonetic": "",
+      "anki_answer": "limite",
+      "tags": [
+        "limits"
+      ]
+    },
+    {
+      "key": "3d977b83d28f9111659d6c23f89b2b36fc115b5f",
+      "kind": "history",
+      "level": "B2",
+      "text": "railway",
+      "meaning": "a track for trains",
+      "meaning_fr": "chemin de fer",
+      "example": "The railway reached the coast.",
+      "phonetic": "",
+      "anki_answer": "chemin de fer",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "key": "e7032623bdb06d7a92f635d65142e169d6dd1557",
+      "kind": "word",
+      "level": "C1",
+      "text": "mitigate",
+      "meaning": "make something bad less severe",
+      "meaning_fr": "atténuer",
+      "example": "Trees can mitigate flooding.",
+      "phonetic": "/ˈmɪtɪɡeɪt/",
+      "anki_answer": "atténuer",
+      "tags": [
+        "reduction"
+      ]
+    },
+    {
+      "key": "b4435623a79f4ce712d5efa31060548fdd77ae5d",
+      "kind": "expression",
+      "level": "C1",
+      "text": "a blessing in disguise",
+      "meaning": "something bad that leads to a good result",
+      "meaning_fr": "un mal pour un bien",
+      "example": "Losing that job was a blessing in disguise.",
+      "phonetic": "",
+      "anki_answer": "mal pour bien",
+      "tags": [
+        "fortune"
+      ]
+    },
+    {
+      "key": "088d21ccab74602bcaa33d5e3521e37a29892482",
+      "kind": "history",
+      "level": "C1",
+      "text": "colonization",
+      "meaning": "the process of taking control of another land",
+      "meaning_fr": "colonisation",
+      "example": "Colonization changed trade routes.",
+      "phonetic": "",
+      "anki_answer": "colonisation",
+      "tags": [
+        "empire"
+      ]
+    },
+    {
+      "key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a",
+      "kind": "word",
+      "level": "C2",
+      "text": "proscribe",
+      "meaning": "forbid something officially",
+      "meaning_fr": "proscrire",
+      "example": "The law proscribes public smoking.",
+      "phonetic": "/proʊˈskraɪb/",
+      "anki_answer": "proscrire",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "key": "94963d1497fb27fc2e6ceb0b972f8b06a40b1259",
+      "kind": "expression",
+      "level": "C2",
+      "text": "be on tenterhooks",
+      "meaning": "be anxious while waiting",
+      "meaning_fr": "être sur des charbons ardents",
+      "example": "We were on tenterhooks until the results came.",
+      "phonetic": "",
+      "anki_answer": "charbons ardents",
+      "tags": [
+        "anxiety"
+      ]
+    },
+    {
+      "key": "59223baab11fde792a4791591b70262c6c82bd0f",
+      "kind": "history",
+      "level": "C2",
+      "text": "decolonization",
+      "meaning": "the process by which colonies become independent",
+      "meaning_fr": "décolonisation",
+      "example": "Decolonization reshaped the map.",
+      "phonetic": "",
+      "anki_answer": "décolonisation",
+      "tags": [
+        "politics"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “green” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "vert",
+      "item_key": "51a6efc555ed871c9d6363417871684133b115ad"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: play ____",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "football",
+      "item_key": "f60a4d563e559a66da71d2b26478e1c9761e1fd2"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “road” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "Antiquity",
+      "item_key": "05a9f0450ca7cd4417b9176f00c6705399b8c594"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “heavy” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "lourd",
+      "item_key": "1f24eef38819ef0b1201213b5f53075bb33f203e"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: be ____ with",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "busy",
+      "item_key": "fd108c69c1d35479f727dd2fe867ff8c49b4c23a"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “museum” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "Contemporary",
+      "item_key": "ad0c302b08e8e6057dfd2f148d5e6f98bbd72718"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “passenger” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "passager",
+      "item_key": "f3e15411090bf8abd59586aa57d3cdf4a3b073cb"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: run ____",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "into",
+      "item_key": "9b6335756d445e95607ed8cc2929c7189e096e9c"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “migration” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "General",
+      "item_key": "805b14216c9e92517697bc8453c108f325ffd5da"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “implement” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "mettre en œuvre",
+      "item_key": "996e38eff776cbb5a6df9f74fa6b58ad41e3429c"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: draw the ____",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "line",
+      "item_key": "cc76dd6005cbf072572bafdc04ca7d925a40dcc7"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “railway” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "19th century",
+      "item_key": "3d977b83d28f9111659d6c23f89b2b36fc115b5f"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “mitigate” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "atténuer",
+      "item_key": "e7032623bdb06d7a92f635d65142e169d6dd1557"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: a blessing in ____",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "disguise",
+      "item_key": "b4435623a79f4ce712d5efa31060548fdd77ae5d"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “colonization” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "19th century",
+      "item_key": "088d21ccab74602bcaa33d5e3521e37a29892482"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “proscribe” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "proscrire",
+      "item_key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: be on ____",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "tenterhooks",
+      "item_key": "94963d1497fb27fc2e6ceb0b972f8b06a40b1259"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “decolonization” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "Cold War",
+      "item_key": "59223baab11fde792a4791591b70262c6c82bd0f"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 4,
+    "total": 6,
+    "origins": {
+      "fresh": 4
+    },
+    "source_count": 4,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-03.json"
+  }
+}

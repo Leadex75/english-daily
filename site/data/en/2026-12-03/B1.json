@@ -1,0 +1,1029 @@
+{
+  "date": "2026-12-03",
+  "lang": "en",
+  "level": "B1",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 23,
+        "title": "Trump condemns decision to strip John Wayne's name from California airport",
+        "source": "BBC News - World",
+        "source_id": "bbc_news_world",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T03:46:06",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 569,
+        "duration_sec": null,
+        "body_text": "US President Donald Trump has criticised a decision by officials in California to strip late Hollywood film star John Wayne's name from an airport, over racist comments the actor made. Taking to social media, Trump said: \"The Federal Government is 100% against this move, and will act accordingly\".",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "0f2fa7c0a12b7431084889f7e03012c91d9ea66d",
+        "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Trump condemns decision to strip John Wayne's name from California airport — BBC News - World",
+        "duration_formatted": "",
+        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "reading_time_min": 3
+      },
+      "audio": {
+        "id": 5,
+        "title": "9pm ET, December 02 | The latest headlines from NPR",
+        "source": "NPR News Now",
+        "source_id": "npr_news_now",
+        "category": "news",
+        "url": "",
+        "published_at": "2026-12-03T02:09:33",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 23,
+        "duration_sec": 280,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/71b2b29b-4032-4cb8-9378-bf5cb914c744/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_c3ecd452ba7bb16cdfeeca6647f6a8d1_5493270.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=71b2b29b-4032-4cb8-9378-bf5cb914c744&feed=O9WlY7a5&t=podcast&e=nx-s1-20261202-2100-long&p=500005&d=280&size=4586729&hash_redirect=1&x-total-bytes=5493270&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_336__5034a9d2ccbdb024ad141199b712b35642c80b2e",
+        "description": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "1548c1736708cf81570bf93571b3677c453634c2",
+        "summary": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "9pm ET, December 02 | The latest headlines from NPR — NPR News Now",
+        "duration_formatted": "4:40",
+        "source_url": "https://feeds.npr.org/500005/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": {
+        "id": 40,
+        "title": "Jimmy Kimmel on Trump links to Jensen Huang: ‘Melania herself runs on Nvidia chips’",
+        "source": "The Guardian - Culture",
+        "source_id": "guardian_culture",
+        "category": "culture",
+        "url": "https://www.theguardian.com/culture/2026/dec/02/jimmy-kimmel-recap-trump-jensen-huang",
+        "published_at": "2026-12-02T15:52:42",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B1",
+        "word_count": 563,
+        "duration_sec": null,
+        "body_text": "On his late-night show on Monday, Jimmy Kimmel addressed the Nvidia scandal, saying: “We are getting new details now about the financial ties between the tech company Nvidia and our Nvidiot of a president.” The Trump family has financial connections to almost a dozen of Nvidia’s datacenters and AI firms, per a recent New York Times report.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "16644109d37e810be36f870c39b2a3e0cb84aa87",
+        "summary": "The host discussed the Trump family’s financial links to Nvidia and a White House visit from Azerbaijan’s president On his late-night show on Monday, Jimmy Kimmel addressed the Nvidia scandal, saying: “We are getting new details now about the financial ties between the tech company Nvidia and our Nvidiot of a president.” The Trump family has financial connections to almost a dozen of Nvidia’s datacenters and AI firms, per a recent New York Times report.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Jimmy Kimmel on Trump links to Jensen Huang: ‘Melania herself runs on Nvidia chips’ — The Guardian - Culture",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/culture/rss",
+        "reading_time_min": 3
+      },
+      "audio": {
+        "id": 1046593300,
+        "title": "Aesop's Fables, Volume 08 (Fables 176-200) - The Sick Stag",
+        "source": "LibriVox (culture)",
+        "source_id": "librivox_culture",
+        "category": "culture",
+        "url": "https://librivox.org/aesops-fables-volume-8-fables-176-200/",
+        "published_at": "2026-11-23T15:43:39",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B1",
+        "word_count": 65,
+        "duration_sec": 58,
+        "body_text": null,
+        "audio_url": "https://archive.org/download/aesop_fables_volume_eight_librivox/fables_08_02_aesop_64kb.mp3",
+        "description": "Aesop's Fables, Volume 08 (Fables 176-200) by . Dating back to the 6th century BC, Aesop's Fables tell universal truths through the use of simple allegories that are easily understood. Though almost nothing is known of Aesop himself, and some scholars question whether he existed at all, these stories stand as timeless classics known in almost every culture in the world. This is volume 8 of 12. (Su",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "50fe8bc236ce5a6e1254f9274ba3c458ddf50391",
+        "summary": "Aesop's Fables, Volume 08 (Fables 176-200) by . Dating back to the 6th century BC, Aesop's Fables tell universal truths through the use of simple allegories that are easily understood. Though almost nothing is known of Aesop himself, and some scholars question whether he existed at all, these stories stand as timeless classics known in almost every culture in the world. This is volume 8 of 12. (Su",
+        "origin": "reserve",
+        "badges": [
+          "Reserve · LibriVox (culture)",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Aesop's Fables, Volume 08 (Fables 176-200) - The Sick Stag — LibriVox (culture)",
+        "duration_formatted": "0:58",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": {
+        "id": 63,
+        "title": "On this day: 03 December",
+        "source": "Wikipedia On this day",
+        "source_id": "wikipedia_onthisday",
+        "category": "history",
+        "url": "https://en.wikipedia.org/wiki/December_03",
+        "published_at": "2026-12-03T00:00:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 97,
+        "duration_sec": null,
+        "body_text": "2024 — Martial law is declared in South Korea.\n\n2023 — Mount Marapi located in West Sumatra, Indonesia begins a sporadic series of eruptions. 23 people were killed, and 12 were injured.\n\n2022 — Massive power outage after Moore County substation attack that leaves 45,000 people without power for five days, leading to an FBI probe.\n\n2015 — The European Space Agency launches the LISA Pathfinder from the Guiana Space Centre to test technology for observing gravitational waves from space.\n\n2014 — The Japanese space agency, JAXA, launches the space explorer Hayabusa2 from the Tanegashima Space Center on a six-year round trip mission to an asteroid to collect rock samples.",
+        "audio_url": null,
+        "description": null,
+        "license": "cc_by_sa",
+        "attribution": "Wikipedia, CC BY-SA 4.0",
+        "truncated": false,
+        "guid_hash": "725eb24abdd6634bd0168f8dc037c1d675106e83",
+        "summary": "2024 — Martial law is declared in South Korea.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [
+          "General"
+        ],
+        "themes": [
+          "War",
+          "Society",
+          "Politics"
+        ],
+        "history_terms": [
+          {
+            "text": "invasion",
+            "aliases": [
+              "invasion",
+              "attack"
+            ],
+            "level": "B1",
+            "meaning": "an attack by an army entering another land",
+            "meaning_fr": "invasion",
+            "period": "General",
+            "theme": "War",
+            "example": "The invasion began in spring.",
+            "tags": [
+              "conflict"
+            ]
+          },
+          {
+            "text": "year",
+            "aliases": [
+              "year",
+              "years"
+            ],
+            "level": "A1",
+            "meaning": "a period of twelve months",
+            "meaning_fr": "année",
+            "period": "General",
+            "theme": "Society",
+            "example": "The treaty lasted only one year.",
+            "tags": [
+              "time"
+            ]
+          },
+          {
+            "text": "law",
+            "aliases": [
+              "law",
+              "laws"
+            ],
+            "level": "A2",
+            "meaning": "a rule made by a government",
+            "meaning_fr": "loi",
+            "period": "General",
+            "theme": "Politics",
+            "example": "The new law protected workers.",
+            "tags": [
+              "politics"
+            ]
+          }
+        ],
+        "alt_text": "On this day: 03 December — Wikipedia On this day",
+        "duration_formatted": "",
+        "source_url": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/events/MM/DD",
+        "reading_time_min": 1
+      },
+      "audio": {
+        "id": 58,
+        "title": "Do the Illuminati secretly rule the world?",
+        "source": "HistoryExtra podcast",
+        "source_id": "historyextra",
+        "category": "history",
+        "url": "",
+        "published_at": "2026-12-02T00:00:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 241,
+        "duration_sec": 2374,
+        "body_text": null,
+        "audio_url": "https://dcs-cached.megaphone.fm/NSR2801786405.mp3?key=576cbfa73420d067ec176fbd077b0bbd&request_event_id=68e356e1-2189-4807-b4ee-06cb88eaf306&session_id=68e356e1-2189-4807-b4ee-06cb88eaf306&timetoken=1796279867_1449C01A95D76C6B5799465936914BDB",
+        "description": "Founded as a secret society in late 18th-century Germany, the Illuminati lasted only a few years before they were suppressed by the authorities. So why do millions of people believe that they have spent the past two centuries directing global events, from wars and elections to the rise of Taylor Swift? That’s a question historian Michael Taylor sets out to answer in his new history of the Illuminati conspiracy theory, and in this episode he shares his findings with Rob Attar. ----- GO BEYOND THE PODCAST Was the moon landing faked? Did Shakespeare actually pen his works? And were the pyramids built by aliens? Rob Attar delves into historical conspiracies with expert historians to find out more: https://bit.ly/4y55JHO ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "2e0597da265dbd2f305ab219699090d638eb907b",
+        "summary": "Founded as a secret society in late 18th-century Germany, the Illuminati lasted only a few years before they were suppressed by the authorities. So why do millions of people believe that they have spent the past two centuries directing global events, from wars and elections to the rise of Taylor Swift? That’s a question historian Michael Taylor sets out to answer in his new history of the Illuminati conspiracy theory, and in this episode he shares his findings with Rob Attar. ----- GO BEYOND THE PODCAST Was the moon landing faked? Did Shakespeare actually pen his works? And were the pyramids built by aliens? Rob Attar delves into historical conspiracies with expert historians to find out more: https://bit.ly/4y55JHO ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [
+          "General"
+        ],
+        "themes": [
+          "War",
+          "Culture",
+          "Society"
+        ],
+        "history_terms": [
+          {
+            "text": "war",
+            "aliases": [
+              "war",
+              "wars"
+            ],
+            "level": "A1",
+            "meaning": "fighting between countries or groups",
+            "meaning_fr": "guerre",
+            "period": "General",
+            "theme": "War",
+            "example": "The war ended many years ago.",
+            "tags": [
+              "conflict"
+            ]
+          },
+          {
+            "text": "story",
+            "aliases": [
+              "story",
+              "tales"
+            ],
+            "level": "A1",
+            "meaning": "an account of past events",
+            "meaning_fr": "histoire, récit",
+            "period": "General",
+            "theme": "Culture",
+            "example": "She told us a story about the past.",
+            "tags": [
+              "culture"
+            ]
+          },
+          {
+            "text": "century",
+            "aliases": [
+              "century",
+              "centuries"
+            ],
+            "level": "A2",
+            "meaning": "a period of one hundred years",
+            "meaning_fr": "siècle",
+            "period": "General",
+            "theme": "Society",
+            "example": "This bridge is from the nineteenth century.",
+            "tags": [
+              "time"
+            ]
+          },
+          {
+            "text": "home",
+            "aliases": [
+              "home",
+              "homes"
+            ],
+            "level": "A1",
+            "meaning": "the place where a person lives",
+            "meaning_fr": "foyer",
+            "period": "General",
+            "theme": "Society",
+            "example": "Families returned home after the war.",
+            "tags": [
+              "daily"
+            ]
+          },
+          {
+            "text": "year",
+            "aliases": [
+              "year",
+              "years"
+            ],
+            "level": "A1",
+            "meaning": "a period of twelve months",
+            "meaning_fr": "année",
+            "period": "General",
+            "theme": "Society",
+            "example": "The treaty lasted only one year.",
+            "tags": [
+              "time"
+            ]
+          }
+        ],
+        "alt_text": "Do the Illuminati secretly rule the world? — HistoryExtra podcast",
+        "duration_formatted": "39:34",
+        "source_url": "https://feeds.megaphone.fm/GLT5697813216",
+        "reading_time_min": 0
+      }
+    }
+  },
+  "phrase": {
+    "date": "2026-12-03",
+    "level": "B1",
+    "word": {
+      "text": "passenger",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈpæsɪndʒər/",
+      "meaning": "a person travelling in a vehicle",
+      "meaning_fr": "passager",
+      "example": "All passengers must fasten seat belts.",
+      "anki_answer": "passager",
+      "tags": [
+        "travel"
+      ],
+      "key": "f3e15411090bf8abd59586aa57d3cdf4a3b073cb",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈpæsənd͡ʒə/",
+        "definitions": [
+          "One who rides or travels in a vehicle, but who does not operate it and is not a member of the crew.",
+          "A young hunting bird that can fly and is taken while it is still in its first year.",
+          "A passer-by; a wayfarer.",
+          "To ride as a passenger in a vehicle."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/passenger-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "One who <a rel=\"mw:WikiLink\" href=\"/wiki/rides\" title=\"rides\">rides</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/travels\" title=\"travels\">travels</a> in a <a rel=\"mw:WikiLink\" href=\"/wiki/vehicle\" title=\"vehicle\">vehicle</a>, but who does not operate it and is not a member of the <a rel=\"mw:WikiLink\" href=\"/wiki/crew\" title=\"crew\">crew</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> Somebody in a <a rel=\"mw:WikiLink\" href=\"/wiki/team\" title=\"team\">team</a> who does not do their <a rel=\"mw:WikiLink\" href=\"/wiki/fair\" title=\"fair\">fair</a> <a rel=\"mw:WikiLink\" href=\"/wiki/share\" title=\"share\">share</a> of the <a rel=\"mw:WikiLink\" href=\"/wiki/work\" title=\"work\">work</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt11\" typeof=\"mw:Transclusion\"></span> A young <a rel=\"mw:WikiLink\" href=\"/wiki/hunting\" title=\"hunting\">hunting</a> <a rel=\"mw:WikiLink\" href=\"/wiki/bird\" title=\"bird\">bird</a> that can fly and is taken while it is still in its first year.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/migratory_bird\" title=\"migratory bird\">migratory bird</a>, a <a rel=\"mw:WikiLink\" href=\"/wiki/bird_of_passage\" title=\"bird of passage\">bird of passage</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "run into",
+      "level": "B1",
+      "type": "phrasal verb",
+      "meaning": "meet someone by chance",
+      "meaning_fr": "tomber sur, rencontrer par hasard",
+      "example": "I ran into an old friend downtown.",
+      "anki_answer": "rencontrer",
+      "tags": [
+        "social"
+      ],
+      "key": "9b6335756d445e95607ed8cc2929c7189e096e9c",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/enter\" title=\"enter\">enter</a> by <a rel=\"mw:WikiLink\" href=\"/wiki/run\" title=\"run\">running</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt7\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/collide\" title=\"collide\">collide</a> with.",
+          "<span class=\"usage-label-sense\" about=\"#mwt11\" typeof=\"mw:Transclusion\"></span> To cause to collide with.",
+          "<span class=\"usage-label-sense\" about=\"#mwt13\" typeof=\"mw:Transclusion\"></span> To unexpectedly <a rel=\"mw:WikiLink\" href=\"/wiki/encounter\" title=\"encounter\">encounter</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/meet\" title=\"meet\">meet</a> someone or something (literally or figuratively)."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "migration",
+      "aliases": [
+        "migration",
+        "migrations"
+      ],
+      "level": "B1",
+      "meaning": "movement of people to another place",
+      "meaning_fr": "migration",
+      "period": "General",
+      "theme": "Society",
+      "example": "Migration changed the cities.",
+      "tags": [
+        "society"
+      ],
+      "key": "805b14216c9e92517697bc8453c108f325ffd5da",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "51a6efc555ed871c9d6363417871684133b115ad",
+      "kind": "word",
+      "level": "A1",
+      "text": "green",
+      "meaning": "the colour of grass",
+      "meaning_fr": "vert",
+      "example": "She wore a green coat.",
+      "phonetic": "/ɡriːn/",
+      "anki_answer": "vert",
+      "tags": [
+        "colours"
+      ]
+    },
+    {
+      "key": "f60a4d563e559a66da71d2b26478e1c9761e1fd2",
+      "kind": "expression",
+      "level": "A1",
+      "text": "play football",
+      "meaning": "take part in a football game",
+      "meaning_fr": "jouer au football",
+      "example": "The boys play football on Saturday.",
+      "phonetic": "",
+      "anki_answer": "jouer football",
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "key": "05a9f0450ca7cd4417b9176f00c6705399b8c594",
+      "kind": "history",
+      "level": "A1",
+      "text": "road",
+      "meaning": "a route for travelling between places",
+      "meaning_fr": "route",
+      "example": "The old road crossed the mountains.",
+      "phonetic": "",
+      "anki_answer": "route",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "1f24eef38819ef0b1201213b5f53075bb33f203e",
+      "kind": "word",
+      "level": "A2",
+      "text": "heavy",
+      "meaning": "weighing a lot",
+      "meaning_fr": "lourd",
+      "example": "This box is too heavy.",
+      "phonetic": "/ˈhevi/",
+      "anki_answer": "lourd",
+      "tags": [
+        "weight"
+      ]
+    },
+    {
+      "key": "fd108c69c1d35479f727dd2fe867ff8c49b4c23a",
+      "kind": "expression",
+      "level": "A2",
+      "text": "be busy with",
+      "meaning": "have a lot to do concerning something",
+      "meaning_fr": "être occupé par",
+      "example": "He is busy with his homework.",
+      "phonetic": "",
+      "anki_answer": "occupé",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "ad0c302b08e8e6057dfd2f148d5e6f98bbd72718",
+      "kind": "history",
+      "level": "A2",
+      "text": "museum",
+      "meaning": "a place where historical objects are shown",
+      "meaning_fr": "musée",
+      "example": "The museum opens at ten.",
+      "phonetic": "",
+      "anki_answer": "musée",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "f3e15411090bf8abd59586aa57d3cdf4a3b073cb",
+      "kind": "word",
+      "level": "B1",
+      "text": "passenger",
+      "meaning": "a person travelling in a vehicle",
+      "meaning_fr": "passager",
+      "example": "All passengers must fasten seat belts.",
+      "phonetic": "/ˈpæsɪndʒər/",
+      "anki_answer": "passager",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "key": "9b6335756d445e95607ed8cc2929c7189e096e9c",
+      "kind": "expression",
+      "level": "B1",
+      "text": "run into",
+      "meaning": "meet someone by chance",
+      "meaning_fr": "tomber sur, rencontrer par hasard",
+      "example": "I ran into an old friend downtown.",
+      "phonetic": "",
+      "anki_answer": "rencontrer",
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "key": "805b14216c9e92517697bc8453c108f325ffd5da",
+      "kind": "history",
+      "level": "B1",
+      "text": "migration",
+      "meaning": "movement of people to another place",
+      "meaning_fr": "migration",
+      "example": "Migration changed the cities.",
+      "phonetic": "",
+      "anki_answer": "migration",
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "key": "996e38eff776cbb5a6df9f74fa6b58ad41e3429c",
+      "kind": "word",
+      "level": "B2",
+      "text": "implement",
+      "meaning": "put a plan or decision into effect",
+      "meaning_fr": "mettre en œuvre",
+      "example": "The school will implement the new policy.",
+      "phonetic": "/ˈɪmplɪment/",
+      "anki_answer": "mettre en œuvre",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "cc76dd6005cbf072572bafdc04ca7d925a40dcc7",
+      "kind": "expression",
+      "level": "B2",
+      "text": "draw the line",
+      "meaning": "set a limit to what you accept",
+      "meaning_fr": "fixer une limite",
+      "example": "I draw the line at working Sundays.",
+      "phonetic": "",
+      "anki_answer": "limite",
+      "tags": [
+        "limits"
+      ]
+    },
+    {
+      "key": "3d977b83d28f9111659d6c23f89b2b36fc115b5f",
+      "kind": "history",
+      "level": "B2",
+      "text": "railway",
+      "meaning": "a track for trains",
+      "meaning_fr": "chemin de fer",
+      "example": "The railway reached the coast.",
+      "phonetic": "",
+      "anki_answer": "chemin de fer",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "key": "e7032623bdb06d7a92f635d65142e169d6dd1557",
+      "kind": "word",
+      "level": "C1",
+      "text": "mitigate",
+      "meaning": "make something bad less severe",
+      "meaning_fr": "atténuer",
+      "example": "Trees can mitigate flooding.",
+      "phonetic": "/ˈmɪtɪɡeɪt/",
+      "anki_answer": "atténuer",
+      "tags": [
+        "reduction"
+      ]
+    },
+    {
+      "key": "b4435623a79f4ce712d5efa31060548fdd77ae5d",
+      "kind": "expression",
+      "level": "C1",
+      "text": "a blessing in disguise",
+      "meaning": "something bad that leads to a good result",
+      "meaning_fr": "un mal pour un bien",
+      "example": "Losing that job was a blessing in disguise.",
+      "phonetic": "",
+      "anki_answer": "mal pour bien",
+      "tags": [
+        "fortune"
+      ]
+    },
+    {
+      "key": "088d21ccab74602bcaa33d5e3521e37a29892482",
+      "kind": "history",
+      "level": "C1",
+      "text": "colonization",
+      "meaning": "the process of taking control of another land",
+      "meaning_fr": "colonisation",
+      "example": "Colonization changed trade routes.",
+      "phonetic": "",
+      "anki_answer": "colonisation",
+      "tags": [
+        "empire"
+      ]
+    },
+    {
+      "key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a",
+      "kind": "word",
+      "level": "C2",
+      "text": "proscribe",
+      "meaning": "forbid something officially",
+      "meaning_fr": "proscrire",
+      "example": "The law proscribes public smoking.",
+      "phonetic": "/proʊˈskraɪb/",
+      "anki_answer": "proscrire",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "key": "94963d1497fb27fc2e6ceb0b972f8b06a40b1259",
+      "kind": "expression",
+      "level": "C2",
+      "text": "be on tenterhooks",
+      "meaning": "be anxious while waiting",
+      "meaning_fr": "être sur des charbons ardents",
+      "example": "We were on tenterhooks until the results came.",
+      "phonetic": "",
+      "anki_answer": "charbons ardents",
+      "tags": [
+        "anxiety"
+      ]
+    },
+    {
+      "key": "59223baab11fde792a4791591b70262c6c82bd0f",
+      "kind": "history",
+      "level": "C2",
+      "text": "decolonization",
+      "meaning": "the process by which colonies become independent",
+      "meaning_fr": "décolonisation",
+      "example": "Decolonization reshaped the map.",
+      "phonetic": "",
+      "anki_answer": "décolonisation",
+      "tags": [
+        "politics"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “green” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "vert",
+      "item_key": "51a6efc555ed871c9d6363417871684133b115ad"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: play ____",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "football",
+      "item_key": "f60a4d563e559a66da71d2b26478e1c9761e1fd2"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “road” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "Antiquity",
+      "item_key": "05a9f0450ca7cd4417b9176f00c6705399b8c594"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “heavy” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "lourd",
+      "item_key": "1f24eef38819ef0b1201213b5f53075bb33f203e"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: be ____ with",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "busy",
+      "item_key": "fd108c69c1d35479f727dd2fe867ff8c49b4c23a"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “museum” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "Contemporary",
+      "item_key": "ad0c302b08e8e6057dfd2f148d5e6f98bbd72718"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “passenger” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "passager",
+      "item_key": "f3e15411090bf8abd59586aa57d3cdf4a3b073cb"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: run ____",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "into",
+      "item_key": "9b6335756d445e95607ed8cc2929c7189e096e9c"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “migration” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "General",
+      "item_key": "805b14216c9e92517697bc8453c108f325ffd5da"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “implement” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "mettre en œuvre",
+      "item_key": "996e38eff776cbb5a6df9f74fa6b58ad41e3429c"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: draw the ____",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "line",
+      "item_key": "cc76dd6005cbf072572bafdc04ca7d925a40dcc7"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “railway” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "19th century",
+      "item_key": "3d977b83d28f9111659d6c23f89b2b36fc115b5f"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “mitigate” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "atténuer",
+      "item_key": "e7032623bdb06d7a92f635d65142e169d6dd1557"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: a blessing in ____",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "disguise",
+      "item_key": "b4435623a79f4ce712d5efa31060548fdd77ae5d"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “colonization” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "19th century",
+      "item_key": "088d21ccab74602bcaa33d5e3521e37a29892482"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “proscribe” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "proscrire",
+      "item_key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: be on ____",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "tenterhooks",
+      "item_key": "94963d1497fb27fc2e6ceb0b972f8b06a40b1259"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “decolonization” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "Cold War",
+      "item_key": "59223baab11fde792a4791591b70262c6c82bd0f"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 6,
+    "total": 6,
+    "origins": {
+      "reserve": 1,
+      "fresh": 1,
+      "adjacent": 4
+    },
+    "source_count": 6,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [
+      "General"
+    ],
+    "history_themes": [
+      "Culture",
+      "Politics",
+      "Society",
+      "War"
+    ],
+    "search_path": "./data/en/search/2026-12-03.json"
+  }
+}

@@ -1,0 +1,737 @@
+{
+  "date": "2026-12-03",
+  "lang": "en",
+  "level": "C2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 27,
+        "title": "Ibrahim Mahama tops annual art power list for second consecutive year",
+        "source": "The Guardian - World news",
+        "source_id": "guardian_world",
+        "category": "news",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
+        "published_at": "2026-12-03T00:01:35",
+        "level": "C2",
+        "slot_level": "C2",
+        "source_level": "C2",
+        "word_count": 543,
+        "duration_sec": null,
+        "body_text": "The Ghanaian artist Ibrahim Mahama has been named the most influential figure in the art world for the second year in a row in ArtReview magazine’s annual power list – becoming the first artist to top the list in consecutive years.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "f425eb796705780fe46efca4b7b72650a46236f3",
+        "summary": "Ghanaian artist’s retention of top spot is only second time in list’s 25-year history anyone has done so, and first time for an artist The Ghanaian artist Ibrahim Mahama has been named the most influential figure in the art world for the second year in a row in ArtReview magazine’s annual power list – becoming the first artist to top the list in consecutive years. Mahama, whose work often uses found materials including textile remnants, became the first African person to top the annual ranking of people who have shaped the art world last year.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Ibrahim Mahama tops annual art power list for second consecutive year — The Guardian - World news",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/world/rss",
+        "reading_time_min": 3
+      },
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 55,
+        "title": "100 experts wargamed the collapse of a vital Atlantic current. This is what happened",
+        "source": "The Guardian - Science",
+        "source_id": "guardian_science",
+        "category": "culture",
+        "url": "https://www.theguardian.com/environment/2026/dec/02/100-experts-wargame-collapse-atlantic-meridional-overturning-circulation-amoc-europe-us-climate",
+        "published_at": "2026-12-02T12:42:25",
+        "level": "C2",
+        "slot_level": "C2",
+        "source_level": "C2",
+        "word_count": 929,
+        "duration_sec": null,
+        "body_text": "European officials, defence experts and aid workers have wargamed a near-term weakening or collapse of a vital Atlantic current, as mounting fossil fuel pollution forces societies to confront the prospect of breaching calamitous tipping points.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "5ca43803bad45dd11b4a6e78127a79e83abd158e",
+        "summary": "Roleplaying exercises show Europe and US ill-prepared to deal with catastrophic consequences of Amoc collapsing European officials, defence experts and aid workers have wargamed a near-term weakening or collapse of a vital Atlantic current, as mounting fossil fuel pollution forces societies to confront the prospect of breaching calamitous tipping points . The exercises, which were staged in four European capitals and Washington DC in September and October, explored how institutions would respond to an extreme cold snap in 2030-2031 that disrupted transport, slashed winter harvests and pushed excess deaths to levels unseen in years, the Strategic Climate Risk Initiative (SCRI) outlined in a report on Tuesday. Participants had to reckon with a 30% weakening of the Atlantic meridional overturning circulation (Amoc) by 2050.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "100 experts wargamed the collapse of a vital Atlantic current. This is what happened — The Guardian - Science",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/science/rss",
+        "reading_time_min": 5
+      },
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-03",
+    "level": "C2",
+    "word": {
+      "text": "proscribe",
+      "level": "C2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/proʊˈskraɪb/",
+      "meaning": "forbid something officially",
+      "meaning_fr": "proscrire",
+      "example": "The law proscribes public smoking.",
+      "anki_answer": "proscrire",
+      "tags": [
+        "rules"
+      ],
+      "key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈpɹəʊˌskɹaɪb/",
+        "definitions": [
+          "To forbid or prohibit.",
+          "To denounce.",
+          "To banish or exclude."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt15\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/forbid\" title=\"forbid\">forbid</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/prohibit\" title=\"prohibit\">prohibit</a>.",
+          "<span class=\"usage-label-sense\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/denounce\" title=\"denounce\">denounce</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/banish\" title=\"banish\">banish</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/exclude\" title=\"exclude\">exclude</a>.",
+          "<span class=\"form-of-definition use-with-mention\" about=\"#mwt108\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#second_person\" title=\"Appendix:Glossary\">second-person</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#singular_number\" title=\"Appendix:Glossary\">singular</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#present_tense\" title=\"Appendix:Glossary\">present</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#active_voice\" title=\"Appendix:Glossary\">active</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#imperative_mood\" title=\"Appendix:Glossary\">imperative</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"la\"><a rel=\"mw:WikiLink\" href=\"/wiki/proscribo#Latin\" title=\"proscribo\">prōscrībō</a></i></span></span>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be on tenterhooks",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "be anxious while waiting",
+      "meaning_fr": "être sur des charbons ardents",
+      "example": "We were on tenterhooks until the results came.",
+      "anki_answer": "charbons ardents",
+      "tags": [
+        "anxiety"
+      ],
+      "key": "94963d1497fb27fc2e6ceb0b972f8b06a40b1259",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "decolonization",
+      "aliases": [
+        "decolonization",
+        "decolonisation"
+      ],
+      "level": "C2",
+      "meaning": "the process by which colonies become independent",
+      "meaning_fr": "décolonisation",
+      "period": "Cold War",
+      "theme": "Empire",
+      "example": "Decolonization reshaped the map.",
+      "tags": [
+        "politics"
+      ],
+      "key": "59223baab11fde792a4791591b70262c6c82bd0f",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "51a6efc555ed871c9d6363417871684133b115ad",
+      "kind": "word",
+      "level": "A1",
+      "text": "green",
+      "meaning": "the colour of grass",
+      "meaning_fr": "vert",
+      "example": "She wore a green coat.",
+      "phonetic": "/ɡriːn/",
+      "anki_answer": "vert",
+      "tags": [
+        "colours"
+      ]
+    },
+    {
+      "key": "f60a4d563e559a66da71d2b26478e1c9761e1fd2",
+      "kind": "expression",
+      "level": "A1",
+      "text": "play football",
+      "meaning": "take part in a football game",
+      "meaning_fr": "jouer au football",
+      "example": "The boys play football on Saturday.",
+      "phonetic": "",
+      "anki_answer": "jouer football",
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "key": "05a9f0450ca7cd4417b9176f00c6705399b8c594",
+      "kind": "history",
+      "level": "A1",
+      "text": "road",
+      "meaning": "a route for travelling between places",
+      "meaning_fr": "route",
+      "example": "The old road crossed the mountains.",
+      "phonetic": "",
+      "anki_answer": "route",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "1f24eef38819ef0b1201213b5f53075bb33f203e",
+      "kind": "word",
+      "level": "A2",
+      "text": "heavy",
+      "meaning": "weighing a lot",
+      "meaning_fr": "lourd",
+      "example": "This box is too heavy.",
+      "phonetic": "/ˈhevi/",
+      "anki_answer": "lourd",
+      "tags": [
+        "weight"
+      ]
+    },
+    {
+      "key": "fd108c69c1d35479f727dd2fe867ff8c49b4c23a",
+      "kind": "expression",
+      "level": "A2",
+      "text": "be busy with",
+      "meaning": "have a lot to do concerning something",
+      "meaning_fr": "être occupé par",
+      "example": "He is busy with his homework.",
+      "phonetic": "",
+      "anki_answer": "occupé",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "ad0c302b08e8e6057dfd2f148d5e6f98bbd72718",
+      "kind": "history",
+      "level": "A2",
+      "text": "museum",
+      "meaning": "a place where historical objects are shown",
+      "meaning_fr": "musée",
+      "example": "The museum opens at ten.",
+      "phonetic": "",
+      "anki_answer": "musée",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "f3e15411090bf8abd59586aa57d3cdf4a3b073cb",
+      "kind": "word",
+      "level": "B1",
+      "text": "passenger",
+      "meaning": "a person travelling in a vehicle",
+      "meaning_fr": "passager",
+      "example": "All passengers must fasten seat belts.",
+      "phonetic": "/ˈpæsɪndʒər/",
+      "anki_answer": "passager",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "key": "9b6335756d445e95607ed8cc2929c7189e096e9c",
+      "kind": "expression",
+      "level": "B1",
+      "text": "run into",
+      "meaning": "meet someone by chance",
+      "meaning_fr": "tomber sur, rencontrer par hasard",
+      "example": "I ran into an old friend downtown.",
+      "phonetic": "",
+      "anki_answer": "rencontrer",
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "key": "805b14216c9e92517697bc8453c108f325ffd5da",
+      "kind": "history",
+      "level": "B1",
+      "text": "migration",
+      "meaning": "movement of people to another place",
+      "meaning_fr": "migration",
+      "example": "Migration changed the cities.",
+      "phonetic": "",
+      "anki_answer": "migration",
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "key": "996e38eff776cbb5a6df9f74fa6b58ad41e3429c",
+      "kind": "word",
+      "level": "B2",
+      "text": "implement",
+      "meaning": "put a plan or decision into effect",
+      "meaning_fr": "mettre en œuvre",
+      "example": "The school will implement the new policy.",
+      "phonetic": "/ˈɪmplɪment/",
+      "anki_answer": "mettre en œuvre",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "cc76dd6005cbf072572bafdc04ca7d925a40dcc7",
+      "kind": "expression",
+      "level": "B2",
+      "text": "draw the line",
+      "meaning": "set a limit to what you accept",
+      "meaning_fr": "fixer une limite",
+      "example": "I draw the line at working Sundays.",
+      "phonetic": "",
+      "anki_answer": "limite",
+      "tags": [
+        "limits"
+      ]
+    },
+    {
+      "key": "3d977b83d28f9111659d6c23f89b2b36fc115b5f",
+      "kind": "history",
+      "level": "B2",
+      "text": "railway",
+      "meaning": "a track for trains",
+      "meaning_fr": "chemin de fer",
+      "example": "The railway reached the coast.",
+      "phonetic": "",
+      "anki_answer": "chemin de fer",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "key": "e7032623bdb06d7a92f635d65142e169d6dd1557",
+      "kind": "word",
+      "level": "C1",
+      "text": "mitigate",
+      "meaning": "make something bad less severe",
+      "meaning_fr": "atténuer",
+      "example": "Trees can mitigate flooding.",
+      "phonetic": "/ˈmɪtɪɡeɪt/",
+      "anki_answer": "atténuer",
+      "tags": [
+        "reduction"
+      ]
+    },
+    {
+      "key": "b4435623a79f4ce712d5efa31060548fdd77ae5d",
+      "kind": "expression",
+      "level": "C1",
+      "text": "a blessing in disguise",
+      "meaning": "something bad that leads to a good result",
+      "meaning_fr": "un mal pour un bien",
+      "example": "Losing that job was a blessing in disguise.",
+      "phonetic": "",
+      "anki_answer": "mal pour bien",
+      "tags": [
+        "fortune"
+      ]
+    },
+    {
+      "key": "088d21ccab74602bcaa33d5e3521e37a29892482",
+      "kind": "history",
+      "level": "C1",
+      "text": "colonization",
+      "meaning": "the process of taking control of another land",
+      "meaning_fr": "colonisation",
+      "example": "Colonization changed trade routes.",
+      "phonetic": "",
+      "anki_answer": "colonisation",
+      "tags": [
+        "empire"
+      ]
+    },
+    {
+      "key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a",
+      "kind": "word",
+      "level": "C2",
+      "text": "proscribe",
+      "meaning": "forbid something officially",
+      "meaning_fr": "proscrire",
+      "example": "The law proscribes public smoking.",
+      "phonetic": "/proʊˈskraɪb/",
+      "anki_answer": "proscrire",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "key": "94963d1497fb27fc2e6ceb0b972f8b06a40b1259",
+      "kind": "expression",
+      "level": "C2",
+      "text": "be on tenterhooks",
+      "meaning": "be anxious while waiting",
+      "meaning_fr": "être sur des charbons ardents",
+      "example": "We were on tenterhooks until the results came.",
+      "phonetic": "",
+      "anki_answer": "charbons ardents",
+      "tags": [
+        "anxiety"
+      ]
+    },
+    {
+      "key": "59223baab11fde792a4791591b70262c6c82bd0f",
+      "kind": "history",
+      "level": "C2",
+      "text": "decolonization",
+      "meaning": "the process by which colonies become independent",
+      "meaning_fr": "décolonisation",
+      "example": "Decolonization reshaped the map.",
+      "phonetic": "",
+      "anki_answer": "décolonisation",
+      "tags": [
+        "politics"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “green” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "vert",
+      "item_key": "51a6efc555ed871c9d6363417871684133b115ad"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: play ____",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "football",
+      "item_key": "f60a4d563e559a66da71d2b26478e1c9761e1fd2"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “road” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "Antiquity",
+      "item_key": "05a9f0450ca7cd4417b9176f00c6705399b8c594"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “heavy” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "lourd",
+      "item_key": "1f24eef38819ef0b1201213b5f53075bb33f203e"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: be ____ with",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "busy",
+      "item_key": "fd108c69c1d35479f727dd2fe867ff8c49b4c23a"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “museum” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "Contemporary",
+      "item_key": "ad0c302b08e8e6057dfd2f148d5e6f98bbd72718"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “passenger” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "passager",
+      "item_key": "f3e15411090bf8abd59586aa57d3cdf4a3b073cb"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: run ____",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "into",
+      "item_key": "9b6335756d445e95607ed8cc2929c7189e096e9c"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “migration” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "General",
+      "item_key": "805b14216c9e92517697bc8453c108f325ffd5da"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “implement” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "mettre en œuvre",
+      "item_key": "996e38eff776cbb5a6df9f74fa6b58ad41e3429c"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: draw the ____",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "line",
+      "item_key": "cc76dd6005cbf072572bafdc04ca7d925a40dcc7"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “railway” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "19th century",
+      "item_key": "3d977b83d28f9111659d6c23f89b2b36fc115b5f"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “mitigate” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "atténuer",
+      "item_key": "e7032623bdb06d7a92f635d65142e169d6dd1557"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: a blessing in ____",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "disguise",
+      "item_key": "b4435623a79f4ce712d5efa31060548fdd77ae5d"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “colonization” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "19th century",
+      "item_key": "088d21ccab74602bcaa33d5e3521e37a29892482"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “proscribe” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "proscrire",
+      "item_key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: be on ____",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "tenterhooks",
+      "item_key": "94963d1497fb27fc2e6ceb0b972f8b06a40b1259"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “decolonization” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "Cold War",
+      "item_key": "59223baab11fde792a4791591b70262c6c82bd0f"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "fresh": 2
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-03.json"
+  }
+}

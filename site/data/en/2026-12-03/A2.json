@@ -1,0 +1,776 @@
+{
+  "date": "2026-12-03",
+  "lang": "en",
+  "level": "A2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 2,
+        "title": "Spain's election explained",
+        "source": "BBC Learning English from the News (text)",
+        "source_id": "bbc_learning_english_from_the_news_text",
+        "category": "news",
+        "url": "http://www.bbc.co.uk/programmes/p0pr17tr",
+        "published_at": "2026-12-02T12:46:00",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 167,
+        "duration_sec": null,
+        "body_text": "Spanish election won by conservative parties. The centre-right People's Party is expected to need the support of the far-right Vox party. Spain’s right-wing parties are expected to form a joint government, called a coalition, after winning more votes than the ruling Socialist party. Prime Minister Pedro Sanchez has announced his resignation as party leader following the election loss.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "7f44f6e0ddb5bf1b5047d0423e889f9f70b41716",
+        "summary": "Spain’s right-wing parties are expected to form a joint government, called a coalition, after winning more votes than the ruling Socialist party. Prime Minister Pedro Sanchez has announced his resignation as party leader following the election loss. The main party in charge will be the centre right People's Party, led by Alberto Núñez Feijóo. This party won the most votes, but not enough to form a majority government. They’re expected to need the support of the Vox party, which would bring the far-right into government for the first time in five decades. The People’s Party has called for tax cuts and wants to build lots of houses to address the country’s housing crisis. It wants to relax climate laws and be stricter on immigration. Speaking to a crowd, Alberto Nuñez Feijóo said he would \"try to govern for all Spaniards, regardless of who they voted for\".",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Spain's election explained — BBC Learning English from the News (text)",
+        "duration_formatted": "",
+        "source_url": "https://podcasts.files.bbci.co.uk/p05hw4bq.rss",
+        "reading_time_min": 1
+      },
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 44,
+        "title": "‘I’m a cockney with a brain and a million in the bank’: Michael Caine was the ultimate working-class hero",
+        "source": "The Guardian - Culture",
+        "source_id": "guardian_culture",
+        "category": "culture",
+        "url": "https://www.theguardian.com/film/2026/dec/02/michael-caine-death-ultimate-working-class-hero-cockney",
+        "published_at": "2026-12-02T12:08:15",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 706,
+        "duration_sec": null,
+        "body_text": "Michael Caine was the rebel adventurer who crowned himself king, the rude interloper who became a British national treasure. As a boy in London, the son of a fish porter, he looked out from his flat and watched German bombs blast the city. As a young man in the swinging 60s, he helped it rise again.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "cdd589ba903fc8829370bf61f8b37dd455f06c42",
+        "summary": "Born Maurice Micklewhite in a tough area of London, the actor rose to meteoric heights, preaching hard graft, embodying the revolutionary 60s spirit – and reaping the material rewards Icon of British cinema dies aged 93 Peter Bradshaw: a sensationally charismatic actor who became an unmistakable movie brand Michael Caine – in his own words A life in pictures – gallery Share your memories and tributes Michael Caine was the rebel adventurer who crowned himself king, the rude interloper who became a British national treasure. As a boy in London, the son of a fish porter, he looked out from his flat and watched German bombs blast the city. As a young man in the swinging 60s, he helped it rise again. Caine insisted that he was never a political animal and that he spent the bulk of his heyday half-cut in nightclubs with his mates. But he was as revolutionary in his way as the Beatles and the Stones. Postwar British cinema was in dire need of a shake-up and Caine was only too happy to oblige. Film and theatre had been the preserve of the posh for too long. “It was all, ‘Bunty’s having a party and everyone’s in their tennis whites,’” he would later recall . “Then we came along and changed all of that.”",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "‘I’m a cockney with a brain and a million in the bank’: Michael Caine was the ultimate working-class hero — The Guardian - Culture",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/culture/rss",
+        "reading_time_min": 4
+      },
+      "audio": {
+        "id": 1576515284,
+        "title": "Aesop's Fables, Volume 08 (Fables 176-200) - The Ass and The Mule",
+        "source": "LibriVox (culture)",
+        "source_id": "librivox_culture",
+        "category": "culture",
+        "url": "https://librivox.org/aesops-fables-volume-8-fables-176-200/",
+        "published_at": "2026-11-23T15:43:39",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 65,
+        "duration_sec": 85,
+        "body_text": null,
+        "audio_url": "https://archive.org/download/aesop_fables_volume_eight_librivox/fables_08_03_aesop_64kb.mp3",
+        "description": "Aesop's Fables, Volume 08 (Fables 176-200) by . Dating back to the 6th century BC, Aesop's Fables tell universal truths through the use of simple allegories that are easily understood. Though almost nothing is known of Aesop himself, and some scholars question whether he existed at all, these stories stand as timeless classics known in almost every culture in the world. This is volume 8 of 12. (Su",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "48933f0c5f7cf6afd96e09a44eb0df291bf5317f",
+        "summary": "Aesop's Fables, Volume 08 (Fables 176-200) by . Dating back to the 6th century BC, Aesop's Fables tell universal truths through the use of simple allegories that are easily understood. Though almost nothing is known of Aesop himself, and some scholars question whether he existed at all, these stories stand as timeless classics known in almost every culture in the world. This is volume 8 of 12. (Su",
+        "origin": "adjacent",
+        "badges": [
+          "Reserve · LibriVox (culture)",
+          "Closest level: B1",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Aesop's Fables, Volume 08 (Fables 176-200) - The Ass and The Mule — LibriVox (culture)",
+        "duration_formatted": "1:25",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-03",
+    "level": "A2",
+    "word": {
+      "text": "heavy",
+      "level": "A2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈhevi/",
+      "meaning": "weighing a lot",
+      "meaning_fr": "lourd",
+      "example": "This box is too heavy.",
+      "anki_answer": "lourd",
+      "tags": [
+        "weight"
+      ],
+      "key": "1f24eef38819ef0b1201213b5f53075bb33f203e",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈhe.vi/",
+        "definitions": [
+          "A villain or bad guy; the one responsible for evil or aggressive acts.",
+          "A doorman, bouncer or bodyguard.",
+          "A large multi-engined aircraft. (The term heavy normally follows the call-sign when used by air traffic controllers.)",
+          "(often with \"up\") To make heavier."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/heavy-1-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt36\" typeof=\"mw:Transclusion\"></span> Having great <a rel=\"mw:WikiLink\" href=\"/wiki/weight\" title=\"weight\">weight</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt42\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/heavyset#Adjective\" title=\"heavyset\">Heavyset</a>: <a rel=\"mw:WikiLink\" href=\"/wiki/overweight#Adjective\" title=\"overweight\">overweight</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt44\" typeof=\"mw:Transclusion\"></span> <span class=\"Latn\" lang=\"en\" about=\"#mwt45\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/serious#English\" title=\"serious\">Serious</a></span>, <a rel=\"mw:WikiLink\" href=\"/wiki/somber\" title=\"somber\">somber</a>.",
+          "Not easy to <a rel=\"mw:WikiLink\" href=\"/wiki/bear\" title=\"bear\">bear</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/burdensome\" title=\"burdensome\">burdensome</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/oppressive\" title=\"oppressive\">oppressive</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be busy with",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "have a lot to do concerning something",
+      "meaning_fr": "être occupé par",
+      "example": "He is busy with his homework.",
+      "anki_answer": "occupé",
+      "tags": [
+        "work"
+      ],
+      "key": "fd108c69c1d35479f727dd2fe867ff8c49b4c23a",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "museum",
+      "aliases": [
+        "museum",
+        "gallery"
+      ],
+      "level": "A2",
+      "meaning": "a place where historical objects are shown",
+      "meaning_fr": "musée",
+      "period": "Contemporary",
+      "theme": "Culture",
+      "example": "The museum opens at ten.",
+      "tags": [
+        "places"
+      ],
+      "key": "ad0c302b08e8e6057dfd2f148d5e6f98bbd72718",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "51a6efc555ed871c9d6363417871684133b115ad",
+      "kind": "word",
+      "level": "A1",
+      "text": "green",
+      "meaning": "the colour of grass",
+      "meaning_fr": "vert",
+      "example": "She wore a green coat.",
+      "phonetic": "/ɡriːn/",
+      "anki_answer": "vert",
+      "tags": [
+        "colours"
+      ]
+    },
+    {
+      "key": "f60a4d563e559a66da71d2b26478e1c9761e1fd2",
+      "kind": "expression",
+      "level": "A1",
+      "text": "play football",
+      "meaning": "take part in a football game",
+      "meaning_fr": "jouer au football",
+      "example": "The boys play football on Saturday.",
+      "phonetic": "",
+      "anki_answer": "jouer football",
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "key": "05a9f0450ca7cd4417b9176f00c6705399b8c594",
+      "kind": "history",
+      "level": "A1",
+      "text": "road",
+      "meaning": "a route for travelling between places",
+      "meaning_fr": "route",
+      "example": "The old road crossed the mountains.",
+      "phonetic": "",
+      "anki_answer": "route",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "1f24eef38819ef0b1201213b5f53075bb33f203e",
+      "kind": "word",
+      "level": "A2",
+      "text": "heavy",
+      "meaning": "weighing a lot",
+      "meaning_fr": "lourd",
+      "example": "This box is too heavy.",
+      "phonetic": "/ˈhevi/",
+      "anki_answer": "lourd",
+      "tags": [
+        "weight"
+      ]
+    },
+    {
+      "key": "fd108c69c1d35479f727dd2fe867ff8c49b4c23a",
+      "kind": "expression",
+      "level": "A2",
+      "text": "be busy with",
+      "meaning": "have a lot to do concerning something",
+      "meaning_fr": "être occupé par",
+      "example": "He is busy with his homework.",
+      "phonetic": "",
+      "anki_answer": "occupé",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "ad0c302b08e8e6057dfd2f148d5e6f98bbd72718",
+      "kind": "history",
+      "level": "A2",
+      "text": "museum",
+      "meaning": "a place where historical objects are shown",
+      "meaning_fr": "musée",
+      "example": "The museum opens at ten.",
+      "phonetic": "",
+      "anki_answer": "musée",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "f3e15411090bf8abd59586aa57d3cdf4a3b073cb",
+      "kind": "word",
+      "level": "B1",
+      "text": "passenger",
+      "meaning": "a person travelling in a vehicle",
+      "meaning_fr": "passager",
+      "example": "All passengers must fasten seat belts.",
+      "phonetic": "/ˈpæsɪndʒər/",
+      "anki_answer": "passager",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "key": "9b6335756d445e95607ed8cc2929c7189e096e9c",
+      "kind": "expression",
+      "level": "B1",
+      "text": "run into",
+      "meaning": "meet someone by chance",
+      "meaning_fr": "tomber sur, rencontrer par hasard",
+      "example": "I ran into an old friend downtown.",
+      "phonetic": "",
+      "anki_answer": "rencontrer",
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "key": "805b14216c9e92517697bc8453c108f325ffd5da",
+      "kind": "history",
+      "level": "B1",
+      "text": "migration",
+      "meaning": "movement of people to another place",
+      "meaning_fr": "migration",
+      "example": "Migration changed the cities.",
+      "phonetic": "",
+      "anki_answer": "migration",
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "key": "996e38eff776cbb5a6df9f74fa6b58ad41e3429c",
+      "kind": "word",
+      "level": "B2",
+      "text": "implement",
+      "meaning": "put a plan or decision into effect",
+      "meaning_fr": "mettre en œuvre",
+      "example": "The school will implement the new policy.",
+      "phonetic": "/ˈɪmplɪment/",
+      "anki_answer": "mettre en œuvre",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "cc76dd6005cbf072572bafdc04ca7d925a40dcc7",
+      "kind": "expression",
+      "level": "B2",
+      "text": "draw the line",
+      "meaning": "set a limit to what you accept",
+      "meaning_fr": "fixer une limite",
+      "example": "I draw the line at working Sundays.",
+      "phonetic": "",
+      "anki_answer": "limite",
+      "tags": [
+        "limits"
+      ]
+    },
+    {
+      "key": "3d977b83d28f9111659d6c23f89b2b36fc115b5f",
+      "kind": "history",
+      "level": "B2",
+      "text": "railway",
+      "meaning": "a track for trains",
+      "meaning_fr": "chemin de fer",
+      "example": "The railway reached the coast.",
+      "phonetic": "",
+      "anki_answer": "chemin de fer",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "key": "e7032623bdb06d7a92f635d65142e169d6dd1557",
+      "kind": "word",
+      "level": "C1",
+      "text": "mitigate",
+      "meaning": "make something bad less severe",
+      "meaning_fr": "atténuer",
+      "example": "Trees can mitigate flooding.",
+      "phonetic": "/ˈmɪtɪɡeɪt/",
+      "anki_answer": "atténuer",
+      "tags": [
+        "reduction"
+      ]
+    },
+    {
+      "key": "b4435623a79f4ce712d5efa31060548fdd77ae5d",
+      "kind": "expression",
+      "level": "C1",
+      "text": "a blessing in disguise",
+      "meaning": "something bad that leads to a good result",
+      "meaning_fr": "un mal pour un bien",
+      "example": "Losing that job was a blessing in disguise.",
+      "phonetic": "",
+      "anki_answer": "mal pour bien",
+      "tags": [
+        "fortune"
+      ]
+    },
+    {
+      "key": "088d21ccab74602bcaa33d5e3521e37a29892482",
+      "kind": "history",
+      "level": "C1",
+      "text": "colonization",
+      "meaning": "the process of taking control of another land",
+      "meaning_fr": "colonisation",
+      "example": "Colonization changed trade routes.",
+      "phonetic": "",
+      "anki_answer": "colonisation",
+      "tags": [
+        "empire"
+      ]
+    },
+    {
+      "key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a",
+      "kind": "word",
+      "level": "C2",
+      "text": "proscribe",
+      "meaning": "forbid something officially",
+      "meaning_fr": "proscrire",
+      "example": "The law proscribes public smoking.",
+      "phonetic": "/proʊˈskraɪb/",
+      "anki_answer": "proscrire",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "key": "94963d1497fb27fc2e6ceb0b972f8b06a40b1259",
+      "kind": "expression",
+      "level": "C2",
+      "text": "be on tenterhooks",
+      "meaning": "be anxious while waiting",
+      "meaning_fr": "être sur des charbons ardents",
+      "example": "We were on tenterhooks until the results came.",
+      "phonetic": "",
+      "anki_answer": "charbons ardents",
+      "tags": [
+        "anxiety"
+      ]
+    },
+    {
+      "key": "59223baab11fde792a4791591b70262c6c82bd0f",
+      "kind": "history",
+      "level": "C2",
+      "text": "decolonization",
+      "meaning": "the process by which colonies become independent",
+      "meaning_fr": "décolonisation",
+      "example": "Decolonization reshaped the map.",
+      "phonetic": "",
+      "anki_answer": "décolonisation",
+      "tags": [
+        "politics"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “green” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "vert",
+      "item_key": "51a6efc555ed871c9d6363417871684133b115ad"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: play ____",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "football",
+      "item_key": "f60a4d563e559a66da71d2b26478e1c9761e1fd2"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “road” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "Antiquity",
+      "item_key": "05a9f0450ca7cd4417b9176f00c6705399b8c594"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “heavy” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "lourd",
+      "item_key": "1f24eef38819ef0b1201213b5f53075bb33f203e"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: be ____ with",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "busy",
+      "item_key": "fd108c69c1d35479f727dd2fe867ff8c49b4c23a"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “museum” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "Contemporary",
+      "item_key": "ad0c302b08e8e6057dfd2f148d5e6f98bbd72718"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “passenger” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "passager",
+      "item_key": "f3e15411090bf8abd59586aa57d3cdf4a3b073cb"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: run ____",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "into",
+      "item_key": "9b6335756d445e95607ed8cc2929c7189e096e9c"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “migration” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "General",
+      "item_key": "805b14216c9e92517697bc8453c108f325ffd5da"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “implement” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "mettre en œuvre",
+      "item_key": "996e38eff776cbb5a6df9f74fa6b58ad41e3429c"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: draw the ____",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "line",
+      "item_key": "cc76dd6005cbf072572bafdc04ca7d925a40dcc7"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “railway” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "19th century",
+      "item_key": "3d977b83d28f9111659d6c23f89b2b36fc115b5f"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “mitigate” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "atténuer",
+      "item_key": "e7032623bdb06d7a92f635d65142e169d6dd1557"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: a blessing in ____",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "disguise",
+      "item_key": "b4435623a79f4ce712d5efa31060548fdd77ae5d"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “colonization” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "19th century",
+      "item_key": "088d21ccab74602bcaa33d5e3521e37a29892482"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “proscribe” mean?",
+      "options": [
+        "atténuer",
+        "lourd",
+        "mettre en œuvre",
+        "passager"
+      ],
+      "answer": "proscrire",
+      "item_key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: be on ____",
+      "options": [
+        "blessing",
+        "busy",
+        "disguise",
+        "draw"
+      ],
+      "answer": "tenterhooks",
+      "item_key": "94963d1497fb27fc2e6ceb0b972f8b06a40b1259"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “decolonization” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Contemporary"
+      ],
+      "answer": "Cold War",
+      "item_key": "59223baab11fde792a4791591b70262c6c82bd0f"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 3,
+    "total": 6,
+    "origins": {
+      "adjacent": 3
+    },
+    "source_count": 3,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-03.json"
+  }
+}
