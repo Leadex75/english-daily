@@ -1,0 +1,747 @@
+{
+  "date": "2026-12-04",
+  "lang": "es",
+  "level": "C1",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 1899962791,
+        "title": "Las tecnológicas piden con urgencia que se adopte una seguridad avanzada online ante la amenaza de la computación cuántica y la IA",
+        "source": "BBC Mundo (texto)",
+        "source_id": "es_bbc_mundo_text",
+        "category": "news",
+        "url": "https://www.bbc.com/mundo/articles/crz9dvy4kv4vo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T18:44:41",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 1366,
+        "duration_sec": null,
+        "body_text": "Las tecnológicas piden con urgencia que se adopte una seguridad avanzada online ante la amenaza de la computación cuántica y la IA - Autor, Imran Rahman-Jones - Título del autor, Periodista de tecnología de BBC News - Fecha de publicación - Tiempo de lectura…",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "8a400e9e3033b079e9657ef99e3a6cd69cbbd1de",
+        "summary": "Los expertos explican cómo los avances en inteligencia artificial y computación cuántica podrían afectar a los sistemas de seguridad digital y qué medidas se están tomando para adaptarlos a las nuevas tecnologías.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Las tecnológicas piden con urgencia que se adopte una seguridad avanzada online ante la amenaza de la computación cuántica y la IA — BBC Mundo (texto)",
+        "duration_formatted": "",
+        "source_url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+        "reading_time_min": 7
+      },
+      "audio": {
+        "id": 1899962801,
+        "title": "Antonio Maíllo (IU) sobre el informe de la UCO: \"La falta de consistencia es tremenda. No hay nada contra Pedro Sánchez\"",
+        "source": "RNE 24 horas",
+        "source_id": "es_rne_24_horas",
+        "category": "news",
+        "url": "https://www.rtve.es/play/audios/24-horas/antonio-maillo-iu-sobre-informe-uco-falta-consistencia-tremenda-no-hay-nada-contra-pedro-sanchez/17343868/",
+        "published_at": "2026-12-03T22:02:11",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 257,
+        "duration_sec": 771,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_S24HOR/mp3/3/7/1796334795573.mp3?idasset=17343868&download-token=1796363845_0xd9dc816a3ccd89265beb3a73fec205c62950bd76",
+        "description": "Antonio Maíllo asegura que \" no hay nada \" en la investigación de la UCO que apunta a Pedro Sánchez en el caso Leire Díez . El coordinador federal de Izquierda Unida , asegura que hay \"falta de consistencia \" y cree que es una muestra más de que la derechera quiere castigar al Gobierno de Pedro Sánchez: \" Quiere un castigo ejemplar, que entre en la cárcel \". De hecho asegura que la UCO ya les acusó cuando cogobernaban el Ayuntamiento de Sevilla y que al salir del poder se demostró que \" no había nada \". Maíllo reconoce que los resultado electorales no han sido buenos y que han sido \" derrotados \" y en este saco también mete al PSOE: \" El PSOE nos ha comido la tostada y hay gente que pudiendo votarnos ha optado por el PSOE que pensaba que era determinante y no lo ha sido \". Admite que no se han consguido los objetivos y no cierra la puerta a dimitir pero explica que la decisión tiene que tomarse dentro del partido: \"Lo que menos me importa es mi situación personal o política […]Habrá que hacer reflexión profunda, a lo mejor hay que renovar todo. Vengo ligero de equipaje y me voy ligero de equipaje. \" Maíllo asegura que le \"preocupa\" el discuro de Vox sobre la reimigración y asegura que eso implica \" deportaciones masivas \". Sobre el futuro de la izquierda emplaza a \" trabajar pico y pala \" y que \" nunca han bajado los brazos \" . Emplaza a hacer autocrítica si con el 80% de la participación la derecha y extrema derecha ha conseguido 186 escaños. Escuchar audio",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "13b6557b0cee908c02065f518504bf2ab8c93d16",
+        "summary": "Antonio Maíllo asegura que \" no hay nada \" en la investigación de la UCO que apunta a Pedro Sánchez en el caso Leire Díez . El coordinador federal de Izquierda Unida , asegura que hay \"falta de consistencia \" y cree que es una muestra más de que la derechera quiere castigar al Gobierno de Pedro Sánchez: \" Quiere un castigo ejemplar, que entre en la cárcel \". De hecho asegura que la UCO ya les acusó cuando cogobernaban el Ayuntamiento de Sevilla y que al salir del poder se demostró que \" no había nada \". Maíllo reconoce que los resultado electorales no han sido buenos y que han sido \" derrotados \" y en este saco también mete al PSOE: \" El PSOE nos ha comido la tostada y hay gente que pudiendo votarnos ha optado por el PSOE que pensaba que era determinante y no lo ha sido \". Admite que no se han consguido los objetivos y no cierra la puerta a dimitir pero explica que la decisión tiene que tomarse dentro del partido: \"Lo que menos me importa es mi situación personal o política […]Habrá que hacer reflexión profunda, a lo mejor hay que renovar todo. Vengo ligero de equipaje y me voy ligero de equipaje. \" Maíllo asegura que le \"preocupa\" el discuro de Vox sobre la reimigración y asegura que eso implica \" deportaciones masivas \". Sobre el futuro de la izquierda emplaza a \" trabajar pico y pala \" y que \" nunca han bajado los brazos \" . Emplaza a hacer autocrítica si con el 80% de la participación la derecha y extrema derecha ha conseguido 186 escaños. Escuchar audio",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Antonio Maíllo (IU) sobre el informe de la UCO: \"La falta de consistencia es tremenda. No hay nada contra Pedro Sánchez\" — RNE 24 horas",
+        "duration_formatted": "12:51",
+        "source_url": "https://www.rtve.es/api/programas/1871/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": null,
+      "audio": {
+        "id": 1899962822,
+        "title": "El Ojo Crítico - Carmen Córdoba y María Zaragoza presentan 'Pinchu es así': la normalización del abuso",
+        "source": "RNE El ojo crítico",
+        "source_id": "es_rne_el_ojo_critico",
+        "category": "culture",
+        "url": "https://www.rtve.es/play/audios/el-ojo-critico/carmen-cordoba-maria-zaragoza-presentan-pinchu-asi-normalizacion-del-abuso/17343574/",
+        "published_at": "2026-12-03T16:53:32",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 377,
+        "duration_sec": 2932,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_SELOJO/mp3/0/2/1796316540820.mp3?idasset=17343574&download-token=1796363873_0x2dabb4f993d7241303c3db3c2031923055769ef4",
+        "description": "Granada será Capital Europea de la Cultura 2031. La ciudad andaluza se ha impuesto a Oviedo, Las Palmas de Gran Canaria y Cáceres y compartirá este reconocimiento de la Unión Europea con Victoria, en la isla maltesa de Gozo. ¿Cuántas veces justificamos comportamientos inaceptables con un simple \"es que él es así\"? Conversamos con la directora de animación Carmen Córdoba y la escritora y guionista María Zaragoza , colaboradora de El Ojo Crítico , sobre Pinchu es así , un cortometraje de animación realizados por María Herreros que, en apenas nueve minutos y desde el humor incómodo, aborda la normalización de los comportamientos abusivos, la complicidad del entorno y los mecanismos que utilizamos para justificarlos. A través de Bea, protagonista a la que pone voz Alba Flores , descubrimos un universo visual de rostros deformados, sombras grotescas y personajes que nos enfrentan a nuestras propias contradicciones. Celebramos el Premio Internacional de Poesía Generación del 27, concedido a Carmen Palomo Pinel por su poemario Sigune , y nos acercamos al proyecto F.G.L. Flamenco García Lorca , que explora la relación del poeta granadino con el flamenco en el año en que se cumplen 90 años de su asesinato. Seguimos pendientes de la elección de la próxima dirección de la Real Academia Española y de la decisión de la editorial francesa Flammarion de suspender la publicación del próximo libro de Michel Houellebecq, tras conocerse una investigación judicial por presuntos delitos sexuales, según informa Mediapart. Con nuestra colaboradora Laia Oliver celebramos los 50 años del Teatre Lliure de Barcelona , un referente de las artes escénicas que comenzó su andadura el 2 de diciembre de 1976. Viajamos a Cartagena, donde las excavaciones del anfiteatro romano han sacado a la luz restos de más de cuatrocientas personas y una veintena de caballos. Las primeras hipótesis relacionan el hallazgo con un episodio violento durante la segunda guerra púnica. En Gijón visitamos En busca de los",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "d18676661f76774dff189d1e8af254cb5aef2538",
+        "summary": "Granada será Capital Europea de la Cultura 2031. La ciudad andaluza se ha impuesto a Oviedo, Las Palmas de Gran Canaria y Cáceres y compartirá este reconocimiento de la Unión Europea con Victoria, en la isla maltesa de Gozo. ¿Cuántas veces justificamos comportamientos inaceptables con un simple \"es que él es así\"? Conversamos con la directora de animación Carmen Córdoba y la escritora y guionista María Zaragoza , colaboradora de El Ojo Crítico , sobre Pinchu es así , un cortometraje de animación realizados por María Herreros que, en apenas nueve minutos y desde el humor incómodo, aborda la normalización de los comportamientos abusivos, la complicidad del entorno y los mecanismos que utilizamos para justificarlos. A través de Bea, protagonista a la que pone voz Alba Flores , descubrimos un universo visual de rostros deformados, sombras grotescas y personajes que nos enfrentan a nuestras propias contradicciones. Celebramos el Premio Internacional de Poesía Generación del 27, concedido a Carmen Palomo Pinel por su poemario Sigune , y nos acercamos al proyecto F.G.L. Flamenco García Lorca , que explora la relación del poeta granadino con el flamenco en el año en que se cumplen 90 años de su asesinato. Seguimos pendientes de la elección de la próxima dirección de la Real Academia Española y de la decisión de la editorial francesa Flammarion de suspender la publicación del próximo libro de Michel Houellebecq, tras conocerse una investigación judicial por presuntos delitos sexuales, según informa Mediapart. Con nuestra colaboradora Laia Oliver celebramos los 50 años del Teatre Lliure de Barcelona , un referente de las artes escénicas que comenzó su andadura el 2 de diciembre de 1976. Viajamos a Cartagena, donde las excavaciones del anfiteatro romano han sacado a la luz restos de más de cuatrocientas personas y una veintena de caballos. Las primeras hipótesis relacionan el hallazgo con un episodio violento durante la segunda guerra púnica. En Gijón visitamos En busca de los",
+        "origin": "fresh",
+        "badges": [
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "El Ojo Crítico - Carmen Córdoba y María Zaragoza presentan 'Pinchu es así': la normalización del abuso — RNE El ojo crítico",
+        "duration_formatted": "48:52",
+        "source_url": "https://www.rtve.es/api/programas/1957/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-04",
+    "level": "C1",
+    "word": {
+      "text": "armisticio",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/aɾmisˈtiθjo/",
+      "meaning": "un acuerdo para suspender temporalmente la lucha",
+      "meaning_fr": "armistice",
+      "example": "El armisticio se firmó en noviembre de 1918.",
+      "anki_answer": "armisticio",
+      "tags": [
+        "historia"
+      ],
+      "key": "d268a11d2fe44349e55f35b35f2bfd504228b845",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "polarizar la opinión pública",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "dividir a la sociedad en dos posturas",
+      "meaning_fr": "polariser l'opinion publique",
+      "example": "El discurso polarizó la opinión pública.",
+      "anki_answer": "polarizar la opinión pública",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "cf7f2262d2713f8fe0e749a8a6d36254a27c29da",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "anales",
+      "aliases": [
+        "anales"
+      ],
+      "level": "C1",
+      "meaning": "registros de sucesos año por año",
+      "meaning_fr": "annales",
+      "period": "Edad Media",
+      "theme": "Cultura",
+      "example": "Los anales citan una epidemia.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "a3ac2329845358b8d07c76dd9e3dd27826df258f",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "b7d3750580038fdfcd412209a1a0b4fe4de970c6",
+      "kind": "word",
+      "level": "A1",
+      "text": "casa",
+      "meaning": "un edificio donde vive la gente",
+      "meaning_fr": "maison",
+      "example": "Nuestra casa está cerca del parque.",
+      "phonetic": "/ˈkasa/",
+      "anki_answer": "casa",
+      "tags": [
+        "hogar"
+      ]
+    },
+    {
+      "key": "17d8476e1b304198e3dfc47301e71749ca39a448",
+      "kind": "expression",
+      "level": "A1",
+      "text": "nos vemos pronto",
+      "meaning": "adiós hasta dentro de poco",
+      "meaning_fr": "à bientôt",
+      "example": "Gracias por venir, nos vemos pronto.",
+      "phonetic": "",
+      "anki_answer": "nos vemos pronto",
+      "tags": [
+        "despedidas"
+      ]
+    },
+    {
+      "key": "938630e6e2bda72cfef5bb6bbc907fbd65e107d8",
+      "kind": "history",
+      "level": "A1",
+      "text": "rey",
+      "meaning": "un hombre que gobierna un reino",
+      "meaning_fr": "roi",
+      "example": "El rey firmó el tratado.",
+      "phonetic": "",
+      "anki_answer": "roi",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "7fe85fcc7160ad0ff0e83dd739a0f172e191a8a2",
+      "kind": "word",
+      "level": "A2",
+      "text": "tarde",
+      "meaning": "la parte final del día",
+      "meaning_fr": "soir",
+      "example": "Vemos una película por la tarde.",
+      "phonetic": "/ˈtaɾðe/",
+      "anki_answer": "tarde",
+      "tags": [
+        "tiempo"
+      ]
+    },
+    {
+      "key": "b419805b1b0099ca93e144b24617937e3778f06b",
+      "kind": "expression",
+      "level": "A2",
+      "text": "aprender de memoria",
+      "meaning": "memorizar un texto",
+      "meaning_fr": "apprendre par cœur",
+      "example": "Aprendimos el poema de memoria.",
+      "phonetic": "",
+      "anki_answer": "aprender de memoria",
+      "tags": [
+        "educación"
+      ]
+    },
+    {
+      "key": "9a6e0bce370ab22ad814f62b9594f5d5c48033d2",
+      "kind": "history",
+      "level": "A2",
+      "text": "concejo",
+      "meaning": "un grupo que se reúne para decidir",
+      "meaning_fr": "conseil",
+      "example": "El concejo aconsejaba al rey.",
+      "phonetic": "",
+      "anki_answer": "conseil",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "f312e029019c1282551937ea1b00768e6405d8f0",
+      "kind": "word",
+      "level": "B1",
+      "text": "conquista",
+      "meaning": "el acto de tomar un territorio por la fuerza",
+      "meaning_fr": "conquête",
+      "example": "La conquista cambió la región.",
+      "phonetic": "/konˈkista/",
+      "anki_answer": "conquista",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "88887f8f01253df46499f8e03733b28f0c52b18c",
+      "kind": "expression",
+      "level": "B1",
+      "text": "seguir adelante",
+      "meaning": "continuar con una acción",
+      "meaning_fr": "continuer",
+      "example": "Seguimos adelante pese al frío.",
+      "phonetic": "",
+      "anki_answer": "seguir adelante",
+      "tags": [
+        "continuidad"
+      ]
+    },
+    {
+      "key": "b201badf1079d17e54dce909c6aaf188a2413dd6",
+      "kind": "history",
+      "level": "B1",
+      "text": "frontera",
+      "meaning": "el límite entre dos territorios",
+      "meaning_fr": "frontière",
+      "example": "La frontera avanzaba cada año.",
+      "phonetic": "",
+      "anki_answer": "frontière",
+      "tags": [
+        "imperio"
+      ]
+    },
+    {
+      "key": "165ef936d076124093dd9df49cc331eaa4ac241c",
+      "kind": "word",
+      "level": "B2",
+      "text": "comercio",
+      "meaning": "la compra y venta de bienes",
+      "meaning_fr": "commerce",
+      "example": "El comercio unió ambos continentes.",
+      "phonetic": "/koˈmeɾθjo/",
+      "anki_answer": "comercio",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "5b6a5818b6ea760a733030a3dc86da093cd6c039",
+      "kind": "expression",
+      "level": "B2",
+      "text": "marcar un hito",
+      "meaning": "constituir una etapa importante",
+      "meaning_fr": "marquer une étape",
+      "example": "La firma marcó un hito.",
+      "phonetic": "",
+      "anki_answer": "marcar un hito",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "e6d19b4fe82dc4e5c07ca207580b6233f8b63873",
+      "kind": "history",
+      "level": "B2",
+      "text": "levantamiento",
+      "meaning": "una revuelta repentina de un grupo",
+      "meaning_fr": "soulèvement",
+      "example": "El levantamiento llegó a otros pueblos.",
+      "phonetic": "",
+      "anki_answer": "soulèvement",
+      "tags": [
+        "revolución"
+      ]
+    },
+    {
+      "key": "d268a11d2fe44349e55f35b35f2bfd504228b845",
+      "kind": "word",
+      "level": "C1",
+      "text": "armisticio",
+      "meaning": "un acuerdo para suspender temporalmente la lucha",
+      "meaning_fr": "armistice",
+      "example": "El armisticio se firmó en noviembre de 1918.",
+      "phonetic": "/aɾmisˈtiθjo/",
+      "anki_answer": "armisticio",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "cf7f2262d2713f8fe0e749a8a6d36254a27c29da",
+      "kind": "expression",
+      "level": "C1",
+      "text": "polarizar la opinión pública",
+      "meaning": "dividir a la sociedad en dos posturas",
+      "meaning_fr": "polariser l'opinion publique",
+      "example": "El discurso polarizó la opinión pública.",
+      "phonetic": "",
+      "anki_answer": "polarizar la opinión pública",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "a3ac2329845358b8d07c76dd9e3dd27826df258f",
+      "kind": "history",
+      "level": "C1",
+      "text": "anales",
+      "meaning": "registros de sucesos año por año",
+      "meaning_fr": "annales",
+      "example": "Los anales citan una epidemia.",
+      "phonetic": "",
+      "anki_answer": "annales",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "2a9081b813d1ae8a3621865b7e09583ca09794d8",
+      "kind": "word",
+      "level": "C2",
+      "text": "contextualización",
+      "meaning": "la colocación de una fuente en su contexto histórico",
+      "meaning_fr": "contextualisation",
+      "example": "La contextualización cambió la interpretación.",
+      "phonetic": "/kontekstualiθaˈθjon/",
+      "anki_answer": "contextualización",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "d59010587dd87edd1065baeb657c36c707fb78f5",
+      "kind": "expression",
+      "level": "C2",
+      "text": "desmitificar un episodio",
+      "meaning": "quitar el carácter mítico a un hecho",
+      "meaning_fr": "démythifier un épisode",
+      "example": "Desmitificaron el episodio.",
+      "phonetic": "",
+      "anki_answer": "desmitificar un episodio",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "a0908c592bd418e61885540c42e9d00f8599fcf8",
+      "kind": "history",
+      "level": "C2",
+      "text": "determinismo",
+      "meaning": "la creencia de que los hechos están fijados por causas anteriores",
+      "meaning_fr": "déterminisme",
+      "example": "El determinismo económico dominaba el análisis.",
+      "phonetic": "",
+      "anki_answer": "déterminisme",
+      "tags": [
+        "ciencia"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “casa”?",
+      "options": [
+        "armistice",
+        "commerce",
+        "conquête",
+        "contextualisation"
+      ],
+      "answer": "maison",
+      "item_key": "b7d3750580038fdfcd412209a1a0b4fe4de970c6"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: nos vemos ____",
+      "options": [
+        "adelante",
+        "aprender",
+        "desmitificar",
+        "episodio"
+      ],
+      "answer": "pronto",
+      "item_key": "17d8476e1b304198e3dfc47301e71749ca39a448"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “rey”?",
+      "options": [
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Edad Media",
+      "item_key": "938630e6e2bda72cfef5bb6bbc907fbd65e107d8"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “tarde”?",
+      "options": [
+        "armistice",
+        "commerce",
+        "conquête",
+        "contextualisation"
+      ],
+      "answer": "soir",
+      "item_key": "7fe85fcc7160ad0ff0e83dd739a0f172e191a8a2"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: ____ de memoria",
+      "options": [
+        "adelante",
+        "aprender",
+        "desmitificar",
+        "episodio"
+      ],
+      "answer": "aprender",
+      "item_key": "b419805b1b0099ca93e144b24617937e3778f06b"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “concejo”?",
+      "options": [
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Edad Media",
+      "item_key": "9a6e0bce370ab22ad814f62b9594f5d5c48033d2"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “conquista”?",
+      "options": [
+        "armistice",
+        "commerce",
+        "conquête",
+        "contextualisation"
+      ],
+      "answer": "conquête",
+      "item_key": "f312e029019c1282551937ea1b00768e6405d8f0"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: seguir ____",
+      "options": [
+        "adelante",
+        "aprender",
+        "desmitificar",
+        "episodio"
+      ],
+      "answer": "adelante",
+      "item_key": "88887f8f01253df46499f8e03733b28f0c52b18c"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “frontera”?",
+      "options": [
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "b201badf1079d17e54dce909c6aaf188a2413dd6"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “comercio”?",
+      "options": [
+        "armistice",
+        "commerce",
+        "conquête",
+        "contextualisation"
+      ],
+      "answer": "commerce",
+      "item_key": "165ef936d076124093dd9df49cc331eaa4ac241c"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: ____ un hito",
+      "options": [
+        "adelante",
+        "aprender",
+        "desmitificar",
+        "episodio"
+      ],
+      "answer": "marcar",
+      "item_key": "5b6a5818b6ea760a733030a3dc86da093cd6c039"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “levantamiento”?",
+      "options": [
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "e6d19b4fe82dc4e5c07ca207580b6233f8b63873"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “armisticio”?",
+      "options": [
+        "armistice",
+        "commerce",
+        "conquête",
+        "contextualisation"
+      ],
+      "answer": "armistice",
+      "item_key": "d268a11d2fe44349e55f35b35f2bfd504228b845"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ la opinión pública",
+      "options": [
+        "adelante",
+        "aprender",
+        "desmitificar",
+        "episodio"
+      ],
+      "answer": "polarizar",
+      "item_key": "cf7f2262d2713f8fe0e749a8a6d36254a27c29da"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “anales”?",
+      "options": [
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Edad Media",
+      "item_key": "a3ac2329845358b8d07c76dd9e3dd27826df258f"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “contextualización”?",
+      "options": [
+        "armistice",
+        "commerce",
+        "conquête",
+        "contextualisation"
+      ],
+      "answer": "contextualisation",
+      "item_key": "2a9081b813d1ae8a3621865b7e09583ca09794d8"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: ____ un episodio",
+      "options": [
+        "adelante",
+        "aprender",
+        "desmitificar",
+        "episodio"
+      ],
+      "answer": "desmitificar",
+      "item_key": "d59010587dd87edd1065baeb657c36c707fb78f5"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “determinismo”?",
+      "options": [
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "a0908c592bd418e61885540c42e9d00f8599fcf8"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 3,
+    "total": 6,
+    "origins": {
+      "fresh": 3
+    },
+    "source_count": 3,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-04.json"
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "A1": {
+    "date": "2026-12-04",
+    "level": "A1",
+    "word": {
+      "text": "casa",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈkasa/",
+      "meaning": "un edificio donde vive la gente",
+      "meaning_fr": "maison",
+      "example": "Nuestra casa está cerca del parque.",
+      "anki_answer": "casa",
+      "tags": [
+        "hogar"
+      ],
+      "key": "b7d3750580038fdfcd412209a1a0b4fe4de970c6",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "nos vemos pronto",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "adiós hasta dentro de poco",
+      "meaning_fr": "à bientôt",
+      "example": "Gracias por venir, nos vemos pronto.",
+      "anki_answer": "nos vemos pronto",
+      "tags": [
+        "despedidas"
+      ],
+      "key": "17d8476e1b304198e3dfc47301e71749ca39a448",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "rey",
+      "aliases": [
+        "rey",
+        "reyes"
+      ],
+      "level": "A1",
+      "meaning": "un hombre que gobierna un reino",
+      "meaning_fr": "roi",
+      "period": "Edad Media",
+      "theme": "Política",
+      "example": "El rey firmó el tratado.",
+      "tags": [
+        "política"
+      ],
+      "key": "938630e6e2bda72cfef5bb6bbc907fbd65e107d8",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-04",
+    "level": "A2",
+    "word": {
+      "text": "tarde",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈtaɾðe/",
+      "meaning": "la parte final del día",
+      "meaning_fr": "soir",
+      "example": "Vemos una película por la tarde.",
+      "anki_answer": "tarde",
+      "tags": [
+        "tiempo"
+      ],
+      "key": "7fe85fcc7160ad0ff0e83dd739a0f172e191a8a2",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "aprender de memoria",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "memorizar un texto",
+      "meaning_fr": "apprendre par cœur",
+      "example": "Aprendimos el poema de memoria.",
+      "anki_answer": "aprender de memoria",
+      "tags": [
+        "educación"
+      ],
+      "key": "b419805b1b0099ca93e144b24617937e3778f06b",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "concejo",
+      "aliases": [
+        "concejo",
+        "concejos"
+      ],
+      "level": "A2",
+      "meaning": "un grupo que se reúne para decidir",
+      "meaning_fr": "conseil",
+      "period": "Edad Media",
+      "theme": "Política",
+      "example": "El concejo aconsejaba al rey.",
+      "tags": [
+        "política"
+      ],
+      "key": "9a6e0bce370ab22ad814f62b9594f5d5c48033d2",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-04",
+    "level": "B1",
+    "word": {
+      "text": "conquista",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/konˈkista/",
+      "meaning": "el acto de tomar un territorio por la fuerza",
+      "meaning_fr": "conquête",
+      "example": "La conquista cambió la región.",
+      "anki_answer": "conquista",
+      "tags": [
+        "historia"
+      ],
+      "key": "f312e029019c1282551937ea1b00768e6405d8f0",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "seguir adelante",
+      "level": "B1",
+      "type": "phrasal verb",
+      "meaning": "continuar con una acción",
+      "meaning_fr": "continuer",
+      "example": "Seguimos adelante pese al frío.",
+      "anki_answer": "seguir adelante",
+      "tags": [
+        "continuidad"
+      ],
+      "key": "88887f8f01253df46499f8e03733b28f0c52b18c",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "frontera",
+      "aliases": [
+        "frontera",
+        "fronteras"
+      ],
+      "level": "B1",
+      "meaning": "el límite entre dos territorios",
+      "meaning_fr": "frontière",
+      "period": "Siglo XIX",
+      "theme": "Imperio",
+      "example": "La frontera avanzaba cada año.",
+      "tags": [
+        "imperio"
+      ],
+      "key": "b201badf1079d17e54dce909c6aaf188a2413dd6",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-04",
+    "level": "B2",
+    "word": {
+      "text": "comercio",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/koˈmeɾθjo/",
+      "meaning": "la compra y venta de bienes",
+      "meaning_fr": "commerce",
+      "example": "El comercio unió ambos continentes.",
+      "anki_answer": "comercio",
+      "tags": [
+        "economía"
+      ],
+      "key": "165ef936d076124093dd9df49cc331eaa4ac241c",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "marcar un hito",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "constituir una etapa importante",
+      "meaning_fr": "marquer une étape",
+      "example": "La firma marcó un hito.",
+      "anki_answer": "marcar un hito",
+      "tags": [
+        "historia"
+      ],
+      "key": "5b6a5818b6ea760a733030a3dc86da093cd6c039",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "levantamiento",
+      "aliases": [
+        "levantamiento",
+        "levantamientos"
+      ],
+      "level": "B2",
+      "meaning": "una revuelta repentina de un grupo",
+      "meaning_fr": "soulèvement",
+      "period": "General",
+      "theme": "Revolución",
+      "example": "El levantamiento llegó a otros pueblos.",
+      "tags": [
+        "revolución"
+      ],
+      "key": "e6d19b4fe82dc4e5c07ca207580b6233f8b63873",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-04",
+    "level": "C1",
+    "word": {
+      "text": "armisticio",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/aɾmisˈtiθjo/",
+      "meaning": "un acuerdo para suspender temporalmente la lucha",
+      "meaning_fr": "armistice",
+      "example": "El armisticio se firmó en noviembre de 1918.",
+      "anki_answer": "armisticio",
+      "tags": [
+        "historia"
+      ],
+      "key": "d268a11d2fe44349e55f35b35f2bfd504228b845",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "polarizar la opinión pública",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "dividir a la sociedad en dos posturas",
+      "meaning_fr": "polariser l'opinion publique",
+      "example": "El discurso polarizó la opinión pública.",
+      "anki_answer": "polarizar la opinión pública",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "cf7f2262d2713f8fe0e749a8a6d36254a27c29da",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "anales",
+      "aliases": [
+        "anales"
+      ],
+      "level": "C1",
+      "meaning": "registros de sucesos año por año",
+      "meaning_fr": "annales",
+      "period": "Edad Media",
+      "theme": "Cultura",
+      "example": "Los anales citan una epidemia.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "a3ac2329845358b8d07c76dd9e3dd27826df258f",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-04",
+    "level": "C2",
+    "word": {
+      "text": "contextualización",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/kontekstualiθaˈθjon/",
+      "meaning": "la colocación de una fuente en su contexto histórico",
+      "meaning_fr": "contextualisation",
+      "example": "La contextualización cambió la interpretación.",
+      "anki_answer": "contextualización",
+      "tags": [
+        "cultura"
+      ],
+      "key": "2a9081b813d1ae8a3621865b7e09583ca09794d8",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "desmitificar un episodio",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "quitar el carácter mítico a un hecho",
+      "meaning_fr": "démythifier un épisode",
+      "example": "Desmitificaron el episodio.",
+      "anki_answer": "desmitificar un episodio",
+      "tags": [
+        "cultura"
+      ],
+      "key": "d59010587dd87edd1065baeb657c36c707fb78f5",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "determinismo",
+      "aliases": [
+        "determinismo"
+      ],
+      "level": "C2",
+      "meaning": "la creencia de que los hechos están fijados por causas anteriores",
+      "meaning_fr": "déterminisme",
+      "period": "Siglo XIX",
+      "theme": "Ciencia",
+      "example": "El determinismo económico dominaba el análisis.",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "a0908c592bd418e61885540c42e9d00f8599fcf8",
+      "kind": "history"
+    }
+  }
+}

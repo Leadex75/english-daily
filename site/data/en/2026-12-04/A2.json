@@ -1,0 +1,750 @@
+{
+  "date": "2026-12-04",
+  "lang": "en",
+  "level": "A2",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 37,
+        "title": "‘He wanted to do a workout video called Drinking and Smoking Cigars’: readers’ tributes to Michael Caine",
+        "source": "The Guardian - Culture",
+        "source_id": "guardian_culture",
+        "category": "culture",
+        "url": "https://www.theguardian.com/film/2026/dec/03/he-wanted-to-do-a-workout-video-called-drinking-and-smoking-cigars-readers-tributes-to-michael-caine",
+        "published_at": "2026-12-03T15:34:56",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 1298,
+        "duration_sec": null,
+        "body_text": "‘He will be remembered as one of the greats’ Michael Caine was an essential part of so many unforgettable movies. My father, now passed, and I spent hours watching him over the decades. What struck me was his ability to retain his presence while disappearing into a role.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "6d387f19429ba7c426bd394330b03e03c0400ed7",
+        "summary": "From buying records to introducing himself unnecessarily, the star of Alfie, Zulu and The Italian Job made friends wherever he went Michael Caine was an essential part of so many unforgettable movies. My father, now passed, and I spent hours watching him over the decades. What struck me was his ability to retain his presence while disappearing into a role. He could be ridiculously sexy in Get Carter, complicated in Interstellar, reassuring as Alfred [in Batman] and so many different people and moods that leave an indelible impact on the art of cinema. He will be remembered as one of the greats and I’ll miss the guarantee of quality that his name in the credits provided. Kristine, Sydney, Australia",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "‘He wanted to do a workout video called Drinking and Smoking Cigars’: readers’ tributes to Michael Caine — The Guardian - Culture",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/culture/rss",
+        "reading_time_min": 7
+      },
+      "audio": {
+        "id": 1530281112,
+        "title": "Aesop's Fables, Volume 09 (Fables 201-225) - The Ant",
+        "source": "LibriVox (culture)",
+        "source_id": "librivox_culture",
+        "category": "culture",
+        "url": "https://librivox.org/aesops-fables-volume-9-fables-201-225/",
+        "published_at": "2026-11-23T15:43:40",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 65,
+        "duration_sec": 71,
+        "body_text": null,
+        "audio_url": "https://archive.org/download/aesop_fables_volume_nine_librivox/fables_09_02_aesop_64kb.mp3",
+        "description": "Aesop's Fables, Volume 09 (Fables 201-225) by . Dating back to the 6th century BC, Aesop's Fables tell universal truths through the use of simple allegories that are easily understood. Though almost nothing is known of Aesop himself, and some scholars question whether he existed at all, these stories stand as timeless classics known in almost every culture in the world. This is volume 9 of 12. (Su",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "97bcd93a05a06ec775b0f9a284ae009cae8fb893",
+        "summary": "Aesop's Fables, Volume 09 (Fables 201-225) by . Dating back to the 6th century BC, Aesop's Fables tell universal truths through the use of simple allegories that are easily understood. Though almost nothing is known of Aesop himself, and some scholars question whether he existed at all, these stories stand as timeless classics known in almost every culture in the world. This is volume 9 of 12. (Su",
+        "origin": "adjacent",
+        "badges": [
+          "Reserve · LibriVox (culture)",
+          "Closest level: B1",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Aesop's Fables, Volume 09 (Fables 201-225) - The Ant — LibriVox (culture)",
+        "duration_formatted": "1:11",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-04",
+    "level": "A2",
+    "word": {
+      "text": "journey",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈdʒɜːrni/",
+      "meaning": "the act of travelling somewhere",
+      "meaning_fr": "voyage",
+      "example": "The journey took three hours.",
+      "anki_answer": "voyage",
+      "tags": [
+        "travel"
+      ],
+      "key": "9775b1f80b637679159dff1f0625675d59ede58a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈd͡ʒɜːni/",
+        "definitions": [
+          "A set amount of travelling, seen as a single unit; a discrete trip, a voyage.",
+          "Any process or progression likened to a journey, especially one that involves difficulties or personal development.",
+          "A day.",
+          "A day's travelling; the distance travelled in a day."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/journey-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A set amount of travelling, seen as a single unit; a <a rel=\"mw:WikiLink\" href=\"/wiki/discrete\" title=\"discrete\">discrete</a> <a rel=\"mw:WikiLink\" href=\"/wiki/trip\" title=\"trip\">trip</a>, a <a rel=\"mw:WikiLink\" href=\"/wiki/voyage\" title=\"voyage\">voyage</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt24\" typeof=\"mw:Transclusion\"></span> Any <a rel=\"mw:WikiLink\" href=\"/wiki/process\" title=\"process\">process</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/progression\" title=\"progression\">progression</a> likened to a journey, especially one that involves <a rel=\"mw:WikiLink\" href=\"/wiki/difficulty\" title=\"difficulty\">difficulties</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/personal\" title=\"personal\">personal</a> <a rel=\"mw:WikiLink\" href=\"/wiki/development\" title=\"development\">development</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt29\" typeof=\"mw:Transclusion\"></span> The <a rel=\"mw:WikiLink\" href=\"/wiki/progress\" title=\"progress\">progress</a> of a <a rel=\"mw:WikiLink\" href=\"/wiki/customer\" title=\"customer\">customer</a> through a <a rel=\"mw:WikiLink\" href=\"/wiki/system\" title=\"system\">system</a>, often a computer system.",
+          "<span class=\"usage-label-sense\" about=\"#mwt32\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/day\" title=\"day\">day</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "as soon as",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "immediately when",
+      "meaning_fr": "dès que",
+      "example": "Call me as soon as you arrive.",
+      "anki_answer": "dès que",
+      "tags": [
+        "time"
+      ],
+      "key": "86bf5c146b29a01c79de26c28cb4bac03b442ee4",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"use-with-mention\">Used other than figuratively or idiomatically<span typeof=\"mw:Entity\">:</span> <i>see</i> <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/as#English\" title=\"as\">as</a></span>,<span typeof=\"mw:Entity\">‎</span> <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/soon#English\" title=\"soon\">soon</a></span>.</span>",
+          "At the <a rel=\"mw:WikiLink\" href=\"/wiki/moment\" title=\"moment\">moment</a> when; <a rel=\"mw:WikiLink\" href=\"/wiki/immediately\" title=\"immediately\">immediately</a> (after); <a rel=\"mw:WikiLink\" href=\"/wiki/instantly\" title=\"instantly\">instantly</a>; directly.",
+          "<span class=\"usage-label-sense\"></span> <span class=\"use-with-mention\">Used to indicate that the first action mentioned is as <a rel=\"mw:WikiLink\" href=\"/wiki/likely#English\" title=\"likely\">likely</a> as, or is <a rel=\"mw:WikiLink\" href=\"/wiki/prefer#English\" title=\"prefer\">preferred</a> to, the second action mentioned</span>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "farmer",
+      "aliases": [
+        "farmer",
+        "farmers"
+      ],
+      "level": "A2",
+      "meaning": "a person who works on a farm",
+      "meaning_fr": "agriculteur",
+      "period": "Middle Ages",
+      "theme": "Economy",
+      "example": "The farmer paid taxes on the harvest.",
+      "tags": [
+        "work"
+      ],
+      "key": "53ce9daec5b93e768f86b9932317ff4786c6f36c",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "4370339a3c1248b1f4475e97732ad4036f8acf39",
+      "kind": "word",
+      "level": "A1",
+      "text": "chair",
+      "meaning": "a seat for one person",
+      "meaning_fr": "chaise",
+      "example": "Please take a chair.",
+      "phonetic": "/tʃeər/",
+      "anki_answer": "chaise",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "ccd241b8b7b0f2745715ae0a0eacbcba95a8199e",
+      "kind": "expression",
+      "level": "A1",
+      "text": "live in",
+      "meaning": "have your home in a place",
+      "meaning_fr": "habiter à",
+      "example": "I live in a small town.",
+      "phonetic": "",
+      "anki_answer": "habiter",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "c30546e4ea4fad00b1167ddafcf2129992d12c5c",
+      "kind": "history",
+      "level": "A1",
+      "text": "king",
+      "meaning": "a man who rules a kingdom",
+      "meaning_fr": "roi",
+      "example": "The king lived in a castle.",
+      "phonetic": "",
+      "anki_answer": "roi",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "key": "9775b1f80b637679159dff1f0625675d59ede58a",
+      "kind": "word",
+      "level": "A2",
+      "text": "journey",
+      "meaning": "the act of travelling somewhere",
+      "meaning_fr": "voyage",
+      "example": "The journey took three hours.",
+      "phonetic": "/ˈdʒɜːrni/",
+      "anki_answer": "voyage",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "key": "86bf5c146b29a01c79de26c28cb4bac03b442ee4",
+      "kind": "expression",
+      "level": "A2",
+      "text": "as soon as",
+      "meaning": "immediately when",
+      "meaning_fr": "dès que",
+      "example": "Call me as soon as you arrive.",
+      "phonetic": "",
+      "anki_answer": "dès que",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "53ce9daec5b93e768f86b9932317ff4786c6f36c",
+      "kind": "history",
+      "level": "A2",
+      "text": "farmer",
+      "meaning": "a person who works on a farm",
+      "meaning_fr": "agriculteur",
+      "example": "The farmer paid taxes on the harvest.",
+      "phonetic": "",
+      "anki_answer": "agriculteur",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "1dafc70bd9cccc9bd89bb652900a91a28d10b8a2",
+      "kind": "word",
+      "level": "B1",
+      "text": "curious",
+      "meaning": "wanting to know or learn",
+      "meaning_fr": "curieux",
+      "example": "She is curious about other cultures.",
+      "phonetic": "/ˈkjʊriəs/",
+      "anki_answer": "curieux",
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "key": "425d8a5c0ee4153dcb2912cde1b73a1f653e8b56",
+      "kind": "expression",
+      "level": "B1",
+      "text": "pay attention to",
+      "meaning": "watch or listen carefully",
+      "meaning_fr": "faire attention à",
+      "example": "Pay attention to the instructions.",
+      "phonetic": "",
+      "anki_answer": "attention",
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "key": "23ccc7db2f77ca9b53a1481302c1fd46ffdbad9a",
+      "kind": "history",
+      "level": "B1",
+      "text": "merchant",
+      "meaning": "a person who buys and sells goods",
+      "meaning_fr": "marchand",
+      "example": "The merchant travelled with silk.",
+      "phonetic": "",
+      "anki_answer": "marchand",
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "key": "abb7081b5a63d07a1915fdaf0e96e394ac387429",
+      "kind": "word",
+      "level": "B2",
+      "text": "strategy",
+      "meaning": "a plan for achieving a goal",
+      "meaning_fr": "stratégie",
+      "example": "The company changed its strategy.",
+      "phonetic": "/ˈstrætədʒi/",
+      "anki_answer": "stratégie",
+      "tags": [
+        "planning"
+      ]
+    },
+    {
+      "key": "4171327d2b8747de4a04818157601b2acf2e2a33",
+      "kind": "expression",
+      "level": "B2",
+      "text": "put your foot in it",
+      "meaning": "say something embarrassing by mistake",
+      "meaning_fr": "faire un gaffe",
+      "example": "I put my foot in it by mentioning her ex.",
+      "phonetic": "",
+      "anki_answer": "gaffe",
+      "tags": [
+        "mistakes"
+      ]
+    },
+    {
+      "key": "4c893cdb8140287415db99e854db85ab7233f9e0",
+      "kind": "history",
+      "level": "B2",
+      "text": "monarchy",
+      "meaning": "a system ruled by a king or queen",
+      "meaning_fr": "monarchie",
+      "example": "The monarchy lost power in 1789.",
+      "phonetic": "",
+      "anki_answer": "monarchie",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "f56ab01d3364c86aace09dd0c9fc9aad816cf8ec",
+      "kind": "word",
+      "level": "C1",
+      "text": "ambiguity",
+      "meaning": "the quality of having more than one meaning",
+      "meaning_fr": "ambiguïté",
+      "example": "The wording leaves room for ambiguity.",
+      "phonetic": "/ˌæmbɪˈɡjuːəti/",
+      "anki_answer": "ambiguïté",
+      "tags": [
+        "language"
+      ]
+    },
+    {
+      "key": "eee9b1caff54797f026289cda5045072a7f1d283",
+      "kind": "expression",
+      "level": "C1",
+      "text": "leave no stone unturned",
+      "meaning": "search thoroughly",
+      "meaning_fr": "ne rien laisser au hasard",
+      "example": "They left no stone unturned in the investigation.",
+      "phonetic": "",
+      "anki_answer": "recherche complète",
+      "tags": [
+        "search"
+      ]
+    },
+    {
+      "key": "373724d5ac21a36db0319fbdfd54cd26d391d6be",
+      "kind": "history",
+      "level": "C1",
+      "text": "annals",
+      "meaning": "records of events year by year",
+      "meaning_fr": "annales",
+      "example": "The annals mention a harsh winter.",
+      "phonetic": "",
+      "anki_answer": "annales",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "key": "3ed0a19f11d46c02b3531be435e558464c2add31",
+      "kind": "word",
+      "level": "C2",
+      "text": "obdurate",
+      "meaning": "stubbornly refusing to change",
+      "meaning_fr": "obstiné",
+      "example": "He remained obdurate despite the evidence.",
+      "phonetic": "/ˈɑːbdərət/",
+      "anki_answer": "obstiné",
+      "tags": [
+        "character"
+      ]
+    },
+    {
+      "key": "3ce969a4cdfca6bf3ea6a9260097f8220013ca71",
+      "kind": "expression",
+      "level": "C2",
+      "text": "lay waste to",
+      "meaning": "destroy completely",
+      "meaning_fr": "ravager",
+      "example": "The storm laid waste to the coast.",
+      "phonetic": "",
+      "anki_answer": "ravager",
+      "tags": [
+        "destruction"
+      ]
+    },
+    {
+      "key": "4017f8cf4f5df169875b2e422e9b36558423a4f5",
+      "kind": "history",
+      "level": "C2",
+      "text": "historiometric",
+      "meaning": "using quantitative methods to study history",
+      "meaning_fr": "historiométrique",
+      "example": "The historiometric study counted royal decrees.",
+      "phonetic": "",
+      "anki_answer": "historiométrique",
+      "tags": [
+        "science"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “chair” mean?",
+      "options": [
+        "ambiguïté",
+        "chaise",
+        "curieux",
+        "obstiné"
+      ],
+      "answer": "chaise",
+      "item_key": "4370339a3c1248b1f4475e97732ad4036f8acf39"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ in",
+      "options": [
+        "attention",
+        "foot",
+        "lay",
+        "leave"
+      ],
+      "answer": "live",
+      "item_key": "ccd241b8b7b0f2745715ae0a0eacbcba95a8199e"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “king” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "c30546e4ea4fad00b1167ddafcf2129992d12c5c"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “journey” mean?",
+      "options": [
+        "ambiguïté",
+        "chaise",
+        "curieux",
+        "obstiné"
+      ],
+      "answer": "voyage",
+      "item_key": "9775b1f80b637679159dff1f0625675d59ede58a"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: as ____ as",
+      "options": [
+        "attention",
+        "foot",
+        "lay",
+        "leave"
+      ],
+      "answer": "soon",
+      "item_key": "86bf5c146b29a01c79de26c28cb4bac03b442ee4"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “farmer” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "53ce9daec5b93e768f86b9932317ff4786c6f36c"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “curious” mean?",
+      "options": [
+        "ambiguïté",
+        "chaise",
+        "curieux",
+        "obstiné"
+      ],
+      "answer": "curieux",
+      "item_key": "1dafc70bd9cccc9bd89bb652900a91a28d10b8a2"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: pay ____ to",
+      "options": [
+        "attention",
+        "foot",
+        "lay",
+        "leave"
+      ],
+      "answer": "attention",
+      "item_key": "425d8a5c0ee4153dcb2912cde1b73a1f653e8b56"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “merchant” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "23ccc7db2f77ca9b53a1481302c1fd46ffdbad9a"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “strategy” mean?",
+      "options": [
+        "ambiguïté",
+        "chaise",
+        "curieux",
+        "obstiné"
+      ],
+      "answer": "stratégie",
+      "item_key": "abb7081b5a63d07a1915fdaf0e96e394ac387429"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: put ____ foot in it",
+      "options": [
+        "attention",
+        "foot",
+        "lay",
+        "leave"
+      ],
+      "answer": "your",
+      "item_key": "4171327d2b8747de4a04818157601b2acf2e2a33"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “monarchy” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Early modern",
+      "item_key": "4c893cdb8140287415db99e854db85ab7233f9e0"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “ambiguity” mean?",
+      "options": [
+        "ambiguïté",
+        "chaise",
+        "curieux",
+        "obstiné"
+      ],
+      "answer": "ambiguïté",
+      "item_key": "f56ab01d3364c86aace09dd0c9fc9aad816cf8ec"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: leave no stone ____",
+      "options": [
+        "attention",
+        "foot",
+        "lay",
+        "leave"
+      ],
+      "answer": "unturned",
+      "item_key": "eee9b1caff54797f026289cda5045072a7f1d283"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “annals” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "373724d5ac21a36db0319fbdfd54cd26d391d6be"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “obdurate” mean?",
+      "options": [
+        "ambiguïté",
+        "chaise",
+        "curieux",
+        "obstiné"
+      ],
+      "answer": "obstiné",
+      "item_key": "3ed0a19f11d46c02b3531be435e558464c2add31"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: lay ____ to",
+      "options": [
+        "attention",
+        "foot",
+        "lay",
+        "leave"
+      ],
+      "answer": "waste",
+      "item_key": "3ce969a4cdfca6bf3ea6a9260097f8220013ca71"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “historiometric” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Contemporary",
+      "item_key": "4017f8cf4f5df169875b2e422e9b36558423a4f5"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "adjacent": 2
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-04.json"
+  }
+}

@@ -1,0 +1,454 @@
+{
+  "A1": {
+    "date": "2026-12-04",
+    "level": "A1",
+    "word": {
+      "text": "chair",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/tʃeər/",
+      "meaning": "a seat for one person",
+      "meaning_fr": "chaise",
+      "example": "Please take a chair.",
+      "anki_answer": "chaise",
+      "tags": [
+        "home"
+      ],
+      "key": "4370339a3c1248b1f4475e97732ad4036f8acf39",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/t͡ʃɛə(ɹ)/",
+        "definitions": [
+          "An item of furniture used to sit on or in, comprising a seat, legs, back, and sometimes arm rests, for use by one person. Compare stool, couch, sofa, settee, loveseat and bench.",
+          "The seating position of a particular musician in an orchestra.",
+          "An iron block used on railways to support the rails and secure them to the sleepers, and similar devices.",
+          "One of two possible conformers of cyclohexane rings (the other being boat), shaped roughly like a chair."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/chair-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "An item of <a rel=\"mw:WikiLink\" href=\"/wiki/furniture\" title=\"furniture\">furniture</a> used to sit on or in, comprising a <a rel=\"mw:WikiLink\" href=\"/wiki/seat\" title=\"seat\">seat</a>, legs or wheels, back, and sometimes arm rests, for use by one person.",
+          "<span class=\"usage-label-sense\"></span> <span class=\"form-of-definition use-with-mention\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#clipping\" title=\"Appendix:Glossary\">Clipping</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/chairperson#English\" title=\"chairperson\">chairperson</a></i></span></span><link rel=\"mw:PageProp/Category\" href=\"./Category:English_clippings#CHAIR\">.",
+          "<span class=\"usage-label-sense\" about=\"#mwt62\" typeof=\"mw:Transclusion\"></span> The post or position of chairperson.",
+          "<span class=\"usage-label-sense\"></span> The seating position of a particular musician in an orchestra."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "live in",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "have your home in a place",
+      "meaning_fr": "habiter à",
+      "example": "I live in a small town.",
+      "anki_answer": "habiter",
+      "tags": [
+        "home"
+      ],
+      "key": "ccd241b8b7b0f2745715ae0a0eacbcba95a8199e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To reside on the premises of one's employer (used especially of domestic staff such as nannies, cooks, maids, etc.)",
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> <span class=\"use-with-mention\" about=\"#mwt6\" typeof=\"mw:Transclusion\">Used other than figuratively or idiomatically<span typeof=\"mw:Entity\">:</span> <i>see</i> <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/live#English\" title=\"live\">live</a></span>,<span typeof=\"mw:Entity\">‎</span> <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/in#English\" title=\"in\">in</a></span>.</span>"
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "king",
+      "aliases": [
+        "king",
+        "monarch"
+      ],
+      "level": "A1",
+      "meaning": "a man who rules a kingdom",
+      "meaning_fr": "roi",
+      "period": "Middle Ages",
+      "theme": "Politics",
+      "example": "The king lived in a castle.",
+      "tags": [
+        "people"
+      ],
+      "key": "c30546e4ea4fad00b1167ddafcf2129992d12c5c",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-04",
+    "level": "A2",
+    "word": {
+      "text": "journey",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈdʒɜːrni/",
+      "meaning": "the act of travelling somewhere",
+      "meaning_fr": "voyage",
+      "example": "The journey took three hours.",
+      "anki_answer": "voyage",
+      "tags": [
+        "travel"
+      ],
+      "key": "9775b1f80b637679159dff1f0625675d59ede58a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈd͡ʒɜːni/",
+        "definitions": [
+          "A set amount of travelling, seen as a single unit; a discrete trip, a voyage.",
+          "Any process or progression likened to a journey, especially one that involves difficulties or personal development.",
+          "A day.",
+          "A day's travelling; the distance travelled in a day."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/journey-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A set amount of travelling, seen as a single unit; a <a rel=\"mw:WikiLink\" href=\"/wiki/discrete\" title=\"discrete\">discrete</a> <a rel=\"mw:WikiLink\" href=\"/wiki/trip\" title=\"trip\">trip</a>, a <a rel=\"mw:WikiLink\" href=\"/wiki/voyage\" title=\"voyage\">voyage</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt24\" typeof=\"mw:Transclusion\"></span> Any <a rel=\"mw:WikiLink\" href=\"/wiki/process\" title=\"process\">process</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/progression\" title=\"progression\">progression</a> likened to a journey, especially one that involves <a rel=\"mw:WikiLink\" href=\"/wiki/difficulty\" title=\"difficulty\">difficulties</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/personal\" title=\"personal\">personal</a> <a rel=\"mw:WikiLink\" href=\"/wiki/development\" title=\"development\">development</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt29\" typeof=\"mw:Transclusion\"></span> The <a rel=\"mw:WikiLink\" href=\"/wiki/progress\" title=\"progress\">progress</a> of a <a rel=\"mw:WikiLink\" href=\"/wiki/customer\" title=\"customer\">customer</a> through a <a rel=\"mw:WikiLink\" href=\"/wiki/system\" title=\"system\">system</a>, often a computer system.",
+          "<span class=\"usage-label-sense\" about=\"#mwt32\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/day\" title=\"day\">day</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "as soon as",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "immediately when",
+      "meaning_fr": "dès que",
+      "example": "Call me as soon as you arrive.",
+      "anki_answer": "dès que",
+      "tags": [
+        "time"
+      ],
+      "key": "86bf5c146b29a01c79de26c28cb4bac03b442ee4",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"use-with-mention\">Used other than figuratively or idiomatically<span typeof=\"mw:Entity\">:</span> <i>see</i> <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/as#English\" title=\"as\">as</a></span>,<span typeof=\"mw:Entity\">‎</span> <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/soon#English\" title=\"soon\">soon</a></span>.</span>",
+          "At the <a rel=\"mw:WikiLink\" href=\"/wiki/moment\" title=\"moment\">moment</a> when; <a rel=\"mw:WikiLink\" href=\"/wiki/immediately\" title=\"immediately\">immediately</a> (after); <a rel=\"mw:WikiLink\" href=\"/wiki/instantly\" title=\"instantly\">instantly</a>; directly.",
+          "<span class=\"usage-label-sense\"></span> <span class=\"use-with-mention\">Used to indicate that the first action mentioned is as <a rel=\"mw:WikiLink\" href=\"/wiki/likely#English\" title=\"likely\">likely</a> as, or is <a rel=\"mw:WikiLink\" href=\"/wiki/prefer#English\" title=\"prefer\">preferred</a> to, the second action mentioned</span>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "farmer",
+      "aliases": [
+        "farmer",
+        "farmers"
+      ],
+      "level": "A2",
+      "meaning": "a person who works on a farm",
+      "meaning_fr": "agriculteur",
+      "period": "Middle Ages",
+      "theme": "Economy",
+      "example": "The farmer paid taxes on the harvest.",
+      "tags": [
+        "work"
+      ],
+      "key": "53ce9daec5b93e768f86b9932317ff4786c6f36c",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-04",
+    "level": "B1",
+    "word": {
+      "text": "curious",
+      "level": "B1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈkjʊriəs/",
+      "meaning": "wanting to know or learn",
+      "meaning_fr": "curieux",
+      "example": "She is curious about other cultures.",
+      "anki_answer": "curieux",
+      "tags": [
+        "learning"
+      ],
+      "key": "1dafc70bd9cccc9bd89bb652900a91a28d10b8a2",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈkjɔː-/",
+        "definitions": [
+          "Tending to ask questions, or to want to explore or investigate; inquisitive; (with a negative connotation) nosy, prying.",
+          "Caused by curiosity.",
+          "Leading one to ask questions about; somewhat odd, out of the ordinary, or unusual.",
+          "Careful, fastidious, particular; (specifically) demanding a high standard of excellence, difficult to satisfy."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/curious-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/tend#Verb\" title=\"tend\">Tending</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/ask#Verb\" title=\"ask\">ask</a> <a rel=\"mw:WikiLink\" href=\"/wiki/question#Noun\" title=\"question\">questions</a>, or to <a rel=\"mw:WikiLink\" href=\"/wiki/want#Verb\" title=\"want\">want</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/explore\" title=\"explore\">explore</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/investigate\" title=\"investigate\">investigate</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/inquisitive\" title=\"inquisitive\">inquisitive</a>; <span class=\"usage-label-sense\" about=\"#mwt25\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/nosy\" title=\"nosy\">nosy</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/prying#Adjective\" title=\"prying\">prying</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/cause#Verb\" title=\"cause\">Caused</a> by <a rel=\"mw:WikiLink\" href=\"/wiki/curiosity\" title=\"curiosity\">curiosity</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/lead#Verb\" title=\"lead\">Leading</a> one to ask questions about; somewhat <a rel=\"mw:WikiLink\" href=\"/wiki/odd\" title=\"odd\">odd</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/out_of_the_ordinary\" title=\"out of the ordinary\">out of the ordinary</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/unusual\" title=\"unusual\">unusual</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt47\" typeof=\"mw:Transclusion\"></span> <span class=\"form-of-definition use-with-mention\" about=\"#mwt48\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#clipping\" title=\"Appendix:Glossary\">Clipping</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/bi-curious#English\" title=\"bi-curious\">bi-curious</a></i></span></span><link rel=\"mw:PageProp/Category\" href=\"./Category:English_clippings#CURIOUS\" about=\"#mwt48\">."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "pay attention to",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "watch or listen carefully",
+      "meaning_fr": "faire attention à",
+      "example": "Pay attention to the instructions.",
+      "anki_answer": "attention",
+      "tags": [
+        "learning"
+      ],
+      "key": "425d8a5c0ee4153dcb2912cde1b73a1f653e8b56",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "merchant",
+      "aliases": [
+        "merchant",
+        "merchants"
+      ],
+      "level": "B1",
+      "meaning": "a person who buys and sells goods",
+      "meaning_fr": "marchand",
+      "period": "General",
+      "theme": "Economy",
+      "example": "The merchant travelled with silk.",
+      "tags": [
+        "economy"
+      ],
+      "key": "23ccc7db2f77ca9b53a1481302c1fd46ffdbad9a",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-04",
+    "level": "B2",
+    "word": {
+      "text": "strategy",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈstrætədʒi/",
+      "meaning": "a plan for achieving a goal",
+      "meaning_fr": "stratégie",
+      "example": "The company changed its strategy.",
+      "anki_answer": "stratégie",
+      "tags": [
+        "planning"
+      ],
+      "key": "abb7081b5a63d07a1915fdaf0e96e394ac387429",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈstɹætədʒi/",
+        "definitions": [
+          "The science and art of military command as applied to the overall planning and conduct of warfare.",
+          "A plan of action intended to accomplish a specific goal.",
+          "The use of advance planning to succeed in politics or business."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt17\" typeof=\"mw:Transclusion\"></span> The <a rel=\"mw:WikiLink\" href=\"/wiki/science\" title=\"science\">science</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/art\" title=\"art\">art</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/military\" title=\"military\">military</a> <a rel=\"mw:WikiLink\" href=\"/wiki/command\" title=\"command\">command</a> as <a rel=\"mw:WikiLink\" href=\"/wiki/applied\" title=\"applied\">applied</a> to the <a rel=\"mw:WikiLink\" href=\"/wiki/overall\" title=\"overall\">overall</a> <a rel=\"mw:WikiLink\" href=\"/wiki/planning\" title=\"planning\">planning</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/conduct\" title=\"conduct\">conduct</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/warfare\" title=\"warfare\">warfare</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt19\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/plan\" title=\"plan\">plan</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/action\" title=\"action\">action</a> <a rel=\"mw:WikiLink\" href=\"/wiki/intend\" title=\"intend\">intended</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/accomplish\" title=\"accomplish\">accomplish</a> a <a rel=\"mw:WikiLink\" href=\"/wiki/specific\" title=\"specific\">specific</a> <a rel=\"mw:WikiLink\" href=\"/wiki/goal\" title=\"goal\">goal</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> The act of <a rel=\"mw:WikiLink\" href=\"/wiki/strategize\" title=\"strategize\">strategizing</a>; the development of effective strategies."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "put your foot in it",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "say something embarrassing by mistake",
+      "meaning_fr": "faire un gaffe",
+      "example": "I put my foot in it by mentioning her ex.",
+      "anki_answer": "gaffe",
+      "tags": [
+        "mistakes"
+      ],
+      "key": "4171327d2b8747de4a04818157601b2acf2e2a33",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "monarchy",
+      "aliases": [
+        "monarchy",
+        "monarchies"
+      ],
+      "level": "B2",
+      "meaning": "a system ruled by a king or queen",
+      "meaning_fr": "monarchie",
+      "period": "Early modern",
+      "theme": "Politics",
+      "example": "The monarchy lost power in 1789.",
+      "tags": [
+        "politics"
+      ],
+      "key": "4c893cdb8140287415db99e854db85ab7233f9e0",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-04",
+    "level": "C1",
+    "word": {
+      "text": "ambiguity",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˌæmbɪˈɡjuːəti/",
+      "meaning": "the quality of having more than one meaning",
+      "meaning_fr": "ambiguïté",
+      "example": "The wording leaves room for ambiguity.",
+      "anki_answer": "ambiguïté",
+      "tags": [
+        "language"
+      ],
+      "key": "f56ab01d3364c86aace09dd0c9fc9aad816cf8ec",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/æmbɪˈɡjuːɪti/",
+        "definitions": [
+          "Something, particularly words and sentences, that is open to more than one interpretation, explanation or meaning, if that meaning etc cannot be determined from its context.",
+          "The state of being ambiguous."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/ambiguity-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt19\" typeof=\"mw:Transclusion\"></span> The state of being <a rel=\"mw:WikiLink\" href=\"/wiki/ambiguous\" title=\"ambiguous\">ambiguous</a>; the state of leaving room for more than one interpretation.",
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> An instance of this state: <a rel=\"mw:WikiLink\" href=\"/wiki/word\" title=\"word\">words</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/statement\" title=\"statement\">statements</a> that are open to more than one <a rel=\"mw:WikiLink\" href=\"/wiki/interpretation\" title=\"interpretation\">interpretation</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/explanation\" title=\"explanation\">explanation</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/meaning\" title=\"meaning\">meaning</a>, especially if that <a rel=\"mw:WikiLink\" href=\"/wiki/meaning\" title=\"meaning\">meaning</a> cannot be determined from the <a rel=\"mw:WikiLink\" href=\"/wiki/context\" title=\"context\">context</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "leave no stone unturned",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "search thoroughly",
+      "meaning_fr": "ne rien laisser au hasard",
+      "example": "They left no stone unturned in the investigation.",
+      "anki_answer": "recherche complète",
+      "tags": [
+        "search"
+      ],
+      "key": "eee9b1caff54797f026289cda5045072a7f1d283",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/search\" title=\"search\">search</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/investigate\" title=\"investigate\">investigate</a> <a rel=\"mw:WikiLink\" href=\"/wiki/thoroughly\" title=\"thoroughly\">thoroughly</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt8\" typeof=\"mw:Transclusion\"></span> To perform a <a rel=\"mw:WikiLink\" href=\"/wiki/task\" title=\"task\">task</a> carefully and thoroughly, not missing any step."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "annals",
+      "aliases": [
+        "annals"
+      ],
+      "level": "C1",
+      "meaning": "records of events year by year",
+      "meaning_fr": "annales",
+      "period": "Middle Ages",
+      "theme": "Culture",
+      "example": "The annals mention a harsh winter.",
+      "tags": [
+        "culture"
+      ],
+      "key": "373724d5ac21a36db0319fbdfd54cd26d391d6be",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-04",
+    "level": "C2",
+    "word": {
+      "text": "obdurate",
+      "level": "C2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈɑːbdərət/",
+      "meaning": "stubbornly refusing to change",
+      "meaning_fr": "obstiné",
+      "example": "He remained obdurate despite the evidence.",
+      "anki_answer": "obstiné",
+      "tags": [
+        "character"
+      ],
+      "key": "3ed0a19f11d46c02b3531be435e558464c2add31",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/-ət/",
+        "definitions": [
+          "To harden; to obdure.",
+          "Stubbornly persistent, generally in wrongdoing; refusing to reform or repent.",
+          "Physically hardened, toughened.",
+          "Hardened against feeling; hard-hearted."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/obdurate-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/stubbornly\" title=\"stubbornly\">Stubbornly</a> <a rel=\"mw:WikiLink\" href=\"/wiki/persistent\" title=\"persistent\">persistent</a>, generally in <a rel=\"mw:WikiLink\" href=\"/wiki/wrongdoing\" title=\"wrongdoing\">wrongdoing</a>; refusing to reform or repent.",
+          "<span class=\"usage-label-sense\" about=\"#mwt31\" typeof=\"mw:Transclusion\"></span> Physically <a rel=\"mw:WikiLink\" href=\"/wiki/harden\" title=\"harden\">hardened</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/toughen\" title=\"toughen\">toughened</a>.",
+          "Hardened against feeling; hard-hearted.",
+          "<span class=\"usage-label-sense\" about=\"#mwt96\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/harden\" title=\"harden\">harden</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/obdure\" title=\"obdure\">obdure</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt97\">.mw-parser-output .defdate{font-size:smaller}</style>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "lay waste to",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "destroy completely",
+      "meaning_fr": "ravager",
+      "example": "The storm laid waste to the coast.",
+      "anki_answer": "ravager",
+      "tags": [
+        "destruction"
+      ],
+      "key": "3ce969a4cdfca6bf3ea6a9260097f8220013ca71",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "historiometric",
+      "aliases": [
+        "historiometric"
+      ],
+      "level": "C2",
+      "meaning": "using quantitative methods to study history",
+      "meaning_fr": "historiométrique",
+      "period": "Contemporary",
+      "theme": "Science",
+      "example": "The historiometric study counted royal decrees.",
+      "tags": [
+        "science"
+      ],
+      "key": "4017f8cf4f5df169875b2e422e9b36558423a4f5",
+      "kind": "history"
+    }
+  }
+}

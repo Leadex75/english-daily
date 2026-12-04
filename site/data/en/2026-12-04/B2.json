@@ -1,0 +1,894 @@
+{
+  "date": "2026-12-04",
+  "lang": "en",
+  "level": "B2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 32,
+        "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+        "source": "The Guardian - World news",
+        "source_id": "guardian_world",
+        "category": "news",
+        "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+        "published_at": "2026-12-04T05:24:32",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 600,
+        "duration_sec": null,
+        "body_text": "Mark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahead of regulations. The prime minister said on Thursday that the previous climate plan, launched after his predecessor Justin Trudeau took office in 2015, “was well intentioned and well-suited to its times”.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "6d30b00dedfdbda63a9e02ce5e175c08a40fde9e",
+        "summary": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahead of regulations. The prime minister said on Thursday that the previous climate plan, launched after his predecessor Justin Trudeau took office in 2015, “was well intentioned and well-suited to its times”.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects — The Guardian - World news",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/world/rss",
+        "reading_time_min": 3
+      },
+      "audio": {
+        "id": 3,
+        "title": "12am ET, December 04 | The latest headlines from NPR",
+        "source": "NPR News Now",
+        "source_id": "npr_news_now",
+        "category": "news",
+        "url": "",
+        "published_at": "2026-12-04T05:09:36",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 23,
+        "duration_sec": 280,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/df16fe7e-6ad3-41cc-ba52-50672619ac16/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_36c3b216999ce33c8965c12e772db975_5057339.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=df16fe7e-6ad3-41cc-ba52-50672619ac16&feed=O9WlY7a5&t=podcast&e=nx-s1-20261204-0000-long&p=500005&d=280&size=4586729&hash_redirect=1&x-total-bytes=5057339&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_337__2ccfc5cedf94d0658a1e2507b69910191bf24e05",
+        "description": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "e015a3ca3decd7b89a3ea4ba5a321072f0d7839e",
+        "summary": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "12am ET, December 04 | The latest headlines from NPR — NPR News Now",
+        "duration_formatted": "4:40",
+        "source_url": "https://feeds.npr.org/500005/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": {
+        "id": 49,
+        "title": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way",
+        "source": "The Guardian - Science",
+        "source_id": "guardian_science",
+        "category": "culture",
+        "url": "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way",
+        "published_at": "2026-12-02T09:00:26",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 578,
+        "duration_sec": null,
+        "body_text": "Astronomers have discovered dozens of dormant black holes and thousands of potential planets in more than a trillion observations of the Milky Way by the European Space Agency’s flagship Gaia space telescope.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "f8f2988abc2778d84480a5dde6c0fa390c5b6dff",
+        "summary": "Finds of European mission include thousands of potential planets and nearest black hole to Earth – with more to come Astronomers have discovered dozens of dormant black holes and thousands of potential planets in more than a trillion observations of the Milky Way by the European Space Agency’s flagship Gaia space telescope. The record-breaking mission studied 2.8bn stars and other celestial objects in the galaxy and beyond to produce a “goldmine” of information that researchers will pore over for decades to come. The data, more than 400 terabytes worth, was released on Wednesday.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way — The Guardian - Science",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/science/rss",
+        "reading_time_min": 3
+      },
+      "audio": {
+        "id": 1095835721,
+        "title": "Princess of Mars - Chapter 01",
+        "source": "LibriVox (culture)",
+        "source_id": "librivox_culture",
+        "category": "culture",
+        "url": "https://librivox.org/a-princess-of-mars-by-edgar-rice-burroughs/",
+        "published_at": "2026-11-29T13:59:56",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 76,
+        "duration_sec": 1005,
+        "body_text": null,
+        "audio_url": "https://www.archive.org/download/princess_of_mars_librivox/princess_of_mars_01_burroughs_64kb.mp3",
+        "description": "Princess of Mars by . Part One of Edgar Rice Burroughs’s Mars-Series. Easy, swank, pulp read about an omnipotent gentleman teleported to Mars, finding an outlandish society of ape-, tree- and lizardmen, red-, white-, yellowmen, brains on legs, strange bastions and curious apparatuses, where the strongest survives and women are needy beauties to be saved. How can something be so platitudinous and a",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "ec34816a39d99d371da83fa0dffcdc2f4f11418b",
+        "summary": "Princess of Mars by . Part One of Edgar Rice Burroughs’s Mars-Series. Easy, swank, pulp read about an omnipotent gentleman teleported to Mars, finding an outlandish society of ape-, tree- and lizardmen, red-, white-, yellowmen, brains on legs, strange bastions and curious apparatuses, where the strongest survives and women are needy beauties to be saved. How can something be so platitudinous and a",
+        "origin": "reserve",
+        "badges": [
+          "Reserve · LibriVox (culture)"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Princess of Mars - Chapter 01 — LibriVox (culture)",
+        "duration_formatted": "16:45",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": {
+        "id": 57,
+        "title": "Britain's lost medieval beasts",
+        "source": "HistoryExtra podcast",
+        "source_id": "historyextra",
+        "category": "history",
+        "url": "",
+        "published_at": "2026-12-04T00:00:00",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "C1",
+        "word_count": 217,
+        "duration_sec": 2065,
+        "body_text": null,
+        "audio_url": "https://dcs-cached.megaphone.fm/NSR8186164558.mp3?key=6dba6a4c215beb0606e74ac471db89ad&request_event_id=79b05373-8304-4541-aae2-b803dc4e6955&session_id=79b05373-8304-4541-aae2-b803dc4e6955&timetoken=1796370332_AA861A6AD98E84B8196C1AE018D6529C",
+        "description": "Britain was once home to wildflowers and wildlife that have since vanished from its landscapes – from darnel and great auks to wolves, cranes and enormous whales. Speaking to Emily Briffett, Lee Raye explores the stories told about its lost species, how they shaped Britain’s cultural imagination, and what these tales can tell us about changing attitudes to nature. ----- GO BEYOND THE PODCAST From a lonely tortoise to a butterfly with a royal namesake, Megan Shersby tells the sad and surprising stories behind nine remarkable creatures that have been driven out of existence: https://bit.ly/4yBe6vM ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "9dcbe88ce86236182be3ad3b751a62f0d0333e29",
+        "summary": "Britain was once home to wildflowers and wildlife that have since vanished from its landscapes – from darnel and great auks to wolves, cranes and enormous whales. Speaking to Emily Briffett, Lee Raye explores the stories told about its lost species, how they shaped Britain’s cultural imagination, and what these tales can tell us about changing attitudes to nature. ----- GO BEYOND THE PODCAST From a lonely tortoise to a butterfly with a royal namesake, Megan Shersby tells the sad and surprising stories behind nine remarkable creatures that have been driven out of existence: https://bit.ly/4yBe6vM ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: C1",
+          "Outside preferred window"
+        ],
+        "periods": [
+          "General",
+          "Middle Ages"
+        ],
+        "themes": [
+          "Culture",
+          "Society"
+        ],
+        "history_terms": [
+          {
+            "text": "story",
+            "aliases": [
+              "story",
+              "tales"
+            ],
+            "level": "A1",
+            "meaning": "an account of past events",
+            "meaning_fr": "histoire, récit",
+            "period": "General",
+            "theme": "Culture",
+            "example": "She told us a story about the past.",
+            "tags": [
+              "culture"
+            ]
+          },
+          {
+            "text": "home",
+            "aliases": [
+              "home",
+              "homes"
+            ],
+            "level": "A1",
+            "meaning": "the place where a person lives",
+            "meaning_fr": "foyer",
+            "period": "General",
+            "theme": "Society",
+            "example": "Families returned home after the war.",
+            "tags": [
+              "daily"
+            ]
+          },
+          {
+            "text": "medieval",
+            "aliases": [
+              "medieval",
+              "mediaeval"
+            ],
+            "level": "B1",
+            "meaning": "relating to the Middle Ages",
+            "meaning_fr": "médiéval",
+            "period": "Middle Ages",
+            "theme": "Culture",
+            "example": "The museum has medieval armour.",
+            "tags": [
+              "time"
+            ]
+          }
+        ],
+        "alt_text": "Britain's lost medieval beasts — HistoryExtra podcast",
+        "duration_formatted": "34:25",
+        "source_url": "https://feeds.megaphone.fm/GLT5697813216",
+        "reading_time_min": 0
+      }
+    }
+  },
+  "phrase": {
+    "date": "2026-12-04",
+    "level": "B2",
+    "word": {
+      "text": "strategy",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈstrætədʒi/",
+      "meaning": "a plan for achieving a goal",
+      "meaning_fr": "stratégie",
+      "example": "The company changed its strategy.",
+      "anki_answer": "stratégie",
+      "tags": [
+        "planning"
+      ],
+      "key": "abb7081b5a63d07a1915fdaf0e96e394ac387429",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈstɹætədʒi/",
+        "definitions": [
+          "The science and art of military command as applied to the overall planning and conduct of warfare.",
+          "A plan of action intended to accomplish a specific goal.",
+          "The use of advance planning to succeed in politics or business."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt17\" typeof=\"mw:Transclusion\"></span> The <a rel=\"mw:WikiLink\" href=\"/wiki/science\" title=\"science\">science</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/art\" title=\"art\">art</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/military\" title=\"military\">military</a> <a rel=\"mw:WikiLink\" href=\"/wiki/command\" title=\"command\">command</a> as <a rel=\"mw:WikiLink\" href=\"/wiki/applied\" title=\"applied\">applied</a> to the <a rel=\"mw:WikiLink\" href=\"/wiki/overall\" title=\"overall\">overall</a> <a rel=\"mw:WikiLink\" href=\"/wiki/planning\" title=\"planning\">planning</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/conduct\" title=\"conduct\">conduct</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/warfare\" title=\"warfare\">warfare</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt19\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/plan\" title=\"plan\">plan</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/action\" title=\"action\">action</a> <a rel=\"mw:WikiLink\" href=\"/wiki/intend\" title=\"intend\">intended</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/accomplish\" title=\"accomplish\">accomplish</a> a <a rel=\"mw:WikiLink\" href=\"/wiki/specific\" title=\"specific\">specific</a> <a rel=\"mw:WikiLink\" href=\"/wiki/goal\" title=\"goal\">goal</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> The act of <a rel=\"mw:WikiLink\" href=\"/wiki/strategize\" title=\"strategize\">strategizing</a>; the development of effective strategies."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "put your foot in it",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "say something embarrassing by mistake",
+      "meaning_fr": "faire un gaffe",
+      "example": "I put my foot in it by mentioning her ex.",
+      "anki_answer": "gaffe",
+      "tags": [
+        "mistakes"
+      ],
+      "key": "4171327d2b8747de4a04818157601b2acf2e2a33",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "monarchy",
+      "aliases": [
+        "monarchy",
+        "monarchies"
+      ],
+      "level": "B2",
+      "meaning": "a system ruled by a king or queen",
+      "meaning_fr": "monarchie",
+      "period": "Early modern",
+      "theme": "Politics",
+      "example": "The monarchy lost power in 1789.",
+      "tags": [
+        "politics"
+      ],
+      "key": "4c893cdb8140287415db99e854db85ab7233f9e0",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "4370339a3c1248b1f4475e97732ad4036f8acf39",
+      "kind": "word",
+      "level": "A1",
+      "text": "chair",
+      "meaning": "a seat for one person",
+      "meaning_fr": "chaise",
+      "example": "Please take a chair.",
+      "phonetic": "/tʃeər/",
+      "anki_answer": "chaise",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "ccd241b8b7b0f2745715ae0a0eacbcba95a8199e",
+      "kind": "expression",
+      "level": "A1",
+      "text": "live in",
+      "meaning": "have your home in a place",
+      "meaning_fr": "habiter à",
+      "example": "I live in a small town.",
+      "phonetic": "",
+      "anki_answer": "habiter",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "c30546e4ea4fad00b1167ddafcf2129992d12c5c",
+      "kind": "history",
+      "level": "A1",
+      "text": "king",
+      "meaning": "a man who rules a kingdom",
+      "meaning_fr": "roi",
+      "example": "The king lived in a castle.",
+      "phonetic": "",
+      "anki_answer": "roi",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "key": "9775b1f80b637679159dff1f0625675d59ede58a",
+      "kind": "word",
+      "level": "A2",
+      "text": "journey",
+      "meaning": "the act of travelling somewhere",
+      "meaning_fr": "voyage",
+      "example": "The journey took three hours.",
+      "phonetic": "/ˈdʒɜːrni/",
+      "anki_answer": "voyage",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "key": "86bf5c146b29a01c79de26c28cb4bac03b442ee4",
+      "kind": "expression",
+      "level": "A2",
+      "text": "as soon as",
+      "meaning": "immediately when",
+      "meaning_fr": "dès que",
+      "example": "Call me as soon as you arrive.",
+      "phonetic": "",
+      "anki_answer": "dès que",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "53ce9daec5b93e768f86b9932317ff4786c6f36c",
+      "kind": "history",
+      "level": "A2",
+      "text": "farmer",
+      "meaning": "a person who works on a farm",
+      "meaning_fr": "agriculteur",
+      "example": "The farmer paid taxes on the harvest.",
+      "phonetic": "",
+      "anki_answer": "agriculteur",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "1dafc70bd9cccc9bd89bb652900a91a28d10b8a2",
+      "kind": "word",
+      "level": "B1",
+      "text": "curious",
+      "meaning": "wanting to know or learn",
+      "meaning_fr": "curieux",
+      "example": "She is curious about other cultures.",
+      "phonetic": "/ˈkjʊriəs/",
+      "anki_answer": "curieux",
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "key": "425d8a5c0ee4153dcb2912cde1b73a1f653e8b56",
+      "kind": "expression",
+      "level": "B1",
+      "text": "pay attention to",
+      "meaning": "watch or listen carefully",
+      "meaning_fr": "faire attention à",
+      "example": "Pay attention to the instructions.",
+      "phonetic": "",
+      "anki_answer": "attention",
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "key": "23ccc7db2f77ca9b53a1481302c1fd46ffdbad9a",
+      "kind": "history",
+      "level": "B1",
+      "text": "merchant",
+      "meaning": "a person who buys and sells goods",
+      "meaning_fr": "marchand",
+      "example": "The merchant travelled with silk.",
+      "phonetic": "",
+      "anki_answer": "marchand",
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "key": "abb7081b5a63d07a1915fdaf0e96e394ac387429",
+      "kind": "word",
+      "level": "B2",
+      "text": "strategy",
+      "meaning": "a plan for achieving a goal",
+      "meaning_fr": "stratégie",
+      "example": "The company changed its strategy.",
+      "phonetic": "/ˈstrætədʒi/",
+      "anki_answer": "stratégie",
+      "tags": [
+        "planning"
+      ]
+    },
+    {
+      "key": "4171327d2b8747de4a04818157601b2acf2e2a33",
+      "kind": "expression",
+      "level": "B2",
+      "text": "put your foot in it",
+      "meaning": "say something embarrassing by mistake",
+      "meaning_fr": "faire un gaffe",
+      "example": "I put my foot in it by mentioning her ex.",
+      "phonetic": "",
+      "anki_answer": "gaffe",
+      "tags": [
+        "mistakes"
+      ]
+    },
+    {
+      "key": "4c893cdb8140287415db99e854db85ab7233f9e0",
+      "kind": "history",
+      "level": "B2",
+      "text": "monarchy",
+      "meaning": "a system ruled by a king or queen",
+      "meaning_fr": "monarchie",
+      "example": "The monarchy lost power in 1789.",
+      "phonetic": "",
+      "anki_answer": "monarchie",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "f56ab01d3364c86aace09dd0c9fc9aad816cf8ec",
+      "kind": "word",
+      "level": "C1",
+      "text": "ambiguity",
+      "meaning": "the quality of having more than one meaning",
+      "meaning_fr": "ambiguïté",
+      "example": "The wording leaves room for ambiguity.",
+      "phonetic": "/ˌæmbɪˈɡjuːəti/",
+      "anki_answer": "ambiguïté",
+      "tags": [
+        "language"
+      ]
+    },
+    {
+      "key": "eee9b1caff54797f026289cda5045072a7f1d283",
+      "kind": "expression",
+      "level": "C1",
+      "text": "leave no stone unturned",
+      "meaning": "search thoroughly",
+      "meaning_fr": "ne rien laisser au hasard",
+      "example": "They left no stone unturned in the investigation.",
+      "phonetic": "",
+      "anki_answer": "recherche complète",
+      "tags": [
+        "search"
+      ]
+    },
+    {
+      "key": "373724d5ac21a36db0319fbdfd54cd26d391d6be",
+      "kind": "history",
+      "level": "C1",
+      "text": "annals",
+      "meaning": "records of events year by year",
+      "meaning_fr": "annales",
+      "example": "The annals mention a harsh winter.",
+      "phonetic": "",
+      "anki_answer": "annales",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "key": "3ed0a19f11d46c02b3531be435e558464c2add31",
+      "kind": "word",
+      "level": "C2",
+      "text": "obdurate",
+      "meaning": "stubbornly refusing to change",
+      "meaning_fr": "obstiné",
+      "example": "He remained obdurate despite the evidence.",
+      "phonetic": "/ˈɑːbdərət/",
+      "anki_answer": "obstiné",
+      "tags": [
+        "character"
+      ]
+    },
+    {
+      "key": "3ce969a4cdfca6bf3ea6a9260097f8220013ca71",
+      "kind": "expression",
+      "level": "C2",
+      "text": "lay waste to",
+      "meaning": "destroy completely",
+      "meaning_fr": "ravager",
+      "example": "The storm laid waste to the coast.",
+      "phonetic": "",
+      "anki_answer": "ravager",
+      "tags": [
+        "destruction"
+      ]
+    },
+    {
+      "key": "4017f8cf4f5df169875b2e422e9b36558423a4f5",
+      "kind": "history",
+      "level": "C2",
+      "text": "historiometric",
+      "meaning": "using quantitative methods to study history",
+      "meaning_fr": "historiométrique",
+      "example": "The historiometric study counted royal decrees.",
+      "phonetic": "",
+      "anki_answer": "historiométrique",
+      "tags": [
+        "science"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “chair” mean?",
+      "options": [
+        "ambiguïté",
+        "chaise",
+        "curieux",
+        "obstiné"
+      ],
+      "answer": "chaise",
+      "item_key": "4370339a3c1248b1f4475e97732ad4036f8acf39"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ in",
+      "options": [
+        "attention",
+        "foot",
+        "lay",
+        "leave"
+      ],
+      "answer": "live",
+      "item_key": "ccd241b8b7b0f2745715ae0a0eacbcba95a8199e"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “king” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "c30546e4ea4fad00b1167ddafcf2129992d12c5c"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “journey” mean?",
+      "options": [
+        "ambiguïté",
+        "chaise",
+        "curieux",
+        "obstiné"
+      ],
+      "answer": "voyage",
+      "item_key": "9775b1f80b637679159dff1f0625675d59ede58a"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: as ____ as",
+      "options": [
+        "attention",
+        "foot",
+        "lay",
+        "leave"
+      ],
+      "answer": "soon",
+      "item_key": "86bf5c146b29a01c79de26c28cb4bac03b442ee4"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “farmer” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "53ce9daec5b93e768f86b9932317ff4786c6f36c"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “curious” mean?",
+      "options": [
+        "ambiguïté",
+        "chaise",
+        "curieux",
+        "obstiné"
+      ],
+      "answer": "curieux",
+      "item_key": "1dafc70bd9cccc9bd89bb652900a91a28d10b8a2"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: pay ____ to",
+      "options": [
+        "attention",
+        "foot",
+        "lay",
+        "leave"
+      ],
+      "answer": "attention",
+      "item_key": "425d8a5c0ee4153dcb2912cde1b73a1f653e8b56"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “merchant” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "23ccc7db2f77ca9b53a1481302c1fd46ffdbad9a"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “strategy” mean?",
+      "options": [
+        "ambiguïté",
+        "chaise",
+        "curieux",
+        "obstiné"
+      ],
+      "answer": "stratégie",
+      "item_key": "abb7081b5a63d07a1915fdaf0e96e394ac387429"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: put ____ foot in it",
+      "options": [
+        "attention",
+        "foot",
+        "lay",
+        "leave"
+      ],
+      "answer": "your",
+      "item_key": "4171327d2b8747de4a04818157601b2acf2e2a33"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “monarchy” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Early modern",
+      "item_key": "4c893cdb8140287415db99e854db85ab7233f9e0"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “ambiguity” mean?",
+      "options": [
+        "ambiguïté",
+        "chaise",
+        "curieux",
+        "obstiné"
+      ],
+      "answer": "ambiguïté",
+      "item_key": "f56ab01d3364c86aace09dd0c9fc9aad816cf8ec"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: leave no stone ____",
+      "options": [
+        "attention",
+        "foot",
+        "lay",
+        "leave"
+      ],
+      "answer": "unturned",
+      "item_key": "eee9b1caff54797f026289cda5045072a7f1d283"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “annals” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "373724d5ac21a36db0319fbdfd54cd26d391d6be"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “obdurate” mean?",
+      "options": [
+        "ambiguïté",
+        "chaise",
+        "curieux",
+        "obstiné"
+      ],
+      "answer": "obstiné",
+      "item_key": "3ed0a19f11d46c02b3531be435e558464c2add31"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: lay ____ to",
+      "options": [
+        "attention",
+        "foot",
+        "lay",
+        "leave"
+      ],
+      "answer": "waste",
+      "item_key": "3ce969a4cdfca6bf3ea6a9260097f8220013ca71"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “historiometric” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Contemporary",
+      "item_key": "4017f8cf4f5df169875b2e422e9b36558423a4f5"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 5,
+    "total": 6,
+    "origins": {
+      "reserve": 1,
+      "fresh": 3,
+      "adjacent": 1
+    },
+    "source_count": 5,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [
+      "General",
+      "Middle Ages"
+    ],
+    "history_themes": [
+      "Culture",
+      "Society"
+    ],
+    "search_path": "./data/en/search/2026-12-04.json"
+  }
+}
