@@ -1,0 +1,750 @@
+{
+  "date": "2026-12-05",
+  "lang": "en",
+  "level": "A1",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 1436296534,
+        "title": "Project Gutenberg #113",
+        "source": "Project Gutenberg",
+        "source_id": "gutenberg_text",
+        "category": "culture",
+        "url": "https://www.gutenberg.org/ebooks/113",
+        "published_at": "2026-12-05T14:01:16",
+        "level": "A1",
+        "slot_level": "A1",
+        "source_level": "A2",
+        "word_count": 909,
+        "duration_sec": null,
+        "body_text": "trust you? I trusted Dickon because birds trusted him. Can I trust you—for sure—_for sure?_” she implored. Her face was so solemn that he almost whispered his answer. “Yes—yes!” “Well, Dickon will come to see you tomorrow morning, and he’ll bring his creatures with him.” “Oh! Oh!” Colin cried out in delight. “But that’s not all,” Mary went on, almost pale with solemn excitement. “The rest is better. There is a door into the garden. I found it. It is under the ivy on the wall.” If he had been a strong healthy boy Colin would probably have shouted “Hooray! Hooray! Hooray!” but he was weak and rather hysterical; his eyes grew bigger and bigger and he gasped for breath. “Oh! Mary!” he cried out with a half sob. “Shall I see it? Shall I get into it? Shall I _live_ to get into it?” and he clutched her hands and dragged her toward him. “Of course you’ll see it!” snapped Mary indignantly. “Of course you’ll live to get into it! Don’t be silly!” And she was so un-hysterical and natural and childish that she brought him to his senses and he began to laugh at himself and a few minutes afterward she was sitting on her stool again telling him not what she imagined the secret garden to be like but what it really was, and Colin’s aches and tiredness were forgotten and he was listening enraptured. “It is just what you thought it would be,” he said at last. “It sounds just as if you had really seen it. You know I said that when you told me first.” Mary hesitated about two minutes and then boldly spoke the truth. “I had seen it—and I had been in,” she said. “I found the key and got in weeks ago. But I daren’t tell you—I daren’t because I was so afraid I couldn’t trust you—_for sure!_” CHAPTER XIX. “IT HAS COME!” Of course Dr. Craven had been sent for the morning after Colin had had his tantrum. He was always sent for at once when such a thing occurred and he always found, when he arrived, a white shaken boy lying on his bed, sulky and still so hysterical that he was ready to break into fresh sobbing at the least word. In fact, Dr. Craven dreaded and detested the difficulties of these visits. On this occasion he was away from Misselthwaite Manor until afternoon. “How is he?” he asked Mrs. Medlock rather irritably when he arrived. “He will break a blood-vessel in one of those fits some day. The boy is half insane with hysteria and self-indulgence.” “Well, sir,” answered Mrs. Medlock, “you’ll scarcely believe your eyes when you see him. That plain sour-faced child that’s almost as bad as himself has just bewitched him. How she’s done it there’s no telling. The Lord knows she’s nothing to look at and you scarcely ever hear her speak, but she did what none of us dare do. She just flew at him like a little cat last night, and stamped her feet and ordered him to stop screaming, and somehow she startled him so that he actually did stop, and this afternoon—well just come up and see, sir. It’s past crediting.” The scene which Dr. Craven beheld when he entered his patient’s room was indeed rather astonishing to him. As Mrs. Medlock opened the door he heard laughing and chattering. Colin was on his sofa in his dressing-gown and he was sitting up quite straight looking at a picture in one of the garden books and talking to the plain child who at that moment could scarcely be called plain at all because her face was so glowing with enjoyment. “Those long spires of blue ones—we’ll have a lot of those,” Colin was announcing. “They’re called Del-phin-iums.” “Dickon says they’re larkspurs made big and grand,” cried Mistress Mary. “There are clumps there already.” Then they saw Dr. Craven and stopped. Mary became quite still and Colin looked fretful. “I am sorry to hear you were ill last night, my boy,” Dr. Craven said a trifle nervously. He was rather a nervous man. “I’m better now—much better,” Colin answered, rather like a Rajah. “I’m going out in my chair in a day or two if it is fine. I want some fresh air.” Dr. Craven sat down by him and felt his pulse and looked at him curiously. “It must be a very fine day,” he said, “and you must be very careful not to tire yourself.” “Fresh air won’t tire me,” said the young Rajah. As there had been occasions when this same young gentleman had shrieked aloud with rage and had insisted that fresh air would give him cold and kill him, it is not to be wondered at that his doctor felt somewhat startled. “I thought you did not like fresh air,” he said. “I don’t when I am by myself,” replied the Rajah; “but my cousin is going out with me.” “And the nurse, of course?” suggested Dr. Craven. “No, I will not have the nurse,” so magnificently that Mary could not help remembering how the young native Prince had looked with his diamonds and emeralds and pearls stuck all over him and the great rubies on the small dark hand he had waved to command his servants to approach with salaams and receive his orders.",
+        "audio_url": null,
+        "description": null,
+        "license": "public_domain",
+        "attribution": "Project Gutenberg",
+        "truncated": false,
+        "guid_hash": "200b657418ccd30095a56c563c7d9ec6309c026b",
+        "summary": "trust you? I trusted Dickon because birds trusted him. Can I trust you—for sure—_for sure?_” she implored. Her face was so solemn that he almost whispered his answer. “Yes—yes!” “Well, Dickon will come to see you tomorrow morning, and he’ll bring his creatures with him.” “Oh! Oh!” Colin cried out in delight. “But that’s not all,” Mary went on, almost pale with solemn excitement. “The rest is bette",
+        "origin": "adjacent",
+        "badges": [
+          "Reserve · Project Gutenberg",
+          "Closest level: A2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Project Gutenberg #113 — Project Gutenberg",
+        "duration_formatted": "",
+        "source_url": "https://www.gutenberg.org/cache/epub/",
+        "reading_time_min": 5
+      },
+      "audio": {
+        "id": 1024041246,
+        "title": "Story of Doctor Dolittle - The Second Chapter - Animal Language",
+        "source": "LibriVox (culture)",
+        "source_id": "librivox_culture",
+        "category": "culture",
+        "url": "https://librivox.org/the-story-of-doctor-dolittle-by-hugh-lofting/",
+        "published_at": "2026-12-05T14:01:18",
+        "level": "A1",
+        "slot_level": "A1",
+        "source_level": "A2",
+        "word_count": 109,
+        "duration_sec": 788,
+        "body_text": null,
+        "audio_url": "https://www.archive.org/download/story_of_doctor_dolittle_librivox/doctor_dolittle_02_lofting_64kb.mp3",
+        "description": "Story of Doctor Dolittle by . In The Story of Doctor Dolittle (1920), the first of Hugh Lofting's Doctor Dolittle books, we are introduced to the good doctor who gives up treating people after Polynesia, his parrot, teaches him animal languages. His fame in the animal kingdom spreads throughout the world and soon he sets off to cure a monkey epidemic in Africa, finding all sorts of exciting advent",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "801c5dc2d844beffdd2f5e436ca74dbb89cf9abb",
+        "summary": "Story of Doctor Dolittle by . In The Story of Doctor Dolittle (1920), the first of Hugh Lofting's Doctor Dolittle books, we are introduced to the good doctor who gives up treating people after Polynesia, his parrot, teaches him animal languages. His fame in the animal kingdom spreads throughout the world and soon he sets off to cure a monkey epidemic in Africa, finding all sorts of exciting advent",
+        "origin": "adjacent",
+        "badges": [
+          "Reserve · LibriVox (culture)",
+          "Closest level: A2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Story of Doctor Dolittle - The Second Chapter - Animal Language — LibriVox (culture)",
+        "duration_formatted": "13:08",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-05",
+    "level": "A1",
+    "word": {
+      "text": "apple",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈæpl/",
+      "meaning": "a round fruit with red or green skin",
+      "meaning_fr": "pomme",
+      "example": "She ate an apple after lunch.",
+      "anki_answer": "pomme",
+      "tags": [
+        "food"
+      ],
+      "key": "bc06a89022c740d410cc15a21325bd26d29ec10b",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈæp.əl/",
+        "definitions": [
+          "A common, round fruit produced by the tree Malus domestica, cultivated in temperate climates.",
+          "Any of various tree-borne fruits or vegetables especially considered as resembling an apple; also (with qualifying words) used to form the names of other specific fruits such as custard apple, rose apple, thorn apple etc.",
+          "The fruit of the Tree of Knowledge, eaten by Adam and Eve according to post-Biblical Christian tradition; the forbidden fruit.",
+          "A tree of the genus Malus, especially one cultivated for its edible fruit; the apple tree."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/apple-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/common#Adjective\" title=\"common\">common</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/firm#Adjective\" title=\"firm\">firm</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/round#Adjective\" title=\"round\">round</a> <a rel=\"mw:WikiLink\" href=\"/wiki/fruit#Noun\" title=\"fruit\">fruit</a> <a rel=\"mw:WikiLink\" href=\"/wiki/produce#Verb\" title=\"produce\">produced</a> by a <a rel=\"mw:WikiLink\" href=\"/wiki/tree#Noun\" title=\"tree\">tree</a> of the <a rel=\"mw:WikiLink\" href=\"/wiki/genus\" title=\"genus\">genus</a> <span class=\"biota\" about=\"#mwt103\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Malus#Translingual\" title=\"Malus\"><i>Malus</i></a></span>.",
+          "The fruit of the tree <span class=\"biota\"><a rel=\"mw:WikiLink\" href=\"/wiki/Malus_domestica#Translingual\" title=\"Malus domestica\"><i>Malus domestica</i></a></span>, chiefly with a <a rel=\"mw:WikiLink\" href=\"/wiki/green#Adjective\" title=\"green\">green</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/red#Adjective\" title=\"red\">red</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/yellow#Adjective\" title=\"yellow\">yellow</a> <a rel=\"mw:WikiLink\" href=\"/wiki/skin#Noun\" title=\"skin\">skin</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/cultivate\" title=\"cultivate\">cultivated</a> in <a rel=\"mw:WikiLink\" href=\"/wiki/temperate#Adjective\" title=\"temperate\">temperate</a> <a rel=\"mw:WikiLink\" href=\"/wiki/climate#Noun\" title=\"climate\">climates</a> for <a rel=\"mw:WikiLink\" href=\"/wiki/cidermaking\" title=\"cidermaking\">cidermaking</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/cooking#Noun\" title=\"cooking\">cooking</a>, and <a rel=\"mw:WikiLink\" href=\"/wiki/eating#Noun\" title=\"eating\">eating</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles\" about=\"#mwt108\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "<i>Often with a <a rel=\"mw:WikiLink\" href=\"/wiki/qualify\" title=\"qualify\">qualifying</a> <a rel=\"mw:WikiLink\" href=\"/wiki/word#Noun\" title=\"word\">word</a></i>: any fruit or <a rel=\"mw:WikiLink\" href=\"/wiki/vegetable#Noun\" title=\"vegetable\">vegetable</a>, or any other <a rel=\"mw:WikiLink\" href=\"/wiki/thing\" title=\"thing\">thing</a> (such as a <a rel=\"mw:WikiLink\" href=\"/wiki/cone#Noun\" title=\"cone\">cone</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/gall#Noun\" title=\"gall\">gall</a>) produced by a <a rel=\"mw:WikiLink\" href=\"/wiki/plant#Noun\" title=\"plant\">plant</a>, especially if from a tree and similar to the fruit of <span class=\"biota\" about=\"#mwt116\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Malus_domestica#Translingual\" title=\"Malus domestica\"><i>Malus domestica</i></a></span> <i>(<a rel=\"mw:WikiLink\" href=\"/wiki/apple#English:_Q89\" about=\"#mwt117\" typeof=\"mw:Transclusion\" class=\"mw-selflink-fragment\">noun sense<span typeof=\"mw:Entity\">&nbsp;</span>1.1</a>)</i>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt118\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "Something which <a rel=\"mw:WikiLink\" href=\"/wiki/resemble\" title=\"resemble\">resembles</a> the fruit of <span class=\"biota\" about=\"#mwt132\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Malus_domestica#Translingual\" title=\"Malus domestica\"><i>Malus domestica</i></a></span> <i>(<a rel=\"mw:WikiLink\" href=\"/wiki/apple#English:_Q89\" about=\"#mwt133\" typeof=\"mw:Transclusion\" class=\"mw-selflink-fragment\">noun sense<span typeof=\"mw:Entity\">&nbsp;</span>1.1</a>)</i> in <a rel=\"mw:WikiLink\" href=\"/wiki/shape#Noun\" title=\"shape\">shape</a> (such as a <a rel=\"mw:WikiLink\" href=\"/wiki/ball#Noun\" title=\"ball\">ball</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/breast#Noun\" title=\"breast\">breast</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/globe#Noun\" title=\"globe\">globe</a>) or <a rel=\"mw:WikiLink\" href=\"/wiki/color#Noun\" title=\"color\">colour</a>.\n\n<ol><li><span class=\"form-of-definition use-with-mention\" about=\"#mwt141\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#ellipsis\" title=\"Appendix:Glossary\">Ellipsis</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/Adam's_apple#English\" title=\"Adam's apple\">Adam's apple</a></i> <span class=\"mention-gloss-paren annotation-paren\">(</span><span class=\"mention-gloss-double-quote\">“</span><span class=\"mention-gloss\">the lump in the throat, usually more <a rel=\"mw:WikiLink\" href=\"/wiki/noticeable\" title=\"noticeable\">noticeable</a> in men than in women; the <a rel=\"mw:WikiLink\" href=\"/wiki/laryngeal_prominence\" title=\"laryngeal prominence\">laryngeal prominence</a></span><span class=\"mention-gloss-double-quote\">”</span><span class=\"mention-gloss-paren annotation-paren\">)</span></span></span><link rel=\"mw:PageProp/Category\" href=\"./Category:English_ellipses#APPLE\" about=\"#mwt141\">.\n</li>\n<li><span class=\"form-of-definition use-with-mention\" about=\"#mwt148\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#ellipsis\" title=\"Appendix:Glossary\">Ellipsis</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/apple-green#English\" title=\"apple-green\">apple-green</a></i> <span class=\"mention-gloss-paren annotation-paren\">(</span><span class=\"mention-gloss-double-quote\">“</span><span class=\"mention-gloss\">a bright green colour with a light tint of yellow, like that of a <a rel=\"mw:WikiLink\" href=\"/wiki/Granny_Smith\" title=\"Granny Smith\">Granny Smith</a> apple</span><span class=\"mention-gloss-double-quote\">”</span><span class=\"mention-gloss-paren annotation-paren\">)</span></span></span><link rel=\"mw:PageProp/Category\" href=\"./Category:English_ellipses#APPLE\" about=\"#mwt148\">."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "go home",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "return to where you live",
+      "meaning_fr": "rentrer à la maison",
+      "example": "We go home at five.",
+      "anki_answer": "rentrer",
+      "tags": [
+        "home"
+      ],
+      "key": "3d0e605dc1bf8acbe521c2a418db40de3ee2eda7",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt3\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/die\" title=\"die\">die</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To be <a rel=\"mw:WikiLink\" href=\"/wiki/eliminate\" title=\"eliminate\">eliminated</a> in a competition.",
+          "<span class=\"use-with-mention\" about=\"#mwt7\" typeof=\"mw:Transclusion\">Used other than figuratively or idiomatically<span typeof=\"mw:Entity\">:</span> <i>see</i> <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/go#English\" title=\"go\">go</a></span>,<span typeof=\"mw:Entity\">‎</span> <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/home#English\" title=\"home\">home</a></span>.</span> To <a rel=\"mw:WikiLink\" href=\"/wiki/return\" title=\"return\">return</a> to one's <a rel=\"mw:WikiLink\" href=\"/wiki/house\" title=\"house\">house</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "market",
+      "aliases": [
+        "market",
+        "markets"
+      ],
+      "level": "A1",
+      "meaning": "a place where goods are bought and sold",
+      "meaning_fr": "marché",
+      "period": "General",
+      "theme": "Economy",
+      "example": "The market opened at dawn.",
+      "tags": [
+        "economy"
+      ],
+      "key": "391dedbf8d30f038add5c617dfc3e764ce00fd02",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "bc06a89022c740d410cc15a21325bd26d29ec10b",
+      "kind": "word",
+      "level": "A1",
+      "text": "apple",
+      "meaning": "a round fruit with red or green skin",
+      "meaning_fr": "pomme",
+      "example": "She ate an apple after lunch.",
+      "phonetic": "/ˈæpl/",
+      "anki_answer": "pomme",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "key": "3d0e605dc1bf8acbe521c2a418db40de3ee2eda7",
+      "kind": "expression",
+      "level": "A1",
+      "text": "go home",
+      "meaning": "return to where you live",
+      "meaning_fr": "rentrer à la maison",
+      "example": "We go home at five.",
+      "phonetic": "",
+      "anki_answer": "rentrer",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "391dedbf8d30f038add5c617dfc3e764ce00fd02",
+      "kind": "history",
+      "level": "A1",
+      "text": "market",
+      "meaning": "a place where goods are bought and sold",
+      "meaning_fr": "marché",
+      "example": "The market opened at dawn.",
+      "phonetic": "",
+      "anki_answer": "marché",
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "key": "cf2e38a864428ecb6cb29449dfdfca92e6e445dc",
+      "kind": "word",
+      "level": "A2",
+      "text": "strong",
+      "meaning": "having great physical power",
+      "meaning_fr": "fort",
+      "example": "He is strong enough to lift it.",
+      "phonetic": "/strɔːŋ/",
+      "anki_answer": "fort",
+      "tags": [
+        "strength"
+      ]
+    },
+    {
+      "key": "b04905d717b2a07ada8dcfcd2b1bf00fb08a0d92",
+      "kind": "expression",
+      "level": "A2",
+      "text": "find out",
+      "meaning": "discover a fact",
+      "meaning_fr": "découvrir, apprendre",
+      "example": "I want to find out the price.",
+      "phonetic": "",
+      "anki_answer": "découvrir",
+      "tags": [
+        "knowledge"
+      ]
+    },
+    {
+      "key": "5daccdfcf6398082515587660000d768a273577f",
+      "kind": "history",
+      "level": "A2",
+      "text": "empire",
+      "meaning": "a group of lands ruled by one emperor or government",
+      "meaning_fr": "empire",
+      "example": "The empire covered three continents.",
+      "phonetic": "",
+      "anki_answer": "empire",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "37f41b76494c65e96485ad7d2c8cb4f5763c65ab",
+      "kind": "word",
+      "level": "B1",
+      "text": "village",
+      "meaning": "a small community in the countryside",
+      "meaning_fr": "village",
+      "example": "The village has one shop.",
+      "phonetic": "/ˈvɪlɪdʒ/",
+      "anki_answer": "village",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "4a4abb2e0564141d514bc63073b49208ba1a626e",
+      "kind": "expression",
+      "level": "B1",
+      "text": "make the most of",
+      "meaning": "use something as well as possible",
+      "meaning_fr": "profiter pleinement de",
+      "example": "Make the most of your holiday.",
+      "phonetic": "",
+      "anki_answer": "profiter pleinement",
+      "tags": [
+        "value"
+      ]
+    },
+    {
+      "key": "e79b9d7dd17887ccf1212961299fdc832c8188c2",
+      "kind": "history",
+      "level": "B1",
+      "text": "peasant",
+      "meaning": "a farmer who works the land",
+      "meaning_fr": "paysan",
+      "example": "The peasant owed rent to the lord.",
+      "phonetic": "",
+      "anki_answer": "paysan",
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "key": "af8a1c3dabc8f03b3f4ec18d95d7c5db4858e473",
+      "kind": "word",
+      "level": "B2",
+      "text": "challenge",
+      "meaning": "a difficult task or situation",
+      "meaning_fr": "défi",
+      "example": "The job is an interesting challenge.",
+      "phonetic": "/ˈtʃælɪndʒ/",
+      "anki_answer": "défi",
+      "tags": [
+        "difficulty"
+      ]
+    },
+    {
+      "key": "44553b66f1bf3bd6f619d5ddf21767396bd23ab6",
+      "kind": "expression",
+      "level": "B2",
+      "text": "bite the bullet",
+      "meaning": "do something difficult but necessary",
+      "meaning_fr": "prendre son courage à deux mains",
+      "example": "We bit the bullet and paid the bill.",
+      "phonetic": "",
+      "anki_answer": "courage, payer",
+      "tags": [
+        "difficulty"
+      ]
+    },
+    {
+      "key": "cc4937058c97086043354e6966a063f40c263dda",
+      "kind": "history",
+      "level": "B2",
+      "text": "independence",
+      "meaning": "the state of governing oneself",
+      "meaning_fr": "indépendance",
+      "example": "Independence came after a long struggle.",
+      "phonetic": "",
+      "anki_answer": "indépendance",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "115c747a4768a42001f31f05b4fc77949ce30016",
+      "kind": "word",
+      "level": "C1",
+      "text": "scrupulous",
+      "meaning": "very careful to do what is correct",
+      "meaning_fr": "scrupuleux",
+      "example": "She is scrupulous about checking sources.",
+      "phonetic": "/ˈskruːpjələs/",
+      "anki_answer": "scrupuleux",
+      "tags": [
+        "care"
+      ]
+    },
+    {
+      "key": "c4bbe8c0befffcf1cde410f9b3b8f1c6184340b1",
+      "kind": "expression",
+      "level": "C1",
+      "text": "see the writing on the wall",
+      "meaning": "recognise that failure is coming",
+      "meaning_fr": "voir l'écriture sur le mur",
+      "example": "They saw the writing on the wall and sold the shop.",
+      "phonetic": "",
+      "anki_answer": "écriture mur",
+      "tags": [
+        "warning"
+      ]
+    },
+    {
+      "key": "c2a3b22148acde072a97969c0c71ee397233994b",
+      "kind": "history",
+      "level": "C1",
+      "text": "vassal",
+      "meaning": "a holder of land owing service to a lord",
+      "meaning_fr": "vassal",
+      "example": "Each vassal owed military service.",
+      "phonetic": "",
+      "anki_answer": "vassal",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "f7127ceb720840dc3786dd5cfa8f95f800f9be75",
+      "kind": "word",
+      "level": "C2",
+      "text": "privation",
+      "meaning": "the state of lacking basic comforts",
+      "meaning_fr": "privation",
+      "example": "The refugees endured years of privation.",
+      "phonetic": "/praɪˈveɪʃn/",
+      "anki_answer": "privation",
+      "tags": [
+        "hardship"
+      ]
+    },
+    {
+      "key": "2f3326d36d9ef78f952831bcb4b9f53c4dc1de37",
+      "kind": "expression",
+      "level": "C2",
+      "text": "wage a war of attrition",
+      "meaning": "fight by wearing the opponent down over time",
+      "meaning_fr": "mener une guerre d'usure",
+      "example": "The campaign became a war of attrition.",
+      "phonetic": "",
+      "anki_answer": "guerre usure",
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "key": "a06ea8888643f503d76a568a8276622d94c21df7",
+      "kind": "history",
+      "level": "C2",
+      "text": "sovereignty",
+      "meaning": "the authority of a state to govern itself",
+      "meaning_fr": "souveraineté",
+      "example": "The treaty recognised national sovereignty.",
+      "phonetic": "",
+      "anki_answer": "souveraineté",
+      "tags": [
+        "law"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “apple” mean?",
+      "options": [
+        "défi",
+        "fort",
+        "pomme",
+        "privation"
+      ],
+      "answer": "pomme",
+      "item_key": "bc06a89022c740d410cc15a21325bd26d29ec10b"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: go ____",
+      "options": [
+        "attrition",
+        "bite",
+        "bullet",
+        "find"
+      ],
+      "answer": "home",
+      "item_key": "3d0e605dc1bf8acbe521c2a418db40de3ee2eda7"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “market” belong to?",
+      "options": [
+        "20th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "391dedbf8d30f038add5c617dfc3e764ce00fd02"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “strong” mean?",
+      "options": [
+        "défi",
+        "fort",
+        "pomme",
+        "privation"
+      ],
+      "answer": "fort",
+      "item_key": "cf2e38a864428ecb6cb29449dfdfca92e6e445dc"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: ____ out",
+      "options": [
+        "attrition",
+        "bite",
+        "bullet",
+        "find"
+      ],
+      "answer": "find",
+      "item_key": "b04905d717b2a07ada8dcfcd2b1bf00fb08a0d92"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “empire” belong to?",
+      "options": [
+        "20th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "5daccdfcf6398082515587660000d768a273577f"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “village” mean?",
+      "options": [
+        "défi",
+        "fort",
+        "pomme",
+        "privation"
+      ],
+      "answer": "village",
+      "item_key": "37f41b76494c65e96485ad7d2c8cb4f5763c65ab"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: make the ____ of",
+      "options": [
+        "attrition",
+        "bite",
+        "bullet",
+        "find"
+      ],
+      "answer": "most",
+      "item_key": "4a4abb2e0564141d514bc63073b49208ba1a626e"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “peasant” belong to?",
+      "options": [
+        "20th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "e79b9d7dd17887ccf1212961299fdc832c8188c2"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “challenge” mean?",
+      "options": [
+        "défi",
+        "fort",
+        "pomme",
+        "privation"
+      ],
+      "answer": "défi",
+      "item_key": "af8a1c3dabc8f03b3f4ec18d95d7c5db4858e473"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: bite the ____",
+      "options": [
+        "attrition",
+        "bite",
+        "bullet",
+        "find"
+      ],
+      "answer": "bullet",
+      "item_key": "44553b66f1bf3bd6f619d5ddf21767396bd23ab6"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “independence” belong to?",
+      "options": [
+        "20th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "20th century",
+      "item_key": "cc4937058c97086043354e6966a063f40c263dda"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “scrupulous” mean?",
+      "options": [
+        "défi",
+        "fort",
+        "pomme",
+        "privation"
+      ],
+      "answer": "scrupuleux",
+      "item_key": "115c747a4768a42001f31f05b4fc77949ce30016"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: see the ____ on the wall",
+      "options": [
+        "attrition",
+        "bite",
+        "bullet",
+        "find"
+      ],
+      "answer": "writing",
+      "item_key": "c4bbe8c0befffcf1cde410f9b3b8f1c6184340b1"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “vassal” belong to?",
+      "options": [
+        "20th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "c2a3b22148acde072a97969c0c71ee397233994b"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “privation” mean?",
+      "options": [
+        "défi",
+        "fort",
+        "pomme",
+        "privation"
+      ],
+      "answer": "privation",
+      "item_key": "f7127ceb720840dc3786dd5cfa8f95f800f9be75"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: wage a war of ____",
+      "options": [
+        "attrition",
+        "bite",
+        "bullet",
+        "find"
+      ],
+      "answer": "attrition",
+      "item_key": "2f3326d36d9ef78f952831bcb4b9f53c4dc1de37"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “sovereignty” belong to?",
+      "options": [
+        "20th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Early modern",
+      "item_key": "a06ea8888643f503d76a568a8276622d94c21df7"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "adjacent": 2
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-05.json"
+  }
+}

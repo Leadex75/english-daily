@@ -1,0 +1,660 @@
+{
+  "date": "2026-12-05",
+  "lang": "es",
+  "level": "A1",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": null
+    },
+    "culture": {
+      "text": null,
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-05",
+    "level": "A1",
+    "word": {
+      "text": "dormir",
+      "level": "A1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/doɾˈmiɾ/",
+      "meaning": "descansar con los ojos cerrados por la noche",
+      "meaning_fr": "dormir",
+      "example": "Los bebés duermen mucho.",
+      "anki_answer": "dormir",
+      "tags": [
+        "diario"
+      ],
+      "key": "bc7e4a42968efb6d3c0b525eb48ecfffe0c61862",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "lo siento",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "se dice para disculparse",
+      "meaning_fr": "désolé",
+      "example": "Lo siento, llegué tarde.",
+      "anki_answer": "lo siento",
+      "tags": [
+        "cortesía"
+      ],
+      "key": "563b1d00c0a8f18869fbdea34f84383a8d5949a5",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "guerrero",
+      "aliases": [
+        "guerrero",
+        "guerreros"
+      ],
+      "level": "A1",
+      "meaning": "una persona que lucha",
+      "meaning_fr": "guerrier",
+      "period": "Edad Media",
+      "theme": "Guerra",
+      "example": "El guerrero protegía la aldea.",
+      "tags": [
+        "guerra"
+      ],
+      "key": "386facd3adf0ec38825f545123d00d6508641dfd",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "bc7e4a42968efb6d3c0b525eb48ecfffe0c61862",
+      "kind": "word",
+      "level": "A1",
+      "text": "dormir",
+      "meaning": "descansar con los ojos cerrados por la noche",
+      "meaning_fr": "dormir",
+      "example": "Los bebés duermen mucho.",
+      "phonetic": "/doɾˈmiɾ/",
+      "anki_answer": "dormir",
+      "tags": [
+        "diario"
+      ]
+    },
+    {
+      "key": "563b1d00c0a8f18869fbdea34f84383a8d5949a5",
+      "kind": "expression",
+      "level": "A1",
+      "text": "lo siento",
+      "meaning": "se dice para disculparse",
+      "meaning_fr": "désolé",
+      "example": "Lo siento, llegué tarde.",
+      "phonetic": "",
+      "anki_answer": "lo siento",
+      "tags": [
+        "cortesía"
+      ]
+    },
+    {
+      "key": "386facd3adf0ec38825f545123d00d6508641dfd",
+      "kind": "history",
+      "level": "A1",
+      "text": "guerrero",
+      "meaning": "una persona que lucha",
+      "meaning_fr": "guerrier",
+      "example": "El guerrero protegía la aldea.",
+      "phonetic": "",
+      "anki_answer": "guerrier",
+      "tags": [
+        "guerra"
+      ]
+    },
+    {
+      "key": "74567133c3bb6d8fa8b0466ed7c0f260f60cc7d4",
+      "kind": "word",
+      "level": "A2",
+      "text": "puente",
+      "meaning": "una estructura que cruza un río o una carretera",
+      "meaning_fr": "pont",
+      "example": "El puente cruza el río.",
+      "phonetic": "/ˈpweɲte/",
+      "anki_answer": "puente",
+      "tags": [
+        "lugares"
+      ]
+    },
+    {
+      "key": "50d732fa04c6f79aa5537be13600386fddb9ea2f",
+      "kind": "expression",
+      "level": "A2",
+      "text": "estar cansado",
+      "meaning": "necesitar descanso",
+      "meaning_fr": "être fatigué",
+      "example": "Estoy cansado después del viaje.",
+      "phonetic": "",
+      "anki_answer": "estar cansado",
+      "tags": [
+        "sentimientos"
+      ]
+    },
+    {
+      "key": "e28e6f40552ce01261098f1fbe928768256049f6",
+      "kind": "history",
+      "level": "A2",
+      "text": "comercio",
+      "meaning": "la compra y venta de productos",
+      "meaning_fr": "commerce",
+      "example": "El comercio unía dos continentes.",
+      "phonetic": "",
+      "anki_answer": "commerce",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "74165018824fa684a17e7a297f1adf331318ca81",
+      "kind": "word",
+      "level": "B1",
+      "text": "vecino",
+      "meaning": "una persona que vive cerca",
+      "meaning_fr": "voisin",
+      "example": "Mi vecino tiene un jardín pequeño.",
+      "phonetic": "/beˈθino/",
+      "anki_answer": "vecino",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "678827b957866d2719f9d311d8f340cccb7362b2",
+      "kind": "expression",
+      "level": "B1",
+      "text": "poner fin a",
+      "meaning": "terminar algo",
+      "meaning_fr": "mettre fin à",
+      "example": "El tratado puso fin a la guerra.",
+      "phonetic": "",
+      "anki_answer": "poner fin a",
+      "tags": [
+        "finalización"
+      ]
+    },
+    {
+      "key": "297fda6b4b680c74be63fcbbf4855685aa4e590f",
+      "kind": "history",
+      "level": "B1",
+      "text": "medieval",
+      "meaning": "relativo a la Edad Media",
+      "meaning_fr": "médiéval",
+      "example": "El museo guarda armaduras medievales.",
+      "phonetic": "",
+      "anki_answer": "médiéval",
+      "tags": [
+        "tiempo"
+      ]
+    },
+    {
+      "key": "853bc1f256441c9d6c4ba3bcf65326bce80ba7ca",
+      "kind": "word",
+      "level": "B2",
+      "text": "arancel",
+      "meaning": "un impuesto sobre productos importados",
+      "meaning_fr": "tarif",
+      "example": "El arancel protegía a los agricultores.",
+      "phonetic": "/aɾanˈθel/",
+      "anki_answer": "arancel",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "7d3f49551c8937e72cca2b7e346a4a010a38c356",
+      "kind": "expression",
+      "level": "B2",
+      "text": "alterar el equilibrio",
+      "meaning": "romper un equilibrio",
+      "meaning_fr": "rompre l'équilibre",
+      "example": "La subida alteró el equilibrio comercial.",
+      "phonetic": "",
+      "anki_answer": "alterar el equilibrio",
+      "tags": [
+        "cambio"
+      ]
+    },
+    {
+      "key": "3d17655bd63c202d882411c83a08ce6ade5c7078",
+      "kind": "history",
+      "level": "B2",
+      "text": "artefacto",
+      "meaning": "un objeto fabricado por una persona",
+      "meaning_fr": "artefact",
+      "example": "El artefacto data del siglo III a. C.",
+      "phonetic": "",
+      "anki_answer": "artefact",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "82c4b1aa53ccc765d43075fd809160bc1260eb45",
+      "kind": "word",
+      "level": "C1",
+      "text": "secularización",
+      "meaning": "el proceso de separar una institución de la religión",
+      "meaning_fr": "laïcisation",
+      "example": "La secularización de la escuela fue gradual.",
+      "phonetic": "/sekuɾaɾiθaˈθjon/",
+      "anki_answer": "secularización",
+      "tags": [
+        "religión"
+      ]
+    },
+    {
+      "key": "a33a597c7e65d99b335837667e06a2b30eca42c5",
+      "kind": "expression",
+      "level": "C1",
+      "text": "reivindicar la soberanía",
+      "meaning": "exigir el reconocimiento de la soberanía",
+      "meaning_fr": "revendiquer la souveraineté",
+      "example": "Reivindicaron la soberanía del territorio.",
+      "phonetic": "",
+      "anki_answer": "reivindicar la soberanía",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "0442b99f899d1bd70964280791bfc10ddcca595f",
+      "kind": "history",
+      "level": "C1",
+      "text": "secularización",
+      "meaning": "el proceso de separar una institución de la religión",
+      "meaning_fr": "laïcisation",
+      "example": "La secularización de la escuela fue lenta.",
+      "phonetic": "",
+      "anki_answer": "laïcisation",
+      "tags": [
+        "religión"
+      ]
+    },
+    {
+      "key": "13e2c6c2336da50336e5e63a1da21be3b9caaa21",
+      "kind": "word",
+      "level": "C2",
+      "text": "legitimismo",
+      "meaning": "el apoyo al derecho tradicional de una dinastía a gobernar",
+      "meaning_fr": "légitimisme",
+      "example": "El legitimismo se opuso al nuevo régimen.",
+      "phonetic": "/leχitiˈmismo/",
+      "anki_answer": "legitimismo",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "cf55e7b332d211d0654f8712217737afd1699059",
+      "kind": "expression",
+      "level": "C2",
+      "text": "articular una periodización",
+      "meaning": "organizar una propuesta de períodos",
+      "meaning_fr": "articuler une périodisation",
+      "example": "Articuló una periodización alternativa.",
+      "phonetic": "",
+      "anki_answer": "articular una periodización",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "6aee7bea4d14b38d6a908d14a11965369f6ac313",
+      "kind": "history",
+      "level": "C2",
+      "text": "ontología",
+      "meaning": "la rama de la filosofía que estudia la existencia",
+      "meaning_fr": "ontologie",
+      "example": "La ontología del pasado cambió con la modernidad.",
+      "phonetic": "",
+      "anki_answer": "ontologie",
+      "tags": [
+        "cultura"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “dormir”?",
+      "options": [
+        "dormir",
+        "laïcisation",
+        "légitimisme",
+        "pont"
+      ],
+      "answer": "dormir",
+      "item_key": "bc7e4a42968efb6d3c0b525eb48ecfffe0c61862"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: lo ____",
+      "options": [
+        "alterar",
+        "articular",
+        "cansado",
+        "equilibrio"
+      ],
+      "answer": "siento",
+      "item_key": "563b1d00c0a8f18869fbdea34f84383a8d5949a5"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “guerrero”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "General"
+      ],
+      "answer": "Edad Media",
+      "item_key": "386facd3adf0ec38825f545123d00d6508641dfd"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “puente”?",
+      "options": [
+        "dormir",
+        "laïcisation",
+        "légitimisme",
+        "pont"
+      ],
+      "answer": "pont",
+      "item_key": "74567133c3bb6d8fa8b0466ed7c0f260f60cc7d4"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: estar ____",
+      "options": [
+        "alterar",
+        "articular",
+        "cansado",
+        "equilibrio"
+      ],
+      "answer": "cansado",
+      "item_key": "50d732fa04c6f79aa5537be13600386fddb9ea2f"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “comercio”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "e28e6f40552ce01261098f1fbe928768256049f6"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “vecino”?",
+      "options": [
+        "dormir",
+        "laïcisation",
+        "légitimisme",
+        "pont"
+      ],
+      "answer": "voisin",
+      "item_key": "74165018824fa684a17e7a297f1adf331318ca81"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: ____ fin a",
+      "options": [
+        "alterar",
+        "articular",
+        "cansado",
+        "equilibrio"
+      ],
+      "answer": "poner",
+      "item_key": "678827b957866d2719f9d311d8f340cccb7362b2"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “medieval”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "General"
+      ],
+      "answer": "Edad Media",
+      "item_key": "297fda6b4b680c74be63fcbbf4855685aa4e590f"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “arancel”?",
+      "options": [
+        "dormir",
+        "laïcisation",
+        "légitimisme",
+        "pont"
+      ],
+      "answer": "tarif",
+      "item_key": "853bc1f256441c9d6c4ba3bcf65326bce80ba7ca"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: alterar el ____",
+      "options": [
+        "alterar",
+        "articular",
+        "cansado",
+        "equilibrio"
+      ],
+      "answer": "equilibrio",
+      "item_key": "7d3f49551c8937e72cca2b7e346a4a010a38c356"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “artefacto”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "General"
+      ],
+      "answer": "Antigüedad",
+      "item_key": "3d17655bd63c202d882411c83a08ce6ade5c7078"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “secularización”?",
+      "options": [
+        "dormir",
+        "laïcisation",
+        "légitimisme",
+        "pont"
+      ],
+      "answer": "laïcisation",
+      "item_key": "82c4b1aa53ccc765d43075fd809160bc1260eb45"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ la soberanía",
+      "options": [
+        "alterar",
+        "articular",
+        "cansado",
+        "equilibrio"
+      ],
+      "answer": "reivindicar",
+      "item_key": "a33a597c7e65d99b335837667e06a2b30eca42c5"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “secularización”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "General"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "0442b99f899d1bd70964280791bfc10ddcca595f"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “legitimismo”?",
+      "options": [
+        "dormir",
+        "laïcisation",
+        "légitimisme",
+        "pont"
+      ],
+      "answer": "légitimisme",
+      "item_key": "13e2c6c2336da50336e5e63a1da21be3b9caaa21"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: articular una ____",
+      "options": [
+        "alterar",
+        "articular",
+        "cansado",
+        "equilibrio"
+      ],
+      "answer": "periodización",
+      "item_key": "cf55e7b332d211d0654f8712217737afd1699059"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “ontología”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "General"
+      ],
+      "answer": "Contemporáneo",
+      "item_key": "6aee7bea4d14b38d6a908d14a11965369f6ac313"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 0,
+    "total": 6,
+    "origins": {},
+    "source_count": 0,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-05.json"
+  }
+}

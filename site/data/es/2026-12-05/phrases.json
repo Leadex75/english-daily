@@ -1,0 +1,350 @@
+{
+  "A1": {
+    "date": "2026-12-05",
+    "level": "A1",
+    "word": {
+      "text": "dormir",
+      "level": "A1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/doɾˈmiɾ/",
+      "meaning": "descansar con los ojos cerrados por la noche",
+      "meaning_fr": "dormir",
+      "example": "Los bebés duermen mucho.",
+      "anki_answer": "dormir",
+      "tags": [
+        "diario"
+      ],
+      "key": "bc7e4a42968efb6d3c0b525eb48ecfffe0c61862",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "lo siento",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "se dice para disculparse",
+      "meaning_fr": "désolé",
+      "example": "Lo siento, llegué tarde.",
+      "anki_answer": "lo siento",
+      "tags": [
+        "cortesía"
+      ],
+      "key": "563b1d00c0a8f18869fbdea34f84383a8d5949a5",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "guerrero",
+      "aliases": [
+        "guerrero",
+        "guerreros"
+      ],
+      "level": "A1",
+      "meaning": "una persona que lucha",
+      "meaning_fr": "guerrier",
+      "period": "Edad Media",
+      "theme": "Guerra",
+      "example": "El guerrero protegía la aldea.",
+      "tags": [
+        "guerra"
+      ],
+      "key": "386facd3adf0ec38825f545123d00d6508641dfd",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-05",
+    "level": "A2",
+    "word": {
+      "text": "puente",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈpweɲte/",
+      "meaning": "una estructura que cruza un río o una carretera",
+      "meaning_fr": "pont",
+      "example": "El puente cruza el río.",
+      "anki_answer": "puente",
+      "tags": [
+        "lugares"
+      ],
+      "key": "74567133c3bb6d8fa8b0466ed7c0f260f60cc7d4",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "estar cansado",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "necesitar descanso",
+      "meaning_fr": "être fatigué",
+      "example": "Estoy cansado después del viaje.",
+      "anki_answer": "estar cansado",
+      "tags": [
+        "sentimientos"
+      ],
+      "key": "50d732fa04c6f79aa5537be13600386fddb9ea2f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "comercio",
+      "aliases": [
+        "comercio",
+        "comercios"
+      ],
+      "level": "A2",
+      "meaning": "la compra y venta de productos",
+      "meaning_fr": "commerce",
+      "period": "General",
+      "theme": "Economía",
+      "example": "El comercio unía dos continentes.",
+      "tags": [
+        "economía"
+      ],
+      "key": "e28e6f40552ce01261098f1fbe928768256049f6",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-05",
+    "level": "B1",
+    "word": {
+      "text": "vecino",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/beˈθino/",
+      "meaning": "una persona que vive cerca",
+      "meaning_fr": "voisin",
+      "example": "Mi vecino tiene un jardín pequeño.",
+      "anki_answer": "vecino",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "74165018824fa684a17e7a297f1adf331318ca81",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "poner fin a",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "terminar algo",
+      "meaning_fr": "mettre fin à",
+      "example": "El tratado puso fin a la guerra.",
+      "anki_answer": "poner fin a",
+      "tags": [
+        "finalización"
+      ],
+      "key": "678827b957866d2719f9d311d8f340cccb7362b2",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "medieval",
+      "aliases": [
+        "medieval",
+        "mediaeval"
+      ],
+      "level": "B1",
+      "meaning": "relativo a la Edad Media",
+      "meaning_fr": "médiéval",
+      "period": "Edad Media",
+      "theme": "Cultura",
+      "example": "El museo guarda armaduras medievales.",
+      "tags": [
+        "tiempo"
+      ],
+      "key": "297fda6b4b680c74be63fcbbf4855685aa4e590f",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-05",
+    "level": "B2",
+    "word": {
+      "text": "arancel",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/aɾanˈθel/",
+      "meaning": "un impuesto sobre productos importados",
+      "meaning_fr": "tarif",
+      "example": "El arancel protegía a los agricultores.",
+      "anki_answer": "arancel",
+      "tags": [
+        "economía"
+      ],
+      "key": "853bc1f256441c9d6c4ba3bcf65326bce80ba7ca",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "alterar el equilibrio",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "romper un equilibrio",
+      "meaning_fr": "rompre l'équilibre",
+      "example": "La subida alteró el equilibrio comercial.",
+      "anki_answer": "alterar el equilibrio",
+      "tags": [
+        "cambio"
+      ],
+      "key": "7d3f49551c8937e72cca2b7e346a4a010a38c356",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "artefacto",
+      "aliases": [
+        "artefacto",
+        "artefactos"
+      ],
+      "level": "B2",
+      "meaning": "un objeto fabricado por una persona",
+      "meaning_fr": "artefact",
+      "period": "Antigüedad",
+      "theme": "Cultura",
+      "example": "El artefacto data del siglo III a. C.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "3d17655bd63c202d882411c83a08ce6ade5c7078",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-05",
+    "level": "C1",
+    "word": {
+      "text": "secularización",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/sekuɾaɾiθaˈθjon/",
+      "meaning": "el proceso de separar una institución de la religión",
+      "meaning_fr": "laïcisation",
+      "example": "La secularización de la escuela fue gradual.",
+      "anki_answer": "secularización",
+      "tags": [
+        "religión"
+      ],
+      "key": "82c4b1aa53ccc765d43075fd809160bc1260eb45",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "reivindicar la soberanía",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "exigir el reconocimiento de la soberanía",
+      "meaning_fr": "revendiquer la souveraineté",
+      "example": "Reivindicaron la soberanía del territorio.",
+      "anki_answer": "reivindicar la soberanía",
+      "tags": [
+        "política"
+      ],
+      "key": "a33a597c7e65d99b335837667e06a2b30eca42c5",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "secularización",
+      "aliases": [
+        "secularización",
+        "secularizacion"
+      ],
+      "level": "C1",
+      "meaning": "el proceso de separar una institución de la religión",
+      "meaning_fr": "laïcisation",
+      "period": "Siglo XIX",
+      "theme": "Religión",
+      "example": "La secularización de la escuela fue lenta.",
+      "tags": [
+        "religión"
+      ],
+      "key": "0442b99f899d1bd70964280791bfc10ddcca595f",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-05",
+    "level": "C2",
+    "word": {
+      "text": "legitimismo",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/leχitiˈmismo/",
+      "meaning": "el apoyo al derecho tradicional de una dinastía a gobernar",
+      "meaning_fr": "légitimisme",
+      "example": "El legitimismo se opuso al nuevo régimen.",
+      "anki_answer": "legitimismo",
+      "tags": [
+        "política"
+      ],
+      "key": "13e2c6c2336da50336e5e63a1da21be3b9caaa21",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "articular una periodización",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "organizar una propuesta de períodos",
+      "meaning_fr": "articuler une périodisation",
+      "example": "Articuló una periodización alternativa.",
+      "anki_answer": "articular una periodización",
+      "tags": [
+        "historia"
+      ],
+      "key": "cf55e7b332d211d0654f8712217737afd1699059",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "ontología",
+      "aliases": [
+        "ontología",
+        "ontologia"
+      ],
+      "level": "C2",
+      "meaning": "la rama de la filosofía que estudia la existencia",
+      "meaning_fr": "ontologie",
+      "period": "Contemporáneo",
+      "theme": "Cultura",
+      "example": "La ontología del pasado cambió con la modernidad.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "6aee7bea4d14b38d6a908d14a11965369f6ac313",
+      "kind": "history"
+    }
+  }
+}

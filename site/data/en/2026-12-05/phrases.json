@@ -1,0 +1,471 @@
+{
+  "A1": {
+    "date": "2026-12-05",
+    "level": "A1",
+    "word": {
+      "text": "apple",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈæpl/",
+      "meaning": "a round fruit with red or green skin",
+      "meaning_fr": "pomme",
+      "example": "She ate an apple after lunch.",
+      "anki_answer": "pomme",
+      "tags": [
+        "food"
+      ],
+      "key": "bc06a89022c740d410cc15a21325bd26d29ec10b",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈæp.əl/",
+        "definitions": [
+          "A common, round fruit produced by the tree Malus domestica, cultivated in temperate climates.",
+          "Any of various tree-borne fruits or vegetables especially considered as resembling an apple; also (with qualifying words) used to form the names of other specific fruits such as custard apple, rose apple, thorn apple etc.",
+          "The fruit of the Tree of Knowledge, eaten by Adam and Eve according to post-Biblical Christian tradition; the forbidden fruit.",
+          "A tree of the genus Malus, especially one cultivated for its edible fruit; the apple tree."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/apple-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/common#Adjective\" title=\"common\">common</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/firm#Adjective\" title=\"firm\">firm</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/round#Adjective\" title=\"round\">round</a> <a rel=\"mw:WikiLink\" href=\"/wiki/fruit#Noun\" title=\"fruit\">fruit</a> <a rel=\"mw:WikiLink\" href=\"/wiki/produce#Verb\" title=\"produce\">produced</a> by a <a rel=\"mw:WikiLink\" href=\"/wiki/tree#Noun\" title=\"tree\">tree</a> of the <a rel=\"mw:WikiLink\" href=\"/wiki/genus\" title=\"genus\">genus</a> <span class=\"biota\" about=\"#mwt103\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Malus#Translingual\" title=\"Malus\"><i>Malus</i></a></span>.",
+          "The fruit of the tree <span class=\"biota\"><a rel=\"mw:WikiLink\" href=\"/wiki/Malus_domestica#Translingual\" title=\"Malus domestica\"><i>Malus domestica</i></a></span>, chiefly with a <a rel=\"mw:WikiLink\" href=\"/wiki/green#Adjective\" title=\"green\">green</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/red#Adjective\" title=\"red\">red</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/yellow#Adjective\" title=\"yellow\">yellow</a> <a rel=\"mw:WikiLink\" href=\"/wiki/skin#Noun\" title=\"skin\">skin</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/cultivate\" title=\"cultivate\">cultivated</a> in <a rel=\"mw:WikiLink\" href=\"/wiki/temperate#Adjective\" title=\"temperate\">temperate</a> <a rel=\"mw:WikiLink\" href=\"/wiki/climate#Noun\" title=\"climate\">climates</a> for <a rel=\"mw:WikiLink\" href=\"/wiki/cidermaking\" title=\"cidermaking\">cidermaking</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/cooking#Noun\" title=\"cooking\">cooking</a>, and <a rel=\"mw:WikiLink\" href=\"/wiki/eating#Noun\" title=\"eating\">eating</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles\" about=\"#mwt108\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "<i>Often with a <a rel=\"mw:WikiLink\" href=\"/wiki/qualify\" title=\"qualify\">qualifying</a> <a rel=\"mw:WikiLink\" href=\"/wiki/word#Noun\" title=\"word\">word</a></i>: any fruit or <a rel=\"mw:WikiLink\" href=\"/wiki/vegetable#Noun\" title=\"vegetable\">vegetable</a>, or any other <a rel=\"mw:WikiLink\" href=\"/wiki/thing\" title=\"thing\">thing</a> (such as a <a rel=\"mw:WikiLink\" href=\"/wiki/cone#Noun\" title=\"cone\">cone</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/gall#Noun\" title=\"gall\">gall</a>) produced by a <a rel=\"mw:WikiLink\" href=\"/wiki/plant#Noun\" title=\"plant\">plant</a>, especially if from a tree and similar to the fruit of <span class=\"biota\" about=\"#mwt116\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Malus_domestica#Translingual\" title=\"Malus domestica\"><i>Malus domestica</i></a></span> <i>(<a rel=\"mw:WikiLink\" href=\"/wiki/apple#English:_Q89\" about=\"#mwt117\" typeof=\"mw:Transclusion\" class=\"mw-selflink-fragment\">noun sense<span typeof=\"mw:Entity\">&nbsp;</span>1.1</a>)</i>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt118\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "Something which <a rel=\"mw:WikiLink\" href=\"/wiki/resemble\" title=\"resemble\">resembles</a> the fruit of <span class=\"biota\" about=\"#mwt132\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Malus_domestica#Translingual\" title=\"Malus domestica\"><i>Malus domestica</i></a></span> <i>(<a rel=\"mw:WikiLink\" href=\"/wiki/apple#English:_Q89\" about=\"#mwt133\" typeof=\"mw:Transclusion\" class=\"mw-selflink-fragment\">noun sense<span typeof=\"mw:Entity\">&nbsp;</span>1.1</a>)</i> in <a rel=\"mw:WikiLink\" href=\"/wiki/shape#Noun\" title=\"shape\">shape</a> (such as a <a rel=\"mw:WikiLink\" href=\"/wiki/ball#Noun\" title=\"ball\">ball</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/breast#Noun\" title=\"breast\">breast</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/globe#Noun\" title=\"globe\">globe</a>) or <a rel=\"mw:WikiLink\" href=\"/wiki/color#Noun\" title=\"color\">colour</a>.\n\n<ol><li><span class=\"form-of-definition use-with-mention\" about=\"#mwt141\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#ellipsis\" title=\"Appendix:Glossary\">Ellipsis</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/Adam's_apple#English\" title=\"Adam's apple\">Adam's apple</a></i> <span class=\"mention-gloss-paren annotation-paren\">(</span><span class=\"mention-gloss-double-quote\">“</span><span class=\"mention-gloss\">the lump in the throat, usually more <a rel=\"mw:WikiLink\" href=\"/wiki/noticeable\" title=\"noticeable\">noticeable</a> in men than in women; the <a rel=\"mw:WikiLink\" href=\"/wiki/laryngeal_prominence\" title=\"laryngeal prominence\">laryngeal prominence</a></span><span class=\"mention-gloss-double-quote\">”</span><span class=\"mention-gloss-paren annotation-paren\">)</span></span></span><link rel=\"mw:PageProp/Category\" href=\"./Category:English_ellipses#APPLE\" about=\"#mwt141\">.\n</li>\n<li><span class=\"form-of-definition use-with-mention\" about=\"#mwt148\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#ellipsis\" title=\"Appendix:Glossary\">Ellipsis</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/apple-green#English\" title=\"apple-green\">apple-green</a></i> <span class=\"mention-gloss-paren annotation-paren\">(</span><span class=\"mention-gloss-double-quote\">“</span><span class=\"mention-gloss\">a bright green colour with a light tint of yellow, like that of a <a rel=\"mw:WikiLink\" href=\"/wiki/Granny_Smith\" title=\"Granny Smith\">Granny Smith</a> apple</span><span class=\"mention-gloss-double-quote\">”</span><span class=\"mention-gloss-paren annotation-paren\">)</span></span></span><link rel=\"mw:PageProp/Category\" href=\"./Category:English_ellipses#APPLE\" about=\"#mwt148\">."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "go home",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "return to where you live",
+      "meaning_fr": "rentrer à la maison",
+      "example": "We go home at five.",
+      "anki_answer": "rentrer",
+      "tags": [
+        "home"
+      ],
+      "key": "3d0e605dc1bf8acbe521c2a418db40de3ee2eda7",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt3\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/die\" title=\"die\">die</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To be <a rel=\"mw:WikiLink\" href=\"/wiki/eliminate\" title=\"eliminate\">eliminated</a> in a competition.",
+          "<span class=\"use-with-mention\" about=\"#mwt7\" typeof=\"mw:Transclusion\">Used other than figuratively or idiomatically<span typeof=\"mw:Entity\">:</span> <i>see</i> <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/go#English\" title=\"go\">go</a></span>,<span typeof=\"mw:Entity\">‎</span> <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/home#English\" title=\"home\">home</a></span>.</span> To <a rel=\"mw:WikiLink\" href=\"/wiki/return\" title=\"return\">return</a> to one's <a rel=\"mw:WikiLink\" href=\"/wiki/house\" title=\"house\">house</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "market",
+      "aliases": [
+        "market",
+        "markets"
+      ],
+      "level": "A1",
+      "meaning": "a place where goods are bought and sold",
+      "meaning_fr": "marché",
+      "period": "General",
+      "theme": "Economy",
+      "example": "The market opened at dawn.",
+      "tags": [
+        "economy"
+      ],
+      "key": "391dedbf8d30f038add5c617dfc3e764ce00fd02",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-05",
+    "level": "A2",
+    "word": {
+      "text": "strong",
+      "level": "A2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/strɔːŋ/",
+      "meaning": "having great physical power",
+      "meaning_fr": "fort",
+      "example": "He is strong enough to lift it.",
+      "anki_answer": "fort",
+      "tags": [
+        "strength"
+      ],
+      "key": "cf2e38a864428ecb6cb29449dfdfca92e6e445dc",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/stɹɑŋ/",
+        "definitions": [
+          "Capable of producing great physical force.",
+          "Capable of withstanding great physical force.",
+          "(of water, wind, etc.) Having a lot of power.",
+          "Determined; unyielding."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/strong-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Capable of <a rel=\"mw:WikiLink\" href=\"/wiki/produce\" title=\"produce\">producing</a> great <a rel=\"mw:WikiLink\" href=\"/wiki/physical\" title=\"physical\">physical</a> <a rel=\"mw:WikiLink\" href=\"/wiki/force\" title=\"force\">force</a>.",
+          "Capable of <a rel=\"mw:WikiLink\" href=\"/wiki/withstand\" title=\"withstand\">withstanding</a> great physical force.",
+          "<span class=\"usage-label-sense\"></span> Possessing <a rel=\"mw:WikiLink\" href=\"/wiki/power\" title=\"power\">power</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/might\" title=\"might\">might</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/strength\" title=\"strength\">strength</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/determined\" title=\"determined\">Determined</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/unyielding\" title=\"unyielding\">unyielding</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "find out",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "discover a fact",
+      "meaning_fr": "découvrir, apprendre",
+      "example": "I want to find out the price.",
+      "anki_answer": "découvrir",
+      "tags": [
+        "knowledge"
+      ],
+      "key": "b04905d717b2a07ada8dcfcd2b1bf00fb08a0d92",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/discover\" title=\"discover\">discover</a>, as by <a rel=\"mw:WikiLink\" href=\"/wiki/asking\" title=\"asking\">asking</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/investigating\" title=\"investigating\">investigating</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/discover\" title=\"discover\">discover</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/expose\" title=\"expose\">expose</a> (someone) as <a rel=\"mw:WikiLink\" href=\"/wiki/disobedient\" title=\"disobedient\">disobedient</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/dishonest\" title=\"dishonest\">dishonest</a>, etc.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/uncover\" title=\"uncover\">uncover</a> a <a rel=\"mw:WikiLink\" href=\"/wiki/weakness\" title=\"weakness\">weakness</a> in (someone).",
+          "<span class=\"usage-label-sense\" about=\"#mwt15\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/discover\" title=\"discover\">discover</a> (something), as by <a rel=\"mw:WikiLink\" href=\"/wiki/perceive\" title=\"perceive\">perceiving</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/come_upon\" title=\"come upon\">coming upon</a> it."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "empire",
+      "aliases": [
+        "empire",
+        "imperial"
+      ],
+      "level": "A2",
+      "meaning": "a group of lands ruled by one emperor or government",
+      "meaning_fr": "empire",
+      "period": "General",
+      "theme": "Empire",
+      "example": "The empire covered three continents.",
+      "tags": [
+        "politics"
+      ],
+      "key": "5daccdfcf6398082515587660000d768a273577f",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-05",
+    "level": "B1",
+    "word": {
+      "text": "village",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈvɪlɪdʒ/",
+      "meaning": "a small community in the countryside",
+      "meaning_fr": "village",
+      "example": "The village has one shop.",
+      "anki_answer": "village",
+      "tags": [
+        "places"
+      ],
+      "key": "37f41b76494c65e96485ad7d2c8cb4f5763c65ab",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈvɪlɪd͡ʒ/",
+        "definitions": [
+          "A rural habitation of size between a hamlet and a town.",
+          "A rural habitation that has a church, but no market.",
+          "A planned community such as a retirement community or shopping district.",
+          "A gated community."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/village-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/rural\" title=\"rural\">rural</a> <a rel=\"mw:WikiLink\" href=\"/wiki/habitation\" title=\"habitation\">habitation</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/size\" title=\"size\">size</a> between a <a rel=\"mw:WikiLink\" href=\"/wiki/hamlet\" title=\"hamlet\">hamlet</a> and a <a rel=\"mw:WikiLink\" href=\"/wiki/town\" title=\"town\">town</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt27\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/rural\" title=\"rural\">rural</a> <a rel=\"mw:WikiLink\" href=\"/wiki/habitation\" title=\"habitation\">habitation</a> that has a <a rel=\"mw:WikiLink\" href=\"/wiki/church\" title=\"church\">church</a>, but no <a rel=\"mw:WikiLink\" href=\"/wiki/market\" title=\"market\">market</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt29\" typeof=\"mw:Transclusion\"></span> A planned <a rel=\"mw:WikiLink\" href=\"/wiki/community\" title=\"community\">community</a> such as a <a rel=\"mw:WikiLink\" href=\"/wiki/retirement\" title=\"retirement\">retirement</a> community or <a rel=\"mw:WikiLink\" href=\"/wiki/shopping\" title=\"shopping\">shopping</a> <a rel=\"mw:WikiLink\" href=\"/wiki/district\" title=\"district\">district</a>.",
+          "<span class=\"usage-label-sense\"></span> An exclusive <a rel=\"mw:WikiLink\" href=\"/wiki/gated_community\" title=\"gated community\">gated community</a>; a <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/subdivision#English:_Philippines\" title=\"subdivision\">subdivision</a></span>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "make the most of",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "use something as well as possible",
+      "meaning_fr": "profiter pleinement de",
+      "example": "Make the most of your holiday.",
+      "anki_answer": "profiter pleinement",
+      "tags": [
+        "value"
+      ],
+      "key": "4a4abb2e0564141d514bc63073b49208ba1a626e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/realize\" title=\"realize\">realize</a> the <a rel=\"mw:WikiLink\" href=\"/wiki/maximal\" title=\"maximal\">maximal</a> value, <a rel=\"mw:WikiLink\" href=\"/wiki/worth\" title=\"worth\">worth</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/potential\" title=\"potential\">potential</a> of (something); to <a rel=\"mw:WikiLink\" href=\"/wiki/derive\" title=\"derive\">derive</a> as much <a rel=\"mw:WikiLink\" href=\"/wiki/benefit\" title=\"benefit\">benefit</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/profit\" title=\"profit\">profit</a> from (something) as is <a rel=\"mw:WikiLink\" href=\"/wiki/possible\" title=\"possible\">possible</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "peasant",
+      "aliases": [
+        "peasant",
+        "peasants"
+      ],
+      "level": "B1",
+      "meaning": "a farmer who works the land",
+      "meaning_fr": "paysan",
+      "period": "Middle Ages",
+      "theme": "Society",
+      "example": "The peasant owed rent to the lord.",
+      "tags": [
+        "society"
+      ],
+      "key": "e79b9d7dd17887ccf1212961299fdc832c8188c2",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-05",
+    "level": "B2",
+    "word": {
+      "text": "challenge",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈtʃælɪndʒ/",
+      "meaning": "a difficult task or situation",
+      "meaning_fr": "défi",
+      "example": "The job is an interesting challenge.",
+      "anki_answer": "défi",
+      "tags": [
+        "difficulty"
+      ],
+      "key": "af8a1c3dabc8f03b3f4ec18d95d7c5db4858e473",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈtʃæl.əndʒ/",
+        "definitions": [
+          "A confrontation; a dare.",
+          "A difficult task, especially one that the person making the attempt finds more enjoyable because of that difficulty.",
+          "A procedure or action.",
+          "The opening and crying of hounds at first finding the scent of their game."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/challenge-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/confrontation\" title=\"confrontation\">confrontation</a>; a <a rel=\"mw:WikiLink\" href=\"/wiki/dare\" title=\"dare\">dare</a>.\n<ol><li>An <a rel=\"mw:WikiLink\" href=\"/wiki/antagonization\" title=\"antagonization\">antagonization</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/instigation\" title=\"instigation\">instigation</a> intended to convince a <a rel=\"mw:WikiLink\" href=\"/wiki/person\" title=\"person\">person</a> to perform an <a rel=\"mw:WikiLink\" href=\"/wiki/action\" title=\"action\">action</a> they otherwise would not.\n</li>\n<li>A <a rel=\"mw:WikiLink\" href=\"/wiki/bid\" title=\"bid\">bid</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/overcome\" title=\"overcome\">overcome</a> something.",
+          "An <a rel=\"mw:WikiLink\" href=\"/wiki/antagonization\" title=\"antagonization\">antagonization</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/instigation\" title=\"instigation\">instigation</a> intended to convince a <a rel=\"mw:WikiLink\" href=\"/wiki/person\" title=\"person\">person</a> to perform an <a rel=\"mw:WikiLink\" href=\"/wiki/action\" title=\"action\">action</a> they otherwise would not.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/bid\" title=\"bid\">bid</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/overcome\" title=\"overcome\">overcome</a> something.",
+          "<span class=\"usage-label-sense\" about=\"#mwt24\" typeof=\"mw:Transclusion\"></span> An <a rel=\"mw:WikiLink\" href=\"/wiki/attempt\" title=\"attempt\">attempt</a> to take <a rel=\"mw:WikiLink\" href=\"/wiki/possession\" title=\"possession\">possession</a>; a <a rel=\"mw:WikiLink\" href=\"/wiki/tackle\" title=\"tackle\">tackle</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "bite the bullet",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "do something difficult but necessary",
+      "meaning_fr": "prendre son courage à deux mains",
+      "example": "We bit the bullet and paid the bill.",
+      "anki_answer": "courage, payer",
+      "tags": [
+        "difficulty"
+      ],
+      "key": "44553b66f1bf3bd6f619d5ddf21767396bd23ab6",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt7\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/accept\" title=\"accept\">accept</a> a <a rel=\"mw:WikiLink\" href=\"/wiki/negative\" title=\"negative\">negative</a> <a rel=\"mw:WikiLink\" href=\"/wiki/aspect\" title=\"aspect\">aspect</a> of a situation in order to proceed.",
+          "<span class=\"usage-label-sense\" about=\"#mwt9\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/accept\" title=\"accept\">accept</a> an <a rel=\"mw:WikiLink\" href=\"/wiki/undesirable\" title=\"undesirable\">undesirable</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/counterintuitive\" title=\"counterintuitive\">counterintuitive</a> <a rel=\"mw:WikiLink\" href=\"/wiki/implication\" title=\"implication\">implication</a> of an <a rel=\"mw:WikiLink\" href=\"/wiki/argument\" title=\"argument\">argument</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/view\" title=\"view\">view</a>."
+        ]
+      },
+      "audio": {
+        "title": "Bite the bullet",
+        "url": "http://www.bbc.co.uk/programmes/p08jztb9",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p08jzt0y.mp3"
+      }
+    },
+    "history": {
+      "text": "independence",
+      "aliases": [
+        "independence",
+        "freedom"
+      ],
+      "level": "B2",
+      "meaning": "the state of governing oneself",
+      "meaning_fr": "indépendance",
+      "period": "20th century",
+      "theme": "Politics",
+      "example": "Independence came after a long struggle.",
+      "tags": [
+        "politics"
+      ],
+      "key": "cc4937058c97086043354e6966a063f40c263dda",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-05",
+    "level": "C1",
+    "word": {
+      "text": "scrupulous",
+      "level": "C1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈskruːpjələs/",
+      "meaning": "very careful to do what is correct",
+      "meaning_fr": "scrupuleux",
+      "example": "She is scrupulous about checking sources.",
+      "anki_answer": "scrupuleux",
+      "tags": [
+        "care"
+      ],
+      "key": "115c747a4768a42001f31f05b4fc77949ce30016",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈskɹu.pjə.ləs/",
+        "definitions": [
+          "Exactly and carefully conducted.",
+          "Having scruples or compunctions.",
+          "Precise; exact or strict"
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/scrupulous-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Exactly and carefully conducted.",
+          "Having <a rel=\"mw:WikiLink\" href=\"/wiki/scruple\" title=\"scruple\">scruples</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/compunction\" title=\"compunction\">compunctions</a>.",
+          "Precise; exact or strict.",
+          "Wrongly feeling guilt or anxiety about one’s morality; suffering from <a rel=\"mw:WikiLink\" href=\"/wiki/scrupulosity\" title=\"scrupulosity\">scrupulosity</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "see the writing on the wall",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "recognise that failure is coming",
+      "meaning_fr": "voir l'écriture sur le mur",
+      "example": "They saw the writing on the wall and sold the shop.",
+      "anki_answer": "écriture mur",
+      "tags": [
+        "warning"
+      ],
+      "key": "c4bbe8c0befffcf1cde410f9b3b8f1c6184340b1",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "vassal",
+      "aliases": [
+        "vassal",
+        "vassals"
+      ],
+      "level": "C1",
+      "meaning": "a holder of land owing service to a lord",
+      "meaning_fr": "vassal",
+      "period": "Middle Ages",
+      "theme": "Politics",
+      "example": "Each vassal owed military service.",
+      "tags": [
+        "politics"
+      ],
+      "key": "c2a3b22148acde072a97969c0c71ee397233994b",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-05",
+    "level": "C2",
+    "word": {
+      "text": "privation",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/praɪˈveɪʃn/",
+      "meaning": "the state of lacking basic comforts",
+      "meaning_fr": "privation",
+      "example": "The refugees endured years of privation.",
+      "anki_answer": "privation",
+      "tags": [
+        "hardship"
+      ],
+      "key": "f7127ceb720840dc3786dd5cfa8f95f800f9be75",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/pɹaɪˈveɪʃən/",
+        "definitions": [
+          "The state of being deprived of or lacking an attribute formerly or properly possessed; the loss or absence of such an attribute.",
+          "The state of being very poor, and lacking the basic necessities of life.",
+          "The act of depriving someone of such basic necessities; deprivation.",
+          "Degradation or suspension from an office."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/privation-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt17\" typeof=\"mw:Transclusion\"></span> The state of being deprived of or lacking an <a rel=\"mw:WikiLink\" href=\"/wiki/attribute\" title=\"attribute\">attribute</a> formerly or properly possessed; the loss or absence of such an attribute.",
+          "The state of being very <a rel=\"mw:WikiLink\" href=\"/wiki/poor\" title=\"poor\">poor</a>, and lacking the basic <a rel=\"mw:WikiLink\" href=\"/wiki/necessities\" title=\"necessities\">necessities</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/life\" title=\"life\">life</a>.",
+          "The <a rel=\"mw:WikiLink\" href=\"/wiki/act\" title=\"act\">act</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/depriving\" title=\"depriving\">depriving</a> someone of such basic necessities; <a rel=\"mw:WikiLink\" href=\"/wiki/deprivation\" title=\"deprivation\">deprivation</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> Degradation or suspension from an office."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "wage a war of attrition",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "fight by wearing the opponent down over time",
+      "meaning_fr": "mener une guerre d'usure",
+      "example": "The campaign became a war of attrition.",
+      "anki_answer": "guerre usure",
+      "tags": [
+        "conflict"
+      ],
+      "key": "2f3326d36d9ef78f952831bcb4b9f53c4dc1de37",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "sovereignty",
+      "aliases": [
+        "sovereignty",
+        "sovereign state"
+      ],
+      "level": "C2",
+      "meaning": "the authority of a state to govern itself",
+      "meaning_fr": "souveraineté",
+      "period": "Early modern",
+      "theme": "Politics",
+      "example": "The treaty recognised national sovereignty.",
+      "tags": [
+        "law"
+      ],
+      "key": "a06ea8888643f503d76a568a8276622d94c21df7",
+      "kind": "history"
+    }
+  }
+}

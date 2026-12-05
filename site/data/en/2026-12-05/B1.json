@@ -1,0 +1,886 @@
+{
+  "date": "2026-12-05",
+  "lang": "en",
+  "level": "B1",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 24,
+        "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+        "source": "BBC News - World",
+        "source_id": "bbc_news_world",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-05T08:54:40",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 1240,
+        "duration_sec": null,
+        "body_text": "This story contains details that may be distressing Ricky Sims wore a pair of boots his grandparents had gifted him, as he watched the man convicted of their brutal murders die by firing squad just 15 feet away from him. \"I did not lose a bit of sleep over it,\" Sims, 42, told the BBC.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "f61f7b85a545dfa70242d81b0688f2cb02ea7c3a",
+        "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "'There's no way to prepare': The Americans who have witnessed firing squad executions — BBC News - World",
+        "duration_formatted": "",
+        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "reading_time_min": 7
+      },
+      "audio": {
+        "id": 4,
+        "title": "7am ET, December 05 | The latest headlines from NPR",
+        "source": "NPR News Now",
+        "source_id": "npr_news_now",
+        "category": "news",
+        "url": "",
+        "published_at": "2026-12-05T12:10:30",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 23,
+        "duration_sec": 280,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/79c1bd1b-0eb5-4a38-8c4b-1371b01f5ddf/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_2162034ccca039f1039ec2724ab5b584_5058176.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=79c1bd1b-0eb5-4a38-8c4b-1371b01f5ddf&feed=O9WlY7a5&t=podcast&e=nx-s1-20261205-0700-long&p=500005&d=280&size=4586728&hash_redirect=1&x-total-bytes=5058176&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_338__50dd8104f8b336e9ef418edfb549789f24449a2d",
+        "description": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "1f2a9d9f5ba2714359a35c0218944e3ae707a36f",
+        "summary": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "7am ET, December 05 | The latest headlines from NPR — NPR News Now",
+        "duration_formatted": "4:40",
+        "source_url": "https://feeds.npr.org/500005/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": {
+        "id": 44,
+        "title": "‘We must have been so off our tits!’ How history’s hippest Christmas album ended up a flop – except for one eternal classic",
+        "source": "The Guardian - Culture",
+        "source_id": "guardian_culture",
+        "category": "culture",
+        "url": "https://www.theguardian.com/music/2026/dec/04/hippest-christmas-album-flop-ze-records",
+        "published_at": "2026-12-04T08:00:39",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B1",
+        "word_count": 1472,
+        "duration_sec": null,
+        "body_text": "New York in 1981 was in need of some festive cheer. The New York Times had deemed 1980 the “worst year of crime in city history” only for the following year to be even worse, with homicides and robberies on the rise.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "2d2c6350046d6b9579e10d0bb8e75403899f35d1",
+        "summary": "In 1981, New York label Ze Records wrangled fringe acts including Suicide and Kid Creole for an original holiday compilation that made almost no one rich. The key players recall their ‘perverse joke’ New York in 1981 was in need of some festive cheer. The New York Times had deemed 1980 the “worst year of crime in city history” only for the following year to be even worse, with homicides and robberies on the rise. The first death from Aids was reported, Ronald Reagan was ushering in a new era of conservative politics and a notable cultural shift was taking place in the city. “New York is at an inflection point,” Michael Zilkha, cofounder of Ze Records, reflects on the time. “It’s just entering that money phase, where suddenly bankers are going to be stars instead of artists. But it still feels incredibly vital, musically.” Ze was a hip label founded in 1978 that became synonymous with mutant disco and no wave , blending discordant noise with groove-locked funk, where dancefloor workouts sat alongside avant garde explorations. It was home to the likes of Suicide, James White and the Blacks, Lizzy Mercier Descloux, John Cale, and Kid Creole and the Coconuts. “It was definitely a scene,” says Kid Creole, AKA August Darnell. John Peel called it “the best independent record label in the world” while the Face magazine declared it “the world’s most fashionable label”. However, in 1981, what it had in cool points, it lacked in hits. “We hadn’t had a breakthrough record yet,” says Zilkha, who is British-Iraqi and cofounded the label alongside Michel Esteban after moving to the US. “We were still hustling. I thought, ‘We’ve got to do something.’”",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "‘We must have been so off our tits!’ How history’s hippest Christmas album ended up a flop – except for one eternal classic — The Guardian - Culture",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/culture/rss",
+        "reading_time_min": 8
+      },
+      "audio": {
+        "id": 1806652494,
+        "title": "Happy Prince and Other Tales - The Selfish Giant",
+        "source": "LibriVox (culture)",
+        "source_id": "librivox_culture",
+        "category": "culture",
+        "url": "https://librivox.org/the-happy-prince-and-other-tales-by-oscar-wilde/",
+        "published_at": "2026-12-05T14:01:19",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B1",
+        "word_count": 53,
+        "duration_sec": 599,
+        "body_text": null,
+        "audio_url": "https://www.archive.org/download/hpot_librivox/hpot_03_selfish_giant_64kb.mp3",
+        "description": "Happy Prince and Other Tales by . Collection of children’s stories written in 1888, dealing primarily with love and selfishness. These stories are generally sad, with a moralistic message. The collection includes: The Happy Prince, The Nightingale and the Rose, The Selfish Giant, The Devoted Friend, and The Remarkable Rocket. (Summary written by Joy Chan)",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "0c473f334df7999137eda988f29b7cd015625d76",
+        "summary": "Happy Prince and Other Tales by . Collection of children’s stories written in 1888, dealing primarily with love and selfishness. These stories are generally sad, with a moralistic message. The collection includes: The Happy Prince, The Nightingale and the Rose, The Selfish Giant, The Devoted Friend, and The Remarkable Rocket. (Summary written by Joy Chan)",
+        "origin": "reserve",
+        "badges": [
+          "Reserve · LibriVox (culture)"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Happy Prince and Other Tales - The Selfish Giant — LibriVox (culture)",
+        "duration_formatted": "9:59",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": {
+        "id": 63,
+        "title": "On this day: 05 December",
+        "source": "Wikipedia On this day",
+        "source_id": "wikipedia_onthisday",
+        "category": "history",
+        "url": "https://en.wikipedia.org/wiki/December_05",
+        "published_at": "2026-12-05T00:00:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 77,
+        "duration_sec": null,
+        "body_text": "2017 — The International Olympic Committee bans Russia from competing at the 2018 Winter Olympics for doping at the 2014 Winter Olympics.\n\n2014 — Exploration Flight Test-1, the first flight test of Orion, is launched.\n\n2013 — Militants attack a Defense Ministry compound in Sanaa, Yemen, killing at least 56 people and injuring 200 others.\n\n2007 — Westroads Mall shooting: Nineteen-year-old Robert A. Hawkins kills nine people, including himself, with a WASR-10 at a Von Maur department store in Omaha, Nebraska.\n\n2006 — Commodore Frank Bainimarama overthrows the government in Fiji.",
+        "audio_url": null,
+        "description": null,
+        "license": "cc_by_sa",
+        "attribution": "Wikipedia, CC BY-SA 4.0",
+        "truncated": false,
+        "guid_hash": "561c930cb88972e4f9784b6acc0cc9b3cb900c7d",
+        "summary": "2017 — The International Olympic Committee bans Russia from competing at the 2018 Winter Olympics for doping at the 2014 Winter Olympics.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [
+          "General"
+        ],
+        "themes": [
+          "War",
+          "Society"
+        ],
+        "history_terms": [
+          {
+            "text": "invasion",
+            "aliases": [
+              "invasion",
+              "attack"
+            ],
+            "level": "B1",
+            "meaning": "an attack by an army entering another land",
+            "meaning_fr": "invasion",
+            "period": "General",
+            "theme": "War",
+            "example": "The invasion began in spring.",
+            "tags": [
+              "conflict"
+            ]
+          },
+          {
+            "text": "year",
+            "aliases": [
+              "year",
+              "years"
+            ],
+            "level": "A1",
+            "meaning": "a period of twelve months",
+            "meaning_fr": "année",
+            "period": "General",
+            "theme": "Society",
+            "example": "The treaty lasted only one year.",
+            "tags": [
+              "time"
+            ]
+          }
+        ],
+        "alt_text": "On this day: 05 December — Wikipedia On this day",
+        "duration_formatted": "",
+        "source_url": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/events/MM/DD",
+        "reading_time_min": 1
+      },
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-05",
+    "level": "B1",
+    "word": {
+      "text": "village",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈvɪlɪdʒ/",
+      "meaning": "a small community in the countryside",
+      "meaning_fr": "village",
+      "example": "The village has one shop.",
+      "anki_answer": "village",
+      "tags": [
+        "places"
+      ],
+      "key": "37f41b76494c65e96485ad7d2c8cb4f5763c65ab",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈvɪlɪd͡ʒ/",
+        "definitions": [
+          "A rural habitation of size between a hamlet and a town.",
+          "A rural habitation that has a church, but no market.",
+          "A planned community such as a retirement community or shopping district.",
+          "A gated community."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/village-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/rural\" title=\"rural\">rural</a> <a rel=\"mw:WikiLink\" href=\"/wiki/habitation\" title=\"habitation\">habitation</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/size\" title=\"size\">size</a> between a <a rel=\"mw:WikiLink\" href=\"/wiki/hamlet\" title=\"hamlet\">hamlet</a> and a <a rel=\"mw:WikiLink\" href=\"/wiki/town\" title=\"town\">town</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt27\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/rural\" title=\"rural\">rural</a> <a rel=\"mw:WikiLink\" href=\"/wiki/habitation\" title=\"habitation\">habitation</a> that has a <a rel=\"mw:WikiLink\" href=\"/wiki/church\" title=\"church\">church</a>, but no <a rel=\"mw:WikiLink\" href=\"/wiki/market\" title=\"market\">market</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt29\" typeof=\"mw:Transclusion\"></span> A planned <a rel=\"mw:WikiLink\" href=\"/wiki/community\" title=\"community\">community</a> such as a <a rel=\"mw:WikiLink\" href=\"/wiki/retirement\" title=\"retirement\">retirement</a> community or <a rel=\"mw:WikiLink\" href=\"/wiki/shopping\" title=\"shopping\">shopping</a> <a rel=\"mw:WikiLink\" href=\"/wiki/district\" title=\"district\">district</a>.",
+          "<span class=\"usage-label-sense\"></span> An exclusive <a rel=\"mw:WikiLink\" href=\"/wiki/gated_community\" title=\"gated community\">gated community</a>; a <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/subdivision#English:_Philippines\" title=\"subdivision\">subdivision</a></span>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "make the most of",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "use something as well as possible",
+      "meaning_fr": "profiter pleinement de",
+      "example": "Make the most of your holiday.",
+      "anki_answer": "profiter pleinement",
+      "tags": [
+        "value"
+      ],
+      "key": "4a4abb2e0564141d514bc63073b49208ba1a626e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/realize\" title=\"realize\">realize</a> the <a rel=\"mw:WikiLink\" href=\"/wiki/maximal\" title=\"maximal\">maximal</a> value, <a rel=\"mw:WikiLink\" href=\"/wiki/worth\" title=\"worth\">worth</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/potential\" title=\"potential\">potential</a> of (something); to <a rel=\"mw:WikiLink\" href=\"/wiki/derive\" title=\"derive\">derive</a> as much <a rel=\"mw:WikiLink\" href=\"/wiki/benefit\" title=\"benefit\">benefit</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/profit\" title=\"profit\">profit</a> from (something) as is <a rel=\"mw:WikiLink\" href=\"/wiki/possible\" title=\"possible\">possible</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "peasant",
+      "aliases": [
+        "peasant",
+        "peasants"
+      ],
+      "level": "B1",
+      "meaning": "a farmer who works the land",
+      "meaning_fr": "paysan",
+      "period": "Middle Ages",
+      "theme": "Society",
+      "example": "The peasant owed rent to the lord.",
+      "tags": [
+        "society"
+      ],
+      "key": "e79b9d7dd17887ccf1212961299fdc832c8188c2",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "bc06a89022c740d410cc15a21325bd26d29ec10b",
+      "kind": "word",
+      "level": "A1",
+      "text": "apple",
+      "meaning": "a round fruit with red or green skin",
+      "meaning_fr": "pomme",
+      "example": "She ate an apple after lunch.",
+      "phonetic": "/ˈæpl/",
+      "anki_answer": "pomme",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "key": "3d0e605dc1bf8acbe521c2a418db40de3ee2eda7",
+      "kind": "expression",
+      "level": "A1",
+      "text": "go home",
+      "meaning": "return to where you live",
+      "meaning_fr": "rentrer à la maison",
+      "example": "We go home at five.",
+      "phonetic": "",
+      "anki_answer": "rentrer",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "391dedbf8d30f038add5c617dfc3e764ce00fd02",
+      "kind": "history",
+      "level": "A1",
+      "text": "market",
+      "meaning": "a place where goods are bought and sold",
+      "meaning_fr": "marché",
+      "example": "The market opened at dawn.",
+      "phonetic": "",
+      "anki_answer": "marché",
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "key": "cf2e38a864428ecb6cb29449dfdfca92e6e445dc",
+      "kind": "word",
+      "level": "A2",
+      "text": "strong",
+      "meaning": "having great physical power",
+      "meaning_fr": "fort",
+      "example": "He is strong enough to lift it.",
+      "phonetic": "/strɔːŋ/",
+      "anki_answer": "fort",
+      "tags": [
+        "strength"
+      ]
+    },
+    {
+      "key": "b04905d717b2a07ada8dcfcd2b1bf00fb08a0d92",
+      "kind": "expression",
+      "level": "A2",
+      "text": "find out",
+      "meaning": "discover a fact",
+      "meaning_fr": "découvrir, apprendre",
+      "example": "I want to find out the price.",
+      "phonetic": "",
+      "anki_answer": "découvrir",
+      "tags": [
+        "knowledge"
+      ]
+    },
+    {
+      "key": "5daccdfcf6398082515587660000d768a273577f",
+      "kind": "history",
+      "level": "A2",
+      "text": "empire",
+      "meaning": "a group of lands ruled by one emperor or government",
+      "meaning_fr": "empire",
+      "example": "The empire covered three continents.",
+      "phonetic": "",
+      "anki_answer": "empire",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "37f41b76494c65e96485ad7d2c8cb4f5763c65ab",
+      "kind": "word",
+      "level": "B1",
+      "text": "village",
+      "meaning": "a small community in the countryside",
+      "meaning_fr": "village",
+      "example": "The village has one shop.",
+      "phonetic": "/ˈvɪlɪdʒ/",
+      "anki_answer": "village",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "4a4abb2e0564141d514bc63073b49208ba1a626e",
+      "kind": "expression",
+      "level": "B1",
+      "text": "make the most of",
+      "meaning": "use something as well as possible",
+      "meaning_fr": "profiter pleinement de",
+      "example": "Make the most of your holiday.",
+      "phonetic": "",
+      "anki_answer": "profiter pleinement",
+      "tags": [
+        "value"
+      ]
+    },
+    {
+      "key": "e79b9d7dd17887ccf1212961299fdc832c8188c2",
+      "kind": "history",
+      "level": "B1",
+      "text": "peasant",
+      "meaning": "a farmer who works the land",
+      "meaning_fr": "paysan",
+      "example": "The peasant owed rent to the lord.",
+      "phonetic": "",
+      "anki_answer": "paysan",
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "key": "af8a1c3dabc8f03b3f4ec18d95d7c5db4858e473",
+      "kind": "word",
+      "level": "B2",
+      "text": "challenge",
+      "meaning": "a difficult task or situation",
+      "meaning_fr": "défi",
+      "example": "The job is an interesting challenge.",
+      "phonetic": "/ˈtʃælɪndʒ/",
+      "anki_answer": "défi",
+      "tags": [
+        "difficulty"
+      ]
+    },
+    {
+      "key": "44553b66f1bf3bd6f619d5ddf21767396bd23ab6",
+      "kind": "expression",
+      "level": "B2",
+      "text": "bite the bullet",
+      "meaning": "do something difficult but necessary",
+      "meaning_fr": "prendre son courage à deux mains",
+      "example": "We bit the bullet and paid the bill.",
+      "phonetic": "",
+      "anki_answer": "courage, payer",
+      "tags": [
+        "difficulty"
+      ]
+    },
+    {
+      "key": "cc4937058c97086043354e6966a063f40c263dda",
+      "kind": "history",
+      "level": "B2",
+      "text": "independence",
+      "meaning": "the state of governing oneself",
+      "meaning_fr": "indépendance",
+      "example": "Independence came after a long struggle.",
+      "phonetic": "",
+      "anki_answer": "indépendance",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "115c747a4768a42001f31f05b4fc77949ce30016",
+      "kind": "word",
+      "level": "C1",
+      "text": "scrupulous",
+      "meaning": "very careful to do what is correct",
+      "meaning_fr": "scrupuleux",
+      "example": "She is scrupulous about checking sources.",
+      "phonetic": "/ˈskruːpjələs/",
+      "anki_answer": "scrupuleux",
+      "tags": [
+        "care"
+      ]
+    },
+    {
+      "key": "c4bbe8c0befffcf1cde410f9b3b8f1c6184340b1",
+      "kind": "expression",
+      "level": "C1",
+      "text": "see the writing on the wall",
+      "meaning": "recognise that failure is coming",
+      "meaning_fr": "voir l'écriture sur le mur",
+      "example": "They saw the writing on the wall and sold the shop.",
+      "phonetic": "",
+      "anki_answer": "écriture mur",
+      "tags": [
+        "warning"
+      ]
+    },
+    {
+      "key": "c2a3b22148acde072a97969c0c71ee397233994b",
+      "kind": "history",
+      "level": "C1",
+      "text": "vassal",
+      "meaning": "a holder of land owing service to a lord",
+      "meaning_fr": "vassal",
+      "example": "Each vassal owed military service.",
+      "phonetic": "",
+      "anki_answer": "vassal",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "f7127ceb720840dc3786dd5cfa8f95f800f9be75",
+      "kind": "word",
+      "level": "C2",
+      "text": "privation",
+      "meaning": "the state of lacking basic comforts",
+      "meaning_fr": "privation",
+      "example": "The refugees endured years of privation.",
+      "phonetic": "/praɪˈveɪʃn/",
+      "anki_answer": "privation",
+      "tags": [
+        "hardship"
+      ]
+    },
+    {
+      "key": "2f3326d36d9ef78f952831bcb4b9f53c4dc1de37",
+      "kind": "expression",
+      "level": "C2",
+      "text": "wage a war of attrition",
+      "meaning": "fight by wearing the opponent down over time",
+      "meaning_fr": "mener une guerre d'usure",
+      "example": "The campaign became a war of attrition.",
+      "phonetic": "",
+      "anki_answer": "guerre usure",
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "key": "a06ea8888643f503d76a568a8276622d94c21df7",
+      "kind": "history",
+      "level": "C2",
+      "text": "sovereignty",
+      "meaning": "the authority of a state to govern itself",
+      "meaning_fr": "souveraineté",
+      "example": "The treaty recognised national sovereignty.",
+      "phonetic": "",
+      "anki_answer": "souveraineté",
+      "tags": [
+        "law"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “apple” mean?",
+      "options": [
+        "défi",
+        "fort",
+        "pomme",
+        "privation"
+      ],
+      "answer": "pomme",
+      "item_key": "bc06a89022c740d410cc15a21325bd26d29ec10b"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: go ____",
+      "options": [
+        "attrition",
+        "bite",
+        "bullet",
+        "find"
+      ],
+      "answer": "home",
+      "item_key": "3d0e605dc1bf8acbe521c2a418db40de3ee2eda7"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “market” belong to?",
+      "options": [
+        "20th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "391dedbf8d30f038add5c617dfc3e764ce00fd02"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “strong” mean?",
+      "options": [
+        "défi",
+        "fort",
+        "pomme",
+        "privation"
+      ],
+      "answer": "fort",
+      "item_key": "cf2e38a864428ecb6cb29449dfdfca92e6e445dc"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: ____ out",
+      "options": [
+        "attrition",
+        "bite",
+        "bullet",
+        "find"
+      ],
+      "answer": "find",
+      "item_key": "b04905d717b2a07ada8dcfcd2b1bf00fb08a0d92"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “empire” belong to?",
+      "options": [
+        "20th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "5daccdfcf6398082515587660000d768a273577f"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “village” mean?",
+      "options": [
+        "défi",
+        "fort",
+        "pomme",
+        "privation"
+      ],
+      "answer": "village",
+      "item_key": "37f41b76494c65e96485ad7d2c8cb4f5763c65ab"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: make the ____ of",
+      "options": [
+        "attrition",
+        "bite",
+        "bullet",
+        "find"
+      ],
+      "answer": "most",
+      "item_key": "4a4abb2e0564141d514bc63073b49208ba1a626e"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “peasant” belong to?",
+      "options": [
+        "20th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "e79b9d7dd17887ccf1212961299fdc832c8188c2"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “challenge” mean?",
+      "options": [
+        "défi",
+        "fort",
+        "pomme",
+        "privation"
+      ],
+      "answer": "défi",
+      "item_key": "af8a1c3dabc8f03b3f4ec18d95d7c5db4858e473"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: bite the ____",
+      "options": [
+        "attrition",
+        "bite",
+        "bullet",
+        "find"
+      ],
+      "answer": "bullet",
+      "item_key": "44553b66f1bf3bd6f619d5ddf21767396bd23ab6"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “independence” belong to?",
+      "options": [
+        "20th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "20th century",
+      "item_key": "cc4937058c97086043354e6966a063f40c263dda"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “scrupulous” mean?",
+      "options": [
+        "défi",
+        "fort",
+        "pomme",
+        "privation"
+      ],
+      "answer": "scrupuleux",
+      "item_key": "115c747a4768a42001f31f05b4fc77949ce30016"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: see the ____ on the wall",
+      "options": [
+        "attrition",
+        "bite",
+        "bullet",
+        "find"
+      ],
+      "answer": "writing",
+      "item_key": "c4bbe8c0befffcf1cde410f9b3b8f1c6184340b1"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “vassal” belong to?",
+      "options": [
+        "20th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "c2a3b22148acde072a97969c0c71ee397233994b"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “privation” mean?",
+      "options": [
+        "défi",
+        "fort",
+        "pomme",
+        "privation"
+      ],
+      "answer": "privation",
+      "item_key": "f7127ceb720840dc3786dd5cfa8f95f800f9be75"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: wage a war of ____",
+      "options": [
+        "attrition",
+        "bite",
+        "bullet",
+        "find"
+      ],
+      "answer": "attrition",
+      "item_key": "2f3326d36d9ef78f952831bcb4b9f53c4dc1de37"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “sovereignty” belong to?",
+      "options": [
+        "20th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Early modern",
+      "item_key": "a06ea8888643f503d76a568a8276622d94c21df7"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 5,
+    "total": 6,
+    "origins": {
+      "reserve": 1,
+      "fresh": 1,
+      "adjacent": 3
+    },
+    "source_count": 5,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [
+      "General"
+    ],
+    "history_themes": [
+      "Society",
+      "War"
+    ],
+    "search_path": "./data/en/search/2026-12-05.json"
+  }
+}

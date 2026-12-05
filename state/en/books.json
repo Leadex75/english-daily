@@ -1989,5 +1989,82 @@
     "url_rss": "https://librivox.org/rss/75",
     "fetched_at": "2026-12-01T23:30:09",
     "level_method": "source"
+  },
+  "416": {
+    "title": "Story of Doctor Dolittle",
+    "author": "",
+    "gutenberg_id": "501",
+    "genre": "Children's Fiction, Action & Adventure",
+    "level": "A2",
+    "score": 0.2749,
+    "url_rss": "https://librivox.org/rss/416",
+    "fetched_at": "2026-12-05T14:01:18",
+    "level_method": "computed"
+  },
+  "418": {
+    "title": "Swiss Family Robinson",
+    "author": ", ",
+    "gutenberg_id": "3836",
+    "genre": "Action & Adventure Fiction",
+    "level": "C1",
+    "score": 0.6025,
+    "url_rss": "https://librivox.org/rss/418",
+    "fetched_at": "2026-12-05T14:01:18",
+    "level_method": "computed"
+  },
+  "420": {
+    "title": "Hand that Rocks the Cradle is the Hand that Rules the World",
+    "author": "",
+    "gutenberg_id": "",
+    "genre": "Multi-version (Weekly and Fortnightly poetry)",
+    "level": "B1",
+    "score": 0.3032,
+    "url_rss": "https://librivox.org/rss/420",
+    "fetched_at": "2026-12-05T14:01:18",
+    "level_method": "source"
+  },
+  "421": {
+    "title": "Happy Prince and Other Tales",
+    "author": "",
+    "gutenberg_id": "902",
+    "genre": "Children's Fiction, Short Stories",
+    "level": "B1",
+    "score": 0.342,
+    "url_rss": "https://librivox.org/rss/421",
+    "fetched_at": "2026-12-05T14:01:19",
+    "level_method": "computed"
+  },
+  "423": {
+    "title": "Hunting of the Snark",
+    "author": "",
+    "gutenberg_id": "13",
+    "genre": "Poetry",
+    "level": "B2",
+    "score": 0.5416,
+    "url_rss": "https://librivox.org/rss/423",
+    "fetched_at": "2026-12-05T14:01:19",
+    "level_method": "computed"
+  },
+  "410": {
+    "title": "Song My Paddle Sings",
+    "author": "",
+    "gutenberg_id": "5625",
+    "genre": "Poetry, Multi-version (Weekly and Fortnightly poetry)",
+    "level": "C1",
+    "score": 0.6707,
+    "url_rss": "https://librivox.org/rss/410",
+    "fetched_at": "2026-12-05T14:01:25",
+    "level_method": "computed"
+  },
+  "412": {
+    "title": "Song of Wandering Aengus",
+    "author": "",
+    "gutenberg_id": "",
+    "genre": "Multi-version (Weekly and Fortnightly poetry)",
+    "level": "B2",
+    "score": 0.5231,
+    "url_rss": "https://librivox.org/rss/412",
+    "fetched_at": "2026-12-05T14:01:25",
+    "level_method": "source"
   }
 }

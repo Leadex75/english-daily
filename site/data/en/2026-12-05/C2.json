@@ -1,0 +1,772 @@
+{
+  "date": "2026-12-05",
+  "lang": "en",
+  "level": "C2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 23,
+        "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+        "source": "BBC News - World",
+        "source_id": "bbc_news_world",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-05T10:59:40",
+        "level": "C2",
+        "slot_level": "C2",
+        "source_level": "C2",
+        "word_count": 681,
+        "duration_sec": null,
+        "body_text": "A leading investor in Anthropic has said he does not believe any government \"has realised what is actually going to happen in the next few years\" if they do not take steps to regulate AI development.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "e0ef56c2ec114afb2e14a518948a979232aa6e96",
+        "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Keep AI under human control or risk extinction, Anthropic investor warns — BBC News - World",
+        "duration_formatted": "",
+        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "reading_time_min": 4
+      },
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 42,
+        "title": "The week’s best new tracks and the act you need to know: Solana’s boundary-stretching Nigerian pop",
+        "source": "The Guardian - Culture",
+        "source_id": "guardian_culture",
+        "category": "culture",
+        "url": "https://www.theguardian.com/music/2026/dec/04/the-weeks-best-new-tracks-and-the-act-you-need-to-know-solanas-boundary-stretching-nigerian-pop",
+        "published_at": "2026-12-04T12:00:54",
+        "level": "C2",
+        "slot_level": "C2",
+        "source_level": "C2",
+        "word_count": 614,
+        "duration_sec": null,
+        "body_text": "From Lagos, Nigeria Recommended if you like Amaarae, Ibibio Sound Machine, Cruel Santino Up next The Act 2 EP coming soon Until this summer, barely anyone had heard of YoruPop, if it existed at all. Then, Solana dropped Okunkun, a frenetic melting pot of the sounds she grew up listening to in Lagos alongside spunky 80s electro.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "aa57afaf8672e6a57067698ac88e7b5898c28dc8",
+        "summary": "Initially rebuffed as uncommercial, her distinctive blend of chants and hooky synth riffs has seen her declared the mother of YoruPop, winning fans including SZA and Doechii From Lagos, Nigeria Recommended if you like Amaarae, Ibibio Sound Machine, Cruel Santino Up next The Act 2 EP coming soon Until this summer, barely anyone had heard of YoruPop, if it existed at all. Then, Solana dropped Okunkun , a frenetic melting pot of the sounds she grew up listening to in Lagos alongside spunky 80s electro. It was recognisably brilliant yet tricky to define, and a new term began circulating to describe the 23-year-old’s music. YoruPop was born, and Solana was hailed as its mother.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "The week’s best new tracks and the act you need to know: Solana’s boundary-stretching Nigerian pop — The Guardian - Culture",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/culture/rss",
+        "reading_time_min": 4
+      },
+      "audio": {
+        "id": 1401937517,
+        "title": "Swiss Family Robinson - Chapter 01",
+        "source": "LibriVox (culture)",
+        "source_id": "librivox_culture",
+        "category": "culture",
+        "url": "https://librivox.org/the-swiss-family-robinson-by-johann-david-wyss/",
+        "published_at": "2026-12-05T14:01:18",
+        "level": "C2",
+        "slot_level": "C2",
+        "source_level": "C1",
+        "word_count": 202,
+        "duration_sec": 1127,
+        "body_text": null,
+        "audio_url": "https://www.archive.org/download/swiss_family_robinson_librivox/swiss_family_robinson_01_wyss_64kb.mp3",
+        "description": "Swiss Family Robinson by , . The Swiss Family Robinson has delighted generations of readers with its exciting tale of a family which, though shipwrecked, displays “the right stuff” and builds a charming colony that later, they do not want to leave. Cut off from the comforts and companionship of other humans, they use a familiarity with natural history and biology to find the resources and build th",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "73730d000e266943f7824b67cc9869cadc0e7965",
+        "summary": "Swiss Family Robinson by , . The Swiss Family Robinson has delighted generations of readers with its exciting tale of a family which, though shipwrecked, displays “the right stuff” and builds a charming colony that later, they do not want to leave. Cut off from the comforts and companionship of other humans, they use a familiarity with natural history and biology to find the resources and build th",
+        "origin": "adjacent",
+        "badges": [
+          "Reserve · LibriVox (culture)",
+          "Closest level: C1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Swiss Family Robinson - Chapter 01 — LibriVox (culture)",
+        "duration_formatted": "18:47",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-05",
+    "level": "C2",
+    "word": {
+      "text": "privation",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/praɪˈveɪʃn/",
+      "meaning": "the state of lacking basic comforts",
+      "meaning_fr": "privation",
+      "example": "The refugees endured years of privation.",
+      "anki_answer": "privation",
+      "tags": [
+        "hardship"
+      ],
+      "key": "f7127ceb720840dc3786dd5cfa8f95f800f9be75",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/pɹaɪˈveɪʃən/",
+        "definitions": [
+          "The state of being deprived of or lacking an attribute formerly or properly possessed; the loss or absence of such an attribute.",
+          "The state of being very poor, and lacking the basic necessities of life.",
+          "The act of depriving someone of such basic necessities; deprivation.",
+          "Degradation or suspension from an office."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/privation-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt17\" typeof=\"mw:Transclusion\"></span> The state of being deprived of or lacking an <a rel=\"mw:WikiLink\" href=\"/wiki/attribute\" title=\"attribute\">attribute</a> formerly or properly possessed; the loss or absence of such an attribute.",
+          "The state of being very <a rel=\"mw:WikiLink\" href=\"/wiki/poor\" title=\"poor\">poor</a>, and lacking the basic <a rel=\"mw:WikiLink\" href=\"/wiki/necessities\" title=\"necessities\">necessities</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/life\" title=\"life\">life</a>.",
+          "The <a rel=\"mw:WikiLink\" href=\"/wiki/act\" title=\"act\">act</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/depriving\" title=\"depriving\">depriving</a> someone of such basic necessities; <a rel=\"mw:WikiLink\" href=\"/wiki/deprivation\" title=\"deprivation\">deprivation</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> Degradation or suspension from an office."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "wage a war of attrition",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "fight by wearing the opponent down over time",
+      "meaning_fr": "mener une guerre d'usure",
+      "example": "The campaign became a war of attrition.",
+      "anki_answer": "guerre usure",
+      "tags": [
+        "conflict"
+      ],
+      "key": "2f3326d36d9ef78f952831bcb4b9f53c4dc1de37",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "sovereignty",
+      "aliases": [
+        "sovereignty",
+        "sovereign state"
+      ],
+      "level": "C2",
+      "meaning": "the authority of a state to govern itself",
+      "meaning_fr": "souveraineté",
+      "period": "Early modern",
+      "theme": "Politics",
+      "example": "The treaty recognised national sovereignty.",
+      "tags": [
+        "law"
+      ],
+      "key": "a06ea8888643f503d76a568a8276622d94c21df7",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "bc06a89022c740d410cc15a21325bd26d29ec10b",
+      "kind": "word",
+      "level": "A1",
+      "text": "apple",
+      "meaning": "a round fruit with red or green skin",
+      "meaning_fr": "pomme",
+      "example": "She ate an apple after lunch.",
+      "phonetic": "/ˈæpl/",
+      "anki_answer": "pomme",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "key": "3d0e605dc1bf8acbe521c2a418db40de3ee2eda7",
+      "kind": "expression",
+      "level": "A1",
+      "text": "go home",
+      "meaning": "return to where you live",
+      "meaning_fr": "rentrer à la maison",
+      "example": "We go home at five.",
+      "phonetic": "",
+      "anki_answer": "rentrer",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "391dedbf8d30f038add5c617dfc3e764ce00fd02",
+      "kind": "history",
+      "level": "A1",
+      "text": "market",
+      "meaning": "a place where goods are bought and sold",
+      "meaning_fr": "marché",
+      "example": "The market opened at dawn.",
+      "phonetic": "",
+      "anki_answer": "marché",
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "key": "cf2e38a864428ecb6cb29449dfdfca92e6e445dc",
+      "kind": "word",
+      "level": "A2",
+      "text": "strong",
+      "meaning": "having great physical power",
+      "meaning_fr": "fort",
+      "example": "He is strong enough to lift it.",
+      "phonetic": "/strɔːŋ/",
+      "anki_answer": "fort",
+      "tags": [
+        "strength"
+      ]
+    },
+    {
+      "key": "b04905d717b2a07ada8dcfcd2b1bf00fb08a0d92",
+      "kind": "expression",
+      "level": "A2",
+      "text": "find out",
+      "meaning": "discover a fact",
+      "meaning_fr": "découvrir, apprendre",
+      "example": "I want to find out the price.",
+      "phonetic": "",
+      "anki_answer": "découvrir",
+      "tags": [
+        "knowledge"
+      ]
+    },
+    {
+      "key": "5daccdfcf6398082515587660000d768a273577f",
+      "kind": "history",
+      "level": "A2",
+      "text": "empire",
+      "meaning": "a group of lands ruled by one emperor or government",
+      "meaning_fr": "empire",
+      "example": "The empire covered three continents.",
+      "phonetic": "",
+      "anki_answer": "empire",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "37f41b76494c65e96485ad7d2c8cb4f5763c65ab",
+      "kind": "word",
+      "level": "B1",
+      "text": "village",
+      "meaning": "a small community in the countryside",
+      "meaning_fr": "village",
+      "example": "The village has one shop.",
+      "phonetic": "/ˈvɪlɪdʒ/",
+      "anki_answer": "village",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "4a4abb2e0564141d514bc63073b49208ba1a626e",
+      "kind": "expression",
+      "level": "B1",
+      "text": "make the most of",
+      "meaning": "use something as well as possible",
+      "meaning_fr": "profiter pleinement de",
+      "example": "Make the most of your holiday.",
+      "phonetic": "",
+      "anki_answer": "profiter pleinement",
+      "tags": [
+        "value"
+      ]
+    },
+    {
+      "key": "e79b9d7dd17887ccf1212961299fdc832c8188c2",
+      "kind": "history",
+      "level": "B1",
+      "text": "peasant",
+      "meaning": "a farmer who works the land",
+      "meaning_fr": "paysan",
+      "example": "The peasant owed rent to the lord.",
+      "phonetic": "",
+      "anki_answer": "paysan",
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "key": "af8a1c3dabc8f03b3f4ec18d95d7c5db4858e473",
+      "kind": "word",
+      "level": "B2",
+      "text": "challenge",
+      "meaning": "a difficult task or situation",
+      "meaning_fr": "défi",
+      "example": "The job is an interesting challenge.",
+      "phonetic": "/ˈtʃælɪndʒ/",
+      "anki_answer": "défi",
+      "tags": [
+        "difficulty"
+      ]
+    },
+    {
+      "key": "44553b66f1bf3bd6f619d5ddf21767396bd23ab6",
+      "kind": "expression",
+      "level": "B2",
+      "text": "bite the bullet",
+      "meaning": "do something difficult but necessary",
+      "meaning_fr": "prendre son courage à deux mains",
+      "example": "We bit the bullet and paid the bill.",
+      "phonetic": "",
+      "anki_answer": "courage, payer",
+      "tags": [
+        "difficulty"
+      ]
+    },
+    {
+      "key": "cc4937058c97086043354e6966a063f40c263dda",
+      "kind": "history",
+      "level": "B2",
+      "text": "independence",
+      "meaning": "the state of governing oneself",
+      "meaning_fr": "indépendance",
+      "example": "Independence came after a long struggle.",
+      "phonetic": "",
+      "anki_answer": "indépendance",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "115c747a4768a42001f31f05b4fc77949ce30016",
+      "kind": "word",
+      "level": "C1",
+      "text": "scrupulous",
+      "meaning": "very careful to do what is correct",
+      "meaning_fr": "scrupuleux",
+      "example": "She is scrupulous about checking sources.",
+      "phonetic": "/ˈskruːpjələs/",
+      "anki_answer": "scrupuleux",
+      "tags": [
+        "care"
+      ]
+    },
+    {
+      "key": "c4bbe8c0befffcf1cde410f9b3b8f1c6184340b1",
+      "kind": "expression",
+      "level": "C1",
+      "text": "see the writing on the wall",
+      "meaning": "recognise that failure is coming",
+      "meaning_fr": "voir l'écriture sur le mur",
+      "example": "They saw the writing on the wall and sold the shop.",
+      "phonetic": "",
+      "anki_answer": "écriture mur",
+      "tags": [
+        "warning"
+      ]
+    },
+    {
+      "key": "c2a3b22148acde072a97969c0c71ee397233994b",
+      "kind": "history",
+      "level": "C1",
+      "text": "vassal",
+      "meaning": "a holder of land owing service to a lord",
+      "meaning_fr": "vassal",
+      "example": "Each vassal owed military service.",
+      "phonetic": "",
+      "anki_answer": "vassal",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "f7127ceb720840dc3786dd5cfa8f95f800f9be75",
+      "kind": "word",
+      "level": "C2",
+      "text": "privation",
+      "meaning": "the state of lacking basic comforts",
+      "meaning_fr": "privation",
+      "example": "The refugees endured years of privation.",
+      "phonetic": "/praɪˈveɪʃn/",
+      "anki_answer": "privation",
+      "tags": [
+        "hardship"
+      ]
+    },
+    {
+      "key": "2f3326d36d9ef78f952831bcb4b9f53c4dc1de37",
+      "kind": "expression",
+      "level": "C2",
+      "text": "wage a war of attrition",
+      "meaning": "fight by wearing the opponent down over time",
+      "meaning_fr": "mener une guerre d'usure",
+      "example": "The campaign became a war of attrition.",
+      "phonetic": "",
+      "anki_answer": "guerre usure",
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "key": "a06ea8888643f503d76a568a8276622d94c21df7",
+      "kind": "history",
+      "level": "C2",
+      "text": "sovereignty",
+      "meaning": "the authority of a state to govern itself",
+      "meaning_fr": "souveraineté",
+      "example": "The treaty recognised national sovereignty.",
+      "phonetic": "",
+      "anki_answer": "souveraineté",
+      "tags": [
+        "law"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “apple” mean?",
+      "options": [
+        "défi",
+        "fort",
+        "pomme",
+        "privation"
+      ],
+      "answer": "pomme",
+      "item_key": "bc06a89022c740d410cc15a21325bd26d29ec10b"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: go ____",
+      "options": [
+        "attrition",
+        "bite",
+        "bullet",
+        "find"
+      ],
+      "answer": "home",
+      "item_key": "3d0e605dc1bf8acbe521c2a418db40de3ee2eda7"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “market” belong to?",
+      "options": [
+        "20th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "391dedbf8d30f038add5c617dfc3e764ce00fd02"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “strong” mean?",
+      "options": [
+        "défi",
+        "fort",
+        "pomme",
+        "privation"
+      ],
+      "answer": "fort",
+      "item_key": "cf2e38a864428ecb6cb29449dfdfca92e6e445dc"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: ____ out",
+      "options": [
+        "attrition",
+        "bite",
+        "bullet",
+        "find"
+      ],
+      "answer": "find",
+      "item_key": "b04905d717b2a07ada8dcfcd2b1bf00fb08a0d92"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “empire” belong to?",
+      "options": [
+        "20th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "5daccdfcf6398082515587660000d768a273577f"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “village” mean?",
+      "options": [
+        "défi",
+        "fort",
+        "pomme",
+        "privation"
+      ],
+      "answer": "village",
+      "item_key": "37f41b76494c65e96485ad7d2c8cb4f5763c65ab"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: make the ____ of",
+      "options": [
+        "attrition",
+        "bite",
+        "bullet",
+        "find"
+      ],
+      "answer": "most",
+      "item_key": "4a4abb2e0564141d514bc63073b49208ba1a626e"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “peasant” belong to?",
+      "options": [
+        "20th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "e79b9d7dd17887ccf1212961299fdc832c8188c2"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “challenge” mean?",
+      "options": [
+        "défi",
+        "fort",
+        "pomme",
+        "privation"
+      ],
+      "answer": "défi",
+      "item_key": "af8a1c3dabc8f03b3f4ec18d95d7c5db4858e473"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: bite the ____",
+      "options": [
+        "attrition",
+        "bite",
+        "bullet",
+        "find"
+      ],
+      "answer": "bullet",
+      "item_key": "44553b66f1bf3bd6f619d5ddf21767396bd23ab6"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “independence” belong to?",
+      "options": [
+        "20th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "20th century",
+      "item_key": "cc4937058c97086043354e6966a063f40c263dda"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “scrupulous” mean?",
+      "options": [
+        "défi",
+        "fort",
+        "pomme",
+        "privation"
+      ],
+      "answer": "scrupuleux",
+      "item_key": "115c747a4768a42001f31f05b4fc77949ce30016"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: see the ____ on the wall",
+      "options": [
+        "attrition",
+        "bite",
+        "bullet",
+        "find"
+      ],
+      "answer": "writing",
+      "item_key": "c4bbe8c0befffcf1cde410f9b3b8f1c6184340b1"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “vassal” belong to?",
+      "options": [
+        "20th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "c2a3b22148acde072a97969c0c71ee397233994b"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “privation” mean?",
+      "options": [
+        "défi",
+        "fort",
+        "pomme",
+        "privation"
+      ],
+      "answer": "privation",
+      "item_key": "f7127ceb720840dc3786dd5cfa8f95f800f9be75"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: wage a war of ____",
+      "options": [
+        "attrition",
+        "bite",
+        "bullet",
+        "find"
+      ],
+      "answer": "attrition",
+      "item_key": "2f3326d36d9ef78f952831bcb4b9f53c4dc1de37"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “sovereignty” belong to?",
+      "options": [
+        "20th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Early modern",
+      "item_key": "a06ea8888643f503d76a568a8276622d94c21df7"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 3,
+    "total": 6,
+    "origins": {
+      "adjacent": 1,
+      "fresh": 2
+    },
+    "source_count": 3,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-05.json"
+  }
+}
