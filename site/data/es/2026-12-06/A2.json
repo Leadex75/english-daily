@@ -1,0 +1,695 @@
+{
+  "date": "2026-12-06",
+  "lang": "es",
+  "level": "A2",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": null
+    },
+    "culture": {
+      "text": null,
+      "audio": {
+        "id": 1899962811,
+        "title": "No es un día cualquiera - \"La pareja extraña\" en `La pasión infinita´: Claudio Tolcachir y Ana Labordeta",
+        "source": "RNE No es un día cualquiera",
+        "source_id": "es_rne_no_es_un_dia_cualquiera",
+        "category": "culture",
+        "url": "https://www.rtve.es/play/audios/no-es-un-dia-cualquiera/no-dia-cualquiera-pareja-extrana-pasion-infinita-claudio-tolcachir-ana-labordeta/17346728/",
+        "published_at": "2026-12-06T11:32:15",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 93,
+        "duration_sec": 1617,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_SNEUNED/mp3/7/8/1796555347887.mp3?idasset=17346728&download-token=1796567024_0x9a3ba3cd90924411af53fbb020ea63280869ad21",
+        "description": "Nuestros invitados especiales de hoy son \"la pareja extraña\", Claudio Tolcachir y Ana Labordeta . Están de gira con la obra ` La pasión infinita ´, en Madrid. Claudio Tolcachir es habitual detrás del escenario, pero esta obra para él es \"como el primer amor\". \"Cuando el barco es atractivo hay que subirse\". Ana Labordeta recibió la llamada de Pepón Nieto y sin leer el guión le dijo que sí. \"Me embarqué en esta aventura y soy feliz\", ha asegurado. Estarán en el Teatro Bellas Artes de Madrid hasta el mes de enero de 2027. Escuchar audio",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "e44dbb5d0dcc13560d7afcc30c279fec5ef86739",
+        "summary": "Nuestros invitados especiales de hoy son \"la pareja extraña\", Claudio Tolcachir y Ana Labordeta . Están de gira con la obra ` La pasión infinita ´, en Madrid. Claudio Tolcachir es habitual detrás del escenario, pero esta obra para él es \"como el primer amor\". \"Cuando el barco es atractivo hay que subirse\". Ana Labordeta recibió la llamada de Pepón Nieto y sin leer el guión le dijo que sí. \"Me embarqué en esta aventura y soy feliz\", ha asegurado. Estarán en el Teatro Bellas Artes de Madrid hasta el mes de enero de 2027. Escuchar audio",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "No es un día cualquiera - \"La pareja extraña\" en `La pasión infinita´: Claudio Tolcachir y Ana Labordeta — RNE No es un día cualquiera",
+        "duration_formatted": "26:57",
+        "source_url": "https://www.rtve.es/api/programas/2054/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-06",
+    "level": "A2",
+    "word": {
+      "text": "pesado",
+      "level": "A2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/peˈsaðo/",
+      "meaning": "que pesa mucho",
+      "meaning_fr": "lourd",
+      "example": "Esta caja es demasiado pesada.",
+      "anki_answer": "pesado",
+      "tags": [
+        "peso"
+      ],
+      "key": "f95821e1707f3f5cc70290b4e9dcf3686e0f320e",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "averiguar",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "descubrir un dato",
+      "meaning_fr": "découvrir",
+      "example": "Quiero averiguar el precio.",
+      "anki_answer": "averiguar",
+      "tags": [
+        "conocimiento"
+      ],
+      "key": "5afa99aabc66d8d363a5d9ce1c2830c634271e75",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "ley",
+      "aliases": [
+        "ley",
+        "leyes"
+      ],
+      "level": "A2",
+      "meaning": "una norma creada por un gobierno",
+      "meaning_fr": "loi",
+      "period": "General",
+      "theme": "Política",
+      "example": "La nueva ley protegía a los trabajadores.",
+      "tags": [
+        "política"
+      ],
+      "key": "90fa6666c365d1fe5775f393ae53ad4efbcbec92",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "66c803c0e50ab90be3e1741c1495fa1a52008d91",
+      "kind": "word",
+      "level": "A1",
+      "text": "agua",
+      "meaning": "un líquido claro que se bebe",
+      "meaning_fr": "eau",
+      "example": "Quiero un vaso de agua.",
+      "phonetic": "/ˈaɣwa/",
+      "anki_answer": "agua",
+      "tags": [
+        "comida"
+      ]
+    },
+    {
+      "key": "b09abeaafd95bdb5f90b403e88f0f1af90d650b0",
+      "kind": "expression",
+      "level": "A1",
+      "text": "¿cómo estás?",
+      "meaning": "una forma amable de preguntar por alguien",
+      "meaning_fr": "comment ça va",
+      "example": "Hola, ¿cómo estás hoy?",
+      "phonetic": "",
+      "anki_answer": "¿cómo estás?",
+      "tags": [
+        "saludos"
+      ]
+    },
+    {
+      "key": "8a9bbd99583a4b6ee574b78340269c4bc79e3623",
+      "kind": "history",
+      "level": "A1",
+      "text": "niño",
+      "meaning": "un ser humano joven",
+      "meaning_fr": "enfant",
+      "example": "El niño escuchaba la historia.",
+      "phonetic": "",
+      "anki_answer": "enfant",
+      "tags": [
+        "personas"
+      ]
+    },
+    {
+      "key": "f95821e1707f3f5cc70290b4e9dcf3686e0f320e",
+      "kind": "word",
+      "level": "A2",
+      "text": "pesado",
+      "meaning": "que pesa mucho",
+      "meaning_fr": "lourd",
+      "example": "Esta caja es demasiado pesada.",
+      "phonetic": "/peˈsaðo/",
+      "anki_answer": "pesado",
+      "tags": [
+        "peso"
+      ]
+    },
+    {
+      "key": "5afa99aabc66d8d363a5d9ce1c2830c634271e75",
+      "kind": "expression",
+      "level": "A2",
+      "text": "averiguar",
+      "meaning": "descubrir un dato",
+      "meaning_fr": "découvrir",
+      "example": "Quiero averiguar el precio.",
+      "phonetic": "",
+      "anki_answer": "averiguar",
+      "tags": [
+        "conocimiento"
+      ]
+    },
+    {
+      "key": "90fa6666c365d1fe5775f393ae53ad4efbcbec92",
+      "kind": "history",
+      "level": "A2",
+      "text": "ley",
+      "meaning": "una norma creada por un gobierno",
+      "meaning_fr": "loi",
+      "example": "La nueva ley protegía a los trabajadores.",
+      "phonetic": "",
+      "anki_answer": "loi",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "3929f7589cd1dfcdb19135f317812716a1562943",
+      "kind": "word",
+      "level": "B1",
+      "text": "peregrinación",
+      "meaning": "un viaje a un lugar sagrado",
+      "meaning_fr": "pèlerinage",
+      "example": "La peregrinación duró varias semanas.",
+      "phonetic": "/peɾeɣɾinaˈθjon/",
+      "anki_answer": "peregrinación",
+      "tags": [
+        "religión"
+      ]
+    },
+    {
+      "key": "34ab169bfacdec4e93e5e3327c7b7f687fc9eef6",
+      "kind": "expression",
+      "level": "B1",
+      "text": "entrar en vigor",
+      "meaning": "empezar a aplicarse una norma",
+      "meaning_fr": "entrer en vigueur",
+      "example": "La ley entró en vigor en enero.",
+      "phonetic": "",
+      "anki_answer": "entrar en vigor",
+      "tags": [
+        "leyes"
+      ]
+    },
+    {
+      "key": "72cb2ba30e5d9501ebeecfaea4549e8dfa868c8b",
+      "kind": "history",
+      "level": "B1",
+      "text": "reforma",
+      "meaning": "un cambio para mejorar una institución",
+      "meaning_fr": "réforme",
+      "example": "La reforma dividió a la cristiandad.",
+      "phonetic": "",
+      "anki_answer": "réforme",
+      "tags": [
+        "religión"
+      ]
+    },
+    {
+      "key": "3e2319086b62d338687bd3bd714ccb188d67344e",
+      "kind": "word",
+      "level": "B2",
+      "text": "colonia",
+      "meaning": "un territorio controlado por otro país",
+      "meaning_fr": "colonie",
+      "example": "La colonia exportaba azúcar.",
+      "phonetic": "/koˈlonja/",
+      "anki_answer": "colonia",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "6fc380d8078bd08a3509aa3fd1fecaddd62965f3",
+      "kind": "expression",
+      "level": "B2",
+      "text": "mantenerse al margen",
+      "meaning": "no participar",
+      "meaning_fr": "rester à l'écart",
+      "example": "El país se mantuvo al margen.",
+      "phonetic": "",
+      "anki_answer": "mantenerse al margen",
+      "tags": [
+        "participación"
+      ]
+    },
+    {
+      "key": "81ac0d0dac3065f360b37f2a79265dcd8b1c10b4",
+      "kind": "history",
+      "level": "B2",
+      "text": "industrialización",
+      "meaning": "el paso a una economía basada en la industria",
+      "meaning_fr": "industrialisation",
+      "example": "La industrialización cambió la sociedad.",
+      "phonetic": "",
+      "anki_answer": "industrialisation",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "cae3ce6809d8047cc094d26fc1568dc372f38733",
+      "kind": "word",
+      "level": "C1",
+      "text": "filósofo",
+      "meaning": "un intelectual del siglo XVIII",
+      "meaning_fr": "philosophe",
+      "example": "Cada filósofo defendía el debate razonado.",
+      "phonetic": "/fiˈlosofo/",
+      "anki_answer": "filósofo",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "9c3eabc2721ecfe7d66056953b3e0ac787cff0e2",
+      "kind": "expression",
+      "level": "C1",
+      "text": "reconfigurar el mapa político",
+      "meaning": "cambiar la distribución del poder",
+      "meaning_fr": "reconfigurer la carte politique",
+      "example": "El tratado reconfiguró el mapa político.",
+      "phonetic": "",
+      "anki_answer": "reconfigurar el mapa político",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "66c84be226754dbb82f024a8b94913fec89ad426",
+      "kind": "history",
+      "level": "C1",
+      "text": "diplomacia",
+      "meaning": "la gestión de relaciones entre Estados",
+      "meaning_fr": "diplomatie",
+      "example": "La diplomacia evitó un nuevo conflicto.",
+      "phonetic": "",
+      "anki_answer": "diplomatie",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "e8959a5afbe03e68847247c4a3c14dc3868e0288",
+      "kind": "word",
+      "level": "C2",
+      "text": "interregno",
+      "meaning": "el período entre dos reinados",
+      "meaning_fr": "interrègne",
+      "example": "Tras la muerte del rey hubo un interregno.",
+      "phonetic": "/inteɾˈreɣno/",
+      "anki_answer": "interregno",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "b3b79c6c8232ee3acc996b31ac8becaf135cab6e",
+      "kind": "expression",
+      "level": "C2",
+      "text": "someter a escrutinio",
+      "meaning": "examinar algo con rigor",
+      "meaning_fr": "soumettre au scrutin",
+      "example": "Someteremos la fuente a escrutinio.",
+      "phonetic": "",
+      "anki_answer": "someter a escrutinio",
+      "tags": [
+        "análisis"
+      ]
+    },
+    {
+      "key": "23aa2df74bb52ba1739ce8c52df8fee045b5a3d1",
+      "kind": "history",
+      "level": "C2",
+      "text": "contextualización",
+      "meaning": "la colocación de una fuente en su contexto histórico",
+      "meaning_fr": "contextualisation",
+      "example": "La contextualización cambió la lectura.",
+      "phonetic": "",
+      "anki_answer": "contextualisation",
+      "tags": [
+        "cultura"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “agua”?",
+      "options": [
+        "colonie",
+        "eau",
+        "interrègne",
+        "lourd"
+      ],
+      "answer": "eau",
+      "item_key": "66c803c0e50ab90be3e1741c1495fa1a52008d91"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: ¿cómo ____?",
+      "options": [
+        "averiguar",
+        "cómo",
+        "entrar",
+        "escrutinio"
+      ],
+      "answer": "estás",
+      "item_key": "b09abeaafd95bdb5f90b403e88f0f1af90d650b0"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “niño”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Moderna",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "8a9bbd99583a4b6ee574b78340269c4bc79e3623"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “pesado”?",
+      "options": [
+        "colonie",
+        "eau",
+        "interrègne",
+        "lourd"
+      ],
+      "answer": "lourd",
+      "item_key": "f95821e1707f3f5cc70290b4e9dcf3686e0f320e"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: ____",
+      "options": [
+        "averiguar",
+        "cómo",
+        "entrar",
+        "escrutinio"
+      ],
+      "answer": "averiguar",
+      "item_key": "5afa99aabc66d8d363a5d9ce1c2830c634271e75"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “ley”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Moderna",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "90fa6666c365d1fe5775f393ae53ad4efbcbec92"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “peregrinación”?",
+      "options": [
+        "colonie",
+        "eau",
+        "interrègne",
+        "lourd"
+      ],
+      "answer": "pèlerinage",
+      "item_key": "3929f7589cd1dfcdb19135f317812716a1562943"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: ____ en vigor",
+      "options": [
+        "averiguar",
+        "cómo",
+        "entrar",
+        "escrutinio"
+      ],
+      "answer": "entrar",
+      "item_key": "34ab169bfacdec4e93e5e3327c7b7f687fc9eef6"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “reforma”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Moderna",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Edad Moderna",
+      "item_key": "72cb2ba30e5d9501ebeecfaea4549e8dfa868c8b"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “colonia”?",
+      "options": [
+        "colonie",
+        "eau",
+        "interrègne",
+        "lourd"
+      ],
+      "answer": "colonie",
+      "item_key": "3e2319086b62d338687bd3bd714ccb188d67344e"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: ____ al margen",
+      "options": [
+        "averiguar",
+        "cómo",
+        "entrar",
+        "escrutinio"
+      ],
+      "answer": "mantenerse",
+      "item_key": "6fc380d8078bd08a3509aa3fd1fecaddd62965f3"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “industrialización”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Moderna",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "81ac0d0dac3065f360b37f2a79265dcd8b1c10b4"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “filósofo”?",
+      "options": [
+        "colonie",
+        "eau",
+        "interrègne",
+        "lourd"
+      ],
+      "answer": "philosophe",
+      "item_key": "cae3ce6809d8047cc094d26fc1568dc372f38733"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ el mapa político",
+      "options": [
+        "averiguar",
+        "cómo",
+        "entrar",
+        "escrutinio"
+      ],
+      "answer": "reconfigurar",
+      "item_key": "9c3eabc2721ecfe7d66056953b3e0ac787cff0e2"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “diplomacia”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Moderna",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "66c84be226754dbb82f024a8b94913fec89ad426"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “interregno”?",
+      "options": [
+        "colonie",
+        "eau",
+        "interrègne",
+        "lourd"
+      ],
+      "answer": "interrègne",
+      "item_key": "e8959a5afbe03e68847247c4a3c14dc3868e0288"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: someter a ____",
+      "options": [
+        "averiguar",
+        "cómo",
+        "entrar",
+        "escrutinio"
+      ],
+      "answer": "escrutinio",
+      "item_key": "b3b79c6c8232ee3acc996b31ac8becaf135cab6e"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “contextualización”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Moderna",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Contemporáneo",
+      "item_key": "23aa2df74bb52ba1739ce8c52df8fee045b5a3d1"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 1,
+    "total": 6,
+    "origins": {
+      "adjacent": 1
+    },
+    "source_count": 1,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-06.json"
+  }
+}

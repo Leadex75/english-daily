@@ -1,0 +1,456 @@
+{
+  "A1": {
+    "date": "2026-12-06",
+    "level": "A1",
+    "word": {
+      "text": "clean",
+      "level": "A1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/kliːn/",
+      "meaning": "not dirty",
+      "meaning_fr": "propre",
+      "example": "The room is clean now.",
+      "anki_answer": "propre",
+      "tags": [
+        "home"
+      ],
+      "key": "00fd22655e2b04c7661946a7484db8b402023af8",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/kleːn/",
+        "definitions": [
+          "Removal of dirt.",
+          "The first part of the event clean and jerk in which the weight is brought from the ground to the shoulders.",
+          "To remove dirt from a place or object.",
+          "To tidy up, make a place neat."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/clean-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt63\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/free#English\" title=\"free\">Free</a></span> of dirt, filth, or impurities (extraneous matter); not <a rel=\"mw:WikiLink\" href=\"/wiki/dirty\" title=\"dirty\">dirty</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/filthy\" title=\"filthy\">filthy</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/soiled\" title=\"soiled\">soiled</a>.",
+          "Of <a rel=\"mw:WikiLink\" href=\"/wiki/metal\" title=\"metal\">metal</a>, having relatively few <a rel=\"mw:WikiLink\" href=\"/wiki/impurity\" title=\"impurity\">impurities</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt69\" typeof=\"mw:Transclusion\"></span> Of a <a rel=\"mw:WikiLink\" href=\"/wiki/bodybuilder\" title=\"bodybuilder\">bodybuilder</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/abstaining\" title=\"abstaining\">abstaining</a> from <a rel=\"mw:WikiLink\" href=\"/wiki/anabolic_steroid\" title=\"anabolic steroid\">anabolic steroids</a> or other <a rel=\"mw:WikiLink\" href=\"/wiki/performance\" title=\"performance\">performance</a>-<a rel=\"mw:WikiLink\" href=\"/wiki/enhancing\" title=\"enhancing\">enhancing</a> <a rel=\"mw:WikiLink\" href=\"/wiki/substance\" title=\"substance\">substances</a>.",
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt72\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/free#English\" title=\"free\">Free</a></span> of contamination, (unwanted) germs, <a rel=\"mw:WikiLink\" href=\"/wiki/infection\" title=\"infection\">infection</a><span class=\"serial-comma\" about=\"#mwt73\" typeof=\"mw:Transclusion\">,</span> or <a rel=\"mw:WikiLink\" href=\"/wiki/disease\" title=\"disease\">disease</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "read a book",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "look at and understand a book",
+      "meaning_fr": "lire un livre",
+      "example": "I read a book before sleep.",
+      "anki_answer": "lire livre",
+      "tags": [
+        "daily"
+      ],
+      "key": "e09585e6eea0632fc31e310f09ddfe83cd940c31",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "village",
+      "aliases": [
+        "village",
+        "villages"
+      ],
+      "level": "A1",
+      "meaning": "a small community in the countryside",
+      "meaning_fr": "village",
+      "period": "Middle Ages",
+      "theme": "Society",
+      "example": "The village grew around the abbey.",
+      "tags": [
+        "places"
+      ],
+      "key": "51fde588a2f6794a804352b0b28d6ccf6b82e71d",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-06",
+    "level": "A2",
+    "word": {
+      "text": "remember",
+      "level": "A2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/rɪˈmembər/",
+      "meaning": "keep something in your mind",
+      "meaning_fr": "se souvenir",
+      "example": "I remember the first day clearly.",
+      "anki_answer": "se souvenir",
+      "tags": [
+        "memory"
+      ],
+      "key": "ad0a7fc8e6dcdac94e65fdea69db6be41de2b62d",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ɹɪˈmɛmbə/",
+        "definitions": [
+          "To recall from one's memory; to have an image in one's memory.",
+          "To memorize; to put something into memory.",
+          "To keep in mind, be mindful of",
+          "To not forget (to do something required)"
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/remember-1-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/recall\" title=\"recall\">recall</a> from one's <a rel=\"mw:WikiLink\" href=\"/wiki/memory\" title=\"memory\">memory</a>; to have an image in one's memory.",
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/memorize\" title=\"memorize\">memorize</a>; to put something into memory.",
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/keep_in_mind\" title=\"keep in mind\">keep in mind</a>; to be <a rel=\"mw:WikiLink\" href=\"/wiki/mindful\" title=\"mindful\">mindful</a> <a rel=\"mw:WikiLink\" href=\"/wiki/of\" title=\"of\">of</a>.",
+          "To not forget (to do something required)"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be full of",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "contain a lot of something",
+      "meaning_fr": "être plein de",
+      "example": "The room was full of people.",
+      "anki_answer": "plein",
+      "tags": [
+        "quantity"
+      ],
+      "key": "34424c1f6c898ed820a176ba6380fc22f5998705",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "custom",
+      "aliases": [
+        "custom",
+        "customs"
+      ],
+      "level": "A2",
+      "meaning": "a tradition followed by a group",
+      "meaning_fr": "coutume",
+      "period": "General",
+      "theme": "Society",
+      "example": "The custom survived for centuries.",
+      "tags": [
+        "culture"
+      ],
+      "key": "53c59a98d5affef39e8b7bb83218ef4a1d43d608",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-06",
+    "level": "B1",
+    "word": {
+      "text": "noise",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/nɔɪz/",
+      "meaning": "an unpleasant or loud sound",
+      "meaning_fr": "bruit",
+      "example": "The noise kept me awake.",
+      "anki_answer": "bruit",
+      "tags": [
+        "sound"
+      ],
+      "key": "bfa6d7b3593386fab64df768b15e5c2118b2de5b",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/nɔɪz/",
+        "definitions": [
+          "Various sounds, usually unwanted or unpleasant.",
+          "Sound or signal generated by random fluctuations.",
+          "Unwanted part of a signal.",
+          "(by extension) Unwanted fuss or bustle; useless activity."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/noise-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> Various <a rel=\"mw:WikiLink\" href=\"/wiki/sound\" title=\"sound\">sounds</a>, usually unwanted or unpleasant.",
+          "Any sound.",
+          "Sound or signal generated by random <a rel=\"mw:WikiLink\" href=\"/wiki/fluctuation\" title=\"fluctuation\">fluctuations</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt29\" typeof=\"mw:Transclusion\"></span> Any part of a <a rel=\"mw:WikiLink\" href=\"/wiki/signal\" title=\"signal\">signal</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/data\" title=\"data\">data</a> that reduces the clarity, precision, or quality of the desired output."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "get along with",
+      "level": "B1",
+      "type": "phrasal verb",
+      "meaning": "have a good relationship with someone",
+      "meaning_fr": "s'entendre avec",
+      "example": "They get along with each other.",
+      "anki_answer": "s'entendre",
+      "tags": [
+        "social"
+      ],
+      "key": "ca933292b14f9da6e834fdddae67fd2933a4311f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/interact\" title=\"interact\">interact</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/coexist\" title=\"coexist\">coexist</a> well, without <a rel=\"mw:WikiLink\" href=\"/wiki/argument\" title=\"argument\">argument</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/trouble\" title=\"trouble\">trouble</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt7\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/survive\" title=\"survive\">survive</a>; to do well <a rel=\"mw:WikiLink\" href=\"/wiki/enough\" title=\"enough\">enough</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt9\" typeof=\"mw:Transclusion\"></span> To go; to move; to leave."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "reform",
+      "aliases": [
+        "reform",
+        "change"
+      ],
+      "level": "B1",
+      "meaning": "an improvement to a law or system",
+      "meaning_fr": "réforme",
+      "period": "Early modern",
+      "theme": "Politics",
+      "example": "The reform changed education.",
+      "tags": [
+        "society"
+      ],
+      "key": "5a3729b09efd958c8ac120bbfaab9b8c01a3db24",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-06",
+    "level": "B2",
+    "word": {
+      "text": "gradual",
+      "level": "B2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈɡrædʒuəl/",
+      "meaning": "happening slowly over time",
+      "meaning_fr": "graduel",
+      "example": "There was a gradual improvement.",
+      "anki_answer": "graduel",
+      "tags": [
+        "change"
+      ],
+      "key": "2bb7b03109dc3595b3ee6750d9ed2080269ddd34",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈɡɹɛdʒɘl/",
+        "definitions": [
+          "An antiphon or responsory after the epistle, in the Mass, which was sung on the steps, or while the deacon ascended the steps.",
+          "A service book containing the musical portions of the Mass.",
+          "Proceeding or advancing by small, slow, regular steps or degrees"
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/gradual-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Proceeding or advancing by small, slow, regular <a rel=\"mw:WikiLink\" href=\"/wiki/step\" title=\"step\">steps</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/degree\" title=\"degree\">degrees</a>",
+          "<span class=\"usage-label-sense\" about=\"#mwt74\" typeof=\"mw:Transclusion\"></span> An antiphon or responsory after the epistle, in the Mass, which was sung on the steps, or while the deacon ascended the steps.",
+          "<span class=\"usage-label-sense\" about=\"#mwt75\" typeof=\"mw:Transclusion\"></span> A service book containing the musical portions of the Mass.",
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt104\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/gradual#English\" class=\"mw-selflink-fragment\">gradual</a></span>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "keep your chin up",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "stay cheerful in a difficult situation",
+      "meaning_fr": "ne pas se laisser abattre",
+      "example": "Keep your chin up; the results arrive tomorrow.",
+      "anki_answer": "ne pas se laisser abattre",
+      "tags": [
+        "optimism"
+      ],
+      "key": "8e95bb10405f40ba9b39ce26b8daa14adde0b4f2",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": {
+        "title": "Keep your chin up!: 5 Nov",
+        "url": "http://www.bbc.co.uk/programmes/p02rs342",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p02rs345.mp3"
+      }
+    },
+    "history": {
+      "text": "artifact",
+      "aliases": [
+        "artifact",
+        "artefact"
+      ],
+      "level": "B2",
+      "meaning": "an object made by a human being",
+      "meaning_fr": "artefact",
+      "period": "Antiquity",
+      "theme": "Culture",
+      "example": "The artifact dates from 300 BCE.",
+      "tags": [
+        "culture"
+      ],
+      "key": "f314a4a9ae848e080f85ce32744cb7bb731915f8",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-06",
+    "level": "C1",
+    "word": {
+      "text": "advocate",
+      "level": "C1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ˈædvəkeɪt/",
+      "meaning": "publicly support a policy or idea",
+      "meaning_fr": "préconiser",
+      "example": "She advocates shorter working hours.",
+      "anki_answer": "préconiser",
+      "tags": [
+        "opinion"
+      ],
+      "key": "29e68837011084c08a050afb8a6f11e32f51ddea",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈæd.və.keɪt/",
+        "definitions": [
+          "Someone whose job is to speak for someone's case in a court of law; a counsel.",
+          "Anyone who argues the case of another; an intercessor.",
+          "A person who speaks in support of something.",
+          "A person who supports others to make their voices heard, or ideally for them to speak up for themselves."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/advocate-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Someone whose job is to speak for someone's case in a court of law; a <a rel=\"mw:WikiLink\" href=\"/wiki/counsel\" title=\"counsel\">counsel</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt28\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "Anyone who argues the case of another; an <a rel=\"mw:WikiLink\" href=\"/wiki/intercessor\" title=\"intercessor\">intercessor</a>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt31\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "A person who speaks in support of something, or someone; proponent <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt34\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "A person who supports others to make their voices heard, or ideally for them to speak up for themselves."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "ruffle feathers",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "upset or annoy people",
+      "meaning_fr": "bousculer, froisser",
+      "example": "His remarks ruffled a few feathers.",
+      "anki_answer": "froisser",
+      "tags": [
+        "conflict"
+      ],
+      "key": "a34eebcaf7d54ef663399d2105f5c296d8f20b53",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"form-of-definition use-with-mention\" about=\"#mwt2\" typeof=\"mw:Transclusion\">Alternative form of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/ruffle_some_feathers#English\" title=\"ruffle some feathers\">ruffle some feathers</a></i></span></span>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "mandate",
+      "aliases": [
+        "mandate",
+        "mandates"
+      ],
+      "level": "C1",
+      "meaning": "authority to govern a territory granted by an international body",
+      "meaning_fr": "mandat",
+      "period": "Interwar",
+      "theme": "Politics",
+      "example": "The League of Nations issued a mandate.",
+      "tags": [
+        "politics"
+      ],
+      "key": "573248b29fdd78dbfa084e7885c5c17724671a9f",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-06",
+    "level": "C2",
+    "word": {
+      "text": "trenchant",
+      "level": "C2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈtrentʃənt/",
+      "meaning": "forceful and sharply critical",
+      "meaning_fr": "tranchant",
+      "example": "She made a trenchant attack on the policy.",
+      "anki_answer": "tranchant",
+      "tags": [
+        "criticism"
+      ],
+      "key": "17643d0ea0742111ebcaf1e8674b94836e095721",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈtɹɛnʃənt/",
+        "definitions": [
+          "Fitted to trench or cut; gutting; sharp.",
+          "Keen; biting; vigorously articulate and effective; severe."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/trenchant-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/fit#Verb\" title=\"fit\">Fitted</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/trench#Verb\" title=\"trench\">trench</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/cut#Verb\" title=\"cut\">cut</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/gutting#Adjective\" title=\"gutting\">gutting</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/sharp#Adjective\" title=\"sharp\">sharp</a>.\n\n<ol><li><span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> Adapted for tearing into flesh.\n</li></ol>",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> Adapted for tearing into flesh.",
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/keen#Adjective\" title=\"keen\">Keen</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/biting#Adjective\" title=\"biting\">biting</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/vigorously\" title=\"vigorously\">vigorously</a> <a rel=\"mw:WikiLink\" href=\"/wiki/articulate\" title=\"articulate\">articulate</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/effective\" title=\"effective\">effective</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/severe\" title=\"severe\">severe</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/sharp\" title=\"sharp\">sharp</a>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "paint yourself into a corner",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "put yourself in a situation with no easy way out",
+      "meaning_fr": "se mettre dans une impasse",
+      "example": "The minister painted herself into a corner.",
+      "anki_answer": "impasse",
+      "tags": [
+        "difficulty"
+      ],
+      "key": "f7177e0be49110b380f644951d0a01dde5e31850",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "cartography",
+      "aliases": [
+        "cartography"
+      ],
+      "level": "C2",
+      "meaning": "the art and science of making maps",
+      "meaning_fr": "cartographie",
+      "period": "Early modern",
+      "theme": "Science",
+      "example": "Portuguese cartography improved rapidly.",
+      "tags": [
+        "science"
+      ],
+      "key": "4bd4789be4e3e7965ec8d57a569e2210e8c2c931",
+      "kind": "history"
+    }
+  }
+}

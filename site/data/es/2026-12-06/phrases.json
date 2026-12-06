@@ -1,0 +1,349 @@
+{
+  "A1": {
+    "date": "2026-12-06",
+    "level": "A1",
+    "word": {
+      "text": "agua",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈaɣwa/",
+      "meaning": "un líquido claro que se bebe",
+      "meaning_fr": "eau",
+      "example": "Quiero un vaso de agua.",
+      "anki_answer": "agua",
+      "tags": [
+        "comida"
+      ],
+      "key": "66c803c0e50ab90be3e1741c1495fa1a52008d91",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "¿cómo estás?",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "una forma amable de preguntar por alguien",
+      "meaning_fr": "comment ça va",
+      "example": "Hola, ¿cómo estás hoy?",
+      "anki_answer": "¿cómo estás?",
+      "tags": [
+        "saludos"
+      ],
+      "key": "b09abeaafd95bdb5f90b403e88f0f1af90d650b0",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "niño",
+      "aliases": [
+        "niño",
+        "niños"
+      ],
+      "level": "A1",
+      "meaning": "un ser humano joven",
+      "meaning_fr": "enfant",
+      "period": "General",
+      "theme": "Sociedad",
+      "example": "El niño escuchaba la historia.",
+      "tags": [
+        "personas"
+      ],
+      "key": "8a9bbd99583a4b6ee574b78340269c4bc79e3623",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-06",
+    "level": "A2",
+    "word": {
+      "text": "pesado",
+      "level": "A2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/peˈsaðo/",
+      "meaning": "que pesa mucho",
+      "meaning_fr": "lourd",
+      "example": "Esta caja es demasiado pesada.",
+      "anki_answer": "pesado",
+      "tags": [
+        "peso"
+      ],
+      "key": "f95821e1707f3f5cc70290b4e9dcf3686e0f320e",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "averiguar",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "descubrir un dato",
+      "meaning_fr": "découvrir",
+      "example": "Quiero averiguar el precio.",
+      "anki_answer": "averiguar",
+      "tags": [
+        "conocimiento"
+      ],
+      "key": "5afa99aabc66d8d363a5d9ce1c2830c634271e75",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "ley",
+      "aliases": [
+        "ley",
+        "leyes"
+      ],
+      "level": "A2",
+      "meaning": "una norma creada por un gobierno",
+      "meaning_fr": "loi",
+      "period": "General",
+      "theme": "Política",
+      "example": "La nueva ley protegía a los trabajadores.",
+      "tags": [
+        "política"
+      ],
+      "key": "90fa6666c365d1fe5775f393ae53ad4efbcbec92",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-06",
+    "level": "B1",
+    "word": {
+      "text": "peregrinación",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/peɾeɣɾinaˈθjon/",
+      "meaning": "un viaje a un lugar sagrado",
+      "meaning_fr": "pèlerinage",
+      "example": "La peregrinación duró varias semanas.",
+      "anki_answer": "peregrinación",
+      "tags": [
+        "religión"
+      ],
+      "key": "3929f7589cd1dfcdb19135f317812716a1562943",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "entrar en vigor",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "empezar a aplicarse una norma",
+      "meaning_fr": "entrer en vigueur",
+      "example": "La ley entró en vigor en enero.",
+      "anki_answer": "entrar en vigor",
+      "tags": [
+        "leyes"
+      ],
+      "key": "34ab169bfacdec4e93e5e3327c7b7f687fc9eef6",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "reforma",
+      "aliases": [
+        "reforma",
+        "reformas"
+      ],
+      "level": "B1",
+      "meaning": "un cambio para mejorar una institución",
+      "meaning_fr": "réforme",
+      "period": "Edad Moderna",
+      "theme": "Religión",
+      "example": "La reforma dividió a la cristiandad.",
+      "tags": [
+        "religión"
+      ],
+      "key": "72cb2ba30e5d9501ebeecfaea4549e8dfa868c8b",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-06",
+    "level": "B2",
+    "word": {
+      "text": "colonia",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/koˈlonja/",
+      "meaning": "un territorio controlado por otro país",
+      "meaning_fr": "colonie",
+      "example": "La colonia exportaba azúcar.",
+      "anki_answer": "colonia",
+      "tags": [
+        "historia"
+      ],
+      "key": "3e2319086b62d338687bd3bd714ccb188d67344e",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "mantenerse al margen",
+      "level": "B2",
+      "type": "phrasal verb",
+      "meaning": "no participar",
+      "meaning_fr": "rester à l'écart",
+      "example": "El país se mantuvo al margen.",
+      "anki_answer": "mantenerse al margen",
+      "tags": [
+        "participación"
+      ],
+      "key": "6fc380d8078bd08a3509aa3fd1fecaddd62965f3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "industrialización",
+      "aliases": [
+        "industrialización",
+        "industrializacion"
+      ],
+      "level": "B2",
+      "meaning": "el paso a una economía basada en la industria",
+      "meaning_fr": "industrialisation",
+      "period": "Siglo XIX",
+      "theme": "Economía",
+      "example": "La industrialización cambió la sociedad.",
+      "tags": [
+        "economía"
+      ],
+      "key": "81ac0d0dac3065f360b37f2a79265dcd8b1c10b4",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-06",
+    "level": "C1",
+    "word": {
+      "text": "filósofo",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/fiˈlosofo/",
+      "meaning": "un intelectual del siglo XVIII",
+      "meaning_fr": "philosophe",
+      "example": "Cada filósofo defendía el debate razonado.",
+      "anki_answer": "filósofo",
+      "tags": [
+        "cultura"
+      ],
+      "key": "cae3ce6809d8047cc094d26fc1568dc372f38733",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "reconfigurar el mapa político",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "cambiar la distribución del poder",
+      "meaning_fr": "reconfigurer la carte politique",
+      "example": "El tratado reconfiguró el mapa político.",
+      "anki_answer": "reconfigurar el mapa político",
+      "tags": [
+        "política"
+      ],
+      "key": "9c3eabc2721ecfe7d66056953b3e0ac787cff0e2",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "diplomacia",
+      "aliases": [
+        "diplomacia"
+      ],
+      "level": "C1",
+      "meaning": "la gestión de relaciones entre Estados",
+      "meaning_fr": "diplomatie",
+      "period": "General",
+      "theme": "Política",
+      "example": "La diplomacia evitó un nuevo conflicto.",
+      "tags": [
+        "política"
+      ],
+      "key": "66c84be226754dbb82f024a8b94913fec89ad426",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-06",
+    "level": "C2",
+    "word": {
+      "text": "interregno",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/inteɾˈreɣno/",
+      "meaning": "el período entre dos reinados",
+      "meaning_fr": "interrègne",
+      "example": "Tras la muerte del rey hubo un interregno.",
+      "anki_answer": "interregno",
+      "tags": [
+        "política"
+      ],
+      "key": "e8959a5afbe03e68847247c4a3c14dc3868e0288",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "someter a escrutinio",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "examinar algo con rigor",
+      "meaning_fr": "soumettre au scrutin",
+      "example": "Someteremos la fuente a escrutinio.",
+      "anki_answer": "someter a escrutinio",
+      "tags": [
+        "análisis"
+      ],
+      "key": "b3b79c6c8232ee3acc996b31ac8becaf135cab6e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "contextualización",
+      "aliases": [
+        "contextualización",
+        "contextualizacion"
+      ],
+      "level": "C2",
+      "meaning": "la colocación de una fuente en su contexto histórico",
+      "meaning_fr": "contextualisation",
+      "period": "Contemporáneo",
+      "theme": "Cultura",
+      "example": "La contextualización cambió la lectura.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "23aa2df74bb52ba1739ce8c52df8fee045b5a3d1",
+      "kind": "history"
+    }
+  }
+}

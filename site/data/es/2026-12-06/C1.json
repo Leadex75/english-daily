@@ -1,0 +1,757 @@
+{
+  "date": "2026-12-06",
+  "lang": "es",
+  "level": "C1",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 1899962786,
+        "title": "Por qué no hay una palabra que signifique \"por favor\" en los idiomas nórdicos",
+        "source": "BBC Mundo (texto)",
+        "source_id": "es_bbc_mundo_text",
+        "category": "news",
+        "url": "https://www.bbc.com/mundo/articles/ck9qzxyp5x2xo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T10:00:06",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 967,
+        "duration_sec": null,
+        "body_text": "Por qué no hay una palabra que signifique \"por favor\" en los idiomas nórdicos - Autor, Laura Hall - Fecha de publicación - Tiempo de lectura: 5 min Nunca ha sido tan importante ser un viajero educado y respetuoso.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "e88c3db82bdc2abad0a4a3c643cea4f723b3e177",
+        "summary": "Que no tengan una palabra específica no significa que la corrección y los buenos modales no sean apreciados en Suecia, Finlandia, Noruega y Dinamarca.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Por qué no hay una palabra que signifique \"por favor\" en los idiomas nórdicos — BBC Mundo (texto)",
+        "duration_formatted": "",
+        "source_url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+        "reading_time_min": 5
+      },
+      "audio": {
+        "id": 1899962806,
+        "title": "24 Horas - Hablamos de economía - 03/12/26",
+        "source": "RNE 24 horas",
+        "source_id": "es_rne_24_horas",
+        "category": "news",
+        "url": "https://www.rtve.es/play/audios/24-horas/hablamos-economia-03-12-26/17343931/",
+        "published_at": "2026-12-03T20:30:00",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "B2",
+        "word_count": 1,
+        "duration_sec": 1801,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_S24HOR/mp3/2/9/1796332813392.mp3?idasset=17343931&download-token=1796567016_0x2bbec9ff06a255da98add1970767dfd9c8c30173",
+        "description": "null",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "62262dcc5089ea1e058f52e7f79605645f1b23ec",
+        "summary": "null",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "24 Horas - Hablamos de economía - 03/12/26 — RNE 24 horas",
+        "duration_formatted": "30:01",
+        "source_url": "https://www.rtve.es/api/programas/1871/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": null,
+      "audio": {
+        "id": 1899962824,
+        "title": "El Ojo Crítico - Depedro: la música entre la furia y la calma",
+        "source": "RNE El ojo crítico",
+        "source_id": "es_rne_el_ojo_critico",
+        "category": "culture",
+        "url": "https://www.rtve.es/play/audios/el-ojo-critico/depedro-musica-entre-furia-calma/17345569/",
+        "published_at": "2026-12-04T16:53:04",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 341,
+        "duration_sec": 2835,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_SELOJO/mp3/8/5/1796401453258.mp3?idasset=17345569&download-token=1796567045_0xbc08a72986e55ec88e9c167f1e12bc4bbd166621",
+        "description": "Conversamos con Jairo Zavala, Depedro , que regresa con “Furia y calma” , un nuevo disco en el que explora la convivencia de dos emociones aparentemente contrapuestas. Con nuestro colaborador Carlos García Fernández descubrimos el proceso creativo de un álbum grabado en Ciudad de México bajo la producción de Camilo Lara, del Instituto Mexicano del Sonido. Una conversación sobre la creación musical, la confianza en los demás y las contradicciones de una sociedad marcada por el enfado y la hiperconexión tecnológica. Con Conxita Casanovas repasamos los estrenos cinematográficos de la semana. Entre ellos, “Fatherland”, de Paweł Pawlikowski, que aborda la relación entre el escritor y Premio Nobel de Literatura Thomas Mann y su hija Erika, interpretada por Sandra Hüller, y “Primavera”, una película que nos traslada a la Venecia del siglo XVIII a través de una joven violinista y su relación con Antonio Vivaldi. Nos acercamos al Festival de Cine de Derechos Humanos de Barcelona , una cita que reivindica el audiovisual como herramienta de denuncia y transformación social. El festival arranca con “Un simple accidente”, del cineasta iraní Jafar Panahi, ganadora de la Palma de Oro del Festival de Cannes 2025. Celebramos la reapertura del Museo Nacional Arqueológico de Tarragona tras ocho años de restauración y rehabilitación. Su nueva exposición reúne más de mil piezas, algunas de ellas exhibidas por primera vez al público. Viajamos a Granada para descubrir “F.G.L. Flamenco García Lorca”, un proyecto que reúne cerca de 300 obras en cinco espacios expositivos para explorar las conexiones entre el flamenco, la poesía y las artes visuales, así como la influencia de Federico García Lorca en la transformación del imaginario flamenco. Y en “El Camino de la Desviación”, con la Dra. Elena Rosillo , recordamos el Festival de Altamont de 1969, uno de los episodios más oscuros de la historia de la contracultura. A través del documental “Gimme Shelter”, reflexionamos sobre cómo aquel acont",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "0e3e98ae22b992970a459ea78488f92e91c79bab",
+        "summary": "Conversamos con Jairo Zavala, Depedro , que regresa con “Furia y calma” , un nuevo disco en el que explora la convivencia de dos emociones aparentemente contrapuestas. Con nuestro colaborador Carlos García Fernández descubrimos el proceso creativo de un álbum grabado en Ciudad de México bajo la producción de Camilo Lara, del Instituto Mexicano del Sonido. Una conversación sobre la creación musical, la confianza en los demás y las contradicciones de una sociedad marcada por el enfado y la hiperconexión tecnológica. Con Conxita Casanovas repasamos los estrenos cinematográficos de la semana. Entre ellos, “Fatherland”, de Paweł Pawlikowski, que aborda la relación entre el escritor y Premio Nobel de Literatura Thomas Mann y su hija Erika, interpretada por Sandra Hüller, y “Primavera”, una película que nos traslada a la Venecia del siglo XVIII a través de una joven violinista y su relación con Antonio Vivaldi. Nos acercamos al Festival de Cine de Derechos Humanos de Barcelona , una cita que reivindica el audiovisual como herramienta de denuncia y transformación social. El festival arranca con “Un simple accidente”, del cineasta iraní Jafar Panahi, ganadora de la Palma de Oro del Festival de Cannes 2025. Celebramos la reapertura del Museo Nacional Arqueológico de Tarragona tras ocho años de restauración y rehabilitación. Su nueva exposición reúne más de mil piezas, algunas de ellas exhibidas por primera vez al público. Viajamos a Granada para descubrir “F.G.L. Flamenco García Lorca”, un proyecto que reúne cerca de 300 obras en cinco espacios expositivos para explorar las conexiones entre el flamenco, la poesía y las artes visuales, así como la influencia de Federico García Lorca en la transformación del imaginario flamenco. Y en “El Camino de la Desviación”, con la Dra. Elena Rosillo , recordamos el Festival de Altamont de 1969, uno de los episodios más oscuros de la historia de la contracultura. A través del documental “Gimme Shelter”, reflexionamos sobre cómo aquel acont",
+        "origin": "fresh",
+        "badges": [
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "El Ojo Crítico - Depedro: la música entre la furia y la calma — RNE El ojo crítico",
+        "duration_formatted": "47:15",
+        "source_url": "https://www.rtve.es/api/programas/1957/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-06",
+    "level": "C1",
+    "word": {
+      "text": "filósofo",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/fiˈlosofo/",
+      "meaning": "un intelectual del siglo XVIII",
+      "meaning_fr": "philosophe",
+      "example": "Cada filósofo defendía el debate razonado.",
+      "anki_answer": "filósofo",
+      "tags": [
+        "cultura"
+      ],
+      "key": "cae3ce6809d8047cc094d26fc1568dc372f38733",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "reconfigurar el mapa político",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "cambiar la distribución del poder",
+      "meaning_fr": "reconfigurer la carte politique",
+      "example": "El tratado reconfiguró el mapa político.",
+      "anki_answer": "reconfigurar el mapa político",
+      "tags": [
+        "política"
+      ],
+      "key": "9c3eabc2721ecfe7d66056953b3e0ac787cff0e2",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "diplomacia",
+      "aliases": [
+        "diplomacia"
+      ],
+      "level": "C1",
+      "meaning": "la gestión de relaciones entre Estados",
+      "meaning_fr": "diplomatie",
+      "period": "General",
+      "theme": "Política",
+      "example": "La diplomacia evitó un nuevo conflicto.",
+      "tags": [
+        "política"
+      ],
+      "key": "66c84be226754dbb82f024a8b94913fec89ad426",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "66c803c0e50ab90be3e1741c1495fa1a52008d91",
+      "kind": "word",
+      "level": "A1",
+      "text": "agua",
+      "meaning": "un líquido claro que se bebe",
+      "meaning_fr": "eau",
+      "example": "Quiero un vaso de agua.",
+      "phonetic": "/ˈaɣwa/",
+      "anki_answer": "agua",
+      "tags": [
+        "comida"
+      ]
+    },
+    {
+      "key": "b09abeaafd95bdb5f90b403e88f0f1af90d650b0",
+      "kind": "expression",
+      "level": "A1",
+      "text": "¿cómo estás?",
+      "meaning": "una forma amable de preguntar por alguien",
+      "meaning_fr": "comment ça va",
+      "example": "Hola, ¿cómo estás hoy?",
+      "phonetic": "",
+      "anki_answer": "¿cómo estás?",
+      "tags": [
+        "saludos"
+      ]
+    },
+    {
+      "key": "8a9bbd99583a4b6ee574b78340269c4bc79e3623",
+      "kind": "history",
+      "level": "A1",
+      "text": "niño",
+      "meaning": "un ser humano joven",
+      "meaning_fr": "enfant",
+      "example": "El niño escuchaba la historia.",
+      "phonetic": "",
+      "anki_answer": "enfant",
+      "tags": [
+        "personas"
+      ]
+    },
+    {
+      "key": "f95821e1707f3f5cc70290b4e9dcf3686e0f320e",
+      "kind": "word",
+      "level": "A2",
+      "text": "pesado",
+      "meaning": "que pesa mucho",
+      "meaning_fr": "lourd",
+      "example": "Esta caja es demasiado pesada.",
+      "phonetic": "/peˈsaðo/",
+      "anki_answer": "pesado",
+      "tags": [
+        "peso"
+      ]
+    },
+    {
+      "key": "5afa99aabc66d8d363a5d9ce1c2830c634271e75",
+      "kind": "expression",
+      "level": "A2",
+      "text": "averiguar",
+      "meaning": "descubrir un dato",
+      "meaning_fr": "découvrir",
+      "example": "Quiero averiguar el precio.",
+      "phonetic": "",
+      "anki_answer": "averiguar",
+      "tags": [
+        "conocimiento"
+      ]
+    },
+    {
+      "key": "90fa6666c365d1fe5775f393ae53ad4efbcbec92",
+      "kind": "history",
+      "level": "A2",
+      "text": "ley",
+      "meaning": "una norma creada por un gobierno",
+      "meaning_fr": "loi",
+      "example": "La nueva ley protegía a los trabajadores.",
+      "phonetic": "",
+      "anki_answer": "loi",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "3929f7589cd1dfcdb19135f317812716a1562943",
+      "kind": "word",
+      "level": "B1",
+      "text": "peregrinación",
+      "meaning": "un viaje a un lugar sagrado",
+      "meaning_fr": "pèlerinage",
+      "example": "La peregrinación duró varias semanas.",
+      "phonetic": "/peɾeɣɾinaˈθjon/",
+      "anki_answer": "peregrinación",
+      "tags": [
+        "religión"
+      ]
+    },
+    {
+      "key": "34ab169bfacdec4e93e5e3327c7b7f687fc9eef6",
+      "kind": "expression",
+      "level": "B1",
+      "text": "entrar en vigor",
+      "meaning": "empezar a aplicarse una norma",
+      "meaning_fr": "entrer en vigueur",
+      "example": "La ley entró en vigor en enero.",
+      "phonetic": "",
+      "anki_answer": "entrar en vigor",
+      "tags": [
+        "leyes"
+      ]
+    },
+    {
+      "key": "72cb2ba30e5d9501ebeecfaea4549e8dfa868c8b",
+      "kind": "history",
+      "level": "B1",
+      "text": "reforma",
+      "meaning": "un cambio para mejorar una institución",
+      "meaning_fr": "réforme",
+      "example": "La reforma dividió a la cristiandad.",
+      "phonetic": "",
+      "anki_answer": "réforme",
+      "tags": [
+        "religión"
+      ]
+    },
+    {
+      "key": "3e2319086b62d338687bd3bd714ccb188d67344e",
+      "kind": "word",
+      "level": "B2",
+      "text": "colonia",
+      "meaning": "un territorio controlado por otro país",
+      "meaning_fr": "colonie",
+      "example": "La colonia exportaba azúcar.",
+      "phonetic": "/koˈlonja/",
+      "anki_answer": "colonia",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "6fc380d8078bd08a3509aa3fd1fecaddd62965f3",
+      "kind": "expression",
+      "level": "B2",
+      "text": "mantenerse al margen",
+      "meaning": "no participar",
+      "meaning_fr": "rester à l'écart",
+      "example": "El país se mantuvo al margen.",
+      "phonetic": "",
+      "anki_answer": "mantenerse al margen",
+      "tags": [
+        "participación"
+      ]
+    },
+    {
+      "key": "81ac0d0dac3065f360b37f2a79265dcd8b1c10b4",
+      "kind": "history",
+      "level": "B2",
+      "text": "industrialización",
+      "meaning": "el paso a una economía basada en la industria",
+      "meaning_fr": "industrialisation",
+      "example": "La industrialización cambió la sociedad.",
+      "phonetic": "",
+      "anki_answer": "industrialisation",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "cae3ce6809d8047cc094d26fc1568dc372f38733",
+      "kind": "word",
+      "level": "C1",
+      "text": "filósofo",
+      "meaning": "un intelectual del siglo XVIII",
+      "meaning_fr": "philosophe",
+      "example": "Cada filósofo defendía el debate razonado.",
+      "phonetic": "/fiˈlosofo/",
+      "anki_answer": "filósofo",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "9c3eabc2721ecfe7d66056953b3e0ac787cff0e2",
+      "kind": "expression",
+      "level": "C1",
+      "text": "reconfigurar el mapa político",
+      "meaning": "cambiar la distribución del poder",
+      "meaning_fr": "reconfigurer la carte politique",
+      "example": "El tratado reconfiguró el mapa político.",
+      "phonetic": "",
+      "anki_answer": "reconfigurar el mapa político",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "66c84be226754dbb82f024a8b94913fec89ad426",
+      "kind": "history",
+      "level": "C1",
+      "text": "diplomacia",
+      "meaning": "la gestión de relaciones entre Estados",
+      "meaning_fr": "diplomatie",
+      "example": "La diplomacia evitó un nuevo conflicto.",
+      "phonetic": "",
+      "anki_answer": "diplomatie",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "e8959a5afbe03e68847247c4a3c14dc3868e0288",
+      "kind": "word",
+      "level": "C2",
+      "text": "interregno",
+      "meaning": "el período entre dos reinados",
+      "meaning_fr": "interrègne",
+      "example": "Tras la muerte del rey hubo un interregno.",
+      "phonetic": "/inteɾˈreɣno/",
+      "anki_answer": "interregno",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "b3b79c6c8232ee3acc996b31ac8becaf135cab6e",
+      "kind": "expression",
+      "level": "C2",
+      "text": "someter a escrutinio",
+      "meaning": "examinar algo con rigor",
+      "meaning_fr": "soumettre au scrutin",
+      "example": "Someteremos la fuente a escrutinio.",
+      "phonetic": "",
+      "anki_answer": "someter a escrutinio",
+      "tags": [
+        "análisis"
+      ]
+    },
+    {
+      "key": "23aa2df74bb52ba1739ce8c52df8fee045b5a3d1",
+      "kind": "history",
+      "level": "C2",
+      "text": "contextualización",
+      "meaning": "la colocación de una fuente en su contexto histórico",
+      "meaning_fr": "contextualisation",
+      "example": "La contextualización cambió la lectura.",
+      "phonetic": "",
+      "anki_answer": "contextualisation",
+      "tags": [
+        "cultura"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “agua”?",
+      "options": [
+        "colonie",
+        "eau",
+        "interrègne",
+        "lourd"
+      ],
+      "answer": "eau",
+      "item_key": "66c803c0e50ab90be3e1741c1495fa1a52008d91"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: ¿cómo ____?",
+      "options": [
+        "averiguar",
+        "cómo",
+        "entrar",
+        "escrutinio"
+      ],
+      "answer": "estás",
+      "item_key": "b09abeaafd95bdb5f90b403e88f0f1af90d650b0"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “niño”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Moderna",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "8a9bbd99583a4b6ee574b78340269c4bc79e3623"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “pesado”?",
+      "options": [
+        "colonie",
+        "eau",
+        "interrègne",
+        "lourd"
+      ],
+      "answer": "lourd",
+      "item_key": "f95821e1707f3f5cc70290b4e9dcf3686e0f320e"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: ____",
+      "options": [
+        "averiguar",
+        "cómo",
+        "entrar",
+        "escrutinio"
+      ],
+      "answer": "averiguar",
+      "item_key": "5afa99aabc66d8d363a5d9ce1c2830c634271e75"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “ley”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Moderna",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "90fa6666c365d1fe5775f393ae53ad4efbcbec92"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “peregrinación”?",
+      "options": [
+        "colonie",
+        "eau",
+        "interrègne",
+        "lourd"
+      ],
+      "answer": "pèlerinage",
+      "item_key": "3929f7589cd1dfcdb19135f317812716a1562943"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: ____ en vigor",
+      "options": [
+        "averiguar",
+        "cómo",
+        "entrar",
+        "escrutinio"
+      ],
+      "answer": "entrar",
+      "item_key": "34ab169bfacdec4e93e5e3327c7b7f687fc9eef6"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “reforma”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Moderna",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Edad Moderna",
+      "item_key": "72cb2ba30e5d9501ebeecfaea4549e8dfa868c8b"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “colonia”?",
+      "options": [
+        "colonie",
+        "eau",
+        "interrègne",
+        "lourd"
+      ],
+      "answer": "colonie",
+      "item_key": "3e2319086b62d338687bd3bd714ccb188d67344e"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: ____ al margen",
+      "options": [
+        "averiguar",
+        "cómo",
+        "entrar",
+        "escrutinio"
+      ],
+      "answer": "mantenerse",
+      "item_key": "6fc380d8078bd08a3509aa3fd1fecaddd62965f3"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “industrialización”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Moderna",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "81ac0d0dac3065f360b37f2a79265dcd8b1c10b4"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “filósofo”?",
+      "options": [
+        "colonie",
+        "eau",
+        "interrègne",
+        "lourd"
+      ],
+      "answer": "philosophe",
+      "item_key": "cae3ce6809d8047cc094d26fc1568dc372f38733"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ el mapa político",
+      "options": [
+        "averiguar",
+        "cómo",
+        "entrar",
+        "escrutinio"
+      ],
+      "answer": "reconfigurar",
+      "item_key": "9c3eabc2721ecfe7d66056953b3e0ac787cff0e2"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “diplomacia”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Moderna",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "66c84be226754dbb82f024a8b94913fec89ad426"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “interregno”?",
+      "options": [
+        "colonie",
+        "eau",
+        "interrègne",
+        "lourd"
+      ],
+      "answer": "interrègne",
+      "item_key": "e8959a5afbe03e68847247c4a3c14dc3868e0288"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: someter a ____",
+      "options": [
+        "averiguar",
+        "cómo",
+        "entrar",
+        "escrutinio"
+      ],
+      "answer": "escrutinio",
+      "item_key": "b3b79c6c8232ee3acc996b31ac8becaf135cab6e"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “contextualización”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Moderna",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Contemporáneo",
+      "item_key": "23aa2df74bb52ba1739ce8c52df8fee045b5a3d1"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 3,
+    "total": 6,
+    "origins": {
+      "fresh": 2,
+      "adjacent": 1
+    },
+    "source_count": 3,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-06.json"
+  }
+}

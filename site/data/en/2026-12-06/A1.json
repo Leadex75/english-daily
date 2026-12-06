@@ -1,0 +1,744 @@
+{
+  "date": "2026-12-06",
+  "lang": "en",
+  "level": "A1",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 1347052633,
+        "title": "Project Gutenberg #174",
+        "source": "Project Gutenberg",
+        "source_id": "gutenberg_text",
+        "category": "culture",
+        "url": "https://www.gutenberg.org/ebooks/174",
+        "published_at": "2026-12-06T14:13:00",
+        "level": "A1",
+        "slot_level": "A1",
+        "source_level": "A2",
+        "word_count": 900,
+        "duration_sec": null,
+        "body_text": "rumble of omnibuses, and the clatter of street-cabs, he could hear the droning voice devouring each minute that was left to him. After some time, he thrust away his plate and put his head in his hands. He felt that he had a right to know. It should have been told to him before, if it was as he suspected. Leaden with fear, his mother watched him. Words dropped mechanically from her lips. A tattered lace handkerchief twitched in her fingers. When the clock struck six, he got up and went to the door. Then he turned back and looked at her. Their eyes met. In hers he saw a wild appeal for mercy. It enraged him. “Mother, I have something to ask you,” he said. Her eyes wandered vaguely about the room. She made no answer. “Tell me the truth. I have a right to know. Were you married to my father?” She heaved a deep sigh. It was a sigh of relief. The terrible moment, the moment that night and day, for weeks and months, she had dreaded, had come at last, and yet she felt no terror. Indeed, in some measure it was a disappointment to her. The vulgar directness of the question called for a direct answer. The situation had not been gradually led up to. It was crude. It reminded her of a bad rehearsal. “No,” she answered, wondering at the harsh simplicity of life. “My father was a scoundrel then!” cried the lad, clenching his fists. She shook her head. “I knew he was not free. We loved each other very much. If he had lived, he would have made provision for us. Don’t speak against him, my son. He was your father, and a gentleman. Indeed, he was highly connected.” An oath broke from his lips. “I don’t care for myself,” he exclaimed, “but don’t let Sibyl… It is a gentleman, isn’t it, who is in love with her, or says he is? Highly connected, too, I suppose.” For a moment a hideous sense of humiliation came over the woman. Her head drooped. She wiped her eyes with shaking hands. “Sibyl has a mother,” she murmured; “I had none.” The lad was touched. He went towards her, and stooping down, he kissed her. “I am sorry if I have pained you by asking about my father,” he said, “but I could not help it. I must go now. Good-bye. Don’t forget that you will have only one child now to look after, and believe me that if this man wrongs my sister, I will find out who he is, track him down, and kill him like a dog. I swear it.” The exaggerated folly of the threat, the passionate gesture that accompanied it, the mad melodramatic words, made life seem more vivid to her. She was familiar with the atmosphere. She breathed more freely, and for the first time for many months she really admired her son. She would have liked to have continued the scene on the same emotional scale, but he cut her short. Trunks had to be carried down and mufflers looked for. The lodging-house drudge bustled in and out. There was the bargaining with the cabman. The moment was lost in vulgar details. It was with a renewed feeling of disappointment that she waved the tattered lace handkerchief from the window, as her son drove away. She was conscious that a great opportunity had been wasted. She consoled herself by telling Sibyl how desolate she felt her life would be, now that she had only one child to look after. She remembered the phrase. It had pleased her. Of the threat she said nothing. It was vividly and dramatically expressed. She felt that they would all laugh at it some day. CHAPTER VI. “I suppose you have heard the news, Basil?” said Lord Henry that evening as Hallward was shown into a little private room at the Bristol where dinner had been laid for three. “No, Harry,” answered the artist, giving his hat and coat to the bowing waiter. “What is it? Nothing about politics, I hope! They don’t interest me. There is hardly a single person in the House of Commons worth painting, though many of them would be the better for a little whitewashing.” “Dorian Gray is engaged to be married,” said Lord Henry, watching him as he spoke. Hallward started and then frowned. “Dorian engaged to be married!” he cried. “Impossible!” “It is perfectly true.” “To whom?” “To some little actress or other.” “I can’t believe it. Dorian is far too sensible.” “Dorian is far too wise not to do foolish things now and then, my dear Basil.” “Marriage is hardly a thing that one can do now and then, Harry.” “Except in America,” rejoined Lord Henry languidly. “But I didn’t say he was married. I said he was engaged to be married. There is a great difference. I have a distinct remembrance of being married, but I have no recollection at all of being engaged. I am inclined to think that I never was engaged.” “But think of Dorian’s birth, and position, and wealth. It would be absurd for him to marry so much beneath him.” “If you want to make him marry this girl, tell him that, Basil. He is sure to do it, then. Whenever a man does a thoroughly stupid thing, it",
+        "audio_url": null,
+        "description": null,
+        "license": "public_domain",
+        "attribution": "Project Gutenberg",
+        "truncated": false,
+        "guid_hash": "cf192fcbfa912e5aeede9319727c2ee2f22ed887",
+        "summary": "rumble of omnibuses, and the clatter of street-cabs, he could hear the droning voice devouring each minute that was left to him. After some time, he thrust away his plate and put his head in his hands. He felt that he had a right to know. It should have been told to him before, if it was as he suspected. Leaden with fear, his mother watched him. Words dropped mechanically from her lips. A tattered",
+        "origin": "adjacent",
+        "badges": [
+          "Reserve · Project Gutenberg",
+          "Closest level: A2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Project Gutenberg #174 — Project Gutenberg",
+        "duration_formatted": "",
+        "source_url": "https://www.gutenberg.org/cache/epub/",
+        "reading_time_min": 5
+      },
+      "audio": {
+        "id": 1895546239,
+        "title": "Story of Doctor Dolittle - Author's Note and Dedication; Introduction",
+        "source": "LibriVox (culture)",
+        "source_id": "librivox_culture",
+        "category": "culture",
+        "url": "https://librivox.org/the-story-of-doctor-dolittle-by-hugh-lofting/",
+        "published_at": "2026-12-05T14:01:18",
+        "level": "A1",
+        "slot_level": "A1",
+        "source_level": "A2",
+        "word_count": 109,
+        "duration_sec": 535,
+        "body_text": null,
+        "audio_url": "https://www.archive.org/download/story_of_doctor_dolittle_librivox/doctor_dolittle_00_lofting_64kb.mp3",
+        "description": "Story of Doctor Dolittle by . In The Story of Doctor Dolittle (1920), the first of Hugh Lofting's Doctor Dolittle books, we are introduced to the good doctor who gives up treating people after Polynesia, his parrot, teaches him animal languages. His fame in the animal kingdom spreads throughout the world and soon he sets off to cure a monkey epidemic in Africa, finding all sorts of exciting advent",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "eff47701b62e4c88a35c0410fe5124b030e7e484",
+        "summary": "Story of Doctor Dolittle by . In The Story of Doctor Dolittle (1920), the first of Hugh Lofting's Doctor Dolittle books, we are introduced to the good doctor who gives up treating people after Polynesia, his parrot, teaches him animal languages. His fame in the animal kingdom spreads throughout the world and soon he sets off to cure a monkey epidemic in Africa, finding all sorts of exciting advent",
+        "origin": "adjacent",
+        "badges": [
+          "Reserve · LibriVox (culture)",
+          "Closest level: A2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Story of Doctor Dolittle - Author's Note and Dedication; Introduction — LibriVox (culture)",
+        "duration_formatted": "8:55",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-06",
+    "level": "A1",
+    "word": {
+      "text": "clean",
+      "level": "A1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/kliːn/",
+      "meaning": "not dirty",
+      "meaning_fr": "propre",
+      "example": "The room is clean now.",
+      "anki_answer": "propre",
+      "tags": [
+        "home"
+      ],
+      "key": "00fd22655e2b04c7661946a7484db8b402023af8",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/kleːn/",
+        "definitions": [
+          "Removal of dirt.",
+          "The first part of the event clean and jerk in which the weight is brought from the ground to the shoulders.",
+          "To remove dirt from a place or object.",
+          "To tidy up, make a place neat."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/clean-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt63\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/free#English\" title=\"free\">Free</a></span> of dirt, filth, or impurities (extraneous matter); not <a rel=\"mw:WikiLink\" href=\"/wiki/dirty\" title=\"dirty\">dirty</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/filthy\" title=\"filthy\">filthy</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/soiled\" title=\"soiled\">soiled</a>.",
+          "Of <a rel=\"mw:WikiLink\" href=\"/wiki/metal\" title=\"metal\">metal</a>, having relatively few <a rel=\"mw:WikiLink\" href=\"/wiki/impurity\" title=\"impurity\">impurities</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt69\" typeof=\"mw:Transclusion\"></span> Of a <a rel=\"mw:WikiLink\" href=\"/wiki/bodybuilder\" title=\"bodybuilder\">bodybuilder</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/abstaining\" title=\"abstaining\">abstaining</a> from <a rel=\"mw:WikiLink\" href=\"/wiki/anabolic_steroid\" title=\"anabolic steroid\">anabolic steroids</a> or other <a rel=\"mw:WikiLink\" href=\"/wiki/performance\" title=\"performance\">performance</a>-<a rel=\"mw:WikiLink\" href=\"/wiki/enhancing\" title=\"enhancing\">enhancing</a> <a rel=\"mw:WikiLink\" href=\"/wiki/substance\" title=\"substance\">substances</a>.",
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt72\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/free#English\" title=\"free\">Free</a></span> of contamination, (unwanted) germs, <a rel=\"mw:WikiLink\" href=\"/wiki/infection\" title=\"infection\">infection</a><span class=\"serial-comma\" about=\"#mwt73\" typeof=\"mw:Transclusion\">,</span> or <a rel=\"mw:WikiLink\" href=\"/wiki/disease\" title=\"disease\">disease</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "read a book",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "look at and understand a book",
+      "meaning_fr": "lire un livre",
+      "example": "I read a book before sleep.",
+      "anki_answer": "lire livre",
+      "tags": [
+        "daily"
+      ],
+      "key": "e09585e6eea0632fc31e310f09ddfe83cd940c31",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "village",
+      "aliases": [
+        "village",
+        "villages"
+      ],
+      "level": "A1",
+      "meaning": "a small community in the countryside",
+      "meaning_fr": "village",
+      "period": "Middle Ages",
+      "theme": "Society",
+      "example": "The village grew around the abbey.",
+      "tags": [
+        "places"
+      ],
+      "key": "51fde588a2f6794a804352b0b28d6ccf6b82e71d",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "00fd22655e2b04c7661946a7484db8b402023af8",
+      "kind": "word",
+      "level": "A1",
+      "text": "clean",
+      "meaning": "not dirty",
+      "meaning_fr": "propre",
+      "example": "The room is clean now.",
+      "phonetic": "/kliːn/",
+      "anki_answer": "propre",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "e09585e6eea0632fc31e310f09ddfe83cd940c31",
+      "kind": "expression",
+      "level": "A1",
+      "text": "read a book",
+      "meaning": "look at and understand a book",
+      "meaning_fr": "lire un livre",
+      "example": "I read a book before sleep.",
+      "phonetic": "",
+      "anki_answer": "lire livre",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "51fde588a2f6794a804352b0b28d6ccf6b82e71d",
+      "kind": "history",
+      "level": "A1",
+      "text": "village",
+      "meaning": "a small community in the countryside",
+      "meaning_fr": "village",
+      "example": "The village grew around the abbey.",
+      "phonetic": "",
+      "anki_answer": "village",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "ad0a7fc8e6dcdac94e65fdea69db6be41de2b62d",
+      "kind": "word",
+      "level": "A2",
+      "text": "remember",
+      "meaning": "keep something in your mind",
+      "meaning_fr": "se souvenir",
+      "example": "I remember the first day clearly.",
+      "phonetic": "/rɪˈmembər/",
+      "anki_answer": "se souvenir",
+      "tags": [
+        "memory"
+      ]
+    },
+    {
+      "key": "34424c1f6c898ed820a176ba6380fc22f5998705",
+      "kind": "expression",
+      "level": "A2",
+      "text": "be full of",
+      "meaning": "contain a lot of something",
+      "meaning_fr": "être plein de",
+      "example": "The room was full of people.",
+      "phonetic": "",
+      "anki_answer": "plein",
+      "tags": [
+        "quantity"
+      ]
+    },
+    {
+      "key": "53c59a98d5affef39e8b7bb83218ef4a1d43d608",
+      "kind": "history",
+      "level": "A2",
+      "text": "custom",
+      "meaning": "a tradition followed by a group",
+      "meaning_fr": "coutume",
+      "example": "The custom survived for centuries.",
+      "phonetic": "",
+      "anki_answer": "coutume",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "key": "bfa6d7b3593386fab64df768b15e5c2118b2de5b",
+      "kind": "word",
+      "level": "B1",
+      "text": "noise",
+      "meaning": "an unpleasant or loud sound",
+      "meaning_fr": "bruit",
+      "example": "The noise kept me awake.",
+      "phonetic": "/nɔɪz/",
+      "anki_answer": "bruit",
+      "tags": [
+        "sound"
+      ]
+    },
+    {
+      "key": "ca933292b14f9da6e834fdddae67fd2933a4311f",
+      "kind": "expression",
+      "level": "B1",
+      "text": "get along with",
+      "meaning": "have a good relationship with someone",
+      "meaning_fr": "s'entendre avec",
+      "example": "They get along with each other.",
+      "phonetic": "",
+      "anki_answer": "s'entendre",
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "key": "5a3729b09efd958c8ac120bbfaab9b8c01a3db24",
+      "kind": "history",
+      "level": "B1",
+      "text": "reform",
+      "meaning": "an improvement to a law or system",
+      "meaning_fr": "réforme",
+      "example": "The reform changed education.",
+      "phonetic": "",
+      "anki_answer": "réforme",
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "key": "2bb7b03109dc3595b3ee6750d9ed2080269ddd34",
+      "kind": "word",
+      "level": "B2",
+      "text": "gradual",
+      "meaning": "happening slowly over time",
+      "meaning_fr": "graduel",
+      "example": "There was a gradual improvement.",
+      "phonetic": "/ˈɡrædʒuəl/",
+      "anki_answer": "graduel",
+      "tags": [
+        "change"
+      ]
+    },
+    {
+      "key": "8e95bb10405f40ba9b39ce26b8daa14adde0b4f2",
+      "kind": "expression",
+      "level": "B2",
+      "text": "keep your chin up",
+      "meaning": "stay cheerful in a difficult situation",
+      "meaning_fr": "ne pas se laisser abattre",
+      "example": "Keep your chin up; the results arrive tomorrow.",
+      "phonetic": "",
+      "anki_answer": "ne pas se laisser abattre",
+      "tags": [
+        "optimism"
+      ]
+    },
+    {
+      "key": "f314a4a9ae848e080f85ce32744cb7bb731915f8",
+      "kind": "history",
+      "level": "B2",
+      "text": "artifact",
+      "meaning": "an object made by a human being",
+      "meaning_fr": "artefact",
+      "example": "The artifact dates from 300 BCE.",
+      "phonetic": "",
+      "anki_answer": "artefact",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "key": "29e68837011084c08a050afb8a6f11e32f51ddea",
+      "kind": "word",
+      "level": "C1",
+      "text": "advocate",
+      "meaning": "publicly support a policy or idea",
+      "meaning_fr": "préconiser",
+      "example": "She advocates shorter working hours.",
+      "phonetic": "/ˈædvəkeɪt/",
+      "anki_answer": "préconiser",
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "key": "a34eebcaf7d54ef663399d2105f5c296d8f20b53",
+      "kind": "expression",
+      "level": "C1",
+      "text": "ruffle feathers",
+      "meaning": "upset or annoy people",
+      "meaning_fr": "bousculer, froisser",
+      "example": "His remarks ruffled a few feathers.",
+      "phonetic": "",
+      "anki_answer": "froisser",
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "key": "573248b29fdd78dbfa084e7885c5c17724671a9f",
+      "kind": "history",
+      "level": "C1",
+      "text": "mandate",
+      "meaning": "authority to govern a territory granted by an international body",
+      "meaning_fr": "mandat",
+      "example": "The League of Nations issued a mandate.",
+      "phonetic": "",
+      "anki_answer": "mandat",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "17643d0ea0742111ebcaf1e8674b94836e095721",
+      "kind": "word",
+      "level": "C2",
+      "text": "trenchant",
+      "meaning": "forceful and sharply critical",
+      "meaning_fr": "tranchant",
+      "example": "She made a trenchant attack on the policy.",
+      "phonetic": "/ˈtrentʃənt/",
+      "anki_answer": "tranchant",
+      "tags": [
+        "criticism"
+      ]
+    },
+    {
+      "key": "f7177e0be49110b380f644951d0a01dde5e31850",
+      "kind": "expression",
+      "level": "C2",
+      "text": "paint yourself into a corner",
+      "meaning": "put yourself in a situation with no easy way out",
+      "meaning_fr": "se mettre dans une impasse",
+      "example": "The minister painted herself into a corner.",
+      "phonetic": "",
+      "anki_answer": "impasse",
+      "tags": [
+        "difficulty"
+      ]
+    },
+    {
+      "key": "4bd4789be4e3e7965ec8d57a569e2210e8c2c931",
+      "kind": "history",
+      "level": "C2",
+      "text": "cartography",
+      "meaning": "the art and science of making maps",
+      "meaning_fr": "cartographie",
+      "example": "Portuguese cartography improved rapidly.",
+      "phonetic": "",
+      "anki_answer": "cartographie",
+      "tags": [
+        "science"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “clean” mean?",
+      "options": [
+        "bruit",
+        "graduel",
+        "propre",
+        "préconiser"
+      ],
+      "answer": "propre",
+      "item_key": "00fd22655e2b04c7661946a7484db8b402023af8"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ a book",
+      "options": [
+        "along",
+        "book",
+        "chin",
+        "corner"
+      ],
+      "answer": "read",
+      "item_key": "e09585e6eea0632fc31e310f09ddfe83cd940c31"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “village” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Interwar"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "51fde588a2f6794a804352b0b28d6ccf6b82e71d"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “remember” mean?",
+      "options": [
+        "bruit",
+        "graduel",
+        "propre",
+        "préconiser"
+      ],
+      "answer": "se souvenir",
+      "item_key": "ad0a7fc8e6dcdac94e65fdea69db6be41de2b62d"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: be ____ of",
+      "options": [
+        "along",
+        "book",
+        "chin",
+        "corner"
+      ],
+      "answer": "full",
+      "item_key": "34424c1f6c898ed820a176ba6380fc22f5998705"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “custom” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Interwar"
+      ],
+      "answer": "General",
+      "item_key": "53c59a98d5affef39e8b7bb83218ef4a1d43d608"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “noise” mean?",
+      "options": [
+        "bruit",
+        "graduel",
+        "propre",
+        "préconiser"
+      ],
+      "answer": "bruit",
+      "item_key": "bfa6d7b3593386fab64df768b15e5c2118b2de5b"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: get ____ with",
+      "options": [
+        "along",
+        "book",
+        "chin",
+        "corner"
+      ],
+      "answer": "along",
+      "item_key": "ca933292b14f9da6e834fdddae67fd2933a4311f"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “reform” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Interwar"
+      ],
+      "answer": "Early modern",
+      "item_key": "5a3729b09efd958c8ac120bbfaab9b8c01a3db24"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “gradual” mean?",
+      "options": [
+        "bruit",
+        "graduel",
+        "propre",
+        "préconiser"
+      ],
+      "answer": "graduel",
+      "item_key": "2bb7b03109dc3595b3ee6750d9ed2080269ddd34"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: keep ____ chin up",
+      "options": [
+        "along",
+        "book",
+        "chin",
+        "corner"
+      ],
+      "answer": "your",
+      "item_key": "8e95bb10405f40ba9b39ce26b8daa14adde0b4f2"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “artifact” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Interwar"
+      ],
+      "answer": "Antiquity",
+      "item_key": "f314a4a9ae848e080f85ce32744cb7bb731915f8"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “advocate” mean?",
+      "options": [
+        "bruit",
+        "graduel",
+        "propre",
+        "préconiser"
+      ],
+      "answer": "préconiser",
+      "item_key": "29e68837011084c08a050afb8a6f11e32f51ddea"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: ruffle ____",
+      "options": [
+        "along",
+        "book",
+        "chin",
+        "corner"
+      ],
+      "answer": "feathers",
+      "item_key": "a34eebcaf7d54ef663399d2105f5c296d8f20b53"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “mandate” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Interwar"
+      ],
+      "answer": "Interwar",
+      "item_key": "573248b29fdd78dbfa084e7885c5c17724671a9f"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “trenchant” mean?",
+      "options": [
+        "bruit",
+        "graduel",
+        "propre",
+        "préconiser"
+      ],
+      "answer": "tranchant",
+      "item_key": "17643d0ea0742111ebcaf1e8674b94836e095721"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: paint ____ into a corner",
+      "options": [
+        "along",
+        "book",
+        "chin",
+        "corner"
+      ],
+      "answer": "yourself",
+      "item_key": "f7177e0be49110b380f644951d0a01dde5e31850"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “cartography” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Interwar"
+      ],
+      "answer": "Early modern",
+      "item_key": "4bd4789be4e3e7965ec8d57a569e2210e8c2c931"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "adjacent": 2
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-06.json"
+  }
+}

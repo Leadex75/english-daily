@@ -1,0 +1,744 @@
+{
+  "date": "2026-12-06",
+  "lang": "en",
+  "level": "A2",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 1256842718,
+        "title": "Project Gutenberg #13035",
+        "source": "Project Gutenberg",
+        "source_id": "gutenberg_text",
+        "category": "culture",
+        "url": "https://www.gutenberg.org/ebooks/13035",
+        "published_at": "2026-12-05T14:01:12",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "A2",
+        "word_count": 902,
+        "duration_sec": null,
+        "body_text": "the little Goop had learned It hurt a lot when he got burned! A _little_ fire is queer and curious; But soon it grows quite big and furious. [Illustration: Playing with Matches] AMANDA FISH If there's sugar in the dish, Who will take it? Mandy Fish? If there is a box of candy, Just look out for little Mandy! She goops the fruit, and leaves the peeling-- _She_ calls it fun; I call it stealing! [Illustration: Stealing Sweets] FREDERICK FISHER Freddie Fisher fairly fussed When he came to eat his crust! Often on the floor he'd throw it, Hoping mother wouldn't know it! Goops all hate to eat the crust; If you're told to, then you must! [Illustration: Not Eating Crusts] EZRA HECHT What in the world would you expect Of a Goop whose name was Ezra Hecht? Of _course_ he would refuse to heed Or mind his mother-- yes indeed! Of course he would. Of course he did. But _you_ must do what you are bid. [Illustration: Not Minding Mother] M. AND B. HOPPER Mother always is distressed If you fidget when you're dressed. If you fidget like Miss Midget, Hopper, or her sister Bridget. Goops like that are _so_ much bother, That they ought to dress each other! [Illustration: Restless while Dressing] AMANDA M. JAMES Amanda Minnesinger James She called her sister horrid names! She called her brother names, as well, So bad I wouldn't dare to tell! It's shocking how a Goop will act! They have no manners, that's a fact. [Illustration: Calling Names] SUSIE KLEIN When e'er I hear a puppy whine, I always think of Susie Klein; I think of how she hangs her head, She doesn't speak-- she _whines_, instead! Don't whine! If you don't speak right out, You are a Goop, without a doubt! [Illustration: Whining] ROBERTO LEES How thoughtless was Roberto Lees! (For only thoughtless children tease). He teased the little pussy cat, He teased the puppy! Think of that! He even teased his sister, too! I think he was a Goop--don't you? [Illustration: Teasing Animals] ANNIE A. LeGRAND The queerest Goop in all the land Was Annie Annabelle LeGrand; She often said what wasn't true-- Which is an awful thing to do! But we are honest, you and I, We think it's wrong to tell a lie! [Illustration: Lying and Fibbing] MISS MACKADOO This is a Goop-- Miss Mackadoo; She never speaks when spoken to. When spoken to, she turns her eyes, And never answers or replies. She hangs her head and sucks her thumb-- You'd think that she was deaf and dumb! [Illustration: Not Answering] ISABEL McCLUNG Do you ever stick your tongue Out, like Isabel McClung? No one but a Goop would show Rudeness such as that, I know! If you're good, take my advice; _Please_ don't do it! 'Tisn't nice. [Illustration: Sticking out Tongue] ALEXANDER B. McGIFF Young Alexander B. McGiff Each day had a clean handkerchief. In spite of this, if you'll believe, He wiped his nose upon his sleeve! Nobody but a Goop would do it; His mother'd scold him, if she knew it. [Illustration: Not Wiping Nose] ELIAS E. McGUFF Elias Ethelbert McGuff, Oh, he was rude and he was rough! He used to pinch, he used to poke, And called his rudeness just a joke. What made him plague his playmates so? He was a Goop and didn't know! [Illustration: Rough and Rude] SOLOMON McKIM I wonder if you ever meet The Goop who always scuffs his feet? He makes them drag along the floor As if they weighed a ton or more. Just think of Solomon McKim, And don't be slovenly like him! [Illustration: Scuffing Feet] JOHN D. PELL When John D. Pell wants something done, D'you think he _asks_ of anyone? Oh, no! He _orders_ someone to, With \"Get my hat!\" or, \"Tie my shoe!\" The Goops all say rude things like these, But you, of course, say, \"If you please!\" [Illustration: Ordering People] ESAU POUND When you're finished with your play, Do you put your toys away? Do you put away your hat, And your coat, and things like that? Or, are you like Esau Pound? He's the Goop who leaves things 'round! [Illustration: Leaving Things Around] ELIZA PUDDINGFOOT If you should ask why Rosamund Eliza Puddingfoot was shunned, I'd say, because she'd always cheat In every game, so she could beat. Only a Goop would act that way And be dishonest in her play. [Illustration: Cheating at Play] AMELIA PRATT \"I won't!\" says young Amelia Pratt; \"I won't do this!\" \"I won't do that!\" Now isn't \"won't\" the naughtiest word That anyone has ever heard? Now isn't that the rudest way A Goop could answer? I should say! [Illustration: Saying \"I won't\"] JUMBO RAY No children ever like to play With such a Goop as Jumbo Ray. For he will snatch and grab the toys Of all the little girls and boys. Though Jumbo loves to fuss and fight, _You_ know, of course, it isn't right. [Illustration: Snatching Toys] ANNIE F. R. RIFF Annie Fanny Ruffle Riff; Hear her snuffle! Hear her sniff! Hear her sniffle! Hear her snuff!-- See her--well, I've said enough. _You_ have seen her, I suppose, The Goop who seldom blows her nose? [Illustration: Snuffling and Sniffling] FELICIA ROPPS Funny, how Felicia Ropps Always handles things in shops! Always pinching, always poking, Alwyas feeling, always stroking",
+        "audio_url": null,
+        "description": null,
+        "license": "public_domain",
+        "attribution": "Project Gutenberg",
+        "truncated": false,
+        "guid_hash": "ac6767a30d3b7af6ebd75906db4983137c607cc1",
+        "summary": "the little Goop had learned It hurt a lot when he got burned! A _little_ fire is queer and curious; But soon it grows quite big and furious. [Illustration: Playing with Matches] AMANDA FISH If there's sugar in the dish, Who will take it? Mandy Fish? If there is a box of candy, Just look out for little Mandy! She goops the fruit, and leaves the peeling-- _She_ calls it fun; I call it stealing! [Ill",
+        "origin": "reserve",
+        "badges": [
+          "Reserve · Project Gutenberg"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Project Gutenberg #13035 — Project Gutenberg",
+        "duration_formatted": "",
+        "source_url": "https://www.gutenberg.org/cache/epub/",
+        "reading_time_min": 5
+      },
+      "audio": {
+        "id": 1202293317,
+        "title": "Happy Prince and Other Tales - The Nightingale and the Rose",
+        "source": "LibriVox (culture)",
+        "source_id": "librivox_culture",
+        "category": "culture",
+        "url": "https://librivox.org/the-happy-prince-and-other-tales-by-oscar-wilde/",
+        "published_at": "2026-12-05T14:01:19",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 53,
+        "duration_sec": 861,
+        "body_text": null,
+        "audio_url": "https://www.archive.org/download/hpot_librivox/hpot_02_nightingale_rose_64kb.mp3",
+        "description": "Happy Prince and Other Tales by . Collection of children’s stories written in 1888, dealing primarily with love and selfishness. These stories are generally sad, with a moralistic message. The collection includes: The Happy Prince, The Nightingale and the Rose, The Selfish Giant, The Devoted Friend, and The Remarkable Rocket. (Summary written by Joy Chan)",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "9977c6077c3d92dea910ba5142a96bad9acc025c",
+        "summary": "Happy Prince and Other Tales by . Collection of children’s stories written in 1888, dealing primarily with love and selfishness. These stories are generally sad, with a moralistic message. The collection includes: The Happy Prince, The Nightingale and the Rose, The Selfish Giant, The Devoted Friend, and The Remarkable Rocket. (Summary written by Joy Chan)",
+        "origin": "adjacent",
+        "badges": [
+          "Reserve · LibriVox (culture)",
+          "Closest level: B1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Happy Prince and Other Tales - The Nightingale and the Rose — LibriVox (culture)",
+        "duration_formatted": "14:21",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-06",
+    "level": "A2",
+    "word": {
+      "text": "remember",
+      "level": "A2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/rɪˈmembər/",
+      "meaning": "keep something in your mind",
+      "meaning_fr": "se souvenir",
+      "example": "I remember the first day clearly.",
+      "anki_answer": "se souvenir",
+      "tags": [
+        "memory"
+      ],
+      "key": "ad0a7fc8e6dcdac94e65fdea69db6be41de2b62d",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ɹɪˈmɛmbə/",
+        "definitions": [
+          "To recall from one's memory; to have an image in one's memory.",
+          "To memorize; to put something into memory.",
+          "To keep in mind, be mindful of",
+          "To not forget (to do something required)"
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/remember-1-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/recall\" title=\"recall\">recall</a> from one's <a rel=\"mw:WikiLink\" href=\"/wiki/memory\" title=\"memory\">memory</a>; to have an image in one's memory.",
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/memorize\" title=\"memorize\">memorize</a>; to put something into memory.",
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/keep_in_mind\" title=\"keep in mind\">keep in mind</a>; to be <a rel=\"mw:WikiLink\" href=\"/wiki/mindful\" title=\"mindful\">mindful</a> <a rel=\"mw:WikiLink\" href=\"/wiki/of\" title=\"of\">of</a>.",
+          "To not forget (to do something required)"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be full of",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "contain a lot of something",
+      "meaning_fr": "être plein de",
+      "example": "The room was full of people.",
+      "anki_answer": "plein",
+      "tags": [
+        "quantity"
+      ],
+      "key": "34424c1f6c898ed820a176ba6380fc22f5998705",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "custom",
+      "aliases": [
+        "custom",
+        "customs"
+      ],
+      "level": "A2",
+      "meaning": "a tradition followed by a group",
+      "meaning_fr": "coutume",
+      "period": "General",
+      "theme": "Society",
+      "example": "The custom survived for centuries.",
+      "tags": [
+        "culture"
+      ],
+      "key": "53c59a98d5affef39e8b7bb83218ef4a1d43d608",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "00fd22655e2b04c7661946a7484db8b402023af8",
+      "kind": "word",
+      "level": "A1",
+      "text": "clean",
+      "meaning": "not dirty",
+      "meaning_fr": "propre",
+      "example": "The room is clean now.",
+      "phonetic": "/kliːn/",
+      "anki_answer": "propre",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "e09585e6eea0632fc31e310f09ddfe83cd940c31",
+      "kind": "expression",
+      "level": "A1",
+      "text": "read a book",
+      "meaning": "look at and understand a book",
+      "meaning_fr": "lire un livre",
+      "example": "I read a book before sleep.",
+      "phonetic": "",
+      "anki_answer": "lire livre",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "51fde588a2f6794a804352b0b28d6ccf6b82e71d",
+      "kind": "history",
+      "level": "A1",
+      "text": "village",
+      "meaning": "a small community in the countryside",
+      "meaning_fr": "village",
+      "example": "The village grew around the abbey.",
+      "phonetic": "",
+      "anki_answer": "village",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "ad0a7fc8e6dcdac94e65fdea69db6be41de2b62d",
+      "kind": "word",
+      "level": "A2",
+      "text": "remember",
+      "meaning": "keep something in your mind",
+      "meaning_fr": "se souvenir",
+      "example": "I remember the first day clearly.",
+      "phonetic": "/rɪˈmembər/",
+      "anki_answer": "se souvenir",
+      "tags": [
+        "memory"
+      ]
+    },
+    {
+      "key": "34424c1f6c898ed820a176ba6380fc22f5998705",
+      "kind": "expression",
+      "level": "A2",
+      "text": "be full of",
+      "meaning": "contain a lot of something",
+      "meaning_fr": "être plein de",
+      "example": "The room was full of people.",
+      "phonetic": "",
+      "anki_answer": "plein",
+      "tags": [
+        "quantity"
+      ]
+    },
+    {
+      "key": "53c59a98d5affef39e8b7bb83218ef4a1d43d608",
+      "kind": "history",
+      "level": "A2",
+      "text": "custom",
+      "meaning": "a tradition followed by a group",
+      "meaning_fr": "coutume",
+      "example": "The custom survived for centuries.",
+      "phonetic": "",
+      "anki_answer": "coutume",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "key": "bfa6d7b3593386fab64df768b15e5c2118b2de5b",
+      "kind": "word",
+      "level": "B1",
+      "text": "noise",
+      "meaning": "an unpleasant or loud sound",
+      "meaning_fr": "bruit",
+      "example": "The noise kept me awake.",
+      "phonetic": "/nɔɪz/",
+      "anki_answer": "bruit",
+      "tags": [
+        "sound"
+      ]
+    },
+    {
+      "key": "ca933292b14f9da6e834fdddae67fd2933a4311f",
+      "kind": "expression",
+      "level": "B1",
+      "text": "get along with",
+      "meaning": "have a good relationship with someone",
+      "meaning_fr": "s'entendre avec",
+      "example": "They get along with each other.",
+      "phonetic": "",
+      "anki_answer": "s'entendre",
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "key": "5a3729b09efd958c8ac120bbfaab9b8c01a3db24",
+      "kind": "history",
+      "level": "B1",
+      "text": "reform",
+      "meaning": "an improvement to a law or system",
+      "meaning_fr": "réforme",
+      "example": "The reform changed education.",
+      "phonetic": "",
+      "anki_answer": "réforme",
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "key": "2bb7b03109dc3595b3ee6750d9ed2080269ddd34",
+      "kind": "word",
+      "level": "B2",
+      "text": "gradual",
+      "meaning": "happening slowly over time",
+      "meaning_fr": "graduel",
+      "example": "There was a gradual improvement.",
+      "phonetic": "/ˈɡrædʒuəl/",
+      "anki_answer": "graduel",
+      "tags": [
+        "change"
+      ]
+    },
+    {
+      "key": "8e95bb10405f40ba9b39ce26b8daa14adde0b4f2",
+      "kind": "expression",
+      "level": "B2",
+      "text": "keep your chin up",
+      "meaning": "stay cheerful in a difficult situation",
+      "meaning_fr": "ne pas se laisser abattre",
+      "example": "Keep your chin up; the results arrive tomorrow.",
+      "phonetic": "",
+      "anki_answer": "ne pas se laisser abattre",
+      "tags": [
+        "optimism"
+      ]
+    },
+    {
+      "key": "f314a4a9ae848e080f85ce32744cb7bb731915f8",
+      "kind": "history",
+      "level": "B2",
+      "text": "artifact",
+      "meaning": "an object made by a human being",
+      "meaning_fr": "artefact",
+      "example": "The artifact dates from 300 BCE.",
+      "phonetic": "",
+      "anki_answer": "artefact",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "key": "29e68837011084c08a050afb8a6f11e32f51ddea",
+      "kind": "word",
+      "level": "C1",
+      "text": "advocate",
+      "meaning": "publicly support a policy or idea",
+      "meaning_fr": "préconiser",
+      "example": "She advocates shorter working hours.",
+      "phonetic": "/ˈædvəkeɪt/",
+      "anki_answer": "préconiser",
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "key": "a34eebcaf7d54ef663399d2105f5c296d8f20b53",
+      "kind": "expression",
+      "level": "C1",
+      "text": "ruffle feathers",
+      "meaning": "upset or annoy people",
+      "meaning_fr": "bousculer, froisser",
+      "example": "His remarks ruffled a few feathers.",
+      "phonetic": "",
+      "anki_answer": "froisser",
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "key": "573248b29fdd78dbfa084e7885c5c17724671a9f",
+      "kind": "history",
+      "level": "C1",
+      "text": "mandate",
+      "meaning": "authority to govern a territory granted by an international body",
+      "meaning_fr": "mandat",
+      "example": "The League of Nations issued a mandate.",
+      "phonetic": "",
+      "anki_answer": "mandat",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "17643d0ea0742111ebcaf1e8674b94836e095721",
+      "kind": "word",
+      "level": "C2",
+      "text": "trenchant",
+      "meaning": "forceful and sharply critical",
+      "meaning_fr": "tranchant",
+      "example": "She made a trenchant attack on the policy.",
+      "phonetic": "/ˈtrentʃənt/",
+      "anki_answer": "tranchant",
+      "tags": [
+        "criticism"
+      ]
+    },
+    {
+      "key": "f7177e0be49110b380f644951d0a01dde5e31850",
+      "kind": "expression",
+      "level": "C2",
+      "text": "paint yourself into a corner",
+      "meaning": "put yourself in a situation with no easy way out",
+      "meaning_fr": "se mettre dans une impasse",
+      "example": "The minister painted herself into a corner.",
+      "phonetic": "",
+      "anki_answer": "impasse",
+      "tags": [
+        "difficulty"
+      ]
+    },
+    {
+      "key": "4bd4789be4e3e7965ec8d57a569e2210e8c2c931",
+      "kind": "history",
+      "level": "C2",
+      "text": "cartography",
+      "meaning": "the art and science of making maps",
+      "meaning_fr": "cartographie",
+      "example": "Portuguese cartography improved rapidly.",
+      "phonetic": "",
+      "anki_answer": "cartographie",
+      "tags": [
+        "science"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “clean” mean?",
+      "options": [
+        "bruit",
+        "graduel",
+        "propre",
+        "préconiser"
+      ],
+      "answer": "propre",
+      "item_key": "00fd22655e2b04c7661946a7484db8b402023af8"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ a book",
+      "options": [
+        "along",
+        "book",
+        "chin",
+        "corner"
+      ],
+      "answer": "read",
+      "item_key": "e09585e6eea0632fc31e310f09ddfe83cd940c31"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “village” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Interwar"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "51fde588a2f6794a804352b0b28d6ccf6b82e71d"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “remember” mean?",
+      "options": [
+        "bruit",
+        "graduel",
+        "propre",
+        "préconiser"
+      ],
+      "answer": "se souvenir",
+      "item_key": "ad0a7fc8e6dcdac94e65fdea69db6be41de2b62d"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: be ____ of",
+      "options": [
+        "along",
+        "book",
+        "chin",
+        "corner"
+      ],
+      "answer": "full",
+      "item_key": "34424c1f6c898ed820a176ba6380fc22f5998705"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “custom” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Interwar"
+      ],
+      "answer": "General",
+      "item_key": "53c59a98d5affef39e8b7bb83218ef4a1d43d608"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “noise” mean?",
+      "options": [
+        "bruit",
+        "graduel",
+        "propre",
+        "préconiser"
+      ],
+      "answer": "bruit",
+      "item_key": "bfa6d7b3593386fab64df768b15e5c2118b2de5b"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: get ____ with",
+      "options": [
+        "along",
+        "book",
+        "chin",
+        "corner"
+      ],
+      "answer": "along",
+      "item_key": "ca933292b14f9da6e834fdddae67fd2933a4311f"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “reform” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Interwar"
+      ],
+      "answer": "Early modern",
+      "item_key": "5a3729b09efd958c8ac120bbfaab9b8c01a3db24"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “gradual” mean?",
+      "options": [
+        "bruit",
+        "graduel",
+        "propre",
+        "préconiser"
+      ],
+      "answer": "graduel",
+      "item_key": "2bb7b03109dc3595b3ee6750d9ed2080269ddd34"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: keep ____ chin up",
+      "options": [
+        "along",
+        "book",
+        "chin",
+        "corner"
+      ],
+      "answer": "your",
+      "item_key": "8e95bb10405f40ba9b39ce26b8daa14adde0b4f2"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “artifact” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Interwar"
+      ],
+      "answer": "Antiquity",
+      "item_key": "f314a4a9ae848e080f85ce32744cb7bb731915f8"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “advocate” mean?",
+      "options": [
+        "bruit",
+        "graduel",
+        "propre",
+        "préconiser"
+      ],
+      "answer": "préconiser",
+      "item_key": "29e68837011084c08a050afb8a6f11e32f51ddea"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: ruffle ____",
+      "options": [
+        "along",
+        "book",
+        "chin",
+        "corner"
+      ],
+      "answer": "feathers",
+      "item_key": "a34eebcaf7d54ef663399d2105f5c296d8f20b53"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “mandate” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Interwar"
+      ],
+      "answer": "Interwar",
+      "item_key": "573248b29fdd78dbfa084e7885c5c17724671a9f"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “trenchant” mean?",
+      "options": [
+        "bruit",
+        "graduel",
+        "propre",
+        "préconiser"
+      ],
+      "answer": "tranchant",
+      "item_key": "17643d0ea0742111ebcaf1e8674b94836e095721"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: paint ____ into a corner",
+      "options": [
+        "along",
+        "book",
+        "chin",
+        "corner"
+      ],
+      "answer": "yourself",
+      "item_key": "f7177e0be49110b380f644951d0a01dde5e31850"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “cartography” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Interwar"
+      ],
+      "answer": "Early modern",
+      "item_key": "4bd4789be4e3e7965ec8d57a569e2210e8c2c931"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "adjacent": 1,
+      "reserve": 1
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-06.json"
+  }
+}
