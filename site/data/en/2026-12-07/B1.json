@@ -1,0 +1,976 @@
+{
+  "date": "2026-12-07",
+  "lang": "en",
+  "level": "B1",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 24,
+        "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+        "source": "BBC News - World",
+        "source_id": "bbc_news_world",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-07T11:28:46",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 469,
+        "duration_sec": null,
+        "body_text": "The search for the long-missing Malaysia Airlines plane MH370 has resumed, the Malaysian government has said, as families of victims expressed hope that one of aviation's greatest mysteries would finally be solved. Numerous attempts to find MH370 have been unsuccessful. The current search, led by exploration firm Ocean Infinity, resumed on Sunday in the southern Indian Ocean.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "e0fb86c2c465e97441a192dd05edde16fe3bff85",
+        "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope — BBC News - World",
+        "duration_formatted": "",
+        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "reading_time_min": 3
+      },
+      "audio": {
+        "id": 4,
+        "title": "10am ET, December 07 | The latest headlines from NPR",
+        "source": "NPR News Now",
+        "source_id": "npr_news_now",
+        "category": "news",
+        "url": "",
+        "published_at": "2026-12-07T15:27:26",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 23,
+        "duration_sec": 280,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/7fecf317-c8ef-4551-b954-e956105d1a35/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_e22997af0782900129b1104380ee464b_5084507.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=7fecf317-c8ef-4551-b954-e956105d1a35&feed=O9WlY7a5&t=podcast&e=nx-s1-20261207-1000-long&p=500005&d=280&size=4586728&hash_redirect=1&x-total-bytes=5084507&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_340__5746f611388631b422fb3c60d0a9a3745ae70236",
+        "description": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "99c14aac1dd207cab53964f348eef4034f97bb1c",
+        "summary": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "10am ET, December 07 | The latest headlines from NPR — NPR News Now",
+        "duration_formatted": "4:40",
+        "source_url": "https://feeds.npr.org/500005/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": {
+        "id": 46,
+        "title": "‘When I took the picture of Kurt, it felt like I got sucked through his brain’: photographer Martyn Goodacre on his rock star encounters",
+        "source": "The Guardian - Culture",
+        "source_id": "guardian_culture",
+        "category": "culture",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/07/martyn-goodacre-rock-photographer-nme-90s-kurt-cobain",
+        "published_at": "2026-12-07T08:00:18",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B1",
+        "word_count": 1258,
+        "duration_sec": null,
+        "body_text": "On 24 October 1990, Martyn Goodacre turned up at the Dalmacia Hotel in Shepherd’s Bush, west London, with music journalist Steve Lamacq. They were there to photograph and interview a trio from Aberdeen, Washington called Nirvana, at the behest of the New Musical Express, commonly known as the NME. Goodacre did his work in not much more than 20 minutes.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "77b31e996db723aa1b18f9dd4546be719d7a0f34",
+        "summary": "Goodacre took the famous eyelinered portrait of Kurt Cobain. But as a book dedicated to his 90s work shows, he has captured all manner of unguarded stars – from Shane MacGowan and his mum to Ozzy and his bulldog On 24 October 1990, Martyn Goodacre turned up at the Dalmacia Hotel in Shepherd’s Bush, west London, with music journalist Steve Lamacq. They were there to photograph and interview a trio from Aberdeen, Washington called Nirvana, at the behest of the New Musical Express, commonly known as the NME. Goodacre did his work in not much more than 20 minutes. It ended with a run of solo shots of Kurt Cobain, intensely staring into his lens through mascara-lined eyes. And when Goodacre developed the film in the bathroom of his flat just off the Old Kent Road – this was 10 or 15 years before the arrival of commercial digital photography – he instantly knew what he had. “As that picture came out, I could see his face coming up,” he says now. “And it was just like: ‘Wow – this is what I set out to do.’”",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "‘When I took the picture of Kurt, it felt like I got sucked through his brain’: photographer Martyn Goodacre on his rock star encounters — The Guardian - Culture",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/culture/rss",
+        "reading_time_min": 7
+      },
+      "audio": {
+        "id": 1334613684,
+        "title": "Lord Jim - Chapter 2",
+        "source": "LibriVox (culture)",
+        "source_id": "librivox_culture",
+        "category": "culture",
+        "url": "https://librivox.org/lord-jim-by-joseph-conrad",
+        "published_at": "2026-12-07T16:41:38",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B1",
+        "word_count": 125,
+        "duration_sec": 854,
+        "body_text": null,
+        "audio_url": "https://www.archive.org/download/lord_jim_librivox/lordjim_02_conrad_64kb.mp3",
+        "description": "Lord Jim by . A classic of early literary modernism, Lord Jim tells the story of a young \"simple and sensitive character\" who loses his honor in a display of cowardice at sea -- and of his expiation of that sin against his own \"shadowy ideal of conduct\" on the remote island of Patusan. The novel, written by Conrad for magazine serialization during an intense and chaotic ten months in 1899 and 1900",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "a05151e2dd4d26a0d105cdab000eefb519b4486e",
+        "summary": "Lord Jim by . A classic of early literary modernism, Lord Jim tells the story of a young \"simple and sensitive character\" who loses his honor in a display of cowardice at sea -- and of his expiation of that sin against his own \"shadowy ideal of conduct\" on the remote island of Patusan. The novel, written by Conrad for magazine serialization during an intense and chaotic ten months in 1899 and 1900",
+        "origin": "reserve",
+        "badges": [
+          "Reserve · LibriVox (culture)"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Lord Jim - Chapter 2 — LibriVox (culture)",
+        "duration_formatted": "14:14",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": {
+        "id": 64,
+        "title": "On this day: 07 December",
+        "source": "Wikipedia On this day",
+        "source_id": "wikipedia_onthisday",
+        "category": "history",
+        "url": "https://en.wikipedia.org/wiki/December_07",
+        "published_at": "2026-12-07T00:00:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 83,
+        "duration_sec": null,
+        "body_text": "2025 — British racing driver Lando Norris wins the Formula One World Drivers' Championship in 2025 with McLaren.\n\n2025 — An attempted coup takes place in Benin, but is thwarted, and order restored.\n\n2024 — Battle of Damascus (2024): Syrian opposition forces enter the Rif Dimashq Governorate, reaching within 20 km of the capital Damascus.\n\n2017 — Aztec High School shooting: William Atchison kills two students at his former high school.\n\n2016 — Pakistan International Airlines Flight 661, a domestic passenger flight from Chitral to Islamabad, operated by an ATR-42-500 crashes near Havelian, killing all 47 on board.",
+        "audio_url": null,
+        "description": null,
+        "license": "cc_by_sa",
+        "attribution": "Wikipedia, CC BY-SA 4.0",
+        "truncated": false,
+        "guid_hash": "3ccdad84921416be26521cbfb1c0e30ddac683da",
+        "summary": "2025 — British racing driver Lando Norris wins the Formula One World Drivers' Championship in 2025 with McLaren.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "On this day: 07 December — Wikipedia On this day",
+        "duration_formatted": "",
+        "source_url": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/events/MM/DD",
+        "reading_time_min": 1
+      },
+      "audio": {
+        "id": 59,
+        "title": "How the humble bookshop changed the world",
+        "source": "HistoryExtra podcast",
+        "source_id": "historyextra",
+        "category": "history",
+        "url": "",
+        "published_at": "2026-12-07T00:00:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 207,
+        "duration_sec": 1895,
+        "body_text": null,
+        "audio_url": "https://dcs-cached.megaphone.fm/NSR3118529810.mp3?key=15d08f9e7b3fc1f48df8187ace8438dc&request_event_id=83cb72b0-0202-438b-a01f-daf8c7939a2c&session_id=83cb72b0-0202-438b-a01f-daf8c7939a2c&timetoken=1796668870_5A0AD69851D52D902E9BE840E55C2867",
+        "description": "Despite years of doom-mongering, how is the humble bookshop still going strong? Andrew Pettegree takes Isabel King through the turbulent history of bookselling – from ancient Rome to the digital age – exploring class divides, censorship and the looming threat of the online marketplace. ----- GO BEYOND THE PODCAST Want to know more about the role libraries have played in history? Check out this episode, in which Andrew Pettegree and Arthur der Weduwen explore the innovations and ideas that made libraries what they are today: https://bit.ly/4xR1aRz ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "5585463c7502d2aa3cbace7e6baf5dded3ca2155",
+        "summary": "Despite years of doom-mongering, how is the humble bookshop still going strong? Andrew Pettegree takes Isabel King through the turbulent history of bookselling – from ancient Rome to the digital age – exploring class divides, censorship and the looming threat of the online marketplace. ----- GO BEYOND THE PODCAST Want to know more about the role libraries have played in history? Check out this episode, in which Andrew Pettegree and Arthur der Weduwen explore the innovations and ideas that made libraries what they are today: https://bit.ly/4xR1aRz ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [
+          "Antiquity",
+          "Middle Ages",
+          "General"
+        ],
+        "themes": [
+          "Culture",
+          "Politics",
+          "Society"
+        ],
+        "history_terms": [
+          {
+            "text": "ancient",
+            "aliases": [
+              "ancient",
+              "antiquity"
+            ],
+            "level": "A1",
+            "meaning": "from a very long time ago",
+            "meaning_fr": "ancien",
+            "period": "Antiquity",
+            "theme": "Culture",
+            "example": "We visited an ancient temple.",
+            "tags": [
+              "time"
+            ]
+          },
+          {
+            "text": "king",
+            "aliases": [
+              "king",
+              "monarch"
+            ],
+            "level": "A1",
+            "meaning": "a man who rules a kingdom",
+            "meaning_fr": "roi",
+            "period": "Middle Ages",
+            "theme": "Politics",
+            "example": "The king lived in a castle.",
+            "tags": [
+              "people"
+            ]
+          },
+          {
+            "text": "story",
+            "aliases": [
+              "story",
+              "tales"
+            ],
+            "level": "A1",
+            "meaning": "an account of past events",
+            "meaning_fr": "histoire, récit",
+            "period": "General",
+            "theme": "Culture",
+            "example": "She told us a story about the past.",
+            "tags": [
+              "culture"
+            ]
+          },
+          {
+            "text": "home",
+            "aliases": [
+              "home",
+              "homes"
+            ],
+            "level": "A1",
+            "meaning": "the place where a person lives",
+            "meaning_fr": "foyer",
+            "period": "General",
+            "theme": "Society",
+            "example": "Families returned home after the war.",
+            "tags": [
+              "daily"
+            ]
+          },
+          {
+            "text": "year",
+            "aliases": [
+              "year",
+              "years"
+            ],
+            "level": "A1",
+            "meaning": "a period of twelve months",
+            "meaning_fr": "année",
+            "period": "General",
+            "theme": "Society",
+            "example": "The treaty lasted only one year.",
+            "tags": [
+              "time"
+            ]
+          }
+        ],
+        "alt_text": "How the humble bookshop changed the world — HistoryExtra podcast",
+        "duration_formatted": "31:35",
+        "source_url": "https://feeds.megaphone.fm/GLT5697813216",
+        "reading_time_min": 0
+      }
+    }
+  },
+  "phrase": {
+    "date": "2026-12-07",
+    "level": "B1",
+    "word": {
+      "text": "fuel",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈfjuːəl/",
+      "meaning": "a substance used to produce energy",
+      "meaning_fr": "carburant",
+      "example": "The price of fuel has risen.",
+      "anki_answer": "carburant",
+      "tags": [
+        "energy"
+      ],
+      "key": "003e781e17e4336f16fa0e8262eacda29eff4ece",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈfjuːl/",
+        "definitions": [
+          "Substance consumed to provide energy through combustion, or through chemical or nuclear reaction.",
+          "Substance that provides nourishment for a living organism; food.",
+          "Something that stimulates, encourages or maintains an action.",
+          "To provide with fuel."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/fuel-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/substance\" title=\"substance\">Substance</a> consumed to provide <a rel=\"mw:WikiLink\" href=\"/wiki/energy\" title=\"energy\">energy</a> through <a rel=\"mw:WikiLink\" href=\"/wiki/combustion\" title=\"combustion\">combustion</a>, or through <a rel=\"mw:WikiLink\" href=\"/wiki/chemical\" title=\"chemical\">chemical</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/nuclear_reaction\" title=\"nuclear reaction\">nuclear reaction</a>.",
+          "Substance that provides nourishment for a living organism; <a rel=\"mw:WikiLink\" href=\"/wiki/food\" title=\"food\">food</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt23\" typeof=\"mw:Transclusion\"></span> Something that stimulates, encourages or maintains an action.",
+          "<span class=\"usage-label-sense\" about=\"#mwt178\" typeof=\"mw:Transclusion\"></span> To provide with fuel."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "put off",
+      "level": "B1",
+      "type": "phrasal verb",
+      "meaning": "delay doing something",
+      "meaning_fr": "reporter",
+      "example": "Do not put off the decision until Friday.",
+      "anki_answer": "reporter",
+      "tags": [
+        "time"
+      ],
+      "key": "e4e601282b7555b76095119bdd15431633f57aa3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/postpone\" title=\"postpone\">postpone</a>, especially through <a rel=\"mw:WikiLink\" href=\"/wiki/procrastination\" title=\"procrastination\">procrastination</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt8\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/delay\" title=\"delay\">delay</a> (a task, event, etc.).",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> To distract; to disturb the concentration of.",
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> To cause to dislike; to <a rel=\"mw:WikiLink\" href=\"/wiki/discourage\" title=\"discourage\">discourage</a> (from doing)."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "alliance",
+      "aliases": [
+        "alliance",
+        "coalition"
+      ],
+      "level": "B1",
+      "meaning": "an agreement to work or fight together",
+      "meaning_fr": "alliance",
+      "period": "World War I",
+      "theme": "Politics",
+      "example": "The two countries formed an alliance.",
+      "tags": [
+        "diplomacy"
+      ],
+      "key": "c6bc16aae481930453b266d13f677b01bfc4f697",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "7aaf41af758bd9d4287f7d6530ccfb6c044abb20",
+      "kind": "word",
+      "level": "A1",
+      "text": "house",
+      "meaning": "a building where people live",
+      "meaning_fr": "maison",
+      "example": "Their house is near the park.",
+      "phonetic": "/haʊs/",
+      "anki_answer": "maison",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "41bbbc6aa4eb1d387ed43b3d4f4e035048c8c21e",
+      "kind": "expression",
+      "level": "A1",
+      "text": "how are you",
+      "meaning": "a friendly way to ask about someone",
+      "meaning_fr": "comment ça va",
+      "example": "Hello, how are you today?",
+      "phonetic": "",
+      "anki_answer": "comment ça va",
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a",
+      "kind": "history",
+      "level": "A1",
+      "text": "horse",
+      "meaning": "a large animal used for riding and transport",
+      "meaning_fr": "cheval",
+      "example": "The knight rode a horse into battle.",
+      "phonetic": "",
+      "anki_answer": "cheval",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "key": "f45e94b23e0528c793b6259e689546b5785238bf",
+      "kind": "word",
+      "level": "A2",
+      "text": "kitchen",
+      "meaning": "the room where food is prepared",
+      "meaning_fr": "cuisine",
+      "example": "She is cooking in the kitchen.",
+      "phonetic": "/ˈkɪtʃɪn/",
+      "anki_answer": "cuisine",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "41ccf13c3165f2b821520be48acc3859869063fd",
+      "kind": "expression",
+      "level": "A2",
+      "text": "have a shower",
+      "meaning": "wash your body under falling water",
+      "meaning_fr": "prendre une douche",
+      "example": "I have a shower before work.",
+      "phonetic": "",
+      "anki_answer": "douche",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "99b437521d2f7d46bce1d6d1fddaea95ec11e5c8",
+      "kind": "history",
+      "level": "A2",
+      "text": "coast",
+      "meaning": "the land next to the sea",
+      "meaning_fr": "côte",
+      "example": "The army marched along the coast.",
+      "phonetic": "",
+      "anki_answer": "côte",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "key": "003e781e17e4336f16fa0e8262eacda29eff4ece",
+      "kind": "word",
+      "level": "B1",
+      "text": "fuel",
+      "meaning": "a substance used to produce energy",
+      "meaning_fr": "carburant",
+      "example": "The price of fuel has risen.",
+      "phonetic": "/ˈfjuːəl/",
+      "anki_answer": "carburant",
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "key": "e4e601282b7555b76095119bdd15431633f57aa3",
+      "kind": "expression",
+      "level": "B1",
+      "text": "put off",
+      "meaning": "delay doing something",
+      "meaning_fr": "reporter",
+      "example": "Do not put off the decision until Friday.",
+      "phonetic": "",
+      "anki_answer": "reporter",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "c6bc16aae481930453b266d13f677b01bfc4f697",
+      "kind": "history",
+      "level": "B1",
+      "text": "alliance",
+      "meaning": "an agreement to work or fight together",
+      "meaning_fr": "alliance",
+      "example": "The two countries formed an alliance.",
+      "phonetic": "",
+      "anki_answer": "alliance",
+      "tags": [
+        "diplomacy"
+      ]
+    },
+    {
+      "key": "0bebacf71f31eece1843faf68096298b142ca717",
+      "kind": "word",
+      "level": "B2",
+      "text": "maintain",
+      "meaning": "keep something in good condition",
+      "meaning_fr": "entretenir, maintenir",
+      "example": "They maintain the old bridge.",
+      "phonetic": "/meɪnˈteɪn/",
+      "anki_answer": "entretenir",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "97211694c16e00dbf8b2177e6c7f40ec3a2c13c4",
+      "kind": "expression",
+      "level": "B2",
+      "text": "turn a blind eye",
+      "meaning": "deliberately ignore something",
+      "meaning_fr": "fermer les yeux",
+      "example": "The manager turned a blind eye to the mess.",
+      "phonetic": "",
+      "anki_answer": "fermer yeux",
+      "tags": [
+        "ignoring"
+      ]
+    },
+    {
+      "key": "81dcd5903d7c5d1ef5bf9746503e3eb426abfdf4",
+      "kind": "history",
+      "level": "B2",
+      "text": "uprising",
+      "meaning": "a sudden revolt by a group",
+      "meaning_fr": "soulèvement",
+      "example": "The uprising spread to other towns.",
+      "phonetic": "",
+      "anki_answer": "soulèvement",
+      "tags": [
+        "revolution"
+      ]
+    },
+    {
+      "key": "beaba0910fd82dbc343095b7c41fe0e12d336731",
+      "kind": "word",
+      "level": "C1",
+      "text": "scrutinise",
+      "meaning": "examine something very closely",
+      "meaning_fr": "scruter",
+      "example": "Journalists scrutinised the report.",
+      "phonetic": "/ˈskruːtɪnaɪz/",
+      "anki_answer": "scruter",
+      "tags": [
+        "checking"
+      ]
+    },
+    {
+      "key": "c26bfa9cc0924492b32ec6d8c8155e7abce1b66a",
+      "kind": "expression",
+      "level": "C1",
+      "text": "beat around the bush",
+      "meaning": "avoid saying something directly",
+      "meaning_fr": "tourner autour du pot",
+      "example": "Stop beating around the bush and tell me.",
+      "phonetic": "",
+      "anki_answer": "tourner pot",
+      "tags": [
+        "speech"
+      ]
+    },
+    {
+      "key": "776382ac457c5efec9adb101de0d56ce5a0220aa",
+      "kind": "history",
+      "level": "C1",
+      "text": "trench",
+      "meaning": "a long ditch used as a defensive position",
+      "meaning_fr": "tranchée",
+      "example": "Soldiers lived in muddy trenches.",
+      "phonetic": "",
+      "anki_answer": "tranchée",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "a4c1689cf0fdc1bedbcf464466b3f4d80b423f08",
+      "kind": "word",
+      "level": "C2",
+      "text": "quixotic",
+      "meaning": "idealistic and impractical",
+      "meaning_fr": "donquichottesque",
+      "example": "The plan was noble but quixotic.",
+      "phonetic": "/kwɪkˈsɑːtɪk/",
+      "anki_answer": "idéaliste",
+      "tags": [
+        "idealism"
+      ]
+    },
+    {
+      "key": "ec96ee165fe1b580fdf8b42ce40dd726c33205b6",
+      "kind": "expression",
+      "level": "C2",
+      "text": "be in the throes of",
+      "meaning": "in the middle of a difficult activity",
+      "meaning_fr": "être en plein dans",
+      "example": "The country is in the throes of a crisis.",
+      "phonetic": "",
+      "anki_answer": "en plein crise",
+      "tags": [
+        "difficulty"
+      ]
+    },
+    {
+      "key": "8ad64df3f0f210e4c30cf568162b25f851e4eb47",
+      "kind": "history",
+      "level": "C2",
+      "text": "contextualization",
+      "meaning": "placing a source within its historical setting",
+      "meaning_fr": "contextualisation",
+      "example": "Careful contextualization changed the interpretation.",
+      "phonetic": "",
+      "anki_answer": "contextualisation",
+      "tags": [
+        "culture"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “house” mean?",
+      "options": [
+        "carburant",
+        "cuisine",
+        "donquichottesque",
+        "entretenir, maintenir"
+      ],
+      "answer": "maison",
+      "item_key": "7aaf41af758bd9d4287f7d6530ccfb6c044abb20"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: how are ____",
+      "options": [
+        "are",
+        "around",
+        "beat",
+        "blind"
+      ],
+      "answer": "you",
+      "item_key": "41bbbc6aa4eb1d387ed43b3d4f4e035048c8c21e"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “horse” belong to?",
+      "options": [
+        "Contemporary",
+        "General",
+        "Middle Ages",
+        "World War I"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “kitchen” mean?",
+      "options": [
+        "carburant",
+        "cuisine",
+        "donquichottesque",
+        "entretenir, maintenir"
+      ],
+      "answer": "cuisine",
+      "item_key": "f45e94b23e0528c793b6259e689546b5785238bf"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: have a ____",
+      "options": [
+        "are",
+        "around",
+        "beat",
+        "blind"
+      ],
+      "answer": "shower",
+      "item_key": "41ccf13c3165f2b821520be48acc3859869063fd"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “coast” belong to?",
+      "options": [
+        "Contemporary",
+        "General",
+        "Middle Ages",
+        "World War I"
+      ],
+      "answer": "General",
+      "item_key": "99b437521d2f7d46bce1d6d1fddaea95ec11e5c8"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “fuel” mean?",
+      "options": [
+        "carburant",
+        "cuisine",
+        "donquichottesque",
+        "entretenir, maintenir"
+      ],
+      "answer": "carburant",
+      "item_key": "003e781e17e4336f16fa0e8262eacda29eff4ece"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: ____ off",
+      "options": [
+        "are",
+        "around",
+        "beat",
+        "blind"
+      ],
+      "answer": "put",
+      "item_key": "e4e601282b7555b76095119bdd15431633f57aa3"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “alliance” belong to?",
+      "options": [
+        "Contemporary",
+        "General",
+        "Middle Ages",
+        "World War I"
+      ],
+      "answer": "World War I",
+      "item_key": "c6bc16aae481930453b266d13f677b01bfc4f697"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “maintain” mean?",
+      "options": [
+        "carburant",
+        "cuisine",
+        "donquichottesque",
+        "entretenir, maintenir"
+      ],
+      "answer": "entretenir, maintenir",
+      "item_key": "0bebacf71f31eece1843faf68096298b142ca717"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: turn a ____ eye",
+      "options": [
+        "are",
+        "around",
+        "beat",
+        "blind"
+      ],
+      "answer": "blind",
+      "item_key": "97211694c16e00dbf8b2177e6c7f40ec3a2c13c4"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “uprising” belong to?",
+      "options": [
+        "Contemporary",
+        "General",
+        "Middle Ages",
+        "World War I"
+      ],
+      "answer": "General",
+      "item_key": "81dcd5903d7c5d1ef5bf9746503e3eb426abfdf4"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “scrutinise” mean?",
+      "options": [
+        "carburant",
+        "cuisine",
+        "donquichottesque",
+        "entretenir, maintenir"
+      ],
+      "answer": "scruter",
+      "item_key": "beaba0910fd82dbc343095b7c41fe0e12d336731"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: beat ____ the bush",
+      "options": [
+        "are",
+        "around",
+        "beat",
+        "blind"
+      ],
+      "answer": "around",
+      "item_key": "c26bfa9cc0924492b32ec6d8c8155e7abce1b66a"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “trench” belong to?",
+      "options": [
+        "Contemporary",
+        "General",
+        "Middle Ages",
+        "World War I"
+      ],
+      "answer": "World War I",
+      "item_key": "776382ac457c5efec9adb101de0d56ce5a0220aa"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “quixotic” mean?",
+      "options": [
+        "carburant",
+        "cuisine",
+        "donquichottesque",
+        "entretenir, maintenir"
+      ],
+      "answer": "donquichottesque",
+      "item_key": "a4c1689cf0fdc1bedbcf464466b3f4d80b423f08"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: be in the ____ of",
+      "options": [
+        "are",
+        "around",
+        "beat",
+        "blind"
+      ],
+      "answer": "throes",
+      "item_key": "ec96ee165fe1b580fdf8b42ce40dd726c33205b6"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “contextualization” belong to?",
+      "options": [
+        "Contemporary",
+        "General",
+        "Middle Ages",
+        "World War I"
+      ],
+      "answer": "Contemporary",
+      "item_key": "8ad64df3f0f210e4c30cf568162b25f851e4eb47"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 6,
+    "total": 6,
+    "origins": {
+      "reserve": 1,
+      "fresh": 1,
+      "adjacent": 4
+    },
+    "source_count": 6,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [
+      "Antiquity",
+      "General",
+      "Middle Ages"
+    ],
+    "history_themes": [
+      "Culture",
+      "Politics",
+      "Society"
+    ],
+    "search_path": "./data/en/search/2026-12-07.json"
+  }
+}

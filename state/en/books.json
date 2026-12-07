@@ -2066,5 +2066,71 @@
     "url_rss": "https://librivox.org/rss/412",
     "fetched_at": "2026-12-05T14:01:25",
     "level_method": "source"
+  },
+  "422": {
+    "title": "History of the Peloponnesian War",
+    "author": "",
+    "gutenberg_id": "7142",
+    "genre": "*Non-fiction, History",
+    "level": "C2",
+    "score": 0.7645,
+    "url_rss": "https://librivox.org/rss/422",
+    "fetched_at": "2026-12-07T16:41:31",
+    "level_method": "computed"
+  },
+  "96": {
+    "title": "Junior Classics Volume 1: Fairy and Wonder Tales",
+    "author": ", ",
+    "gutenberg_id": "3152",
+    "genre": "Children's Fiction, Myths, Legends & Fairy Tales",
+    "level": "B2",
+    "score": 0.4857,
+    "url_rss": "https://librivox.org/rss/96",
+    "fetched_at": "2026-12-07T16:41:37",
+    "level_method": "computed"
+  },
+  "97": {
+    "title": "Lord Jim",
+    "author": "",
+    "gutenberg_id": "5658",
+    "genre": "Action & Adventure Fiction",
+    "level": "B1",
+    "score": 0.3823,
+    "url_rss": "https://librivox.org/rss/97",
+    "fetched_at": "2026-12-07T16:41:38",
+    "level_method": "computed"
+  },
+  "100": {
+    "title": "Narrative of Arthur Gordon Pym of Nantucket",
+    "author": "",
+    "gutenberg_id": "2149",
+    "genre": "Action & Adventure Fiction",
+    "level": "C1",
+    "score": 0.667,
+    "url_rss": "https://librivox.org/rss/100",
+    "fetched_at": "2026-12-07T16:41:38",
+    "level_method": "computed"
+  },
+  "106": {
+    "title": "Poems Every Child Should Know",
+    "author": ", ",
+    "gutenberg_id": "16436",
+    "genre": "Poetry",
+    "level": "C1",
+    "score": 0.681,
+    "url_rss": "https://librivox.org/rss/106",
+    "fetched_at": "2026-12-07T16:41:38",
+    "level_method": "computed"
+  },
+  "120": {
+    "title": "Three Musketeers",
+    "author": "",
+    "gutenberg_id": "1257",
+    "genre": "Action & Adventure Fiction, Romance",
+    "level": "B1",
+    "score": 0.3402,
+    "url_rss": "https://librivox.org/rss/120",
+    "fetched_at": "2026-12-07T16:41:39",
+    "level_method": "computed"
   }
 }

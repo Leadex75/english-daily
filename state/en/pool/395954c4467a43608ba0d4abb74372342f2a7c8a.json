@@ -1,0 +1,102 @@
+{
+  "guid_hash": "395954c4467a43608ba0d4abb74372342f2a7c8a",
+  "source_id": "librivox_history",
+  "kind": "audio",
+  "category": "history",
+  "title": "History of the Peloponnesian War - Book 1, ch. 03",
+  "url": "https://librivox.org/the-history-of-the-peloponnesian-war-by-thucydides/",
+  "summary": "History of the Peloponnesian War by . The History of the Peloponnesian War is an account of the Peloponnesian War in Ancient Greece, fought between the Peloponnesian League (led by Sparta) and the Delian League (led by Athens) in the 5th Century BC. It was written by Thucydides, an Athenian general who served in the war. It is widely considered a classic and regarded as one of the earliest scholar",
+  "published_at": "2026-12-07T16:41:31",
+  "added_at": "2026-12-07T16:41:31",
+  "body_text": null,
+  "word_count": 117,
+  "duration_sec": 1995,
+  "audio_remote_url": "https://www.archive.org/download/history_peloponnesian_war_librivox/peloponnesian_b1_ch03_thucydides_64kb.mp3",
+  "score": 0.7645,
+  "fk_grade": 10.486,
+  "avg_sentence_len": 14.625,
+  "rare_word_ratio": 0.0957,
+  "level": "C2",
+  "level_method": "computed",
+  "license": "public_domain",
+  "attribution": "LibriVox (public domain recording)",
+  "origin": "reserve",
+  "lang": "en",
+  "periods": [
+    "Antiquity",
+    "General"
+  ],
+  "themes": [
+    "Culture",
+    "War",
+    "Society"
+  ],
+  "history_terms": [
+    {
+      "text": "ancient",
+      "aliases": [
+        "ancient",
+        "antiquity"
+      ],
+      "level": "A1",
+      "meaning": "from a very long time ago",
+      "meaning_fr": "ancien",
+      "period": "Antiquity",
+      "theme": "Culture",
+      "example": "We visited an ancient temple.",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "text": "war",
+      "aliases": [
+        "war",
+        "wars"
+      ],
+      "level": "A1",
+      "meaning": "fighting between countries or groups",
+      "meaning_fr": "guerre",
+      "period": "General",
+      "theme": "War",
+      "example": "The war ended many years ago.",
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "text": "century",
+      "aliases": [
+        "century",
+        "centuries"
+      ],
+      "level": "A2",
+      "meaning": "a period of one hundred years",
+      "meaning_fr": "siècle",
+      "period": "General",
+      "theme": "Society",
+      "example": "This bridge is from the nineteenth century.",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "text": "book",
+      "aliases": [
+        "book",
+        "books"
+      ],
+      "level": "A1",
+      "meaning": "a written work with pages",
+      "meaning_fr": "livre",
+      "period": "General",
+      "theme": "Culture",
+      "example": "The book describes ancient Rome.",
+      "tags": [
+        "culture"
+      ]
+    }
+  ],
+  "transcript_url": null,
+  "transcript_text": null
+}

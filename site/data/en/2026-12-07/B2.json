@@ -1,0 +1,801 @@
+{
+  "date": "2026-12-07",
+  "lang": "en",
+  "level": "B2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 27,
+        "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+        "source": "BBC News - World",
+        "source_id": "bbc_news_world",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-07T09:27:38",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 538,
+        "duration_sec": null,
+        "body_text": "Thousands of protesters marched across New York City's Brooklyn Bridge on Saturday demanding justice for a man who was brutally beaten to death on the subway. Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was travelling home from work on 25 November when he was attacked by three young people on the train and platform.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "efb744ee353c9986483d7477f50d93cb47f110d9",
+        "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "New Yorkers march to honour immigrant chef killed in subway attack — BBC News - World",
+        "duration_formatted": "",
+        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "reading_time_min": 3
+      },
+      "audio": {
+        "id": 5,
+        "title": "9am ET, December 07 | The latest headlines from NPR",
+        "source": "NPR News Now",
+        "source_id": "npr_news_now",
+        "category": "news",
+        "url": "",
+        "published_at": "2026-12-07T14:09:42",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 23,
+        "duration_sec": 280,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/e561dcf1-ae29-4b27-a982-02bc2e9a4184/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_419c077e6e5ed548cf750bc49f091072_4875109.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=e561dcf1-ae29-4b27-a982-02bc2e9a4184&feed=O9WlY7a5&t=podcast&e=nx-s1-20261207-0900-long&p=500005&d=280&size=4586728&hash_redirect=1&x-total-bytes=4875109&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_340__f0e77a94fa2527119408a5c94548f34ba51bd5bf",
+        "description": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "9d75d0dd122799f71380125b3751a428fbc4b12a",
+        "summary": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "9am ET, December 07 | The latest headlines from NPR — NPR News Now",
+        "duration_formatted": "4:40",
+        "source_url": "https://feeds.npr.org/500005/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": {
+        "id": 48,
+        "title": "AI-generated music left unlabelled on major streaming platforms, industry report finds",
+        "source": "The Guardian - Culture",
+        "source_id": "guardian_culture",
+        "category": "culture",
+        "url": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
+        "published_at": "2026-12-07T06:00:17",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 725,
+        "duration_sec": null,
+        "body_text": "AI-generated music with millions of plays is being streamed unlabelled across major platforms, according to a leaked report from one of the world’s biggest record companies. Research seen by the Guardian through industry sources showed that services such as Spotify, YouTube and Apple Music were not disclaiming when some “artists” and discographies were created entirely with AI.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "615522dc4d9757b25afcdc4e4377326cd71cdb58",
+        "summary": "Well-known AI artists such as Sienna Rose and Enlly Blue did not have releases labelled as such on some platforms AI-generated music with millions of plays is being streamed unlabelled across major platforms, according to a leaked report from one of the world’s biggest record companies. Research seen by the Guardian through industry sources showed that services such as Spotify, YouTube and Apple Music were not disclaiming when some “artists” and discographies were created entirely with AI.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "AI-generated music left unlabelled on major streaming platforms, industry report finds — The Guardian - Culture",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/culture/rss",
+        "reading_time_min": 4
+      },
+      "audio": {
+        "id": 14,
+        "title": "Fluffy stars, space rainbows, and the origin of carbon",
+        "source": "NPR Short Wave",
+        "source_id": "npr_short_wave",
+        "category": "culture",
+        "url": "https://www.npr.org/2026/12/07/nx-s1-6050970/star-space-carbon-chemistry-science-nasa",
+        "published_at": "2026-12-07T08:00:00",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 73,
+        "duration_sec": 926,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/94d4c354-2596-49db-9ad6-da9be77e5ff0/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_b5ed34fde239dac2a8e76a93b7f310e1_17593185.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=94d4c354-2596-49db-9ad6-da9be77e5ff0&feed=F0qJcgXZ&t=podcast&e=nx-s1-6050970&p=510351&d=926&size=14818368&hash_redirect=1&x-total-bytes=17593185&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_340__55bb4562f9491eb1c5b1a0a3a59b20e5c50687aa",
+        "description": "Carbon is essential to life on Earth, and it’s all around us. But where does it come from? In this episode, taped during Short Wave’s live event with Carnegie Science, we explore the origins of carbon. Astrophysicist Madeleine McKenzie takes us deep into space to discover how carbon is made in stars, and what it can teach us about our planetary system. Interested in more space science? Email us at shortwave@npr.org",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "37d7fd90cd7dbb71ec8a618931ab4fa9cd211937",
+        "summary": "Carbon is essential to life on Earth, and it’s all around us. But where does it come from? In this episode, taped during Short Wave’s live event with Carnegie Science, we explore the origins of carbon. Astrophysicist Madeleine McKenzie takes us deep into space to discover how carbon is made in stars, and what it can teach us about our planetary system. Interested in more space science? Email us at shortwave@npr.org",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Fluffy stars, space rainbows, and the origin of carbon — NPR Short Wave",
+        "duration_formatted": "15:26",
+        "source_url": "https://feeds.npr.org/510351/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-07",
+    "level": "B2",
+    "word": {
+      "text": "maintain",
+      "level": "B2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/meɪnˈteɪn/",
+      "meaning": "keep something in good condition",
+      "meaning_fr": "entretenir, maintenir",
+      "example": "They maintain the old bridge.",
+      "anki_answer": "entretenir",
+      "tags": [
+        "work"
+      ],
+      "key": "0bebacf71f31eece1843faf68096298b142ca717",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/meɪnˈteɪn/",
+        "definitions": [
+          "To support (someone), to back up or assist (someone) in an action.",
+          "To keep up; to preserve; to uphold (a state, condition etc.).",
+          "To declare or affirm (a clause) to be true; to assert."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/maintain-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/keep_up\" title=\"keep up\">keep up</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/preserve\" title=\"preserve\">preserve</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/uphold\" title=\"uphold\">uphold</a> (a state, condition etc.). <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt12\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/declare\" title=\"declare\">declare</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/affirm\" title=\"affirm\">affirm</a> (a clause) to be true; to <a rel=\"mw:WikiLink\" href=\"/wiki/assert\" title=\"assert\">assert</a>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt24\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "To keep in good <a rel=\"mw:WikiLink\" href=\"/wiki/condition\" title=\"condition\">condition</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/working_order\" title=\"working order\">working order</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt31\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/support\" title=\"support\">support</a> (someone), to back up or assist (someone) in an action. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt32\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "turn a blind eye",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "deliberately ignore something",
+      "meaning_fr": "fermer les yeux",
+      "example": "The manager turned a blind eye to the mess.",
+      "anki_answer": "fermer yeux",
+      "tags": [
+        "ignoring"
+      ],
+      "key": "97211694c16e00dbf8b2177e6c7f40ec3a2c13c4",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt27\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/deliberately\" title=\"deliberately\">deliberately</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/knowingly\" title=\"knowingly\">knowingly</a> <a rel=\"mw:WikiLink\" href=\"/wiki/ignore\" title=\"ignore\">ignore</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/overlook\" title=\"overlook\">overlook</a><span class=\"serial-comma\" about=\"#mwt28\" typeof=\"mw:Transclusion\">,</span> or <a rel=\"mw:WikiLink\" href=\"/wiki/refuse\" title=\"refuse\">refuse</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/acknowledge\" title=\"acknowledge\">acknowledge</a> something, especially when <a rel=\"mw:WikiLink\" href=\"/wiki/improper\" title=\"improper\">improper</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/unpleasant\" title=\"unpleasant\">unpleasant</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/look_the_other_way\" title=\"look the other way\">look the other way</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144471\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt29\">.mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}</style><span about=\"#mwt29\">[</span><i about=\"#mwt29\">with</i><span about=\"#mwt29\"> </span><b class=\"Latn\" lang=\"en\" about=\"#mwt29\"><a rel=\"mw:WikiLink\" href=\"/wiki/to#English\" title=\"to\">to</a></b><span about=\"#mwt29\">]</span>"
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "uprising",
+      "aliases": [
+        "uprising",
+        "uprisings"
+      ],
+      "level": "B2",
+      "meaning": "a sudden revolt by a group",
+      "meaning_fr": "soulèvement",
+      "period": "General",
+      "theme": "Revolution",
+      "example": "The uprising spread to other towns.",
+      "tags": [
+        "revolution"
+      ],
+      "key": "81dcd5903d7c5d1ef5bf9746503e3eb426abfdf4",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "7aaf41af758bd9d4287f7d6530ccfb6c044abb20",
+      "kind": "word",
+      "level": "A1",
+      "text": "house",
+      "meaning": "a building where people live",
+      "meaning_fr": "maison",
+      "example": "Their house is near the park.",
+      "phonetic": "/haʊs/",
+      "anki_answer": "maison",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "41bbbc6aa4eb1d387ed43b3d4f4e035048c8c21e",
+      "kind": "expression",
+      "level": "A1",
+      "text": "how are you",
+      "meaning": "a friendly way to ask about someone",
+      "meaning_fr": "comment ça va",
+      "example": "Hello, how are you today?",
+      "phonetic": "",
+      "anki_answer": "comment ça va",
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a",
+      "kind": "history",
+      "level": "A1",
+      "text": "horse",
+      "meaning": "a large animal used for riding and transport",
+      "meaning_fr": "cheval",
+      "example": "The knight rode a horse into battle.",
+      "phonetic": "",
+      "anki_answer": "cheval",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "key": "f45e94b23e0528c793b6259e689546b5785238bf",
+      "kind": "word",
+      "level": "A2",
+      "text": "kitchen",
+      "meaning": "the room where food is prepared",
+      "meaning_fr": "cuisine",
+      "example": "She is cooking in the kitchen.",
+      "phonetic": "/ˈkɪtʃɪn/",
+      "anki_answer": "cuisine",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "41ccf13c3165f2b821520be48acc3859869063fd",
+      "kind": "expression",
+      "level": "A2",
+      "text": "have a shower",
+      "meaning": "wash your body under falling water",
+      "meaning_fr": "prendre une douche",
+      "example": "I have a shower before work.",
+      "phonetic": "",
+      "anki_answer": "douche",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "99b437521d2f7d46bce1d6d1fddaea95ec11e5c8",
+      "kind": "history",
+      "level": "A2",
+      "text": "coast",
+      "meaning": "the land next to the sea",
+      "meaning_fr": "côte",
+      "example": "The army marched along the coast.",
+      "phonetic": "",
+      "anki_answer": "côte",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "key": "003e781e17e4336f16fa0e8262eacda29eff4ece",
+      "kind": "word",
+      "level": "B1",
+      "text": "fuel",
+      "meaning": "a substance used to produce energy",
+      "meaning_fr": "carburant",
+      "example": "The price of fuel has risen.",
+      "phonetic": "/ˈfjuːəl/",
+      "anki_answer": "carburant",
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "key": "e4e601282b7555b76095119bdd15431633f57aa3",
+      "kind": "expression",
+      "level": "B1",
+      "text": "put off",
+      "meaning": "delay doing something",
+      "meaning_fr": "reporter",
+      "example": "Do not put off the decision until Friday.",
+      "phonetic": "",
+      "anki_answer": "reporter",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "c6bc16aae481930453b266d13f677b01bfc4f697",
+      "kind": "history",
+      "level": "B1",
+      "text": "alliance",
+      "meaning": "an agreement to work or fight together",
+      "meaning_fr": "alliance",
+      "example": "The two countries formed an alliance.",
+      "phonetic": "",
+      "anki_answer": "alliance",
+      "tags": [
+        "diplomacy"
+      ]
+    },
+    {
+      "key": "0bebacf71f31eece1843faf68096298b142ca717",
+      "kind": "word",
+      "level": "B2",
+      "text": "maintain",
+      "meaning": "keep something in good condition",
+      "meaning_fr": "entretenir, maintenir",
+      "example": "They maintain the old bridge.",
+      "phonetic": "/meɪnˈteɪn/",
+      "anki_answer": "entretenir",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "97211694c16e00dbf8b2177e6c7f40ec3a2c13c4",
+      "kind": "expression",
+      "level": "B2",
+      "text": "turn a blind eye",
+      "meaning": "deliberately ignore something",
+      "meaning_fr": "fermer les yeux",
+      "example": "The manager turned a blind eye to the mess.",
+      "phonetic": "",
+      "anki_answer": "fermer yeux",
+      "tags": [
+        "ignoring"
+      ]
+    },
+    {
+      "key": "81dcd5903d7c5d1ef5bf9746503e3eb426abfdf4",
+      "kind": "history",
+      "level": "B2",
+      "text": "uprising",
+      "meaning": "a sudden revolt by a group",
+      "meaning_fr": "soulèvement",
+      "example": "The uprising spread to other towns.",
+      "phonetic": "",
+      "anki_answer": "soulèvement",
+      "tags": [
+        "revolution"
+      ]
+    },
+    {
+      "key": "beaba0910fd82dbc343095b7c41fe0e12d336731",
+      "kind": "word",
+      "level": "C1",
+      "text": "scrutinise",
+      "meaning": "examine something very closely",
+      "meaning_fr": "scruter",
+      "example": "Journalists scrutinised the report.",
+      "phonetic": "/ˈskruːtɪnaɪz/",
+      "anki_answer": "scruter",
+      "tags": [
+        "checking"
+      ]
+    },
+    {
+      "key": "c26bfa9cc0924492b32ec6d8c8155e7abce1b66a",
+      "kind": "expression",
+      "level": "C1",
+      "text": "beat around the bush",
+      "meaning": "avoid saying something directly",
+      "meaning_fr": "tourner autour du pot",
+      "example": "Stop beating around the bush and tell me.",
+      "phonetic": "",
+      "anki_answer": "tourner pot",
+      "tags": [
+        "speech"
+      ]
+    },
+    {
+      "key": "776382ac457c5efec9adb101de0d56ce5a0220aa",
+      "kind": "history",
+      "level": "C1",
+      "text": "trench",
+      "meaning": "a long ditch used as a defensive position",
+      "meaning_fr": "tranchée",
+      "example": "Soldiers lived in muddy trenches.",
+      "phonetic": "",
+      "anki_answer": "tranchée",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "a4c1689cf0fdc1bedbcf464466b3f4d80b423f08",
+      "kind": "word",
+      "level": "C2",
+      "text": "quixotic",
+      "meaning": "idealistic and impractical",
+      "meaning_fr": "donquichottesque",
+      "example": "The plan was noble but quixotic.",
+      "phonetic": "/kwɪkˈsɑːtɪk/",
+      "anki_answer": "idéaliste",
+      "tags": [
+        "idealism"
+      ]
+    },
+    {
+      "key": "ec96ee165fe1b580fdf8b42ce40dd726c33205b6",
+      "kind": "expression",
+      "level": "C2",
+      "text": "be in the throes of",
+      "meaning": "in the middle of a difficult activity",
+      "meaning_fr": "être en plein dans",
+      "example": "The country is in the throes of a crisis.",
+      "phonetic": "",
+      "anki_answer": "en plein crise",
+      "tags": [
+        "difficulty"
+      ]
+    },
+    {
+      "key": "8ad64df3f0f210e4c30cf568162b25f851e4eb47",
+      "kind": "history",
+      "level": "C2",
+      "text": "contextualization",
+      "meaning": "placing a source within its historical setting",
+      "meaning_fr": "contextualisation",
+      "example": "Careful contextualization changed the interpretation.",
+      "phonetic": "",
+      "anki_answer": "contextualisation",
+      "tags": [
+        "culture"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “house” mean?",
+      "options": [
+        "carburant",
+        "cuisine",
+        "donquichottesque",
+        "entretenir, maintenir"
+      ],
+      "answer": "maison",
+      "item_key": "7aaf41af758bd9d4287f7d6530ccfb6c044abb20"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: how are ____",
+      "options": [
+        "are",
+        "around",
+        "beat",
+        "blind"
+      ],
+      "answer": "you",
+      "item_key": "41bbbc6aa4eb1d387ed43b3d4f4e035048c8c21e"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “horse” belong to?",
+      "options": [
+        "Contemporary",
+        "General",
+        "Middle Ages",
+        "World War I"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “kitchen” mean?",
+      "options": [
+        "carburant",
+        "cuisine",
+        "donquichottesque",
+        "entretenir, maintenir"
+      ],
+      "answer": "cuisine",
+      "item_key": "f45e94b23e0528c793b6259e689546b5785238bf"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: have a ____",
+      "options": [
+        "are",
+        "around",
+        "beat",
+        "blind"
+      ],
+      "answer": "shower",
+      "item_key": "41ccf13c3165f2b821520be48acc3859869063fd"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “coast” belong to?",
+      "options": [
+        "Contemporary",
+        "General",
+        "Middle Ages",
+        "World War I"
+      ],
+      "answer": "General",
+      "item_key": "99b437521d2f7d46bce1d6d1fddaea95ec11e5c8"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “fuel” mean?",
+      "options": [
+        "carburant",
+        "cuisine",
+        "donquichottesque",
+        "entretenir, maintenir"
+      ],
+      "answer": "carburant",
+      "item_key": "003e781e17e4336f16fa0e8262eacda29eff4ece"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: ____ off",
+      "options": [
+        "are",
+        "around",
+        "beat",
+        "blind"
+      ],
+      "answer": "put",
+      "item_key": "e4e601282b7555b76095119bdd15431633f57aa3"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “alliance” belong to?",
+      "options": [
+        "Contemporary",
+        "General",
+        "Middle Ages",
+        "World War I"
+      ],
+      "answer": "World War I",
+      "item_key": "c6bc16aae481930453b266d13f677b01bfc4f697"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “maintain” mean?",
+      "options": [
+        "carburant",
+        "cuisine",
+        "donquichottesque",
+        "entretenir, maintenir"
+      ],
+      "answer": "entretenir, maintenir",
+      "item_key": "0bebacf71f31eece1843faf68096298b142ca717"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: turn a ____ eye",
+      "options": [
+        "are",
+        "around",
+        "beat",
+        "blind"
+      ],
+      "answer": "blind",
+      "item_key": "97211694c16e00dbf8b2177e6c7f40ec3a2c13c4"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “uprising” belong to?",
+      "options": [
+        "Contemporary",
+        "General",
+        "Middle Ages",
+        "World War I"
+      ],
+      "answer": "General",
+      "item_key": "81dcd5903d7c5d1ef5bf9746503e3eb426abfdf4"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “scrutinise” mean?",
+      "options": [
+        "carburant",
+        "cuisine",
+        "donquichottesque",
+        "entretenir, maintenir"
+      ],
+      "answer": "scruter",
+      "item_key": "beaba0910fd82dbc343095b7c41fe0e12d336731"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: beat ____ the bush",
+      "options": [
+        "are",
+        "around",
+        "beat",
+        "blind"
+      ],
+      "answer": "around",
+      "item_key": "c26bfa9cc0924492b32ec6d8c8155e7abce1b66a"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “trench” belong to?",
+      "options": [
+        "Contemporary",
+        "General",
+        "Middle Ages",
+        "World War I"
+      ],
+      "answer": "World War I",
+      "item_key": "776382ac457c5efec9adb101de0d56ce5a0220aa"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “quixotic” mean?",
+      "options": [
+        "carburant",
+        "cuisine",
+        "donquichottesque",
+        "entretenir, maintenir"
+      ],
+      "answer": "donquichottesque",
+      "item_key": "a4c1689cf0fdc1bedbcf464466b3f4d80b423f08"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: be in the ____ of",
+      "options": [
+        "are",
+        "around",
+        "beat",
+        "blind"
+      ],
+      "answer": "throes",
+      "item_key": "ec96ee165fe1b580fdf8b42ce40dd726c33205b6"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “contextualization” belong to?",
+      "options": [
+        "Contemporary",
+        "General",
+        "Middle Ages",
+        "World War I"
+      ],
+      "answer": "Contemporary",
+      "item_key": "8ad64df3f0f210e4c30cf568162b25f851e4eb47"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 4,
+    "total": 6,
+    "origins": {
+      "fresh": 4
+    },
+    "source_count": 4,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-07.json"
+  }
+}

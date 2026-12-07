@@ -1,0 +1,350 @@
+{
+  "A1": {
+    "date": "2026-12-07",
+    "level": "A1",
+    "word": {
+      "text": "leer",
+      "level": "A1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/leˈeɾ/",
+      "meaning": "mirar y entender palabras escritas",
+      "meaning_fr": "lire",
+      "example": "Leen el cartel juntos.",
+      "anki_answer": "leer",
+      "tags": [
+        "educación"
+      ],
+      "key": "92f92387208ff82845ce6d00ccb2f7df29b69254",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "un montón de",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "una gran cantidad de algo",
+      "meaning_fr": "beaucoup de",
+      "example": "Hay un montón de libros aquí.",
+      "anki_answer": "un montón de",
+      "tags": [
+        "cantidad"
+      ],
+      "key": "fa8060ae7ad129a497e0ae82916b7e5fbceb635e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "aldea",
+      "aliases": [
+        "aldea",
+        "aldeas"
+      ],
+      "level": "A1",
+      "meaning": "una comunidad pequeña en el campo",
+      "meaning_fr": "village",
+      "period": "Edad Media",
+      "theme": "Sociedad",
+      "example": "La aldea creció junto a la abadía.",
+      "tags": [
+        "lugares"
+      ],
+      "key": "e127bb32c1695f2547f69683054f089f7b66c81e",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-07",
+    "level": "A2",
+    "word": {
+      "text": "pedir",
+      "level": "A2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/peˈðiɾ/",
+      "meaning": "solicitar algo a alguien",
+      "meaning_fr": "demander",
+      "example": "Puedo pedir un café.",
+      "anki_answer": "pedir",
+      "tags": [
+        "comunicación"
+      ],
+      "key": "7d53403c4945289b3c82945aeea841ede442c9cf",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "tener miedo",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "sentir temor",
+      "meaning_fr": "avoir peur",
+      "example": "Tiene miedo de los perros.",
+      "anki_answer": "tener miedo",
+      "tags": [
+        "sentimientos"
+      ],
+      "key": "333b14473a3db70eebdd9374236b5053ce8080f9",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "artesanía",
+      "aliases": [
+        "artesanía",
+        "artesanías"
+      ],
+      "level": "A2",
+      "meaning": "una actividad manual especializada",
+      "meaning_fr": "artisanat",
+      "period": "Edad Media",
+      "theme": "Economía",
+      "example": "La artesanía floreció en el pueblo.",
+      "tags": [
+        "trabajo"
+      ],
+      "key": "88978f0d9173df981cb1432d27ae7a095e897067",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-07",
+    "level": "B1",
+    "word": {
+      "text": "impresor",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/impɾeˈsoɾ/",
+      "meaning": "una persona que imprime libros",
+      "meaning_fr": "imprimeur",
+      "example": "El impresor publicó un folleto.",
+      "anki_answer": "impresor",
+      "tags": [
+        "cultura"
+      ],
+      "key": "0f99b0e2375674d41acb1d403e1e36c15956ce3e",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "abrir camino",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "facilitar el avance de algo",
+      "meaning_fr": "ouvrir la voie",
+      "example": "La reforma abrió camino a cambios.",
+      "anki_answer": "abrir camino",
+      "tags": [
+        "cambio"
+      ],
+      "key": "e2586de77a4591312992499a3c174cbb787a6de0",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "emperador",
+      "aliases": [
+        "emperador",
+        "emperadores"
+      ],
+      "level": "B1",
+      "meaning": "un gobernante de un imperio",
+      "meaning_fr": "empereur",
+      "period": "Antigüedad",
+      "theme": "Política",
+      "example": "El emperador promulgó una ley.",
+      "tags": [
+        "política"
+      ],
+      "key": "9de819583ef7d98fce0f921fd723b349f7017dbb",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-07",
+    "level": "B2",
+    "word": {
+      "text": "imperio",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/imˈpeɾjo/",
+      "meaning": "un conjunto de territorios gobernados por un emperador",
+      "meaning_fr": "empire",
+      "example": "El imperio se expandió por Europa.",
+      "anki_answer": "imperio",
+      "tags": [
+        "historia"
+      ],
+      "key": "a133d28b70895407b457a3b4add98b6cd7488188",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "dar por terminado",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "considerar algo finalizado",
+      "meaning_fr": "considérer comme terminé",
+      "example": "Dieron por terminado el debate.",
+      "anki_answer": "dar por terminado",
+      "tags": [
+        "finalización"
+      ],
+      "key": "869fefd91c0ef5723b92f160ecc342e05a14e03a",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "textil",
+      "aliases": [
+        "textil",
+        "textiles"
+      ],
+      "level": "B2",
+      "meaning": "relativo a los tejidos",
+      "meaning_fr": "textile",
+      "period": "Siglo XIX",
+      "theme": "Economía",
+      "example": "La industria textil empleaba a muchas mujeres.",
+      "tags": [
+        "trabajo"
+      ],
+      "key": "55540ad6b2a0cce11672010b13e1f04858fc43b3",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-07",
+    "level": "C1",
+    "word": {
+      "text": "historiografía",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/istoɾjoɣɾaˈfia/",
+      "meaning": "el estudio de cómo se escribe la historia",
+      "meaning_fr": "historiographie",
+      "example": "La historiografía marxista influyó en la escuela.",
+      "anki_answer": "historiografía",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "1ac469f6ba83575b96dd0958b95f826b4ab70353",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "contrastar hipótesis",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "comparar hipótesis entre sí",
+      "meaning_fr": "confronter des hypothèses",
+      "example": "Contrastaron dos hipótesis.",
+      "anki_answer": "contrastar hipótesis",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "7b74e3b3531f27059a8bfe06f4cf2a3e132d28f8",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "vasallo",
+      "aliases": [
+        "vasallo",
+        "vasallos"
+      ],
+      "level": "C1",
+      "meaning": "un tenedor de tierras que debía servicio a un señor",
+      "meaning_fr": "vassal",
+      "period": "Edad Media",
+      "theme": "Política",
+      "example": "Cada vasallo acudía a la llamada real.",
+      "tags": [
+        "política"
+      ],
+      "key": "206198f79804d0378f9163856884d7e9ef8f2916",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-07",
+    "level": "C2",
+    "word": {
+      "text": "historiometría",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/istoɾjomeˈtɾia/",
+      "meaning": "el uso de métodos cuantitativos para estudiar la historia",
+      "meaning_fr": "historiométrie",
+      "example": "El estudio historiométrico contó reales decretos.",
+      "anki_answer": "historiometría",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "0cde6a0fe62be897a5692e124990c0a1afd3e46a",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "recalibrar la cronología",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "ajustar la secuencia temporal",
+      "meaning_fr": "recalibrer la chronologie",
+      "example": "Recalibraron la cronología de la batalla.",
+      "anki_answer": "recalibrar la cronología",
+      "tags": [
+        "historia"
+      ],
+      "key": "a95168142f679f7898f0e807e770f52d9fbabd9f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "hermenéutica",
+      "aliases": [
+        "hermenéutica",
+        "hermeneutica"
+      ],
+      "level": "C2",
+      "meaning": "el arte de interpretar textos",
+      "meaning_fr": "herméneutique",
+      "period": "Contemporáneo",
+      "theme": "Cultura",
+      "example": "La hermenéutica guió la lectura del archivo.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "34f28575556d203de52393f9b38ad059763b9312",
+      "kind": "history"
+    }
+  }
+}

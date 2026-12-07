@@ -1,0 +1,758 @@
+{
+  "date": "2026-12-07",
+  "lang": "es",
+  "level": "C1",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 1899962789,
+        "title": "Por qué no hay una palabra que signifique \"por favor\" en los idiomas nórdicos",
+        "source": "BBC Mundo (texto)",
+        "source_id": "es_bbc_mundo_text",
+        "category": "news",
+        "url": "https://www.bbc.com/mundo/articles/ck9qzxyp5x2xo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T10:00:06",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 972,
+        "duration_sec": null,
+        "body_text": "Por qué no hay una palabra que signifique \"por favor\" en los idiomas nórdicos - Autor, Laura Hall - Título del autor, BBC News - Fecha de publicación - Tiempo de lectura: 5 min Nunca ha sido tan importante ser un viajero educado y respetuoso.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "f25778906413de40facd2718a4df230bc1b79467",
+        "summary": "Que no tengan una palabra específica no significa que la corrección y los buenos modales no sean apreciados en Suecia, Finlandia, Noruega y Dinamarca.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Por qué no hay una palabra que signifique \"por favor\" en los idiomas nórdicos — BBC Mundo (texto)",
+        "duration_formatted": "",
+        "source_url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+        "reading_time_min": 5
+      },
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 1568583155,
+        "title": "Project Gutenberg #14971",
+        "source": "Proyecto Gutenberg",
+        "source_id": "es_gutenberg_text",
+        "category": "culture",
+        "url": "https://www.gutenberg.org/ebooks/14971",
+        "published_at": "2026-12-07T16:43:17",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C2",
+        "word_count": 889,
+        "duration_sec": null,
+        "body_text": "was nominated, consisting of five members, Vreede, Fijnje, Fokker, Wildrik and Van Langen, and a new Commission of Seven to frame a Constitution. The \"Regulation\" was rejected; and the Assembly solemnly proclaimed its \"unalterable aversion\" to the stadholderate, federalism, aristocracy and governmental decentralisation. French influence was henceforth paramount; and the draft of the new Constitution, in the framing of which Delacroix took a leading part, was ready on March 6. Eleven days later it was approved by the Assembly. The Fundamental Assemblies in their turn assented to it by 165,520 votes to 11,597, considerable official pressure being exerted to secure this result; and the Constitution came thus into legal existence. Its principal provisions were directed to the complete obliteration of the old provincial particularism. The land was divided into eight departments, whose boundaries in no case coincided with those of the provinces. Holland was split up among five departments; that of the Amstel, with Amsterdam as its capital, being the only one that did not contain portions of two or more provinces. Each department was divided into seven circles; each of these returned one member; and the body of seven formed the departmental government. The circles in their turn were divided into communes, each department containing sixty or seventy. All these local administrations were, however, quite subordinate to the authority exercised by the central Representative Body. For the purpose of electing this body the land was divided into ninety-four districts; each district into forty \"Fundamental Assemblies,\" each of 500 persons. The forty \"electors\" chosen by these units in their turn elected the deputy for the department. The ninety-four deputies formed the Representative Body, which was divided into two Chambers. The Second Chamber of thirty members was annually chosen by lot from the ninety-four, the other sixty-four forming the First Chamber. The framing and proposing of all laws was the prerogative of the First Chamber. The Second Chamber accepted or rejected these proposed laws, but for a second rejection a two-thirds majority was required. The Executive Power was vested in a Directorate of five persons, one of whom was to retire every year. To supply his place the Second Chamber chose one out of three persons selected by the First Chamber. The Directorate had the assistance of eight agents or ministers: Foreign Affairs, War, Marine, Finance, Justice, Police, Education, and Economy. Finance was nationalised, all charges and debts being borne in common. Church and State were separated, payments to the Reformed ministers from the State ceasing in three years. Such was the project, but it was not to be carried into effect without another _coup d'état_. It was now the duty of the Constituent Assembly to proceed to the election of a Representative Body. Instead of this, on May 4, 1798, the Assembly declared itself to be Representative, so that power remained in the hands of the Executive Council, who were afraid of an election returning a majority of \"moderates.\" But this autocratic act aroused considerable discontent amongst all except the extreme Jacobin faction. The opponents of the Executive Council found a leader in Daendels, who, strong \"unionist\" though he was, was dissatisfied with the arbitrary conduct of this self-constituted government, and more especially in matters connected with the army. Daendels betook himself to Paris, where he was favourably received by the Foreign Secretary, Talleyrand, and with his help was able to persuade the French Directory that it was not in their interest to support the Jacobin Council in their illegal retention of office. Daendels accordingly returned to Holland, where he found the French commander, Joubert, friendly to his project, and three of the \"agents,\" including Pijman, the Minister of War, ready to help him. Placed in command of the troops at the Hague, Daendels (June 12, 1798) arrested the directors and the presidents of the two Chambers. The Constituent Assembly was dissolved and a new Representative Body was (July 31) elected. The moderates, as was expected, were in a considerable majority; and five members of that party, Van Hasselt, Hoeth, Van Haersolte, Van Hoeft and Ermerius were appointed Directors. The country was now at length in the enjoyment of a settled constitution based upon liberal principles and popular representation. Daendels, though his influence was great, never attempted to play the part of a military dictator; and, though party passions were strong, no political persecutions followed. Nevertheless troubled times awaited the Batavian Republic, and the Constitution of 1798 was not to have a long life. The Emperor Paul of Russia had taken up arms with Great Britain and Austria against revolutionary France, and the hopes of the Orange party began to rise. The hereditary prince was very active and, though he was unable to move his brother-in-law, the King of Prussia, to take active steps in his favour, he succeeded in securing the intervention of an Anglo-Russian force on his behalf. In August, 1798, a strong English fleet under Admiral Duncan appeared off Texel and in the name of the Prince of Orange demanded the surrender of the Batavian fleet which lay there under Rear-Admiral Story. Story refused. A storm prevented the English from taking immediate action; but on the 26th a landing of troops was effected near Callantroog and the Batavian forces abandoned the Helder. Story had withdrawn his fleet to Vlieter, but Orangist sympathies were strong among his officers and crews, and he was compelled to surrender. The ships,",
+        "audio_url": null,
+        "description": null,
+        "license": "public_domain",
+        "attribution": "Project Gutenberg",
+        "truncated": false,
+        "guid_hash": "3a3b80bc798a718f448d73856f4d860be0769139",
+        "summary": "was nominated, consisting of five members, Vreede, Fijnje, Fokker, Wildrik and Van Langen, and a new Commission of Seven to frame a Constitution. The \"Regulation\" was rejected; and the Assembly solemnly proclaimed its \"unalterable aversion\" to the stadholderate, federalism, aristocracy and governmental decentralisation. French influence was henceforth paramount; and the draft of the new Constituti",
+        "origin": "adjacent",
+        "badges": [
+          "Reserve · Proyecto Gutenberg",
+          "Closest level: C2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Project Gutenberg #14971 — Proyecto Gutenberg",
+        "duration_formatted": "",
+        "source_url": "https://www.gutenberg.org/cache/epub/",
+        "reading_time_min": 5
+      },
+      "audio": {
+        "id": 1899962815,
+        "title": "No es un día cualquiera - Tertulia de maduritos interesantes: Michael Caine",
+        "source": "RNE No es un día cualquiera",
+        "source_id": "es_rne_no_es_un_dia_cualquiera",
+        "category": "culture",
+        "url": "https://www.rtve.es/play/audios/no-es-un-dia-cualquiera/no-dia-cualquiera-tertulia-maduritos-interesantes-michael-caine/17346688/",
+        "published_at": "2026-12-06T10:48:41",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 85,
+        "duration_sec": 1970,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_SSECNOE/mp3/8/6/1796553378568.mp3?idasset=17346688&download-token=1796662353_0x8e112319359a80ccb769bc0afc7a2f91535f7d5f",
+        "description": "Esta semana ha fallecido Michael Caine , uno de los actores más queridos de la gran pantalla. Con más de 160 películas a sus espaldas, el británico se ha ganado a la crítica cinematográfica con papeles inolvidables como el mayordomo en la trilogía de ` Batman ´, el chófer seductor de ` Alfie ´ y el inolvidable Elliot de ` Hannah y sus hermanas ´, que le valió el primero de sus dos Óscar. Hoy repasamos su trayectoria en la ` Tertulia de maduritos interesantes ´ con José Luis Garci y Miguel Rellán . Escuchar audio",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "d6650b8016bddc864f3df95fa188d0e8ba30deb0",
+        "summary": "Esta semana ha fallecido Michael Caine , uno de los actores más queridos de la gran pantalla. Con más de 160 películas a sus espaldas, el británico se ha ganado a la crítica cinematográfica con papeles inolvidables como el mayordomo en la trilogía de ` Batman ´, el chófer seductor de ` Alfie ´ y el inolvidable Elliot de ` Hannah y sus hermanas ´, que le valió el primero de sus dos Óscar. Hoy repasamos su trayectoria en la ` Tertulia de maduritos interesantes ´ con José Luis Garci y Miguel Rellán . Escuchar audio",
+        "origin": "fresh",
+        "badges": [
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "No es un día cualquiera - Tertulia de maduritos interesantes: Michael Caine — RNE No es un día cualquiera",
+        "duration_formatted": "32:50",
+        "source_url": "https://www.rtve.es/api/programas/2054/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-07",
+    "level": "C1",
+    "word": {
+      "text": "historiografía",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/istoɾjoɣɾaˈfia/",
+      "meaning": "el estudio de cómo se escribe la historia",
+      "meaning_fr": "historiographie",
+      "example": "La historiografía marxista influyó en la escuela.",
+      "anki_answer": "historiografía",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "1ac469f6ba83575b96dd0958b95f826b4ab70353",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "contrastar hipótesis",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "comparar hipótesis entre sí",
+      "meaning_fr": "confronter des hypothèses",
+      "example": "Contrastaron dos hipótesis.",
+      "anki_answer": "contrastar hipótesis",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "7b74e3b3531f27059a8bfe06f4cf2a3e132d28f8",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "vasallo",
+      "aliases": [
+        "vasallo",
+        "vasallos"
+      ],
+      "level": "C1",
+      "meaning": "un tenedor de tierras que debía servicio a un señor",
+      "meaning_fr": "vassal",
+      "period": "Edad Media",
+      "theme": "Política",
+      "example": "Cada vasallo acudía a la llamada real.",
+      "tags": [
+        "política"
+      ],
+      "key": "206198f79804d0378f9163856884d7e9ef8f2916",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "92f92387208ff82845ce6d00ccb2f7df29b69254",
+      "kind": "word",
+      "level": "A1",
+      "text": "leer",
+      "meaning": "mirar y entender palabras escritas",
+      "meaning_fr": "lire",
+      "example": "Leen el cartel juntos.",
+      "phonetic": "/leˈeɾ/",
+      "anki_answer": "leer",
+      "tags": [
+        "educación"
+      ]
+    },
+    {
+      "key": "fa8060ae7ad129a497e0ae82916b7e5fbceb635e",
+      "kind": "expression",
+      "level": "A1",
+      "text": "un montón de",
+      "meaning": "una gran cantidad de algo",
+      "meaning_fr": "beaucoup de",
+      "example": "Hay un montón de libros aquí.",
+      "phonetic": "",
+      "anki_answer": "un montón de",
+      "tags": [
+        "cantidad"
+      ]
+    },
+    {
+      "key": "e127bb32c1695f2547f69683054f089f7b66c81e",
+      "kind": "history",
+      "level": "A1",
+      "text": "aldea",
+      "meaning": "una comunidad pequeña en el campo",
+      "meaning_fr": "village",
+      "example": "La aldea creció junto a la abadía.",
+      "phonetic": "",
+      "anki_answer": "village",
+      "tags": [
+        "lugares"
+      ]
+    },
+    {
+      "key": "7d53403c4945289b3c82945aeea841ede442c9cf",
+      "kind": "word",
+      "level": "A2",
+      "text": "pedir",
+      "meaning": "solicitar algo a alguien",
+      "meaning_fr": "demander",
+      "example": "Puedo pedir un café.",
+      "phonetic": "/peˈðiɾ/",
+      "anki_answer": "pedir",
+      "tags": [
+        "comunicación"
+      ]
+    },
+    {
+      "key": "333b14473a3db70eebdd9374236b5053ce8080f9",
+      "kind": "expression",
+      "level": "A2",
+      "text": "tener miedo",
+      "meaning": "sentir temor",
+      "meaning_fr": "avoir peur",
+      "example": "Tiene miedo de los perros.",
+      "phonetic": "",
+      "anki_answer": "tener miedo",
+      "tags": [
+        "sentimientos"
+      ]
+    },
+    {
+      "key": "88978f0d9173df981cb1432d27ae7a095e897067",
+      "kind": "history",
+      "level": "A2",
+      "text": "artesanía",
+      "meaning": "una actividad manual especializada",
+      "meaning_fr": "artisanat",
+      "example": "La artesanía floreció en el pueblo.",
+      "phonetic": "",
+      "anki_answer": "artisanat",
+      "tags": [
+        "trabajo"
+      ]
+    },
+    {
+      "key": "0f99b0e2375674d41acb1d403e1e36c15956ce3e",
+      "kind": "word",
+      "level": "B1",
+      "text": "impresor",
+      "meaning": "una persona que imprime libros",
+      "meaning_fr": "imprimeur",
+      "example": "El impresor publicó un folleto.",
+      "phonetic": "/impɾeˈsoɾ/",
+      "anki_answer": "impresor",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "e2586de77a4591312992499a3c174cbb787a6de0",
+      "kind": "expression",
+      "level": "B1",
+      "text": "abrir camino",
+      "meaning": "facilitar el avance de algo",
+      "meaning_fr": "ouvrir la voie",
+      "example": "La reforma abrió camino a cambios.",
+      "phonetic": "",
+      "anki_answer": "abrir camino",
+      "tags": [
+        "cambio"
+      ]
+    },
+    {
+      "key": "9de819583ef7d98fce0f921fd723b349f7017dbb",
+      "kind": "history",
+      "level": "B1",
+      "text": "emperador",
+      "meaning": "un gobernante de un imperio",
+      "meaning_fr": "empereur",
+      "example": "El emperador promulgó una ley.",
+      "phonetic": "",
+      "anki_answer": "empereur",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "a133d28b70895407b457a3b4add98b6cd7488188",
+      "kind": "word",
+      "level": "B2",
+      "text": "imperio",
+      "meaning": "un conjunto de territorios gobernados por un emperador",
+      "meaning_fr": "empire",
+      "example": "El imperio se expandió por Europa.",
+      "phonetic": "/imˈpeɾjo/",
+      "anki_answer": "imperio",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "869fefd91c0ef5723b92f160ecc342e05a14e03a",
+      "kind": "expression",
+      "level": "B2",
+      "text": "dar por terminado",
+      "meaning": "considerar algo finalizado",
+      "meaning_fr": "considérer comme terminé",
+      "example": "Dieron por terminado el debate.",
+      "phonetic": "",
+      "anki_answer": "dar por terminado",
+      "tags": [
+        "finalización"
+      ]
+    },
+    {
+      "key": "55540ad6b2a0cce11672010b13e1f04858fc43b3",
+      "kind": "history",
+      "level": "B2",
+      "text": "textil",
+      "meaning": "relativo a los tejidos",
+      "meaning_fr": "textile",
+      "example": "La industria textil empleaba a muchas mujeres.",
+      "phonetic": "",
+      "anki_answer": "textile",
+      "tags": [
+        "trabajo"
+      ]
+    },
+    {
+      "key": "1ac469f6ba83575b96dd0958b95f826b4ab70353",
+      "kind": "word",
+      "level": "C1",
+      "text": "historiografía",
+      "meaning": "el estudio de cómo se escribe la historia",
+      "meaning_fr": "historiographie",
+      "example": "La historiografía marxista influyó en la escuela.",
+      "phonetic": "/istoɾjoɣɾaˈfia/",
+      "anki_answer": "historiografía",
+      "tags": [
+        "ciencia"
+      ]
+    },
+    {
+      "key": "7b74e3b3531f27059a8bfe06f4cf2a3e132d28f8",
+      "kind": "expression",
+      "level": "C1",
+      "text": "contrastar hipótesis",
+      "meaning": "comparar hipótesis entre sí",
+      "meaning_fr": "confronter des hypothèses",
+      "example": "Contrastaron dos hipótesis.",
+      "phonetic": "",
+      "anki_answer": "contrastar hipótesis",
+      "tags": [
+        "ciencia"
+      ]
+    },
+    {
+      "key": "206198f79804d0378f9163856884d7e9ef8f2916",
+      "kind": "history",
+      "level": "C1",
+      "text": "vasallo",
+      "meaning": "un tenedor de tierras que debía servicio a un señor",
+      "meaning_fr": "vassal",
+      "example": "Cada vasallo acudía a la llamada real.",
+      "phonetic": "",
+      "anki_answer": "vassal",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "0cde6a0fe62be897a5692e124990c0a1afd3e46a",
+      "kind": "word",
+      "level": "C2",
+      "text": "historiometría",
+      "meaning": "el uso de métodos cuantitativos para estudiar la historia",
+      "meaning_fr": "historiométrie",
+      "example": "El estudio historiométrico contó reales decretos.",
+      "phonetic": "/istoɾjomeˈtɾia/",
+      "anki_answer": "historiometría",
+      "tags": [
+        "ciencia"
+      ]
+    },
+    {
+      "key": "a95168142f679f7898f0e807e770f52d9fbabd9f",
+      "kind": "expression",
+      "level": "C2",
+      "text": "recalibrar la cronología",
+      "meaning": "ajustar la secuencia temporal",
+      "meaning_fr": "recalibrer la chronologie",
+      "example": "Recalibraron la cronología de la batalla.",
+      "phonetic": "",
+      "anki_answer": "recalibrar la cronología",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "34f28575556d203de52393f9b38ad059763b9312",
+      "kind": "history",
+      "level": "C2",
+      "text": "hermenéutica",
+      "meaning": "el arte de interpretar textos",
+      "meaning_fr": "herméneutique",
+      "example": "La hermenéutica guió la lectura del archivo.",
+      "phonetic": "",
+      "anki_answer": "herméneutique",
+      "tags": [
+        "cultura"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “leer”?",
+      "options": [
+        "demander",
+        "empire",
+        "historiographie",
+        "historiométrie"
+      ],
+      "answer": "lire",
+      "item_key": "92f92387208ff82845ce6d00ccb2f7df29b69254"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: un ____ de",
+      "options": [
+        "abrir",
+        "camino",
+        "contrastar",
+        "cronología"
+      ],
+      "answer": "montón",
+      "item_key": "fa8060ae7ad129a497e0ae82916b7e5fbceb635e"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “aldea”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "Siglo XIX"
+      ],
+      "answer": "Edad Media",
+      "item_key": "e127bb32c1695f2547f69683054f089f7b66c81e"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “pedir”?",
+      "options": [
+        "demander",
+        "empire",
+        "historiographie",
+        "historiométrie"
+      ],
+      "answer": "demander",
+      "item_key": "7d53403c4945289b3c82945aeea841ede442c9cf"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: ____ miedo",
+      "options": [
+        "abrir",
+        "camino",
+        "contrastar",
+        "cronología"
+      ],
+      "answer": "tener",
+      "item_key": "333b14473a3db70eebdd9374236b5053ce8080f9"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “artesanía”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "Siglo XIX"
+      ],
+      "answer": "Edad Media",
+      "item_key": "88978f0d9173df981cb1432d27ae7a095e897067"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “impresor”?",
+      "options": [
+        "demander",
+        "empire",
+        "historiographie",
+        "historiométrie"
+      ],
+      "answer": "imprimeur",
+      "item_key": "0f99b0e2375674d41acb1d403e1e36c15956ce3e"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: abrir ____",
+      "options": [
+        "abrir",
+        "camino",
+        "contrastar",
+        "cronología"
+      ],
+      "answer": "camino",
+      "item_key": "e2586de77a4591312992499a3c174cbb787a6de0"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “emperador”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "Siglo XIX"
+      ],
+      "answer": "Antigüedad",
+      "item_key": "9de819583ef7d98fce0f921fd723b349f7017dbb"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “imperio”?",
+      "options": [
+        "demander",
+        "empire",
+        "historiographie",
+        "historiométrie"
+      ],
+      "answer": "empire",
+      "item_key": "a133d28b70895407b457a3b4add98b6cd7488188"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: dar por ____",
+      "options": [
+        "abrir",
+        "camino",
+        "contrastar",
+        "cronología"
+      ],
+      "answer": "terminado",
+      "item_key": "869fefd91c0ef5723b92f160ecc342e05a14e03a"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “textil”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "55540ad6b2a0cce11672010b13e1f04858fc43b3"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “historiografía”?",
+      "options": [
+        "demander",
+        "empire",
+        "historiographie",
+        "historiométrie"
+      ],
+      "answer": "historiographie",
+      "item_key": "1ac469f6ba83575b96dd0958b95f826b4ab70353"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ hipótesis",
+      "options": [
+        "abrir",
+        "camino",
+        "contrastar",
+        "cronología"
+      ],
+      "answer": "contrastar",
+      "item_key": "7b74e3b3531f27059a8bfe06f4cf2a3e132d28f8"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “vasallo”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "Siglo XIX"
+      ],
+      "answer": "Edad Media",
+      "item_key": "206198f79804d0378f9163856884d7e9ef8f2916"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “historiometría”?",
+      "options": [
+        "demander",
+        "empire",
+        "historiographie",
+        "historiométrie"
+      ],
+      "answer": "historiométrie",
+      "item_key": "0cde6a0fe62be897a5692e124990c0a1afd3e46a"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: ____ la cronología",
+      "options": [
+        "abrir",
+        "camino",
+        "contrastar",
+        "cronología"
+      ],
+      "answer": "recalibrar",
+      "item_key": "a95168142f679f7898f0e807e770f52d9fbabd9f"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “hermenéutica”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "Siglo XIX"
+      ],
+      "answer": "Contemporáneo",
+      "item_key": "34f28575556d203de52393f9b38ad059763b9312"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 3,
+    "total": 6,
+    "origins": {
+      "fresh": 2,
+      "adjacent": 1
+    },
+    "source_count": 3,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-07.json"
+  }
+}

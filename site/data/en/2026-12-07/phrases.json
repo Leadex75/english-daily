@@ -1,0 +1,465 @@
+{
+  "A1": {
+    "date": "2026-12-07",
+    "level": "A1",
+    "word": {
+      "text": "house",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/haʊs/",
+      "meaning": "a building where people live",
+      "meaning_fr": "maison",
+      "example": "Their house is near the park.",
+      "anki_answer": "maison",
+      "tags": [
+        "home"
+      ],
+      "key": "7aaf41af758bd9d4287f7d6530ccfb6c044abb20",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/hʌʊs/",
+        "definitions": [
+          "A structure built or serving as an abode of human beings.",
+          "The people who live in a house; a household.",
+          "A building used for something other than a residence (typically with qualifying word).",
+          "The audience for a live theatrical or similar performance."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/house-1-ca.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A structure built or serving as an <a rel=\"mw:WikiLink\" href=\"/wiki/abode\" title=\"abode\">abode</a> of human beings. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles\" about=\"#mwt95\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "<span class=\"usage-label-sense\"></span> An <a rel=\"mw:WikiLink\" href=\"/wiki/apartment_building\" title=\"apartment building\">apartment building</a> within a <a rel=\"mw:WikiLink\" href=\"/wiki/public\" title=\"public\">public</a> <a rel=\"mw:WikiLink\" href=\"/wiki/housing_estate\" title=\"housing estate\">housing estate</a>.",
+          "A container; a thing which houses another.",
+          "<span class=\"usage-label-sense\"></span> Size and quality of residential accommodations; <a rel=\"mw:WikiLink\" href=\"/wiki/housing#Noun\" title=\"housing\">housing</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "how are you",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "a friendly way to ask about someone",
+      "meaning_fr": "comment ça va",
+      "example": "Hello, how are you today?",
+      "anki_answer": "comment ça va",
+      "tags": [
+        "greeting"
+      ],
+      "key": "41bbbc6aa4eb1d387ed43b3d4f4e035048c8c21e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> An informal greeting, not requiring a literal response. In form a question, and thus followed by a question mark. Typical responses include:",
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> (Following a noun phrase; stress on <i>are</i>) An expression of derision, that the preceding referent is unworthy of the name. In form of an exclamation, and thus often followed by an exclamation mark."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "horse",
+      "aliases": [
+        "horse",
+        "horses"
+      ],
+      "level": "A1",
+      "meaning": "a large animal used for riding and transport",
+      "meaning_fr": "cheval",
+      "period": "Middle Ages",
+      "theme": "War",
+      "example": "The knight rode a horse into battle.",
+      "tags": [
+        "animals"
+      ],
+      "key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-07",
+    "level": "A2",
+    "word": {
+      "text": "kitchen",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈkɪtʃɪn/",
+      "meaning": "the room where food is prepared",
+      "meaning_fr": "cuisine",
+      "example": "She is cooking in the kitchen.",
+      "anki_answer": "cuisine",
+      "tags": [
+        "home"
+      ],
+      "key": "f45e94b23e0528c793b6259e689546b5785238bf",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈkɪt͡ʃən/",
+        "definitions": [
+          "A room or area for preparing food.",
+          "Cuisine.",
+          "The nape of a person's hairline, often referring to its uncombed or \"nappy\" look.",
+          "The percussion section of an orchestra."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/kitchen-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/room\" title=\"room\">room</a> or area for preparing food.",
+          "<span class=\"usage-label-sense\" about=\"#mwt36\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/cuisine\" title=\"cuisine\">Cuisine</a>; style of cooking.",
+          "<span class=\"usage-label-sense\" about=\"#mwt41\" typeof=\"mw:Transclusion\"></span> The <a rel=\"mw:WikiLink\" href=\"/wiki/nape\" title=\"nape\">nape</a> of a person's <a rel=\"mw:WikiLink\" href=\"/wiki/hairline\" title=\"hairline\">hairline</a>, often referring to its uncombed or \"nappy\" look.",
+          "<span class=\"usage-label-sense\" about=\"#mwt42\" typeof=\"mw:Transclusion\"></span> The <a rel=\"mw:WikiLink\" href=\"/wiki/percussion\" title=\"percussion\">percussion</a> section of an <a rel=\"mw:WikiLink\" href=\"/wiki/orchestra\" title=\"orchestra\">orchestra</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "have a shower",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "wash your body under falling water",
+      "meaning_fr": "prendre une douche",
+      "example": "I have a shower before work.",
+      "anki_answer": "douche",
+      "tags": [
+        "daily"
+      ],
+      "key": "41ccf13c3165f2b821520be48acc3859869063fd",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "coast",
+      "aliases": [
+        "coast",
+        "coasts"
+      ],
+      "level": "A2",
+      "meaning": "the land next to the sea",
+      "meaning_fr": "côte",
+      "period": "General",
+      "theme": "Society",
+      "example": "The army marched along the coast.",
+      "tags": [
+        "nature"
+      ],
+      "key": "99b437521d2f7d46bce1d6d1fddaea95ec11e5c8",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-07",
+    "level": "B1",
+    "word": {
+      "text": "fuel",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈfjuːəl/",
+      "meaning": "a substance used to produce energy",
+      "meaning_fr": "carburant",
+      "example": "The price of fuel has risen.",
+      "anki_answer": "carburant",
+      "tags": [
+        "energy"
+      ],
+      "key": "003e781e17e4336f16fa0e8262eacda29eff4ece",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈfjuːl/",
+        "definitions": [
+          "Substance consumed to provide energy through combustion, or through chemical or nuclear reaction.",
+          "Substance that provides nourishment for a living organism; food.",
+          "Something that stimulates, encourages or maintains an action.",
+          "To provide with fuel."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/fuel-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/substance\" title=\"substance\">Substance</a> consumed to provide <a rel=\"mw:WikiLink\" href=\"/wiki/energy\" title=\"energy\">energy</a> through <a rel=\"mw:WikiLink\" href=\"/wiki/combustion\" title=\"combustion\">combustion</a>, or through <a rel=\"mw:WikiLink\" href=\"/wiki/chemical\" title=\"chemical\">chemical</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/nuclear_reaction\" title=\"nuclear reaction\">nuclear reaction</a>.",
+          "Substance that provides nourishment for a living organism; <a rel=\"mw:WikiLink\" href=\"/wiki/food\" title=\"food\">food</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt23\" typeof=\"mw:Transclusion\"></span> Something that stimulates, encourages or maintains an action.",
+          "<span class=\"usage-label-sense\" about=\"#mwt178\" typeof=\"mw:Transclusion\"></span> To provide with fuel."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "put off",
+      "level": "B1",
+      "type": "phrasal verb",
+      "meaning": "delay doing something",
+      "meaning_fr": "reporter",
+      "example": "Do not put off the decision until Friday.",
+      "anki_answer": "reporter",
+      "tags": [
+        "time"
+      ],
+      "key": "e4e601282b7555b76095119bdd15431633f57aa3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/postpone\" title=\"postpone\">postpone</a>, especially through <a rel=\"mw:WikiLink\" href=\"/wiki/procrastination\" title=\"procrastination\">procrastination</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt8\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/delay\" title=\"delay\">delay</a> (a task, event, etc.).",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> To distract; to disturb the concentration of.",
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> To cause to dislike; to <a rel=\"mw:WikiLink\" href=\"/wiki/discourage\" title=\"discourage\">discourage</a> (from doing)."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "alliance",
+      "aliases": [
+        "alliance",
+        "coalition"
+      ],
+      "level": "B1",
+      "meaning": "an agreement to work or fight together",
+      "meaning_fr": "alliance",
+      "period": "World War I",
+      "theme": "Politics",
+      "example": "The two countries formed an alliance.",
+      "tags": [
+        "diplomacy"
+      ],
+      "key": "c6bc16aae481930453b266d13f677b01bfc4f697",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-07",
+    "level": "B2",
+    "word": {
+      "text": "maintain",
+      "level": "B2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/meɪnˈteɪn/",
+      "meaning": "keep something in good condition",
+      "meaning_fr": "entretenir, maintenir",
+      "example": "They maintain the old bridge.",
+      "anki_answer": "entretenir",
+      "tags": [
+        "work"
+      ],
+      "key": "0bebacf71f31eece1843faf68096298b142ca717",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/meɪnˈteɪn/",
+        "definitions": [
+          "To support (someone), to back up or assist (someone) in an action.",
+          "To keep up; to preserve; to uphold (a state, condition etc.).",
+          "To declare or affirm (a clause) to be true; to assert."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/maintain-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/keep_up\" title=\"keep up\">keep up</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/preserve\" title=\"preserve\">preserve</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/uphold\" title=\"uphold\">uphold</a> (a state, condition etc.). <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt12\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/declare\" title=\"declare\">declare</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/affirm\" title=\"affirm\">affirm</a> (a clause) to be true; to <a rel=\"mw:WikiLink\" href=\"/wiki/assert\" title=\"assert\">assert</a>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt24\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "To keep in good <a rel=\"mw:WikiLink\" href=\"/wiki/condition\" title=\"condition\">condition</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/working_order\" title=\"working order\">working order</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt31\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/support\" title=\"support\">support</a> (someone), to back up or assist (someone) in an action. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt32\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "turn a blind eye",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "deliberately ignore something",
+      "meaning_fr": "fermer les yeux",
+      "example": "The manager turned a blind eye to the mess.",
+      "anki_answer": "fermer yeux",
+      "tags": [
+        "ignoring"
+      ],
+      "key": "97211694c16e00dbf8b2177e6c7f40ec3a2c13c4",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt27\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/deliberately\" title=\"deliberately\">deliberately</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/knowingly\" title=\"knowingly\">knowingly</a> <a rel=\"mw:WikiLink\" href=\"/wiki/ignore\" title=\"ignore\">ignore</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/overlook\" title=\"overlook\">overlook</a><span class=\"serial-comma\" about=\"#mwt28\" typeof=\"mw:Transclusion\">,</span> or <a rel=\"mw:WikiLink\" href=\"/wiki/refuse\" title=\"refuse\">refuse</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/acknowledge\" title=\"acknowledge\">acknowledge</a> something, especially when <a rel=\"mw:WikiLink\" href=\"/wiki/improper\" title=\"improper\">improper</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/unpleasant\" title=\"unpleasant\">unpleasant</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/look_the_other_way\" title=\"look the other way\">look the other way</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144471\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt29\">.mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}</style><span about=\"#mwt29\">[</span><i about=\"#mwt29\">with</i><span about=\"#mwt29\"> </span><b class=\"Latn\" lang=\"en\" about=\"#mwt29\"><a rel=\"mw:WikiLink\" href=\"/wiki/to#English\" title=\"to\">to</a></b><span about=\"#mwt29\">]</span>"
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "uprising",
+      "aliases": [
+        "uprising",
+        "uprisings"
+      ],
+      "level": "B2",
+      "meaning": "a sudden revolt by a group",
+      "meaning_fr": "soulèvement",
+      "period": "General",
+      "theme": "Revolution",
+      "example": "The uprising spread to other towns.",
+      "tags": [
+        "revolution"
+      ],
+      "key": "81dcd5903d7c5d1ef5bf9746503e3eb426abfdf4",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-07",
+    "level": "C1",
+    "word": {
+      "text": "scrutinise",
+      "level": "C1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ˈskruːtɪnaɪz/",
+      "meaning": "examine something very closely",
+      "meaning_fr": "scruter",
+      "example": "Journalists scrutinised the report.",
+      "anki_answer": "scruter",
+      "tags": [
+        "checking"
+      ],
+      "key": "beaba0910fd82dbc343095b7c41fe0e12d336731",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": null,
+        "definitions": [
+          "To examine something with great care.",
+          "To audit accounts etc in order to verify them."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt9\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/examine\" title=\"examine\">examine</a> something with great <a rel=\"mw:WikiLink\" href=\"/wiki/care\" title=\"care\">care</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/audit\" title=\"audit\">audit</a> <a rel=\"mw:WikiLink\" href=\"/wiki/account\" title=\"account\">accounts</a> etc in order to <a rel=\"mw:WikiLink\" href=\"/wiki/verify\" title=\"verify\">verify</a> them."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "beat around the bush",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "avoid saying something directly",
+      "meaning_fr": "tourner autour du pot",
+      "example": "Stop beating around the bush and tell me.",
+      "anki_answer": "tourner pot",
+      "tags": [
+        "speech"
+      ],
+      "key": "c26bfa9cc0924492b32ec6d8c8155e7abce1b66a",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt15\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/treat\" title=\"treat\">treat</a> a topic, but <a rel=\"mw:WikiLink\" href=\"/wiki/omit\" title=\"omit\">omit</a> its main <a rel=\"mw:WikiLink\" href=\"/wiki/points\" title=\"points\">points</a>, often <a rel=\"mw:WikiLink\" href=\"/wiki/intentionally\" title=\"intentionally\">intentionally</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt16\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/delay\" title=\"delay\">delay</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/avoid\" title=\"avoid\">avoid</a> talking about something difficult or unpleasant."
+        ]
+      },
+      "audio": {
+        "title": "Beat around the bush",
+        "url": "http://www.bbc.co.uk/programmes/p02rs34x",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p02rs34z.mp3"
+      }
+    },
+    "history": {
+      "text": "trench",
+      "aliases": [
+        "trench",
+        "trenches"
+      ],
+      "level": "C1",
+      "meaning": "a long ditch used as a defensive position",
+      "meaning_fr": "tranchée",
+      "period": "World War I",
+      "theme": "War",
+      "example": "Soldiers lived in muddy trenches.",
+      "tags": [
+        "war"
+      ],
+      "key": "776382ac457c5efec9adb101de0d56ce5a0220aa",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-07",
+    "level": "C2",
+    "word": {
+      "text": "quixotic",
+      "level": "C2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/kwɪkˈsɑːtɪk/",
+      "meaning": "idealistic and impractical",
+      "meaning_fr": "donquichottesque",
+      "example": "The plan was noble but quixotic.",
+      "anki_answer": "idéaliste",
+      "tags": [
+        "idealism"
+      ],
+      "key": "a4c1689cf0fdc1bedbcf464466b3f4d80b423f08",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/kwɪkˈsɒtɪk/",
+        "definitions": [
+          "Possessing or acting with the desire to do noble and romantic deeds, without thought of realism and practicality; exceedingly idealistic.",
+          "Impulsive.",
+          "Like Don Quixote; romantic to extravagance; absurdly chivalric; apt to be deluded."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/quixotic-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/resemble\" title=\"resemble\">Resembling</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/characteristic\" title=\"characteristic\">characteristic</a> of the <a rel=\"mw:WikiLink\" href=\"/wiki/Spanish\" title=\"Spanish\">Spanish</a> <a rel=\"mw:WikiLink\" href=\"/wiki/chivalric\" title=\"chivalric\">chivalric</a> hero <a rel=\"mw:WikiLink/Interwiki\" href=\"https://en.wikipedia.org/wiki/Don%20Quixote\" title=\"w:Don Quixote\" about=\"#mwt15\" typeof=\"mw:Transclusion\" class=\"extiw\">Don Quixote</a>; possessed with or resulting from the <a rel=\"mw:WikiLink\" href=\"/wiki/desire\" title=\"desire\">desire</a> to do <a rel=\"mw:WikiLink\" href=\"/wiki/noble\" title=\"noble\">noble</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/romantic\" title=\"romantic\">romantic</a> <a rel=\"mw:WikiLink\" href=\"/wiki/deed\" title=\"deed\">deeds</a>, without thought of <a rel=\"mw:WikiLink\" href=\"/wiki/realism\" title=\"realism\">realism</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/practicality\" title=\"practicality\">practicality</a>.",
+          "Overly <a rel=\"mw:WikiLink\" href=\"/wiki/optimistic\" title=\"optimistic\">optimistic</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/moralistic\" title=\"moralistic\">moralistic</a>.",
+          "Exceedingly <a rel=\"mw:WikiLink\" href=\"/wiki/idealistic\" title=\"idealistic\">idealistic</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt74\" typeof=\"mw:Transclusion\"></span> A quixotic <a rel=\"mw:WikiLink\" href=\"/wiki/person\" title=\"person\">person</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/sentiment\" title=\"sentiment\">sentiment</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be in the throes of",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "in the middle of a difficult activity",
+      "meaning_fr": "être en plein dans",
+      "example": "The country is in the throes of a crisis.",
+      "anki_answer": "en plein crise",
+      "tags": [
+        "difficulty"
+      ],
+      "key": "ec96ee165fe1b580fdf8b42ce40dd726c33205b6",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "contextualization",
+      "aliases": [
+        "contextualization",
+        "contextualisation"
+      ],
+      "level": "C2",
+      "meaning": "placing a source within its historical setting",
+      "meaning_fr": "contextualisation",
+      "period": "Contemporary",
+      "theme": "Culture",
+      "example": "Careful contextualization changed the interpretation.",
+      "tags": [
+        "culture"
+      ],
+      "key": "8ad64df3f0f210e4c30cf568162b25f851e4eb47",
+      "kind": "history"
+    }
+  }
+}
