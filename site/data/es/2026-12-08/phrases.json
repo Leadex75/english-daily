@@ -1,0 +1,350 @@
+{
+  "A1": {
+    "date": "2026-12-08",
+    "level": "A1",
+    "word": {
+      "text": "verde",
+      "level": "A1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈbeɾðe/",
+      "meaning": "del color de la hierba",
+      "meaning_fr": "vert",
+      "example": "Llevaba un abrigo verde.",
+      "anki_answer": "verde",
+      "tags": [
+        "colores"
+      ],
+      "key": "da5e4189548007455daaf89c7dd85a17ad2e7fed",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "un poco de",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "una pequeña cantidad de algo",
+      "meaning_fr": "un peu de",
+      "example": "Quiero un poco de azúcar.",
+      "anki_answer": "un poco de",
+      "tags": [
+        "cantidad"
+      ],
+      "key": "93ba22cd11cf0662b8e7995ed0ced3f0b7b87641",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "libro",
+      "aliases": [
+        "libro",
+        "libros"
+      ],
+      "level": "A1",
+      "meaning": "una obra escrita con páginas",
+      "meaning_fr": "livre",
+      "period": "General",
+      "theme": "Cultura",
+      "example": "El libro describe la Roma antigua.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "34487fd55f7b006dea24a54a39afb0746fff3281",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-08",
+    "level": "A2",
+    "word": {
+      "text": "problema",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/pɾoˈblema/",
+      "meaning": "una dificultad que requiere atención",
+      "meaning_fr": "problème",
+      "example": "Podemos resolver este problema.",
+      "anki_answer": "problema",
+      "tags": [
+        "problemas"
+      ],
+      "key": "9228c29e42194fab5d9bca197156c121e96fd611",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "ponerse la ropa",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "vestirse",
+      "meaning_fr": "s'habiller",
+      "example": "Me pongo la ropa antes de desayunar.",
+      "anki_answer": "ponerse la ropa",
+      "tags": [
+        "diario"
+      ],
+      "key": "f4a7327ae9cfb721722f6f2ca7a4de613564f0a3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "soldado",
+      "aliases": [
+        "soldado",
+        "soldados"
+      ],
+      "level": "A2",
+      "meaning": "una persona que lucha en un ejército",
+      "meaning_fr": "soldat",
+      "period": "General",
+      "theme": "Guerra",
+      "example": "El soldado volvió de la campaña.",
+      "tags": [
+        "guerra"
+      ],
+      "key": "d2db10bdfde3c304114b00f1d733a0f80682655c",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-08",
+    "level": "B1",
+    "word": {
+      "text": "biblioteca",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/biblioˈteka/",
+      "meaning": "un lugar con libros para leer o consultar",
+      "meaning_fr": "bibliothèque",
+      "example": "La biblioteca abre por la mañana.",
+      "anki_answer": "biblioteca",
+      "tags": [
+        "cultura"
+      ],
+      "key": "c0b4299a2b4fe2c7a90c562e3e5cedbea159d750",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "tener lugar",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "ocurrir un evento",
+      "meaning_fr": "avoir lieu",
+      "example": "La conferencia tendrá lugar mañana.",
+      "anki_answer": "tener lugar",
+      "tags": [
+        "eventos"
+      ],
+      "key": "ecffe0ecfaa8d7fdefda8f1a17bc094091b51dca",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "peregrinación",
+      "aliases": [
+        "peregrinación",
+        "peregrinaciones"
+      ],
+      "level": "B1",
+      "meaning": "un viaje a un lugar sagrado",
+      "meaning_fr": "pèlerinage",
+      "period": "Edad Media",
+      "theme": "Religión",
+      "example": "La peregrinación duró semanas.",
+      "tags": [
+        "religión"
+      ],
+      "key": "707c839dc8074a68ce73df8e3ed07f8550571eba",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-08",
+    "level": "B2",
+    "word": {
+      "text": "canal",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/kaˈnal/",
+      "meaning": "una vía de agua artificial",
+      "meaning_fr": "canal",
+      "example": "El canal unía dos ríos.",
+      "anki_answer": "canal",
+      "tags": [
+        "economía"
+      ],
+      "key": "ba5f6a3223a5d73b462f8ef0a753d4bcb99a7773",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "sentar un precedente",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "crear un caso que servirá de ejemplo",
+      "meaning_fr": "créer un précédent",
+      "example": "La decisión sentó un precedente.",
+      "anki_answer": "sentar un precedente",
+      "tags": [
+        "derecho"
+      ],
+      "key": "a75991178b8d32141914dac974785ae3328db203",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "arancel",
+      "aliases": [
+        "arancel",
+        "aranceles"
+      ],
+      "level": "B2",
+      "meaning": "un impuesto sobre bienes importados",
+      "meaning_fr": "tarif",
+      "period": "Siglo XIX",
+      "theme": "Economía",
+      "example": "El arancel protegía a los productores.",
+      "tags": [
+        "economía"
+      ],
+      "key": "a8b96966b1499e3426acbd0856d7af2508e978d5",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-08",
+    "level": "C1",
+    "word": {
+      "text": "absolutista",
+      "level": "C1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/absoluˈtista/",
+      "meaning": "que defiende el poder sin límites del monarca",
+      "meaning_fr": "absolutiste",
+      "example": "El monarca absolutista rechazó la reforma.",
+      "anki_answer": "absolutista",
+      "tags": [
+        "política"
+      ],
+      "key": "1c1e40473a611b3ca762243a03f1ad51342b20b2",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "instaurar un régimen",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "establecer un sistema de gobierno",
+      "meaning_fr": "instaurer un régime",
+      "example": "Instauraron un régimen parlamentario.",
+      "anki_answer": "instaurar un régimen",
+      "tags": [
+        "política"
+      ],
+      "key": "5a58783c7a9b96c878a39b1dd31ca6d28e97150e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "trinchera",
+      "aliases": [
+        "trinchera",
+        "trincheras"
+      ],
+      "level": "C1",
+      "meaning": "una zanja larga usada como defensa",
+      "meaning_fr": "tranchée",
+      "period": "Primera Guerra Mundial",
+      "theme": "Guerra",
+      "example": "Los soldados ocupaban las trincheras.",
+      "tags": [
+        "guerra"
+      ],
+      "key": "b412675b3f48803b5c7b0f4bf165cfd35773b9d9",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-08",
+    "level": "C2",
+    "word": {
+      "text": "determinismo",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/deteɾmiˈnismo/",
+      "meaning": "la creencia de que los hechos están fijados por causas previas",
+      "meaning_fr": "déterminisme",
+      "example": "El determinismo económico marcó su teoría.",
+      "anki_answer": "determinismo",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "4026ea3cc87bdf9f19bb15647eb0a90e49e86913",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "cuestionar la teleología",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "dudar de una explicación basada en un fin",
+      "meaning_fr": "remettre en question la téléologie",
+      "example": "Cuestionaron la teleología del relato.",
+      "anki_answer": "cuestionar la teleología",
+      "tags": [
+        "filosofía"
+      ],
+      "key": "a3c099e86c07ee3dc62cc7e1a00845854d93d823",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "anacronismo",
+      "aliases": [
+        "anacronismo",
+        "anacronismos"
+      ],
+      "level": "C2",
+      "meaning": "algo que pertenece a una época distinta de su contexto",
+      "meaning_fr": "anachronisme",
+      "period": "General",
+      "theme": "Cultura",
+      "example": "El cuadro contenía un anacronismo.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "c58f1cc8f22da7103b74786fd8e7808868270f14",
+      "kind": "history"
+    }
+  }
+}

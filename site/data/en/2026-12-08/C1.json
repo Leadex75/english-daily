@@ -1,0 +1,903 @@
+{
+  "date": "2026-12-08",
+  "lang": "en",
+  "level": "C1",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 25,
+        "title": "North Koreans told to use app to donate for warships",
+        "source": "BBC News - World",
+        "source_id": "bbc_news_world",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T04:19:33",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 273,
+        "duration_sec": null,
+        "body_text": "North Korea wants its citizens to donate via a mobile phone app to a warship fund, according to footage aired on North Korean state broadcaster Korean Central Television (KCTV). According to the report, citizens can also donate to national defence, education and other categories via the app.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "3f3cad8cacbe9805cfbb84e52d89225d7ada6cd3",
+        "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "North Koreans told to use app to donate for warships — BBC News - World",
+        "duration_formatted": "",
+        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "reading_time_min": 2
+      },
+      "audio": {
+        "id": 6,
+        "title": "Trump Arch And TikTok Settlement, SCOTUS Arizona Voting Laws, Kennedy Center Honors",
+        "source": "NPR Up First",
+        "source_id": "npr_up_first",
+        "category": "news",
+        "url": "https://www.npr.org/2026/12/08/nx-s1-6069095/trump-arch-and-tiktok-settlement-scotus-arizona-voting-laws-kennedy-center-honors",
+        "published_at": "2026-12-08T10:49:29",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 90,
+        "duration_sec": 802,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/72383fee-98ec-4aca-89ae-22e7a3fb0dc9/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_2771f6733f8fed18fa1349a56f5c9d64_15103820.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=72383fee-98ec-4aca-89ae-22e7a3fb0dc9&feed=HMwRVgVt&t=podcast&e=nx-s1-6069095&p=510318&d=802&size=12838497&hash_redirect=1&x-total-bytes=15103820&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_341__c369723b31a26f7524d602b4d5b8922d8e4e6740",
+        "description": "President Trump plans to fund his triumphal arch in Washington with $300 million from a TikTok settlement over children’s privacy, prompting legal questions and promises of congressional investigations when Democrats take over Congress in January. The Supreme Court considers whether states can require proof of citizenship on state voter registration forms and remove suspected noncitizens from voter rolls shortly before an election. The Kennedy Center Honors moved to a sports arena for the first time in the event’s history, as President Trump unveiled potential designs for the performing arts center’s renovation.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "89f509f5a29f9ae81a238a9803430bff4c2950c9",
+        "summary": "President Trump plans to fund his triumphal arch in Washington with $300 million from a TikTok settlement over children’s privacy, prompting legal questions and promises of congressional investigations when Democrats take over Congress in January. The Supreme Court considers whether states can require proof of citizenship on state voter registration forms and remove suspected noncitizens from voter rolls shortly before an election. The Kennedy Center Honors moved to a sports arena for the first time in the event’s history, as President Trump unveiled potential designs for the performing arts center’s renovation.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Trump Arch And TikTok Settlement, SCOTUS Arizona Voting Laws, Kennedy Center Honors — NPR Up First",
+        "duration_formatted": "13:22",
+        "source_url": "https://feeds.npr.org/510318/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": {
+        "id": 43,
+        "title": "‘A space of open browser windows’: the Whitney pays tribute to internet art",
+        "source": "The Guardian - Culture",
+        "source_id": "guardian_culture",
+        "category": "culture",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/08/the-whitney-internet-art-exhibition",
+        "published_at": "2026-12-08T10:00:56",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 1179,
+        "duration_sec": null,
+        "body_text": "In the late 90s, internet art was becoming more mainstream, along with the rest of the web.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "0b5cc9673c5d4808b4c5024e2140862c3d0e3c00",
+        "summary": "A new exhibition shares work from artists who have found inventive ways to create using the internet from webcam feeds to TikTok influencer videos In the late 90s, internet art was becoming more mainstream, along with the rest of the web. As the stock prices of start up darlings like Pets.com soared higher and higher, the Minneapolis’s Walker Arts Center launched Gallery 9, its digital arts collection, and in New York City the Guggenheim added its first digital piece to its permanent collection in 1998, to be joined by many more over the years. Enter the Whitney’s artport, debuting in 2001 and giving the institution a space to begin formally exhibiting net art. It has continued to go strong for 25 years now, leading the institution to offer a look back in the major gallery exhibition artport: A History of Internet Art.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "‘A space of open browser windows’: the Whitney pays tribute to internet art — The Guardian - Culture",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/culture/rss",
+        "reading_time_min": 6
+      },
+      "audio": {
+        "id": 1638062264,
+        "title": "Narrative of Arthur Gordon Pym of Nantucket - Chapter 00",
+        "source": "LibriVox (culture)",
+        "source_id": "librivox_culture",
+        "category": "culture",
+        "url": "https://librivox.org/narrative-of-arthur-gordon-pym/",
+        "published_at": "2026-12-07T16:41:38",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 89,
+        "duration_sec": 205,
+        "body_text": null,
+        "audio_url": "https://www.archive.org/download/narrative_gordon_pym_librivox/arthurgordonpym_00_poe_64kb.mp3",
+        "description": "Narrative of Arthur Gordon Pym of Nantucket by . The Narrative of Arthur Gordon Pym of Nantucket is Edgar Allan Poe’s only complete novel, published in 1838. The work relates the tale of the young Arthur Gordon Pym who stows away aboard a whaling ship called Grampus. Various adventures and mis-adventures befall Pym including shipwreck, mutiny and cannibalism. The story starts out as a fairly conve",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "f95dd840056881c1d6780551bbd4d16e306acfca",
+        "summary": "Narrative of Arthur Gordon Pym of Nantucket by . The Narrative of Arthur Gordon Pym of Nantucket is Edgar Allan Poe’s only complete novel, published in 1838. The work relates the tale of the young Arthur Gordon Pym who stows away aboard a whaling ship called Grampus. Various adventures and mis-adventures befall Pym including shipwreck, mutiny and cannibalism. The story starts out as a fairly conve",
+        "origin": "reserve",
+        "badges": [
+          "Reserve · LibriVox (culture)"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Narrative of Arthur Gordon Pym of Nantucket - Chapter 00 — LibriVox (culture)",
+        "duration_formatted": "3:25",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": {
+        "id": 1015431915,
+        "title": "History of the Peloponnesian War - Book 1, ch. 03",
+        "source": "LibriVox (history & biography)",
+        "source_id": "librivox_history",
+        "category": "history",
+        "url": "https://librivox.org/the-history-of-the-peloponnesian-war-by-thucydides/",
+        "published_at": "2026-12-07T16:41:31",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C2",
+        "word_count": 117,
+        "duration_sec": 1995,
+        "body_text": null,
+        "audio_url": "https://www.archive.org/download/history_peloponnesian_war_librivox/peloponnesian_b1_ch03_thucydides_64kb.mp3",
+        "description": "History of the Peloponnesian War by . The History of the Peloponnesian War is an account of the Peloponnesian War in Ancient Greece, fought between the Peloponnesian League (led by Sparta) and the Delian League (led by Athens) in the 5th Century BC. It was written by Thucydides, an Athenian general who served in the war. It is widely considered a classic and regarded as one of the earliest scholar",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "395954c4467a43608ba0d4abb74372342f2a7c8a",
+        "summary": "History of the Peloponnesian War by . The History of the Peloponnesian War is an account of the Peloponnesian War in Ancient Greece, fought between the Peloponnesian League (led by Sparta) and the Delian League (led by Athens) in the 5th Century BC. It was written by Thucydides, an Athenian general who served in the war. It is widely considered a classic and regarded as one of the earliest scholar",
+        "origin": "adjacent",
+        "badges": [
+          "Reserve · LibriVox (history & biography)",
+          "Closest level: C2",
+          "Outside preferred window"
+        ],
+        "periods": [
+          "Antiquity",
+          "General"
+        ],
+        "themes": [
+          "Culture",
+          "War",
+          "Society"
+        ],
+        "history_terms": [
+          {
+            "text": "ancient",
+            "aliases": [
+              "ancient",
+              "antiquity"
+            ],
+            "level": "A1",
+            "meaning": "from a very long time ago",
+            "meaning_fr": "ancien",
+            "period": "Antiquity",
+            "theme": "Culture",
+            "example": "We visited an ancient temple.",
+            "tags": [
+              "time"
+            ]
+          },
+          {
+            "text": "war",
+            "aliases": [
+              "war",
+              "wars"
+            ],
+            "level": "A1",
+            "meaning": "fighting between countries or groups",
+            "meaning_fr": "guerre",
+            "period": "General",
+            "theme": "War",
+            "example": "The war ended many years ago.",
+            "tags": [
+              "conflict"
+            ]
+          },
+          {
+            "text": "century",
+            "aliases": [
+              "century",
+              "centuries"
+            ],
+            "level": "A2",
+            "meaning": "a period of one hundred years",
+            "meaning_fr": "siècle",
+            "period": "General",
+            "theme": "Society",
+            "example": "This bridge is from the nineteenth century.",
+            "tags": [
+              "time"
+            ]
+          },
+          {
+            "text": "book",
+            "aliases": [
+              "book",
+              "books"
+            ],
+            "level": "A1",
+            "meaning": "a written work with pages",
+            "meaning_fr": "livre",
+            "period": "General",
+            "theme": "Culture",
+            "example": "The book describes ancient Rome.",
+            "tags": [
+              "culture"
+            ]
+          }
+        ],
+        "alt_text": "History of the Peloponnesian War - Book 1, ch. 03 — LibriVox (history & biography)",
+        "duration_formatted": "33:15",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
+    }
+  },
+  "phrase": {
+    "date": "2026-12-08",
+    "level": "C1",
+    "word": {
+      "text": "ambiguity",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˌæmbɪˈɡjuːəti/",
+      "meaning": "the quality of having more than one meaning",
+      "meaning_fr": "ambiguïté",
+      "example": "The wording leaves room for ambiguity.",
+      "anki_answer": "ambiguïté",
+      "tags": [
+        "language"
+      ],
+      "key": "f56ab01d3364c86aace09dd0c9fc9aad816cf8ec",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/æmbɪˈɡjuːɪti/",
+        "definitions": [
+          "Something, particularly words and sentences, that is open to more than one interpretation, explanation or meaning, if that meaning etc cannot be determined from its context.",
+          "The state of being ambiguous."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/ambiguity-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt19\" typeof=\"mw:Transclusion\"></span> The state of being <a rel=\"mw:WikiLink\" href=\"/wiki/ambiguous\" title=\"ambiguous\">ambiguous</a>; the state of leaving room for more than one interpretation.",
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> An instance of this state: <a rel=\"mw:WikiLink\" href=\"/wiki/word\" title=\"word\">words</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/statement\" title=\"statement\">statements</a> that are open to more than one <a rel=\"mw:WikiLink\" href=\"/wiki/interpretation\" title=\"interpretation\">interpretation</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/explanation\" title=\"explanation\">explanation</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/meaning\" title=\"meaning\">meaning</a>, especially if that <a rel=\"mw:WikiLink\" href=\"/wiki/meaning\" title=\"meaning\">meaning</a> cannot be determined from the <a rel=\"mw:WikiLink\" href=\"/wiki/context\" title=\"context\">context</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "jump on the bandwagon",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "join a popular trend",
+      "meaning_fr": "sauter sur la bandwagon, suivre la mode",
+      "example": "Many firms jumped on the bandwagon.",
+      "anki_answer": "suivre mode",
+      "tags": [
+        "trends"
+      ],
+      "key": "112597fab7c0ad7c31414cc64af827a3621fdfed",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/profit\" title=\"profit\">profit</a> from a <a rel=\"mw:WikiLink\" href=\"/wiki/craze\" title=\"craze\">craze</a>; to join a <a rel=\"mw:WikiLink\" href=\"/wiki/trend\" title=\"trend\">trend</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "suffragette",
+      "aliases": [
+        "suffragette",
+        "suffragettes"
+      ],
+      "level": "C1",
+      "meaning": "a woman campaigning for the right to vote",
+      "meaning_fr": "suffragette",
+      "period": "19th century",
+      "theme": "Society",
+      "example": "The suffragette marched through London.",
+      "tags": [
+        "society"
+      ],
+      "key": "395b41ad358b9db3e13cc35e15aea1a1fb4c7be1",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "ae34bcee08e0dc85d0e1373cd6e5b8d23b4b844d",
+      "kind": "word",
+      "level": "A1",
+      "text": "teacher",
+      "meaning": "a person whose job is to teach",
+      "meaning_fr": "professeur",
+      "example": "Our teacher is very kind.",
+      "phonetic": "/ˈtiːtʃər/",
+      "anki_answer": "professeur",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "key": "e49308a930fa511122f227ca6dd4c271122d558c",
+      "kind": "expression",
+      "level": "A1",
+      "text": "thank you very much",
+      "meaning": "a strong way to say thanks",
+      "meaning_fr": "merci beaucoup",
+      "example": "Thank you very much for your help.",
+      "phonetic": "",
+      "anki_answer": "merci beaucoup",
+      "tags": [
+        "polite"
+      ]
+    },
+    {
+      "key": "2e86717f62a0f30e8039b476028365ed37fc7aa0",
+      "kind": "history",
+      "level": "A1",
+      "text": "year",
+      "meaning": "a period of twelve months",
+      "meaning_fr": "année",
+      "example": "The treaty lasted only one year.",
+      "phonetic": "",
+      "anki_answer": "année",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "bf2cf0edcb7725a5b1f120677ef3aaeeba425308",
+      "kind": "word",
+      "level": "A2",
+      "text": "share",
+      "meaning": "give part of something to others",
+      "meaning_fr": "partager",
+      "example": "They share the cake.",
+      "phonetic": "/ʃer/",
+      "anki_answer": "partager",
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "key": "c5a77efe460dd5d5b5936229a90a1d46bca9ecf3",
+      "kind": "expression",
+      "level": "A2",
+      "text": "put on",
+      "meaning": "wear clothing",
+      "meaning_fr": "enfiler, mettre",
+      "example": "Put on your coat, it is cold.",
+      "phonetic": "",
+      "anki_answer": "mettre, vêtement",
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "key": "9ee8b30d464c92089b00dd0dd3cee29ae4a83b3a",
+      "kind": "history",
+      "level": "A2",
+      "text": "treaty",
+      "meaning": "a formal agreement between countries",
+      "meaning_fr": "traité",
+      "example": "They signed a treaty after the war.",
+      "phonetic": "",
+      "anki_answer": "traité",
+      "tags": [
+        "diplomacy"
+      ]
+    },
+    {
+      "key": "20e8cb1cf79d40d94932d1ea6e96a18921137075",
+      "kind": "word",
+      "level": "B1",
+      "text": "ancient",
+      "meaning": "from a very long time ago",
+      "meaning_fr": "ancien",
+      "example": "The museum has ancient coins.",
+      "phonetic": "/ˈeɪnʃənt/",
+      "anki_answer": "ancien",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "key": "b242a1f49b30d9fe5d7d1a5f0d40804d6e126ca8",
+      "kind": "expression",
+      "level": "B1",
+      "text": "take advantage of",
+      "meaning": "use an opportunity",
+      "meaning_fr": "profiter de",
+      "example": "Take advantage of the good weather.",
+      "phonetic": "",
+      "anki_answer": "profiter",
+      "tags": [
+        "opportunity"
+      ]
+    },
+    {
+      "key": "b1c9dab9dd1f873a13e5dad4f304d987b24cb78d",
+      "kind": "history",
+      "level": "B1",
+      "text": "harvest",
+      "meaning": "the gathering of crops",
+      "meaning_fr": "récolte",
+      "example": "The harvest failed after the drought.",
+      "phonetic": "",
+      "anki_answer": "récolte",
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "key": "ec1905290779e0d9a268c468836c53ebf16e8450",
+      "kind": "word",
+      "level": "B2",
+      "text": "evidence",
+      "meaning": "facts showing whether something is true",
+      "meaning_fr": "preuve",
+      "example": "There is little evidence for that claim.",
+      "phonetic": "/ˈevɪdəns/",
+      "anki_answer": "preuve",
+      "tags": [
+        "reasoning"
+      ]
+    },
+    {
+      "key": "690fca92c33b1d4023880df29b6b7c3b40421d1a",
+      "kind": "expression",
+      "level": "B2",
+      "text": "read between the lines",
+      "meaning": "understand a hidden meaning",
+      "meaning_fr": "lire entre les lignes",
+      "example": "You need to read between the lines in his report.",
+      "phonetic": "",
+      "anki_answer": "lire entre lignes",
+      "tags": [
+        "understanding"
+      ]
+    },
+    {
+      "key": "bfd72b7ff0022b35e0df86d566ed3ceca9d834c1",
+      "kind": "history",
+      "level": "B2",
+      "text": "industrialization",
+      "meaning": "the change from farming and crafts to factory production",
+      "meaning_fr": "industrialisation",
+      "example": "Industrialization transformed cities.",
+      "phonetic": "",
+      "anki_answer": "industrialisation",
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "key": "f56ab01d3364c86aace09dd0c9fc9aad816cf8ec",
+      "kind": "word",
+      "level": "C1",
+      "text": "ambiguity",
+      "meaning": "the quality of having more than one meaning",
+      "meaning_fr": "ambiguïté",
+      "example": "The wording leaves room for ambiguity.",
+      "phonetic": "/ˌæmbɪˈɡjuːəti/",
+      "anki_answer": "ambiguïté",
+      "tags": [
+        "language"
+      ]
+    },
+    {
+      "key": "112597fab7c0ad7c31414cc64af827a3621fdfed",
+      "kind": "expression",
+      "level": "C1",
+      "text": "jump on the bandwagon",
+      "meaning": "join a popular trend",
+      "meaning_fr": "sauter sur la bandwagon, suivre la mode",
+      "example": "Many firms jumped on the bandwagon.",
+      "phonetic": "",
+      "anki_answer": "suivre mode",
+      "tags": [
+        "trends"
+      ]
+    },
+    {
+      "key": "395b41ad358b9db3e13cc35e15aea1a1fb4c7be1",
+      "kind": "history",
+      "level": "C1",
+      "text": "suffragette",
+      "meaning": "a woman campaigning for the right to vote",
+      "meaning_fr": "suffragette",
+      "example": "The suffragette marched through London.",
+      "phonetic": "",
+      "anki_answer": "suffragette",
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "key": "ee4a0943284fd7bbb14587760848692bdc918624",
+      "kind": "word",
+      "level": "C2",
+      "text": "lacuna",
+      "meaning": "a gap or missing part",
+      "meaning_fr": "lacune",
+      "example": "There is a lacuna in the argument.",
+      "phonetic": "/ləˈkjuːnə/",
+      "anki_answer": "lacune",
+      "tags": [
+        "reasoning"
+      ]
+    },
+    {
+      "key": "7f39de8bf55a2577a23c7184013017f328eb1c95",
+      "kind": "expression",
+      "level": "C2",
+      "text": "an albatross around your neck",
+      "meaning": "a lasting burden or handicap",
+      "meaning_fr": "un poids énorme",
+      "example": "The loan became an albatross around his neck.",
+      "phonetic": "",
+      "anki_answer": "poids, fardeau",
+      "tags": [
+        "burden"
+      ]
+    },
+    {
+      "key": "11e728a5bb166447740bf88ad5ea07ff16d8269f",
+      "kind": "history",
+      "level": "C2",
+      "text": "periodization",
+      "meaning": "the division of history into named periods",
+      "meaning_fr": "périodisation",
+      "example": "Marxist periodization influenced the curriculum.",
+      "phonetic": "",
+      "anki_answer": "périodisation",
+      "tags": [
+        "science"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “teacher” mean?",
+      "options": [
+        "ambiguïté",
+        "ancien",
+        "lacune",
+        "partager"
+      ],
+      "answer": "professeur",
+      "item_key": "ae34bcee08e0dc85d0e1373cd6e5b8d23b4b844d"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ you very much",
+      "options": [
+        "advantage",
+        "albatross",
+        "around",
+        "bandwagon"
+      ],
+      "answer": "thank",
+      "item_key": "e49308a930fa511122f227ca6dd4c271122d558c"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “year” belong to?",
+      "options": [
+        "19th century",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "2e86717f62a0f30e8039b476028365ed37fc7aa0"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “share” mean?",
+      "options": [
+        "ambiguïté",
+        "ancien",
+        "lacune",
+        "partager"
+      ],
+      "answer": "partager",
+      "item_key": "bf2cf0edcb7725a5b1f120677ef3aaeeba425308"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: ____ on",
+      "options": [
+        "advantage",
+        "albatross",
+        "around",
+        "bandwagon"
+      ],
+      "answer": "put",
+      "item_key": "c5a77efe460dd5d5b5936229a90a1d46bca9ecf3"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “treaty” belong to?",
+      "options": [
+        "19th century",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "9ee8b30d464c92089b00dd0dd3cee29ae4a83b3a"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “ancient” mean?",
+      "options": [
+        "ambiguïté",
+        "ancien",
+        "lacune",
+        "partager"
+      ],
+      "answer": "ancien",
+      "item_key": "20e8cb1cf79d40d94932d1ea6e96a18921137075"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: take ____ of",
+      "options": [
+        "advantage",
+        "albatross",
+        "around",
+        "bandwagon"
+      ],
+      "answer": "advantage",
+      "item_key": "b242a1f49b30d9fe5d7d1a5f0d40804d6e126ca8"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “harvest” belong to?",
+      "options": [
+        "19th century",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "b1c9dab9dd1f873a13e5dad4f304d987b24cb78d"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “evidence” mean?",
+      "options": [
+        "ambiguïté",
+        "ancien",
+        "lacune",
+        "partager"
+      ],
+      "answer": "preuve",
+      "item_key": "ec1905290779e0d9a268c468836c53ebf16e8450"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: read ____ the lines",
+      "options": [
+        "advantage",
+        "albatross",
+        "around",
+        "bandwagon"
+      ],
+      "answer": "between",
+      "item_key": "690fca92c33b1d4023880df29b6b7c3b40421d1a"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “industrialization” belong to?",
+      "options": [
+        "19th century",
+        "General"
+      ],
+      "answer": "19th century",
+      "item_key": "bfd72b7ff0022b35e0df86d566ed3ceca9d834c1"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “ambiguity” mean?",
+      "options": [
+        "ambiguïté",
+        "ancien",
+        "lacune",
+        "partager"
+      ],
+      "answer": "ambiguïté",
+      "item_key": "f56ab01d3364c86aace09dd0c9fc9aad816cf8ec"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: jump on the ____",
+      "options": [
+        "advantage",
+        "albatross",
+        "around",
+        "bandwagon"
+      ],
+      "answer": "bandwagon",
+      "item_key": "112597fab7c0ad7c31414cc64af827a3621fdfed"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “suffragette” belong to?",
+      "options": [
+        "19th century",
+        "General"
+      ],
+      "answer": "19th century",
+      "item_key": "395b41ad358b9db3e13cc35e15aea1a1fb4c7be1"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “lacuna” mean?",
+      "options": [
+        "ambiguïté",
+        "ancien",
+        "lacune",
+        "partager"
+      ],
+      "answer": "lacune",
+      "item_key": "ee4a0943284fd7bbb14587760848692bdc918624"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: an ____ around your neck",
+      "options": [
+        "advantage",
+        "albatross",
+        "around",
+        "bandwagon"
+      ],
+      "answer": "albatross",
+      "item_key": "7f39de8bf55a2577a23c7184013017f328eb1c95"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “periodization” belong to?",
+      "options": [
+        "19th century",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "11e728a5bb166447740bf88ad5ea07ff16d8269f"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 5,
+    "total": 6,
+    "origins": {
+      "reserve": 1,
+      "fresh": 3,
+      "adjacent": 1
+    },
+    "source_count": 5,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [
+      "Antiquity",
+      "General"
+    ],
+    "history_themes": [
+      "Culture",
+      "Society",
+      "War"
+    ],
+    "search_path": "./data/en/search/2026-12-08.json"
+  }
+}

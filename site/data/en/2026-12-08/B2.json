@@ -1,0 +1,905 @@
+{
+  "date": "2026-12-08",
+  "lang": "en",
+  "level": "B2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 27,
+        "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+        "source": "BBC News - World",
+        "source_id": "bbc_news_world",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T10:17:17",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 1043,
+        "duration_sec": null,
+        "body_text": "A transcript of the testimony provided to the US Congress by Nvidia's top lawyer has been published - revealing more about a \"non-public\" agreement with Chinese regulators, and what he knew about his boss's affair with an alleged Chinese spy.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "4f18b004aff5eef6aa95e636cb828d8dce863543",
+        "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress — BBC News - World",
+        "duration_formatted": "",
+        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "reading_time_min": 6
+      },
+      "audio": {
+        "id": 3,
+        "title": "11am ET, December 08 | The latest headlines from NPR",
+        "source": "NPR News Now",
+        "source_id": "npr_news_now",
+        "category": "news",
+        "url": "",
+        "published_at": "2026-12-08T16:09:41",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 23,
+        "duration_sec": 280,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/80c46b7c-9e12-45e5-9c3a-c3d09b3950cc/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_2b773de2935aaa64bbed69be8e197874_5094119.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=80c46b7c-9e12-45e5-9c3a-c3d09b3950cc&feed=O9WlY7a5&t=podcast&e=nx-s1-20261208-1100-long&p=500005&d=280&size=4586728&hash_redirect=1&x-total-bytes=5094119&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_341__d3217853f08f2cfbe97339009d3c34822763fac4",
+        "description": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "857261d1b955a3d646f3091878485af4f67477b3",
+        "summary": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "11am ET, December 08 | The latest headlines from NPR — NPR News Now",
+        "duration_formatted": "4:40",
+        "source_url": "https://feeds.npr.org/500005/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": {
+        "id": 44,
+        "title": "‘It felt like magic, a glimpse of the future’: the Nintendo Wii at 20",
+        "source": "The Guardian - Culture",
+        "source_id": "guardian_culture",
+        "category": "culture",
+        "url": "https://www.theguardian.com/games/2026/dec/08/it-felt-like-magic-a-glimpse-of-the-future-the-nintendo-wii-at-20",
+        "published_at": "2026-12-08T12:00:38",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 1190,
+        "duration_sec": null,
+        "body_text": "I vividly remember the first time I saw the Nintendo Wii. I was Christmas shopping at a Virgin Megastore with my mum in 2006, and we’d noticed a crowd gathering near the escalator. A woman was swinging a strange white remote in front of a giant plasma TV, her movements mirrored on a virtual tennis court.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "3459e6ac3624ed01cd382bbfa52a038d5f9e16cc",
+        "summary": "Jazzy jingles, kinetic controls, chaos for French-speakers … as Nintendo’s most playful console turns 20, its competitors, marketers and appreciators reflect on what made it special I vividly remember the first time I saw the Nintendo Wii. I was Christmas shopping at a Virgin Megastore with my mum in 2006, and we’d noticed a crowd gathering near the escalator. A woman was swinging a strange white remote in front of a giant plasma TV, her movements mirrored on a virtual tennis court. To 15-year-old me, it felt like magic, a glimpse of the future. Then I caught my mum staring, equally enraptured. We weren’t the only ones: the console went on to shift over 100m units from its launch in 2006 until it was discontinued in 2013. Even the controller-averse were convinced to give Wii Sports a go – you didn’t need any gaming expertise to waggle the simple Wii remote (also known as a “Wiimote”) at a screen and hurl a bowling ball or swing a golf club. Yet Nintendo’s sixth home console’s success was no sure thing.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "‘It felt like magic, a glimpse of the future’: the Nintendo Wii at 20 — The Guardian - Culture",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/culture/rss",
+        "reading_time_min": 6
+      },
+      "audio": {
+        "id": 14,
+        "title": "Trouble hearing in a crowd? You might have ‘hidden’ hearing loss",
+        "source": "NPR Short Wave",
+        "source_id": "npr_short_wave",
+        "category": "culture",
+        "url": "https://www.npr.org/2026/12/08/nx-s1-5958014/hidden-hearing-loss-ear-brain-noise",
+        "published_at": "2026-12-08T08:00:00",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 127,
+        "duration_sec": 789,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/68f57f58-c411-49f2-bcd7-fe5cc5227edd/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_07ba49094308f6a6e23ce85602d0bbd1_15538914.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=68f57f58-c411-49f2-bcd7-fe5cc5227edd&feed=F0qJcgXZ&t=podcast&e=nx-s1-5958014&p=510351&d=789&size=12636205&hash_redirect=1&x-total-bytes=15538914&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_341__ac63956035cba8c5c2803567c0623487a6066bc4",
+        "description": "Do you struggle to hear someone in a noisy room even if they’re right next to you? If so, it could be a sign of hidden hearing loss. It doesn’t show up on a standard hearing test. Scientists now know it happens earlier than traditional hearing loss and warn that more than a billion young people are at risk – in part because of a surge in headphone use. In this episode, producer Berly McCoy reports on researchers’ efforts to uncover the cause of this type of hearing loss, potential solutions and what you can do to protect your hearing in the meantime. If you liked this episode, check out our episode on inner monologues . Interested in more health science? Email us your question at shortwave@npr.org .",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "2aebc59d45f9dae256dbdbc6aec8191ce887ef12",
+        "summary": "Do you struggle to hear someone in a noisy room even if they’re right next to you? If so, it could be a sign of hidden hearing loss. It doesn’t show up on a standard hearing test. Scientists now know it happens earlier than traditional hearing loss and warn that more than a billion young people are at risk – in part because of a surge in headphone use. In this episode, producer Berly McCoy reports on researchers’ efforts to uncover the cause of this type of hearing loss, potential solutions and what you can do to protect your hearing in the meantime. If you liked this episode, check out our episode on inner monologues . Interested in more health science? Email us your question at shortwave@npr.org .",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Trouble hearing in a crowd? You might have ‘hidden’ hearing loss — NPR Short Wave",
+        "duration_formatted": "13:09",
+        "source_url": "https://feeds.npr.org/510351/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": {
+        "id": 61,
+        "title": "How to survive in Henry VIII’s court",
+        "source": "HistoryExtra podcast",
+        "source_id": "historyextra",
+        "category": "history",
+        "url": "",
+        "published_at": "2026-12-08T00:00:00",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "C1",
+        "word_count": 259,
+        "duration_sec": 2435,
+        "body_text": null,
+        "audio_url": "https://dcs-cached.megaphone.fm/NSR6312678188.mp3?key=fb5238c42c1748dc3230a80f0a234a74&request_event_id=5720b5ba-e780-4c4c-ab3e-cf1a95257225&session_id=5720b5ba-e780-4c4c-ab3e-cf1a95257225&timetoken=1796753739_5FC336E57AEE875C15F2BA78E14E50A2",
+        "description": "Flatter the king, change your beliefs, and never get too attached to anyone: according to Tracy Borman, Chief Historian at Historic Royal Palaces, that’s how you survived in the snake pit of Henry VIII’s court. Speaking to Kev Lochun, Tracy revisits a toxic environment in which favour could vanish in a moment and one whispered word could send you to the Tower of London – and reveals how a delicate dance of survival was required to stay ahead of a king known for agreeing with whoever spoke to him last. ----- GO BEYOND THE PODCAST Hear more from Tracy in our latest HistoryExtra Academy, in which she explores the stories and secrets of the six wives of Henry VIII, and reveals why that famous rhyme does them such a disservice. The first two episodes are available now: https://bit.ly/4jyySpJ ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "aa4b5f76e2b29eda9b318db16d764f38f9e2c387",
+        "summary": "Flatter the king, change your beliefs, and never get too attached to anyone: according to Tracy Borman, Chief Historian at Historic Royal Palaces, that’s how you survived in the snake pit of Henry VIII’s court. Speaking to Kev Lochun, Tracy revisits a toxic environment in which favour could vanish in a moment and one whispered word could send you to the Tower of London – and reveals how a delicate dance of survival was required to stay ahead of a king known for agreeing with whoever spoke to him last. ----- GO BEYOND THE PODCAST Hear more from Tracy in our latest HistoryExtra Academy, in which she explores the stories and secrets of the six wives of Henry VIII, and reveals why that famous rhyme does them such a disservice. The first two episodes are available now: https://bit.ly/4jyySpJ ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: C1",
+          "Outside preferred window"
+        ],
+        "periods": [
+          "Middle Ages",
+          "General",
+          "Early modern"
+        ],
+        "themes": [
+          "Politics",
+          "Culture",
+          "Society"
+        ],
+        "history_terms": [
+          {
+            "text": "king",
+            "aliases": [
+              "king",
+              "monarch"
+            ],
+            "level": "A1",
+            "meaning": "a man who rules a kingdom",
+            "meaning_fr": "roi",
+            "period": "Middle Ages",
+            "theme": "Politics",
+            "example": "The king lived in a castle.",
+            "tags": [
+              "people"
+            ]
+          },
+          {
+            "text": "story",
+            "aliases": [
+              "story",
+              "tales"
+            ],
+            "level": "A1",
+            "meaning": "an account of past events",
+            "meaning_fr": "histoire, récit",
+            "period": "General",
+            "theme": "Culture",
+            "example": "She told us a story about the past.",
+            "tags": [
+              "culture"
+            ]
+          },
+          {
+            "text": "reform",
+            "aliases": [
+              "reform",
+              "change"
+            ],
+            "level": "B1",
+            "meaning": "an improvement to a law or system",
+            "meaning_fr": "réforme",
+            "period": "Early modern",
+            "theme": "Politics",
+            "example": "The reform changed education.",
+            "tags": [
+              "society"
+            ]
+          },
+          {
+            "text": "home",
+            "aliases": [
+              "home",
+              "homes"
+            ],
+            "level": "A1",
+            "meaning": "the place where a person lives",
+            "meaning_fr": "foyer",
+            "period": "General",
+            "theme": "Society",
+            "example": "Families returned home after the war.",
+            "tags": [
+              "daily"
+            ]
+          }
+        ],
+        "alt_text": "How to survive in Henry VIII’s court — HistoryExtra podcast",
+        "duration_formatted": "40:35",
+        "source_url": "https://feeds.megaphone.fm/GLT5697813216",
+        "reading_time_min": 0
+      }
+    }
+  },
+  "phrase": {
+    "date": "2026-12-08",
+    "level": "B2",
+    "word": {
+      "text": "evidence",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈevɪdəns/",
+      "meaning": "facts showing whether something is true",
+      "meaning_fr": "preuve",
+      "example": "There is little evidence for that claim.",
+      "anki_answer": "preuve",
+      "tags": [
+        "reasoning"
+      ],
+      "key": "ec1905290779e0d9a268c468836c53ebf16e8450",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "[ˈɛvəɾəns]",
+        "definitions": [
+          "Facts or observations presented in support of an assertion.",
+          "Anything admitted by a court to prove or disprove alleged matters of fact in a trial.",
+          "One who bears witness.",
+          "A body of objectively verifiable facts that are positively indicative of, and/or exclusively concordant with, that one conclusion over any other."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/evidence-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/fact\" title=\"fact\">Facts</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/observation\" title=\"observation\">observations</a> presented in support of an <a rel=\"mw:WikiLink\" href=\"/wiki/assertion\" title=\"assertion\">assertion</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt25\" typeof=\"mw:Transclusion\"></span> Anything admitted by a <a rel=\"mw:WikiLink\" href=\"/wiki/court\" title=\"court\">court</a> to prove or disprove alleged matters of fact in a <a rel=\"mw:WikiLink\" href=\"/wiki/trial\" title=\"trial\">trial</a>.",
+          "One who bears witness.",
+          "A body of objectively verifiable facts that are positively indicative of, and/or exclusively <a rel=\"mw:WikiLink\" href=\"/wiki/concordant\" title=\"concordant\">concordant</a> with, that one <a rel=\"mw:WikiLink\" href=\"/wiki/conclusion\" title=\"conclusion\">conclusion</a> over any other."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "read between the lines",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "understand a hidden meaning",
+      "meaning_fr": "lire entre les lignes",
+      "example": "You need to read between the lines in his report.",
+      "anki_answer": "lire entre lignes",
+      "tags": [
+        "understanding"
+      ],
+      "key": "690fca92c33b1d4023880df29b6b7c3b40421d1a",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/infer\" title=\"infer\">infer</a> a meaning that is not <a rel=\"mw:WikiLink\" href=\"/wiki/state\" title=\"state\">stated</a> <a rel=\"mw:WikiLink\" href=\"/wiki/explicitly\" title=\"explicitly\">explicitly</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "industrialization",
+      "aliases": [
+        "industrialization",
+        "industrialisation"
+      ],
+      "level": "B2",
+      "meaning": "the change from farming and crafts to factory production",
+      "meaning_fr": "industrialisation",
+      "period": "19th century",
+      "theme": "Economy",
+      "example": "Industrialization transformed cities.",
+      "tags": [
+        "economy"
+      ],
+      "key": "bfd72b7ff0022b35e0df86d566ed3ceca9d834c1",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "ae34bcee08e0dc85d0e1373cd6e5b8d23b4b844d",
+      "kind": "word",
+      "level": "A1",
+      "text": "teacher",
+      "meaning": "a person whose job is to teach",
+      "meaning_fr": "professeur",
+      "example": "Our teacher is very kind.",
+      "phonetic": "/ˈtiːtʃər/",
+      "anki_answer": "professeur",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "key": "e49308a930fa511122f227ca6dd4c271122d558c",
+      "kind": "expression",
+      "level": "A1",
+      "text": "thank you very much",
+      "meaning": "a strong way to say thanks",
+      "meaning_fr": "merci beaucoup",
+      "example": "Thank you very much for your help.",
+      "phonetic": "",
+      "anki_answer": "merci beaucoup",
+      "tags": [
+        "polite"
+      ]
+    },
+    {
+      "key": "2e86717f62a0f30e8039b476028365ed37fc7aa0",
+      "kind": "history",
+      "level": "A1",
+      "text": "year",
+      "meaning": "a period of twelve months",
+      "meaning_fr": "année",
+      "example": "The treaty lasted only one year.",
+      "phonetic": "",
+      "anki_answer": "année",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "bf2cf0edcb7725a5b1f120677ef3aaeeba425308",
+      "kind": "word",
+      "level": "A2",
+      "text": "share",
+      "meaning": "give part of something to others",
+      "meaning_fr": "partager",
+      "example": "They share the cake.",
+      "phonetic": "/ʃer/",
+      "anki_answer": "partager",
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "key": "c5a77efe460dd5d5b5936229a90a1d46bca9ecf3",
+      "kind": "expression",
+      "level": "A2",
+      "text": "put on",
+      "meaning": "wear clothing",
+      "meaning_fr": "enfiler, mettre",
+      "example": "Put on your coat, it is cold.",
+      "phonetic": "",
+      "anki_answer": "mettre, vêtement",
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "key": "9ee8b30d464c92089b00dd0dd3cee29ae4a83b3a",
+      "kind": "history",
+      "level": "A2",
+      "text": "treaty",
+      "meaning": "a formal agreement between countries",
+      "meaning_fr": "traité",
+      "example": "They signed a treaty after the war.",
+      "phonetic": "",
+      "anki_answer": "traité",
+      "tags": [
+        "diplomacy"
+      ]
+    },
+    {
+      "key": "20e8cb1cf79d40d94932d1ea6e96a18921137075",
+      "kind": "word",
+      "level": "B1",
+      "text": "ancient",
+      "meaning": "from a very long time ago",
+      "meaning_fr": "ancien",
+      "example": "The museum has ancient coins.",
+      "phonetic": "/ˈeɪnʃənt/",
+      "anki_answer": "ancien",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "key": "b242a1f49b30d9fe5d7d1a5f0d40804d6e126ca8",
+      "kind": "expression",
+      "level": "B1",
+      "text": "take advantage of",
+      "meaning": "use an opportunity",
+      "meaning_fr": "profiter de",
+      "example": "Take advantage of the good weather.",
+      "phonetic": "",
+      "anki_answer": "profiter",
+      "tags": [
+        "opportunity"
+      ]
+    },
+    {
+      "key": "b1c9dab9dd1f873a13e5dad4f304d987b24cb78d",
+      "kind": "history",
+      "level": "B1",
+      "text": "harvest",
+      "meaning": "the gathering of crops",
+      "meaning_fr": "récolte",
+      "example": "The harvest failed after the drought.",
+      "phonetic": "",
+      "anki_answer": "récolte",
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "key": "ec1905290779e0d9a268c468836c53ebf16e8450",
+      "kind": "word",
+      "level": "B2",
+      "text": "evidence",
+      "meaning": "facts showing whether something is true",
+      "meaning_fr": "preuve",
+      "example": "There is little evidence for that claim.",
+      "phonetic": "/ˈevɪdəns/",
+      "anki_answer": "preuve",
+      "tags": [
+        "reasoning"
+      ]
+    },
+    {
+      "key": "690fca92c33b1d4023880df29b6b7c3b40421d1a",
+      "kind": "expression",
+      "level": "B2",
+      "text": "read between the lines",
+      "meaning": "understand a hidden meaning",
+      "meaning_fr": "lire entre les lignes",
+      "example": "You need to read between the lines in his report.",
+      "phonetic": "",
+      "anki_answer": "lire entre lignes",
+      "tags": [
+        "understanding"
+      ]
+    },
+    {
+      "key": "bfd72b7ff0022b35e0df86d566ed3ceca9d834c1",
+      "kind": "history",
+      "level": "B2",
+      "text": "industrialization",
+      "meaning": "the change from farming and crafts to factory production",
+      "meaning_fr": "industrialisation",
+      "example": "Industrialization transformed cities.",
+      "phonetic": "",
+      "anki_answer": "industrialisation",
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "key": "f56ab01d3364c86aace09dd0c9fc9aad816cf8ec",
+      "kind": "word",
+      "level": "C1",
+      "text": "ambiguity",
+      "meaning": "the quality of having more than one meaning",
+      "meaning_fr": "ambiguïté",
+      "example": "The wording leaves room for ambiguity.",
+      "phonetic": "/ˌæmbɪˈɡjuːəti/",
+      "anki_answer": "ambiguïté",
+      "tags": [
+        "language"
+      ]
+    },
+    {
+      "key": "112597fab7c0ad7c31414cc64af827a3621fdfed",
+      "kind": "expression",
+      "level": "C1",
+      "text": "jump on the bandwagon",
+      "meaning": "join a popular trend",
+      "meaning_fr": "sauter sur la bandwagon, suivre la mode",
+      "example": "Many firms jumped on the bandwagon.",
+      "phonetic": "",
+      "anki_answer": "suivre mode",
+      "tags": [
+        "trends"
+      ]
+    },
+    {
+      "key": "395b41ad358b9db3e13cc35e15aea1a1fb4c7be1",
+      "kind": "history",
+      "level": "C1",
+      "text": "suffragette",
+      "meaning": "a woman campaigning for the right to vote",
+      "meaning_fr": "suffragette",
+      "example": "The suffragette marched through London.",
+      "phonetic": "",
+      "anki_answer": "suffragette",
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "key": "ee4a0943284fd7bbb14587760848692bdc918624",
+      "kind": "word",
+      "level": "C2",
+      "text": "lacuna",
+      "meaning": "a gap or missing part",
+      "meaning_fr": "lacune",
+      "example": "There is a lacuna in the argument.",
+      "phonetic": "/ləˈkjuːnə/",
+      "anki_answer": "lacune",
+      "tags": [
+        "reasoning"
+      ]
+    },
+    {
+      "key": "7f39de8bf55a2577a23c7184013017f328eb1c95",
+      "kind": "expression",
+      "level": "C2",
+      "text": "an albatross around your neck",
+      "meaning": "a lasting burden or handicap",
+      "meaning_fr": "un poids énorme",
+      "example": "The loan became an albatross around his neck.",
+      "phonetic": "",
+      "anki_answer": "poids, fardeau",
+      "tags": [
+        "burden"
+      ]
+    },
+    {
+      "key": "11e728a5bb166447740bf88ad5ea07ff16d8269f",
+      "kind": "history",
+      "level": "C2",
+      "text": "periodization",
+      "meaning": "the division of history into named periods",
+      "meaning_fr": "périodisation",
+      "example": "Marxist periodization influenced the curriculum.",
+      "phonetic": "",
+      "anki_answer": "périodisation",
+      "tags": [
+        "science"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “teacher” mean?",
+      "options": [
+        "ambiguïté",
+        "ancien",
+        "lacune",
+        "partager"
+      ],
+      "answer": "professeur",
+      "item_key": "ae34bcee08e0dc85d0e1373cd6e5b8d23b4b844d"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ you very much",
+      "options": [
+        "advantage",
+        "albatross",
+        "around",
+        "bandwagon"
+      ],
+      "answer": "thank",
+      "item_key": "e49308a930fa511122f227ca6dd4c271122d558c"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “year” belong to?",
+      "options": [
+        "19th century",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "2e86717f62a0f30e8039b476028365ed37fc7aa0"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “share” mean?",
+      "options": [
+        "ambiguïté",
+        "ancien",
+        "lacune",
+        "partager"
+      ],
+      "answer": "partager",
+      "item_key": "bf2cf0edcb7725a5b1f120677ef3aaeeba425308"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: ____ on",
+      "options": [
+        "advantage",
+        "albatross",
+        "around",
+        "bandwagon"
+      ],
+      "answer": "put",
+      "item_key": "c5a77efe460dd5d5b5936229a90a1d46bca9ecf3"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “treaty” belong to?",
+      "options": [
+        "19th century",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "9ee8b30d464c92089b00dd0dd3cee29ae4a83b3a"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “ancient” mean?",
+      "options": [
+        "ambiguïté",
+        "ancien",
+        "lacune",
+        "partager"
+      ],
+      "answer": "ancien",
+      "item_key": "20e8cb1cf79d40d94932d1ea6e96a18921137075"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: take ____ of",
+      "options": [
+        "advantage",
+        "albatross",
+        "around",
+        "bandwagon"
+      ],
+      "answer": "advantage",
+      "item_key": "b242a1f49b30d9fe5d7d1a5f0d40804d6e126ca8"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “harvest” belong to?",
+      "options": [
+        "19th century",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "b1c9dab9dd1f873a13e5dad4f304d987b24cb78d"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “evidence” mean?",
+      "options": [
+        "ambiguïté",
+        "ancien",
+        "lacune",
+        "partager"
+      ],
+      "answer": "preuve",
+      "item_key": "ec1905290779e0d9a268c468836c53ebf16e8450"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: read ____ the lines",
+      "options": [
+        "advantage",
+        "albatross",
+        "around",
+        "bandwagon"
+      ],
+      "answer": "between",
+      "item_key": "690fca92c33b1d4023880df29b6b7c3b40421d1a"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “industrialization” belong to?",
+      "options": [
+        "19th century",
+        "General"
+      ],
+      "answer": "19th century",
+      "item_key": "bfd72b7ff0022b35e0df86d566ed3ceca9d834c1"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “ambiguity” mean?",
+      "options": [
+        "ambiguïté",
+        "ancien",
+        "lacune",
+        "partager"
+      ],
+      "answer": "ambiguïté",
+      "item_key": "f56ab01d3364c86aace09dd0c9fc9aad816cf8ec"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: jump on the ____",
+      "options": [
+        "advantage",
+        "albatross",
+        "around",
+        "bandwagon"
+      ],
+      "answer": "bandwagon",
+      "item_key": "112597fab7c0ad7c31414cc64af827a3621fdfed"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “suffragette” belong to?",
+      "options": [
+        "19th century",
+        "General"
+      ],
+      "answer": "19th century",
+      "item_key": "395b41ad358b9db3e13cc35e15aea1a1fb4c7be1"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “lacuna” mean?",
+      "options": [
+        "ambiguïté",
+        "ancien",
+        "lacune",
+        "partager"
+      ],
+      "answer": "lacune",
+      "item_key": "ee4a0943284fd7bbb14587760848692bdc918624"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: an ____ around your neck",
+      "options": [
+        "advantage",
+        "albatross",
+        "around",
+        "bandwagon"
+      ],
+      "answer": "albatross",
+      "item_key": "7f39de8bf55a2577a23c7184013017f328eb1c95"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “periodization” belong to?",
+      "options": [
+        "19th century",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "11e728a5bb166447740bf88ad5ea07ff16d8269f"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 5,
+    "total": 6,
+    "origins": {
+      "fresh": 4,
+      "adjacent": 1
+    },
+    "source_count": 5,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [
+      "Early modern",
+      "General",
+      "Middle Ages"
+    ],
+    "history_themes": [
+      "Culture",
+      "Politics",
+      "Society"
+    ],
+    "search_path": "./data/en/search/2026-12-08.json"
+  }
+}

@@ -1,0 +1,467 @@
+{
+  "A1": {
+    "date": "2026-12-08",
+    "level": "A1",
+    "word": {
+      "text": "teacher",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈtiːtʃər/",
+      "meaning": "a person whose job is to teach",
+      "meaning_fr": "professeur",
+      "example": "Our teacher is very kind.",
+      "anki_answer": "professeur",
+      "tags": [
+        "education"
+      ],
+      "key": "ae34bcee08e0dc85d0e1373cd6e5b8d23b4b844d",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈtiːt͡ʃə/",
+        "definitions": [
+          "A person who teaches, especially one employed in a school.",
+          "The index finger; the forefinger.",
+          "An indication; a lesson.",
+          "The second highest office in the Aaronic priesthood, held by priesthood holders of at least the age of 14."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/teacher-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A person who <a rel=\"mw:WikiLink\" href=\"/wiki/teach\" title=\"teach\">teaches</a>, especially one employed in a <a rel=\"mw:WikiLink\" href=\"/wiki/school\" title=\"school\">school</a>; preceptor.",
+          "The <a rel=\"mw:WikiLink\" href=\"/wiki/index_finger\" title=\"index finger\">index finger</a>; the <a rel=\"mw:WikiLink\" href=\"/wiki/forefinger\" title=\"forefinger\">forefinger</a>.",
+          "An <a rel=\"mw:WikiLink\" href=\"/wiki/indication\" title=\"indication\">indication</a>; a <a rel=\"mw:WikiLink\" href=\"/wiki/lesson\" title=\"lesson\">lesson</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> The second highest office in the <a rel=\"mw:WikiLink/Interwiki\" href=\"https://en.wikipedia.org/wiki/Aaronic%20priesthood\" title=\"w:Aaronic priesthood\" class=\"extiw\">Aaronic priesthood</a>, held by priesthood holders of at least the age of 14."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "thank you very much",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "a strong way to say thanks",
+      "meaning_fr": "merci beaucoup",
+      "example": "Thank you very much for your help.",
+      "anki_answer": "merci beaucoup",
+      "tags": [
+        "polite"
+      ],
+      "key": "e49308a930fa511122f227ca6dd4c271122d558c",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"use-with-mention\" about=\"#mwt6\" typeof=\"mw:Transclusion\">Said to express greater gratitude than would be conveyed by <i class=\"Latn mention\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/thank_you#English\" title=\"thank you\">thank you</a></i>.</span>",
+          "<span class=\"usage-label-sense\" about=\"#mwt8\" typeof=\"mw:Transclusion\"></span> <span class=\"use-with-mention\" about=\"#mwt9\" typeof=\"mw:Transclusion\">Expressing indignation that anyone could doubt the preceding statement</span>; <a rel=\"mw:WikiLink\" href=\"/wiki/thanks_a_lot\" title=\"thanks a lot\">thanks a lot</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "year",
+      "aliases": [
+        "year",
+        "years"
+      ],
+      "level": "A1",
+      "meaning": "a period of twelve months",
+      "meaning_fr": "année",
+      "period": "General",
+      "theme": "Society",
+      "example": "The treaty lasted only one year.",
+      "tags": [
+        "time"
+      ],
+      "key": "2e86717f62a0f30e8039b476028365ed37fc7aa0",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-08",
+    "level": "A2",
+    "word": {
+      "text": "share",
+      "level": "A2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ʃer/",
+      "meaning": "give part of something to others",
+      "meaning_fr": "partager",
+      "example": "They share the cake.",
+      "anki_answer": "partager",
+      "tags": [
+        "social"
+      ],
+      "key": "bf2cf0edcb7725a5b1f120677ef3aaeeba425308",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ʃɛə/",
+        "definitions": [
+          "A portion of something, especially a portion given or allotted to someone.",
+          "A financial instrument that shows that one owns a part of a company that provides the benefit of limited liability.",
+          "A configuration enabling a resource to be shared over a network.",
+          "The action of sharing something with other people via social media."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/share-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/portion\" title=\"portion\">portion</a> of something, especially a portion <a rel=\"mw:WikiLink\" href=\"/wiki/given\" title=\"given\">given</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/allot\" title=\"allot\">allotted</a> to someone.",
+          "<span class=\"usage-label-sense\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/financial_instrument\" title=\"financial instrument\">financial instrument</a> that shows that one <a rel=\"mw:WikiLink\" href=\"/wiki/own\" title=\"own\">owns</a> a part of a <a rel=\"mw:WikiLink\" href=\"/wiki/company\" title=\"company\">company</a> that provides the benefit of <a rel=\"mw:WikiLink\" href=\"/wiki/limited_liability\" title=\"limited liability\">limited liability</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt40\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/configuration\" title=\"configuration\">configuration</a> enabling a <a rel=\"mw:WikiLink\" href=\"/wiki/resource\" title=\"resource\">resource</a> to be <a rel=\"mw:WikiLink\" href=\"/wiki/share\" class=\"mw-selflink selflink\">shared</a> over a <a rel=\"mw:WikiLink\" href=\"/wiki/network\" title=\"network\">network</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt42\" typeof=\"mw:Transclusion\"></span> The action of sharing something with other people via <a rel=\"mw:WikiLink\" href=\"/wiki/social_media\" title=\"social media\">social media</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "put on",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "wear clothing",
+      "meaning_fr": "enfiler, mettre",
+      "example": "Put on your coat, it is cold.",
+      "anki_answer": "mettre, vêtement",
+      "tags": [
+        "clothes"
+      ],
+      "key": "c5a77efe460dd5d5b5936229a90a1d46bca9ecf3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/don\" title=\"don\">don</a> (clothing, equipment<span class=\"serial-comma\">,</span> or the like).",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> To decorate or dress (something) onto another person or a surface.",
+          "<span class=\"usage-label-sense\" about=\"#mwt15\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/fool\" title=\"fool\">fool</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/kid\" title=\"kid\">kid</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/deceive\" title=\"deceive\">deceive</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt18\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/assume\" title=\"assume\">assume</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/adopt\" title=\"adopt\">adopt</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/affect\" title=\"affect\">affect</a>; to behave in a particular way as a <a rel=\"mw:WikiLink\" href=\"/wiki/pretense\" title=\"pretense\">pretense</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "treaty",
+      "aliases": [
+        "treaty",
+        "agreement"
+      ],
+      "level": "A2",
+      "meaning": "a formal agreement between countries",
+      "meaning_fr": "traité",
+      "period": "General",
+      "theme": "War",
+      "example": "They signed a treaty after the war.",
+      "tags": [
+        "diplomacy"
+      ],
+      "key": "9ee8b30d464c92089b00dd0dd3cee29ae4a83b3a",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-08",
+    "level": "B1",
+    "word": {
+      "text": "ancient",
+      "level": "B1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈeɪnʃənt/",
+      "meaning": "from a very long time ago",
+      "meaning_fr": "ancien",
+      "example": "The museum has ancient coins.",
+      "anki_answer": "ancien",
+      "tags": [
+        "history"
+      ],
+      "key": "20e8cb1cf79d40d94932d1ea6e96a18921137075",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈeɪn.ʃənt/",
+        "definitions": [
+          "A person who is very old.",
+          "A person who lived in ancient times.",
+          "One of the senior members of the Inns of Court or of Chancery.",
+          "A senior; an elder; a predecessor."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/ancient-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Having <a rel=\"mw:WikiLink\" href=\"/wiki/last#Verb\" title=\"last\">lasted</a> from a <a rel=\"mw:WikiLink\" href=\"/wiki/remote#Adjective\" title=\"remote\">remote</a> <a rel=\"mw:WikiLink\" href=\"/wiki/period\" title=\"period\">period</a>; having been of <a rel=\"mw:WikiLink\" href=\"/wiki/long\" title=\"long\">long</a> <a rel=\"mw:WikiLink\" href=\"/wiki/duration\" title=\"duration\">duration</a>; of <a rel=\"mw:WikiLink\" href=\"/wiki/great#Adjective\" title=\"great\">great</a> <a rel=\"mw:WikiLink\" href=\"/wiki/age#Noun\" title=\"age\">age</a>, very <a rel=\"mw:WikiLink\" href=\"/wiki/old\" title=\"old\">old</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/existent\" title=\"existent\">Existent</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/occur\" title=\"occur\">occurring</a> in <a rel=\"mw:WikiLink\" href=\"/wiki/time#Noun\" title=\"time\">time</a> long past, usually in remote ages; belonging to or associated with <a rel=\"mw:WikiLink\" href=\"/wiki/antiquity\" title=\"antiquity\">antiquity</a>; old, as opposed to <a rel=\"mw:WikiLink\" href=\"/wiki/modern\" title=\"modern\">modern</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt35\" typeof=\"mw:Transclusion\"></span> Relating to <a rel=\"mw:WikiLink\" href=\"/wiki/antiquity\" title=\"antiquity\">antiquity</a> as a primarily <a rel=\"mw:WikiLink\" href=\"/wiki/European#Adjective\" title=\"European\">European</a> <a rel=\"mw:WikiLink\" href=\"/wiki/historical\" title=\"historical\">historical</a> <a rel=\"mw:WikiLink\" href=\"/wiki/period\" title=\"period\">period</a>; the time before the <a rel=\"mw:WikiLink\" href=\"/wiki/Middle_Ages\" title=\"Middle Ages\">Middle Ages</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt36\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/experienced#Adjective\" title=\"experienced\">Experienced</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/versed#Adjective\" title=\"versed\">versed</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "take advantage of",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "use an opportunity",
+      "meaning_fr": "profiter de",
+      "example": "Take advantage of the good weather.",
+      "anki_answer": "profiter",
+      "tags": [
+        "opportunity"
+      ],
+      "key": "b242a1f49b30d9fe5d7d1a5f0d40804d6e126ca8",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt6\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/use#verb\" title=\"use\">use</a> or make <a rel=\"mw:WikiLink\" href=\"/wiki/use#noun\" title=\"use\">use</a> of.",
+          "<span class=\"usage-label-sense\" about=\"#mwt9\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/exploit#Verb\" title=\"exploit\">exploit</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "harvest",
+      "aliases": [
+        "harvest",
+        "harvests"
+      ],
+      "level": "B1",
+      "meaning": "the gathering of crops",
+      "meaning_fr": "récolte",
+      "period": "General",
+      "theme": "Economy",
+      "example": "The harvest failed after the drought.",
+      "tags": [
+        "economy"
+      ],
+      "key": "b1c9dab9dd1f873a13e5dad4f304d987b24cb78d",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-08",
+    "level": "B2",
+    "word": {
+      "text": "evidence",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈevɪdəns/",
+      "meaning": "facts showing whether something is true",
+      "meaning_fr": "preuve",
+      "example": "There is little evidence for that claim.",
+      "anki_answer": "preuve",
+      "tags": [
+        "reasoning"
+      ],
+      "key": "ec1905290779e0d9a268c468836c53ebf16e8450",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "[ˈɛvəɾəns]",
+        "definitions": [
+          "Facts or observations presented in support of an assertion.",
+          "Anything admitted by a court to prove or disprove alleged matters of fact in a trial.",
+          "One who bears witness.",
+          "A body of objectively verifiable facts that are positively indicative of, and/or exclusively concordant with, that one conclusion over any other."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/evidence-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/fact\" title=\"fact\">Facts</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/observation\" title=\"observation\">observations</a> presented in support of an <a rel=\"mw:WikiLink\" href=\"/wiki/assertion\" title=\"assertion\">assertion</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt25\" typeof=\"mw:Transclusion\"></span> Anything admitted by a <a rel=\"mw:WikiLink\" href=\"/wiki/court\" title=\"court\">court</a> to prove or disprove alleged matters of fact in a <a rel=\"mw:WikiLink\" href=\"/wiki/trial\" title=\"trial\">trial</a>.",
+          "One who bears witness.",
+          "A body of objectively verifiable facts that are positively indicative of, and/or exclusively <a rel=\"mw:WikiLink\" href=\"/wiki/concordant\" title=\"concordant\">concordant</a> with, that one <a rel=\"mw:WikiLink\" href=\"/wiki/conclusion\" title=\"conclusion\">conclusion</a> over any other."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "read between the lines",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "understand a hidden meaning",
+      "meaning_fr": "lire entre les lignes",
+      "example": "You need to read between the lines in his report.",
+      "anki_answer": "lire entre lignes",
+      "tags": [
+        "understanding"
+      ],
+      "key": "690fca92c33b1d4023880df29b6b7c3b40421d1a",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/infer\" title=\"infer\">infer</a> a meaning that is not <a rel=\"mw:WikiLink\" href=\"/wiki/state\" title=\"state\">stated</a> <a rel=\"mw:WikiLink\" href=\"/wiki/explicitly\" title=\"explicitly\">explicitly</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "industrialization",
+      "aliases": [
+        "industrialization",
+        "industrialisation"
+      ],
+      "level": "B2",
+      "meaning": "the change from farming and crafts to factory production",
+      "meaning_fr": "industrialisation",
+      "period": "19th century",
+      "theme": "Economy",
+      "example": "Industrialization transformed cities.",
+      "tags": [
+        "economy"
+      ],
+      "key": "bfd72b7ff0022b35e0df86d566ed3ceca9d834c1",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-08",
+    "level": "C1",
+    "word": {
+      "text": "ambiguity",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˌæmbɪˈɡjuːəti/",
+      "meaning": "the quality of having more than one meaning",
+      "meaning_fr": "ambiguïté",
+      "example": "The wording leaves room for ambiguity.",
+      "anki_answer": "ambiguïté",
+      "tags": [
+        "language"
+      ],
+      "key": "f56ab01d3364c86aace09dd0c9fc9aad816cf8ec",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/æmbɪˈɡjuːɪti/",
+        "definitions": [
+          "Something, particularly words and sentences, that is open to more than one interpretation, explanation or meaning, if that meaning etc cannot be determined from its context.",
+          "The state of being ambiguous."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/ambiguity-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt19\" typeof=\"mw:Transclusion\"></span> The state of being <a rel=\"mw:WikiLink\" href=\"/wiki/ambiguous\" title=\"ambiguous\">ambiguous</a>; the state of leaving room for more than one interpretation.",
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> An instance of this state: <a rel=\"mw:WikiLink\" href=\"/wiki/word\" title=\"word\">words</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/statement\" title=\"statement\">statements</a> that are open to more than one <a rel=\"mw:WikiLink\" href=\"/wiki/interpretation\" title=\"interpretation\">interpretation</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/explanation\" title=\"explanation\">explanation</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/meaning\" title=\"meaning\">meaning</a>, especially if that <a rel=\"mw:WikiLink\" href=\"/wiki/meaning\" title=\"meaning\">meaning</a> cannot be determined from the <a rel=\"mw:WikiLink\" href=\"/wiki/context\" title=\"context\">context</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "jump on the bandwagon",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "join a popular trend",
+      "meaning_fr": "sauter sur la bandwagon, suivre la mode",
+      "example": "Many firms jumped on the bandwagon.",
+      "anki_answer": "suivre mode",
+      "tags": [
+        "trends"
+      ],
+      "key": "112597fab7c0ad7c31414cc64af827a3621fdfed",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/profit\" title=\"profit\">profit</a> from a <a rel=\"mw:WikiLink\" href=\"/wiki/craze\" title=\"craze\">craze</a>; to join a <a rel=\"mw:WikiLink\" href=\"/wiki/trend\" title=\"trend\">trend</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "suffragette",
+      "aliases": [
+        "suffragette",
+        "suffragettes"
+      ],
+      "level": "C1",
+      "meaning": "a woman campaigning for the right to vote",
+      "meaning_fr": "suffragette",
+      "period": "19th century",
+      "theme": "Society",
+      "example": "The suffragette marched through London.",
+      "tags": [
+        "society"
+      ],
+      "key": "395b41ad358b9db3e13cc35e15aea1a1fb4c7be1",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-08",
+    "level": "C2",
+    "word": {
+      "text": "lacuna",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ləˈkjuːnə/",
+      "meaning": "a gap or missing part",
+      "meaning_fr": "lacune",
+      "example": "There is a lacuna in the argument.",
+      "anki_answer": "lacune",
+      "tags": [
+        "reasoning"
+      ],
+      "key": "ee4a0943284fd7bbb14587760848692bdc918624",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ləˈkjuː.nə/",
+        "definitions": [
+          "A small opening; a small pit or depression.",
+          "A small blank space; a gap or vacancy; a hiatus.",
+          "An absent part, especially in a book or other piece of writing, often referring to an ancient manuscript or similar.",
+          "Any gap, break, hole, or lack in a set of things; something missing."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/lacuna-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt15\" typeof=\"mw:Transclusion\"></span> A small <a rel=\"mw:WikiLink\" href=\"/wiki/opening\" title=\"opening\">opening</a>; a small <a rel=\"mw:WikiLink\" href=\"/wiki/pit\" title=\"pit\">pit</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/depression\" title=\"depression\">depression</a>, especially in <a rel=\"mw:WikiLink\" href=\"/wiki/bone\" title=\"bone\">bone</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt17\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/space\" title=\"space\">space</a> visible between <a rel=\"mw:WikiLink\" href=\"/wiki/cell\" title=\"cell\">cells</a>, allowing free <a rel=\"mw:WikiLink\" href=\"/wiki/passage\" title=\"passage\">passage</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/light\" title=\"light\">light</a>.",
+          "A small <a rel=\"mw:WikiLink\" href=\"/wiki/blank\" title=\"blank\">blank</a> <a rel=\"mw:WikiLink\" href=\"/wiki/space\" title=\"space\">space</a>; a <a rel=\"mw:WikiLink\" href=\"/wiki/gap\" title=\"gap\">gap</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/vacancy\" title=\"vacancy\">vacancy</a>; a <a rel=\"mw:WikiLink\" href=\"/wiki/hiatus\" title=\"hiatus\">hiatus</a>.\n\n<ol><li class=\"mw-empty-elt\"></li><li class=\"senseid\" id=\"English:_absent_text\" data-lang=\"en\" data-id=\"absent text\" about=\"#mwt19\" typeof=\"mw:Transclusion\"> An <a rel=\"mw:WikiLink\" href=\"/wiki/absent\" title=\"absent\">absent</a> part, especially in a <a rel=\"mw:WikiLink\" href=\"/wiki/book\" title=\"book\">book</a> or other piece of <a rel=\"mw:WikiLink\" href=\"/wiki/writing\" title=\"writing\">writing</a>, often referring to an <a rel=\"mw:WikiLink\" href=\"/wiki/ancient\" title=\"ancient\">ancient</a> <a rel=\"mw:WikiLink\" href=\"/wiki/manuscript\" title=\"manuscript\">manuscript</a> or similar.",
+          "An <a rel=\"mw:WikiLink\" href=\"/wiki/absent\" title=\"absent\">absent</a> part, especially in a <a rel=\"mw:WikiLink\" href=\"/wiki/book\" title=\"book\">book</a> or other piece of <a rel=\"mw:WikiLink\" href=\"/wiki/writing\" title=\"writing\">writing</a>, often referring to an <a rel=\"mw:WikiLink\" href=\"/wiki/ancient\" title=\"ancient\">ancient</a> <a rel=\"mw:WikiLink\" href=\"/wiki/manuscript\" title=\"manuscript\">manuscript</a> or similar."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "an albatross around your neck",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "a lasting burden or handicap",
+      "meaning_fr": "un poids énorme",
+      "example": "The loan became an albatross around his neck.",
+      "anki_answer": "poids, fardeau",
+      "tags": [
+        "burden"
+      ],
+      "key": "7f39de8bf55a2577a23c7184013017f328eb1c95",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "periodization",
+      "aliases": [
+        "periodization",
+        "periodisation"
+      ],
+      "level": "C2",
+      "meaning": "the division of history into named periods",
+      "meaning_fr": "périodisation",
+      "period": "General",
+      "theme": "Science",
+      "example": "Marxist periodization influenced the curriculum.",
+      "tags": [
+        "science"
+      ],
+      "key": "11e728a5bb166447740bf88ad5ea07ff16d8269f",
+      "kind": "history"
+    }
+  }
+}

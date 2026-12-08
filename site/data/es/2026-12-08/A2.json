@@ -1,0 +1,726 @@
+{
+  "date": "2026-12-08",
+  "lang": "es",
+  "level": "A2",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": {
+        "id": 1899962793,
+        "title": "1810. La psicología del regalo",
+        "source": "Charlas Hispanas",
+        "source_id": "es_charlas_hispanas",
+        "category": "news",
+        "url": "https://charlashispanas.com/1810-la-psicologia-del-regalo/?utm_source=rss&utm_medium=rss&utm_campaign=1810-la-psicologia-del-regalo",
+        "published_at": "2026-12-08T10:34:05",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 29,
+        "duration_sec": 770,
+        "body_text": null,
+        "audio_url": "https://content.blubrry.com/charlashispanas/Episodio_1810-La_psicologi_a_del_regalo_mezcla.mp3",
+        "description": "El día de hoy charlaremos sobre la psicología del regalo. Veremos por qué regalamos, por qué nos cuesta tanto escoger y qué dice la ciencia sobre el regalo perfecto.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "9946ecea044d8ce04e19e01768cfefbf3f7a944d",
+        "summary": "El día de hoy charlaremos sobre la psicología del regalo. Veremos por qué regalamos, por qué nos cuesta tanto escoger y qué dice la ciencia sobre el regalo perfecto.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "1810. La psicología del regalo — Charlas Hispanas",
+        "duration_formatted": "12:50",
+        "source_url": "https://charlashispanas.com/feed/podcast/",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": null,
+      "audio": {
+        "id": 1899962799,
+        "title": "No hagas metas de español antes de escuchar esto - Ep 433",
+        "source": "How to Spanish",
+        "source_id": "es_how_to_spanish",
+        "category": "culture",
+        "url": "https://podcasters.spotify.com/pod/show/david-gugolastico/episodes/No-hagas-metas-de-espaol-antes-de-escuchar-esto---Ep-433-e3tmr91",
+        "published_at": "2026-12-07T11:30:00",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 188,
+        "duration_sec": 1111,
+        "body_text": null,
+        "audio_url": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-11-7/438604742-44100-2-2bc0a6b9eff4a8.mp3",
+        "description": "Si cada año te propones mejorar tu español y cada año sientes que no lo lograste, no es porque no puedas. Es porque la forma en que planteas tus metas tiene fallas desde el inicio, y nadie te lo había dicho así de claro. En este episodio Ana y David hablan de cinco errores muy comunes. Para cada uno hay una solución práctica. Este episodio es de esos que escuchas y dices: ah, por eso no me funciona. Y luego lo escuchas de nuevo. Join 🌮La Taquería 🌮 ⁠https://community.howtospanishpodcast.com ⁠ the community we built for Spanish learners. Practice speaking almost every day of the week, meet like-minded people and make Spanish truly part of your life! + the transcript and vocab guide for each episode are there too! 😎 We have an app (personalized Spanish plans + access to all our courses) ⁠ https://studio.com/howtospanishpodcast⁠ 🔸ABOUT US🔸 Our purpose is to SERVE others by teaching them REAL-LIFE and clean SPANISH that they can actually use. As Christians, we try to honor God in everything we do and say and in the way we treat others. Welcome to our community!",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "91488a0440e895f57bb419a4745f08e4b6f67dbf",
+        "summary": "Si cada año te propones mejorar tu español y cada año sientes que no lo lograste, no es porque no puedas. Es porque la forma en que planteas tus metas tiene fallas desde el inicio, y nadie te lo había dicho así de claro. En este episodio Ana y David hablan de cinco errores muy comunes. Para cada uno hay una solución práctica. Este episodio es de esos que escuchas y dices: ah, por eso no me funciona. Y luego lo escuchas de nuevo. Join 🌮La Taquería 🌮 ⁠https://community.howtospanishpodcast.com ⁠ the community we built for Spanish learners. Practice speaking almost every day of the week, meet like-minded people and make Spanish truly part of your life! + the transcript and vocab guide for each episode are there too! 😎 We have an app (personalized Spanish plans + access to all our courses) ⁠ https://studio.com/howtospanishpodcast⁠ 🔸ABOUT US🔸 Our purpose is to SERVE others by teaching them REAL-LIFE and clean SPANISH that they can actually use. As Christians, we try to honor God in everything we do and say and in the way we treat others. Welcome to our community!",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "No hagas metas de español antes de escuchar esto - Ep 433 — How to Spanish",
+        "duration_formatted": "18:31",
+        "source_url": "https://anchor.fm/s/10594f934/podcast/rss",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-08",
+    "level": "A2",
+    "word": {
+      "text": "problema",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/pɾoˈblema/",
+      "meaning": "una dificultad que requiere atención",
+      "meaning_fr": "problème",
+      "example": "Podemos resolver este problema.",
+      "anki_answer": "problema",
+      "tags": [
+        "problemas"
+      ],
+      "key": "9228c29e42194fab5d9bca197156c121e96fd611",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "ponerse la ropa",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "vestirse",
+      "meaning_fr": "s'habiller",
+      "example": "Me pongo la ropa antes de desayunar.",
+      "anki_answer": "ponerse la ropa",
+      "tags": [
+        "diario"
+      ],
+      "key": "f4a7327ae9cfb721722f6f2ca7a4de613564f0a3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "soldado",
+      "aliases": [
+        "soldado",
+        "soldados"
+      ],
+      "level": "A2",
+      "meaning": "una persona que lucha en un ejército",
+      "meaning_fr": "soldat",
+      "period": "General",
+      "theme": "Guerra",
+      "example": "El soldado volvió de la campaña.",
+      "tags": [
+        "guerra"
+      ],
+      "key": "d2db10bdfde3c304114b00f1d733a0f80682655c",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "da5e4189548007455daaf89c7dd85a17ad2e7fed",
+      "kind": "word",
+      "level": "A1",
+      "text": "verde",
+      "meaning": "del color de la hierba",
+      "meaning_fr": "vert",
+      "example": "Llevaba un abrigo verde.",
+      "phonetic": "/ˈbeɾðe/",
+      "anki_answer": "verde",
+      "tags": [
+        "colores"
+      ]
+    },
+    {
+      "key": "93ba22cd11cf0662b8e7995ed0ced3f0b7b87641",
+      "kind": "expression",
+      "level": "A1",
+      "text": "un poco de",
+      "meaning": "una pequeña cantidad de algo",
+      "meaning_fr": "un peu de",
+      "example": "Quiero un poco de azúcar.",
+      "phonetic": "",
+      "anki_answer": "un poco de",
+      "tags": [
+        "cantidad"
+      ]
+    },
+    {
+      "key": "34487fd55f7b006dea24a54a39afb0746fff3281",
+      "kind": "history",
+      "level": "A1",
+      "text": "libro",
+      "meaning": "una obra escrita con páginas",
+      "meaning_fr": "livre",
+      "example": "El libro describe la Roma antigua.",
+      "phonetic": "",
+      "anki_answer": "livre",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "9228c29e42194fab5d9bca197156c121e96fd611",
+      "kind": "word",
+      "level": "A2",
+      "text": "problema",
+      "meaning": "una dificultad que requiere atención",
+      "meaning_fr": "problème",
+      "example": "Podemos resolver este problema.",
+      "phonetic": "/pɾoˈblema/",
+      "anki_answer": "problema",
+      "tags": [
+        "problemas"
+      ]
+    },
+    {
+      "key": "f4a7327ae9cfb721722f6f2ca7a4de613564f0a3",
+      "kind": "expression",
+      "level": "A2",
+      "text": "ponerse la ropa",
+      "meaning": "vestirse",
+      "meaning_fr": "s'habiller",
+      "example": "Me pongo la ropa antes de desayunar.",
+      "phonetic": "",
+      "anki_answer": "ponerse la ropa",
+      "tags": [
+        "diario"
+      ]
+    },
+    {
+      "key": "d2db10bdfde3c304114b00f1d733a0f80682655c",
+      "kind": "history",
+      "level": "A2",
+      "text": "soldado",
+      "meaning": "una persona que lucha en un ejército",
+      "meaning_fr": "soldat",
+      "example": "El soldado volvió de la campaña.",
+      "phonetic": "",
+      "anki_answer": "soldat",
+      "tags": [
+        "guerra"
+      ]
+    },
+    {
+      "key": "c0b4299a2b4fe2c7a90c562e3e5cedbea159d750",
+      "kind": "word",
+      "level": "B1",
+      "text": "biblioteca",
+      "meaning": "un lugar con libros para leer o consultar",
+      "meaning_fr": "bibliothèque",
+      "example": "La biblioteca abre por la mañana.",
+      "phonetic": "/biblioˈteka/",
+      "anki_answer": "biblioteca",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "ecffe0ecfaa8d7fdefda8f1a17bc094091b51dca",
+      "kind": "expression",
+      "level": "B1",
+      "text": "tener lugar",
+      "meaning": "ocurrir un evento",
+      "meaning_fr": "avoir lieu",
+      "example": "La conferencia tendrá lugar mañana.",
+      "phonetic": "",
+      "anki_answer": "tener lugar",
+      "tags": [
+        "eventos"
+      ]
+    },
+    {
+      "key": "707c839dc8074a68ce73df8e3ed07f8550571eba",
+      "kind": "history",
+      "level": "B1",
+      "text": "peregrinación",
+      "meaning": "un viaje a un lugar sagrado",
+      "meaning_fr": "pèlerinage",
+      "example": "La peregrinación duró semanas.",
+      "phonetic": "",
+      "anki_answer": "pèlerinage",
+      "tags": [
+        "religión"
+      ]
+    },
+    {
+      "key": "ba5f6a3223a5d73b462f8ef0a753d4bcb99a7773",
+      "kind": "word",
+      "level": "B2",
+      "text": "canal",
+      "meaning": "una vía de agua artificial",
+      "meaning_fr": "canal",
+      "example": "El canal unía dos ríos.",
+      "phonetic": "/kaˈnal/",
+      "anki_answer": "canal",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "a75991178b8d32141914dac974785ae3328db203",
+      "kind": "expression",
+      "level": "B2",
+      "text": "sentar un precedente",
+      "meaning": "crear un caso que servirá de ejemplo",
+      "meaning_fr": "créer un précédent",
+      "example": "La decisión sentó un precedente.",
+      "phonetic": "",
+      "anki_answer": "sentar un precedente",
+      "tags": [
+        "derecho"
+      ]
+    },
+    {
+      "key": "a8b96966b1499e3426acbd0856d7af2508e978d5",
+      "kind": "history",
+      "level": "B2",
+      "text": "arancel",
+      "meaning": "un impuesto sobre bienes importados",
+      "meaning_fr": "tarif",
+      "example": "El arancel protegía a los productores.",
+      "phonetic": "",
+      "anki_answer": "tarif",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "1c1e40473a611b3ca762243a03f1ad51342b20b2",
+      "kind": "word",
+      "level": "C1",
+      "text": "absolutista",
+      "meaning": "que defiende el poder sin límites del monarca",
+      "meaning_fr": "absolutiste",
+      "example": "El monarca absolutista rechazó la reforma.",
+      "phonetic": "/absoluˈtista/",
+      "anki_answer": "absolutista",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "5a58783c7a9b96c878a39b1dd31ca6d28e97150e",
+      "kind": "expression",
+      "level": "C1",
+      "text": "instaurar un régimen",
+      "meaning": "establecer un sistema de gobierno",
+      "meaning_fr": "instaurer un régime",
+      "example": "Instauraron un régimen parlamentario.",
+      "phonetic": "",
+      "anki_answer": "instaurar un régimen",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "b412675b3f48803b5c7b0f4bf165cfd35773b9d9",
+      "kind": "history",
+      "level": "C1",
+      "text": "trinchera",
+      "meaning": "una zanja larga usada como defensa",
+      "meaning_fr": "tranchée",
+      "example": "Los soldados ocupaban las trincheras.",
+      "phonetic": "",
+      "anki_answer": "tranchée",
+      "tags": [
+        "guerra"
+      ]
+    },
+    {
+      "key": "4026ea3cc87bdf9f19bb15647eb0a90e49e86913",
+      "kind": "word",
+      "level": "C2",
+      "text": "determinismo",
+      "meaning": "la creencia de que los hechos están fijados por causas previas",
+      "meaning_fr": "déterminisme",
+      "example": "El determinismo económico marcó su teoría.",
+      "phonetic": "/deteɾmiˈnismo/",
+      "anki_answer": "determinismo",
+      "tags": [
+        "ciencia"
+      ]
+    },
+    {
+      "key": "a3c099e86c07ee3dc62cc7e1a00845854d93d823",
+      "kind": "expression",
+      "level": "C2",
+      "text": "cuestionar la teleología",
+      "meaning": "dudar de una explicación basada en un fin",
+      "meaning_fr": "remettre en question la téléologie",
+      "example": "Cuestionaron la teleología del relato.",
+      "phonetic": "",
+      "anki_answer": "cuestionar la teleología",
+      "tags": [
+        "filosofía"
+      ]
+    },
+    {
+      "key": "c58f1cc8f22da7103b74786fd8e7808868270f14",
+      "kind": "history",
+      "level": "C2",
+      "text": "anacronismo",
+      "meaning": "algo que pertenece a una época distinta de su contexto",
+      "meaning_fr": "anachronisme",
+      "example": "El cuadro contenía un anacronismo.",
+      "phonetic": "",
+      "anki_answer": "anachronisme",
+      "tags": [
+        "cultura"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “verde”?",
+      "options": [
+        "absolutiste",
+        "bibliothèque",
+        "canal",
+        "déterminisme"
+      ],
+      "answer": "vert",
+      "item_key": "da5e4189548007455daaf89c7dd85a17ad2e7fed"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: un ____ de",
+      "options": [
+        "cuestionar",
+        "instaurar",
+        "lugar",
+        "poco"
+      ],
+      "answer": "poco",
+      "item_key": "93ba22cd11cf0662b8e7995ed0ced3f0b7b87641"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “libro”?",
+      "options": [
+        "Edad Media",
+        "General",
+        "Primera Guerra Mundial",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "34487fd55f7b006dea24a54a39afb0746fff3281"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “problema”?",
+      "options": [
+        "absolutiste",
+        "bibliothèque",
+        "canal",
+        "déterminisme"
+      ],
+      "answer": "problème",
+      "item_key": "9228c29e42194fab5d9bca197156c121e96fd611"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: ____ la ropa",
+      "options": [
+        "cuestionar",
+        "instaurar",
+        "lugar",
+        "poco"
+      ],
+      "answer": "ponerse",
+      "item_key": "f4a7327ae9cfb721722f6f2ca7a4de613564f0a3"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “soldado”?",
+      "options": [
+        "Edad Media",
+        "General",
+        "Primera Guerra Mundial",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "d2db10bdfde3c304114b00f1d733a0f80682655c"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “biblioteca”?",
+      "options": [
+        "absolutiste",
+        "bibliothèque",
+        "canal",
+        "déterminisme"
+      ],
+      "answer": "bibliothèque",
+      "item_key": "c0b4299a2b4fe2c7a90c562e3e5cedbea159d750"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: ____ lugar",
+      "options": [
+        "cuestionar",
+        "instaurar",
+        "lugar",
+        "poco"
+      ],
+      "answer": "tener",
+      "item_key": "ecffe0ecfaa8d7fdefda8f1a17bc094091b51dca"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “peregrinación”?",
+      "options": [
+        "Edad Media",
+        "General",
+        "Primera Guerra Mundial",
+        "Siglo XIX"
+      ],
+      "answer": "Edad Media",
+      "item_key": "707c839dc8074a68ce73df8e3ed07f8550571eba"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “canal”?",
+      "options": [
+        "absolutiste",
+        "bibliothèque",
+        "canal",
+        "déterminisme"
+      ],
+      "answer": "canal",
+      "item_key": "ba5f6a3223a5d73b462f8ef0a753d4bcb99a7773"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: sentar un ____",
+      "options": [
+        "cuestionar",
+        "instaurar",
+        "lugar",
+        "poco"
+      ],
+      "answer": "precedente",
+      "item_key": "a75991178b8d32141914dac974785ae3328db203"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “arancel”?",
+      "options": [
+        "Edad Media",
+        "General",
+        "Primera Guerra Mundial",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "a8b96966b1499e3426acbd0856d7af2508e978d5"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “absolutista”?",
+      "options": [
+        "absolutiste",
+        "bibliothèque",
+        "canal",
+        "déterminisme"
+      ],
+      "answer": "absolutiste",
+      "item_key": "1c1e40473a611b3ca762243a03f1ad51342b20b2"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ un régimen",
+      "options": [
+        "cuestionar",
+        "instaurar",
+        "lugar",
+        "poco"
+      ],
+      "answer": "instaurar",
+      "item_key": "5a58783c7a9b96c878a39b1dd31ca6d28e97150e"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “trinchera”?",
+      "options": [
+        "Edad Media",
+        "General",
+        "Primera Guerra Mundial",
+        "Siglo XIX"
+      ],
+      "answer": "Primera Guerra Mundial",
+      "item_key": "b412675b3f48803b5c7b0f4bf165cfd35773b9d9"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “determinismo”?",
+      "options": [
+        "absolutiste",
+        "bibliothèque",
+        "canal",
+        "déterminisme"
+      ],
+      "answer": "déterminisme",
+      "item_key": "4026ea3cc87bdf9f19bb15647eb0a90e49e86913"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: cuestionar la ____",
+      "options": [
+        "cuestionar",
+        "instaurar",
+        "lugar",
+        "poco"
+      ],
+      "answer": "teleología",
+      "item_key": "a3c099e86c07ee3dc62cc7e1a00845854d93d823"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “anacronismo”?",
+      "options": [
+        "Edad Media",
+        "General",
+        "Primera Guerra Mundial",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "c58f1cc8f22da7103b74786fd8e7808868270f14"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "adjacent": 2
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-08.json"
+  }
+}

@@ -1,0 +1,669 @@
+{
+  "date": "2026-12-08",
+  "lang": "en",
+  "level": "A1",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": null
+    },
+    "culture": {
+      "text": null,
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-08",
+    "level": "A1",
+    "word": {
+      "text": "teacher",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈtiːtʃər/",
+      "meaning": "a person whose job is to teach",
+      "meaning_fr": "professeur",
+      "example": "Our teacher is very kind.",
+      "anki_answer": "professeur",
+      "tags": [
+        "education"
+      ],
+      "key": "ae34bcee08e0dc85d0e1373cd6e5b8d23b4b844d",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈtiːt͡ʃə/",
+        "definitions": [
+          "A person who teaches, especially one employed in a school.",
+          "The index finger; the forefinger.",
+          "An indication; a lesson.",
+          "The second highest office in the Aaronic priesthood, held by priesthood holders of at least the age of 14."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/teacher-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A person who <a rel=\"mw:WikiLink\" href=\"/wiki/teach\" title=\"teach\">teaches</a>, especially one employed in a <a rel=\"mw:WikiLink\" href=\"/wiki/school\" title=\"school\">school</a>; preceptor.",
+          "The <a rel=\"mw:WikiLink\" href=\"/wiki/index_finger\" title=\"index finger\">index finger</a>; the <a rel=\"mw:WikiLink\" href=\"/wiki/forefinger\" title=\"forefinger\">forefinger</a>.",
+          "An <a rel=\"mw:WikiLink\" href=\"/wiki/indication\" title=\"indication\">indication</a>; a <a rel=\"mw:WikiLink\" href=\"/wiki/lesson\" title=\"lesson\">lesson</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> The second highest office in the <a rel=\"mw:WikiLink/Interwiki\" href=\"https://en.wikipedia.org/wiki/Aaronic%20priesthood\" title=\"w:Aaronic priesthood\" class=\"extiw\">Aaronic priesthood</a>, held by priesthood holders of at least the age of 14."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "thank you very much",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "a strong way to say thanks",
+      "meaning_fr": "merci beaucoup",
+      "example": "Thank you very much for your help.",
+      "anki_answer": "merci beaucoup",
+      "tags": [
+        "polite"
+      ],
+      "key": "e49308a930fa511122f227ca6dd4c271122d558c",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"use-with-mention\" about=\"#mwt6\" typeof=\"mw:Transclusion\">Said to express greater gratitude than would be conveyed by <i class=\"Latn mention\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/thank_you#English\" title=\"thank you\">thank you</a></i>.</span>",
+          "<span class=\"usage-label-sense\" about=\"#mwt8\" typeof=\"mw:Transclusion\"></span> <span class=\"use-with-mention\" about=\"#mwt9\" typeof=\"mw:Transclusion\">Expressing indignation that anyone could doubt the preceding statement</span>; <a rel=\"mw:WikiLink\" href=\"/wiki/thanks_a_lot\" title=\"thanks a lot\">thanks a lot</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "year",
+      "aliases": [
+        "year",
+        "years"
+      ],
+      "level": "A1",
+      "meaning": "a period of twelve months",
+      "meaning_fr": "année",
+      "period": "General",
+      "theme": "Society",
+      "example": "The treaty lasted only one year.",
+      "tags": [
+        "time"
+      ],
+      "key": "2e86717f62a0f30e8039b476028365ed37fc7aa0",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "ae34bcee08e0dc85d0e1373cd6e5b8d23b4b844d",
+      "kind": "word",
+      "level": "A1",
+      "text": "teacher",
+      "meaning": "a person whose job is to teach",
+      "meaning_fr": "professeur",
+      "example": "Our teacher is very kind.",
+      "phonetic": "/ˈtiːtʃər/",
+      "anki_answer": "professeur",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "key": "e49308a930fa511122f227ca6dd4c271122d558c",
+      "kind": "expression",
+      "level": "A1",
+      "text": "thank you very much",
+      "meaning": "a strong way to say thanks",
+      "meaning_fr": "merci beaucoup",
+      "example": "Thank you very much for your help.",
+      "phonetic": "",
+      "anki_answer": "merci beaucoup",
+      "tags": [
+        "polite"
+      ]
+    },
+    {
+      "key": "2e86717f62a0f30e8039b476028365ed37fc7aa0",
+      "kind": "history",
+      "level": "A1",
+      "text": "year",
+      "meaning": "a period of twelve months",
+      "meaning_fr": "année",
+      "example": "The treaty lasted only one year.",
+      "phonetic": "",
+      "anki_answer": "année",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "bf2cf0edcb7725a5b1f120677ef3aaeeba425308",
+      "kind": "word",
+      "level": "A2",
+      "text": "share",
+      "meaning": "give part of something to others",
+      "meaning_fr": "partager",
+      "example": "They share the cake.",
+      "phonetic": "/ʃer/",
+      "anki_answer": "partager",
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "key": "c5a77efe460dd5d5b5936229a90a1d46bca9ecf3",
+      "kind": "expression",
+      "level": "A2",
+      "text": "put on",
+      "meaning": "wear clothing",
+      "meaning_fr": "enfiler, mettre",
+      "example": "Put on your coat, it is cold.",
+      "phonetic": "",
+      "anki_answer": "mettre, vêtement",
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "key": "9ee8b30d464c92089b00dd0dd3cee29ae4a83b3a",
+      "kind": "history",
+      "level": "A2",
+      "text": "treaty",
+      "meaning": "a formal agreement between countries",
+      "meaning_fr": "traité",
+      "example": "They signed a treaty after the war.",
+      "phonetic": "",
+      "anki_answer": "traité",
+      "tags": [
+        "diplomacy"
+      ]
+    },
+    {
+      "key": "20e8cb1cf79d40d94932d1ea6e96a18921137075",
+      "kind": "word",
+      "level": "B1",
+      "text": "ancient",
+      "meaning": "from a very long time ago",
+      "meaning_fr": "ancien",
+      "example": "The museum has ancient coins.",
+      "phonetic": "/ˈeɪnʃənt/",
+      "anki_answer": "ancien",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "key": "b242a1f49b30d9fe5d7d1a5f0d40804d6e126ca8",
+      "kind": "expression",
+      "level": "B1",
+      "text": "take advantage of",
+      "meaning": "use an opportunity",
+      "meaning_fr": "profiter de",
+      "example": "Take advantage of the good weather.",
+      "phonetic": "",
+      "anki_answer": "profiter",
+      "tags": [
+        "opportunity"
+      ]
+    },
+    {
+      "key": "b1c9dab9dd1f873a13e5dad4f304d987b24cb78d",
+      "kind": "history",
+      "level": "B1",
+      "text": "harvest",
+      "meaning": "the gathering of crops",
+      "meaning_fr": "récolte",
+      "example": "The harvest failed after the drought.",
+      "phonetic": "",
+      "anki_answer": "récolte",
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "key": "ec1905290779e0d9a268c468836c53ebf16e8450",
+      "kind": "word",
+      "level": "B2",
+      "text": "evidence",
+      "meaning": "facts showing whether something is true",
+      "meaning_fr": "preuve",
+      "example": "There is little evidence for that claim.",
+      "phonetic": "/ˈevɪdəns/",
+      "anki_answer": "preuve",
+      "tags": [
+        "reasoning"
+      ]
+    },
+    {
+      "key": "690fca92c33b1d4023880df29b6b7c3b40421d1a",
+      "kind": "expression",
+      "level": "B2",
+      "text": "read between the lines",
+      "meaning": "understand a hidden meaning",
+      "meaning_fr": "lire entre les lignes",
+      "example": "You need to read between the lines in his report.",
+      "phonetic": "",
+      "anki_answer": "lire entre lignes",
+      "tags": [
+        "understanding"
+      ]
+    },
+    {
+      "key": "bfd72b7ff0022b35e0df86d566ed3ceca9d834c1",
+      "kind": "history",
+      "level": "B2",
+      "text": "industrialization",
+      "meaning": "the change from farming and crafts to factory production",
+      "meaning_fr": "industrialisation",
+      "example": "Industrialization transformed cities.",
+      "phonetic": "",
+      "anki_answer": "industrialisation",
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "key": "f56ab01d3364c86aace09dd0c9fc9aad816cf8ec",
+      "kind": "word",
+      "level": "C1",
+      "text": "ambiguity",
+      "meaning": "the quality of having more than one meaning",
+      "meaning_fr": "ambiguïté",
+      "example": "The wording leaves room for ambiguity.",
+      "phonetic": "/ˌæmbɪˈɡjuːəti/",
+      "anki_answer": "ambiguïté",
+      "tags": [
+        "language"
+      ]
+    },
+    {
+      "key": "112597fab7c0ad7c31414cc64af827a3621fdfed",
+      "kind": "expression",
+      "level": "C1",
+      "text": "jump on the bandwagon",
+      "meaning": "join a popular trend",
+      "meaning_fr": "sauter sur la bandwagon, suivre la mode",
+      "example": "Many firms jumped on the bandwagon.",
+      "phonetic": "",
+      "anki_answer": "suivre mode",
+      "tags": [
+        "trends"
+      ]
+    },
+    {
+      "key": "395b41ad358b9db3e13cc35e15aea1a1fb4c7be1",
+      "kind": "history",
+      "level": "C1",
+      "text": "suffragette",
+      "meaning": "a woman campaigning for the right to vote",
+      "meaning_fr": "suffragette",
+      "example": "The suffragette marched through London.",
+      "phonetic": "",
+      "anki_answer": "suffragette",
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "key": "ee4a0943284fd7bbb14587760848692bdc918624",
+      "kind": "word",
+      "level": "C2",
+      "text": "lacuna",
+      "meaning": "a gap or missing part",
+      "meaning_fr": "lacune",
+      "example": "There is a lacuna in the argument.",
+      "phonetic": "/ləˈkjuːnə/",
+      "anki_answer": "lacune",
+      "tags": [
+        "reasoning"
+      ]
+    },
+    {
+      "key": "7f39de8bf55a2577a23c7184013017f328eb1c95",
+      "kind": "expression",
+      "level": "C2",
+      "text": "an albatross around your neck",
+      "meaning": "a lasting burden or handicap",
+      "meaning_fr": "un poids énorme",
+      "example": "The loan became an albatross around his neck.",
+      "phonetic": "",
+      "anki_answer": "poids, fardeau",
+      "tags": [
+        "burden"
+      ]
+    },
+    {
+      "key": "11e728a5bb166447740bf88ad5ea07ff16d8269f",
+      "kind": "history",
+      "level": "C2",
+      "text": "periodization",
+      "meaning": "the division of history into named periods",
+      "meaning_fr": "périodisation",
+      "example": "Marxist periodization influenced the curriculum.",
+      "phonetic": "",
+      "anki_answer": "périodisation",
+      "tags": [
+        "science"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “teacher” mean?",
+      "options": [
+        "ambiguïté",
+        "ancien",
+        "lacune",
+        "partager"
+      ],
+      "answer": "professeur",
+      "item_key": "ae34bcee08e0dc85d0e1373cd6e5b8d23b4b844d"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ you very much",
+      "options": [
+        "advantage",
+        "albatross",
+        "around",
+        "bandwagon"
+      ],
+      "answer": "thank",
+      "item_key": "e49308a930fa511122f227ca6dd4c271122d558c"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “year” belong to?",
+      "options": [
+        "19th century",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "2e86717f62a0f30e8039b476028365ed37fc7aa0"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “share” mean?",
+      "options": [
+        "ambiguïté",
+        "ancien",
+        "lacune",
+        "partager"
+      ],
+      "answer": "partager",
+      "item_key": "bf2cf0edcb7725a5b1f120677ef3aaeeba425308"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: ____ on",
+      "options": [
+        "advantage",
+        "albatross",
+        "around",
+        "bandwagon"
+      ],
+      "answer": "put",
+      "item_key": "c5a77efe460dd5d5b5936229a90a1d46bca9ecf3"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “treaty” belong to?",
+      "options": [
+        "19th century",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "9ee8b30d464c92089b00dd0dd3cee29ae4a83b3a"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “ancient” mean?",
+      "options": [
+        "ambiguïté",
+        "ancien",
+        "lacune",
+        "partager"
+      ],
+      "answer": "ancien",
+      "item_key": "20e8cb1cf79d40d94932d1ea6e96a18921137075"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: take ____ of",
+      "options": [
+        "advantage",
+        "albatross",
+        "around",
+        "bandwagon"
+      ],
+      "answer": "advantage",
+      "item_key": "b242a1f49b30d9fe5d7d1a5f0d40804d6e126ca8"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “harvest” belong to?",
+      "options": [
+        "19th century",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "b1c9dab9dd1f873a13e5dad4f304d987b24cb78d"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “evidence” mean?",
+      "options": [
+        "ambiguïté",
+        "ancien",
+        "lacune",
+        "partager"
+      ],
+      "answer": "preuve",
+      "item_key": "ec1905290779e0d9a268c468836c53ebf16e8450"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: read ____ the lines",
+      "options": [
+        "advantage",
+        "albatross",
+        "around",
+        "bandwagon"
+      ],
+      "answer": "between",
+      "item_key": "690fca92c33b1d4023880df29b6b7c3b40421d1a"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “industrialization” belong to?",
+      "options": [
+        "19th century",
+        "General"
+      ],
+      "answer": "19th century",
+      "item_key": "bfd72b7ff0022b35e0df86d566ed3ceca9d834c1"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “ambiguity” mean?",
+      "options": [
+        "ambiguïté",
+        "ancien",
+        "lacune",
+        "partager"
+      ],
+      "answer": "ambiguïté",
+      "item_key": "f56ab01d3364c86aace09dd0c9fc9aad816cf8ec"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: jump on the ____",
+      "options": [
+        "advantage",
+        "albatross",
+        "around",
+        "bandwagon"
+      ],
+      "answer": "bandwagon",
+      "item_key": "112597fab7c0ad7c31414cc64af827a3621fdfed"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “suffragette” belong to?",
+      "options": [
+        "19th century",
+        "General"
+      ],
+      "answer": "19th century",
+      "item_key": "395b41ad358b9db3e13cc35e15aea1a1fb4c7be1"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “lacuna” mean?",
+      "options": [
+        "ambiguïté",
+        "ancien",
+        "lacune",
+        "partager"
+      ],
+      "answer": "lacune",
+      "item_key": "ee4a0943284fd7bbb14587760848692bdc918624"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: an ____ around your neck",
+      "options": [
+        "advantage",
+        "albatross",
+        "around",
+        "bandwagon"
+      ],
+      "answer": "albatross",
+      "item_key": "7f39de8bf55a2577a23c7184013017f328eb1c95"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “periodization” belong to?",
+      "options": [
+        "19th century",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "11e728a5bb166447740bf88ad5ea07ff16d8269f"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 0,
+    "total": 6,
+    "origins": {},
+    "source_count": 0,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-08.json"
+  }
+}
