@@ -1,0 +1,349 @@
+{
+  "A1": {
+    "date": "2026-12-09",
+    "level": "A1",
+    "word": {
+      "text": "rápido",
+      "level": "A1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈrapido/",
+      "meaning": "que se mueve o ocurre deprisa",
+      "meaning_fr": "rapide",
+      "example": "Dimos un paseo rápido.",
+      "anki_answer": "rápido",
+      "tags": [
+        "velocidad"
+      ],
+      "key": "f336097c1ec6033accdb1d5a5080759ec99fa0f3",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "ir a casa",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "volver al lugar donde se vive",
+      "meaning_fr": "rentrer à la maison",
+      "example": "Vamos a casa a las cinco.",
+      "anki_answer": "ir a casa",
+      "tags": [
+        "hogar"
+      ],
+      "key": "9628cc003e681b3772276c9914aa0084c1114dde",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "oro",
+      "aliases": [
+        "oro",
+        "áureo"
+      ],
+      "level": "A1",
+      "meaning": "un metal precioso amarillo",
+      "meaning_fr": "or",
+      "period": "Antigüedad",
+      "theme": "Economía",
+      "example": "Encontraron oro en el río.",
+      "tags": [
+        "economía"
+      ],
+      "key": "3d1d0f6d9be3d96d5f06d2e36ae824947a396d7d",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-09",
+    "level": "A2",
+    "word": {
+      "text": "escudo",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/esˈkuðo/",
+      "meaning": "un objeto para protegerse de un ataque",
+      "meaning_fr": "bouclier",
+      "example": "El caballero llevaba un escudo.",
+      "anki_answer": "escudo",
+      "tags": [
+        "protección"
+      ],
+      "key": "ce1557db8c1cf92f71f7d1299d3e86d690fb1a3f",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "tener razón",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "estar en lo cierto",
+      "meaning_fr": "avoir raison",
+      "example": "Tienes razón, el tren sale a las tres.",
+      "anki_answer": "tener razón",
+      "tags": [
+        "opinión"
+      ],
+      "key": "4862d084e8c50eff621da8cfd45c0988d05bc7cd",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "ciudad",
+      "aliases": [
+        "ciudad",
+        "ciudades"
+      ],
+      "level": "A2",
+      "meaning": "un lugar grande con muchas personas",
+      "meaning_fr": "ville",
+      "period": "General",
+      "theme": "Sociedad",
+      "example": "La ciudad amurallada resistió el sitio.",
+      "tags": [
+        "lugares"
+      ],
+      "key": "4ec04da8d07d795a636e9acf33d710a3c85a0254",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-09",
+    "level": "B1",
+    "word": {
+      "text": "cosecha",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/koˈseθa/",
+      "meaning": "la recogida de cultivos",
+      "meaning_fr": "récolte",
+      "example": "La cosecha fracasó tras la sequía.",
+      "anki_answer": "cosecha",
+      "tags": [
+        "economía"
+      ],
+      "key": "954d87509dbcc6c6bf9637f2bb34366a18d324de",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "poner en marcha",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "iniciar una actividad",
+      "meaning_fr": "mettre en route",
+      "example": "Pusieron en marcha un taller.",
+      "anki_answer": "poner en marcha",
+      "tags": [
+        "inicio"
+      ],
+      "key": "7291bfdf4d9af83525ef14847d4e477965f9e426",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "batalla",
+      "aliases": [
+        "batalla",
+        "batallas"
+      ],
+      "level": "B1",
+      "meaning": "un combate entre dos ejércitos",
+      "meaning_fr": "bataille",
+      "period": "General",
+      "theme": "Guerra",
+      "example": "La batalla empezó al amanecer.",
+      "tags": [
+        "guerra"
+      ],
+      "key": "66809f4f5e59168b7a1e792346579a204386bfff",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-09",
+    "level": "B2",
+    "word": {
+      "text": "excavación",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ekskaβaˈθjon/",
+      "meaning": "la acción de desenterrar restos antiguos",
+      "meaning_fr": "fouille",
+      "example": "La excavación reveló un templo.",
+      "anki_answer": "excavación",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "68160228f0368ea15663f354abe39d2936c2198b",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "cerrar un acuerdo",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "finalizar un convenio",
+      "meaning_fr": "conclure un accord",
+      "example": "Cerraron un acuerdo comercial.",
+      "anki_answer": "cerrar un acuerdo",
+      "tags": [
+        "acuerdos"
+      ],
+      "key": "06675cc17ce02a88c50912c06e2e78d5c6e94b0c",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "sufragio",
+      "aliases": [
+        "sufragio",
+        "sufragios"
+      ],
+      "level": "B2",
+      "meaning": "el derecho a votar",
+      "meaning_fr": "suffrage",
+      "period": "Siglo XIX",
+      "theme": "Política",
+      "example": "El sufragio universal fue una conquista.",
+      "tags": [
+        "política"
+      ],
+      "key": "d03062a4d77b25ba16bcf54767769fc4ee582b36",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-09",
+    "level": "C1",
+    "word": {
+      "text": "vasallo",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/baˈsaʝo/",
+      "meaning": "un poseedor de tierras que debe servicio a un señor",
+      "meaning_fr": "vassal",
+      "example": "Cada vasallo debía servicio militar.",
+      "anki_answer": "vasallo",
+      "tags": [
+        "política"
+      ],
+      "key": "69b257262be083bfa7111aa9e0a29684e4b5cf04",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "interpretar el silencio",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "dar sentido a una ausencia de información",
+      "meaning_fr": "interpréter le silence",
+      "example": "Interpretaron el silencio del archivo.",
+      "anki_answer": "interpretar el silencio",
+      "tags": [
+        "historia"
+      ],
+      "key": "495fe574528141c04f863287e9e7f843373bcc5f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "neutralidad",
+      "aliases": [
+        "neutralidad"
+      ],
+      "level": "C1",
+      "meaning": "la postura de no participar en un conflicto",
+      "meaning_fr": "neutralité",
+      "period": "Primera Guerra Mundial",
+      "theme": "Política",
+      "example": "El país declaró su neutralidad.",
+      "tags": [
+        "política"
+      ],
+      "key": "b911cf63aae2f13567e347527f1a39e963261bd0",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-09",
+    "level": "C2",
+    "word": {
+      "text": "hermenéutica",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/eɾmeˈneutika/",
+      "meaning": "el arte de interpretar textos",
+      "meaning_fr": "herméneutique",
+      "example": "La hermenéutica ayudó a leer el documento.",
+      "anki_answer": "hermenéutica",
+      "tags": [
+        "cultura"
+      ],
+      "key": "1f3e7e751d51de2f365b6e5ad0648f8d4dde2d45",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "reinterpretar el metarrelato",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "volver a explicar una narrativa global",
+      "meaning_fr": "réinterpréter le méta-récit",
+      "example": "Reinterpretaron el metarrelato nacional.",
+      "anki_answer": "reinterpretar el metarrelato",
+      "tags": [
+        "cultura"
+      ],
+      "key": "184a29404856de477a10ee51c4525cd792bb55df",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "periodización",
+      "aliases": [
+        "periodización",
+        "periodizacion"
+      ],
+      "level": "C2",
+      "meaning": "la división de la historia en períodos nombrados",
+      "meaning_fr": "périodisation",
+      "period": "General",
+      "theme": "Ciencia",
+      "example": "La periodización marxista influyó en la escuela.",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "5af1f62f3d51b896ce477bd18bb414fd1745c0b4",
+      "kind": "history"
+    }
+  }
+}

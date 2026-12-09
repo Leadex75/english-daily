@@ -1,0 +1,915 @@
+{
+  "date": "2026-12-09",
+  "lang": "en",
+  "level": "C1",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 31,
+        "title": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
+        "source": "The Guardian - World news",
+        "source_id": "guardian_world",
+        "category": "news",
+        "url": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
+        "published_at": "2026-12-09T16:00:02",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 571,
+        "duration_sec": null,
+        "body_text": "A 10-tonne elephant that died 2.6m years ago was carved up by early humans, researchers have discovered, in what they believe to be the oldest known case of elephant butchery.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "01a3914153e7d443f8505f0fe7b75a8f4f135fd6",
+        "summary": "Carved-up remains found with tooth marks from wild carnivores, suggesting humans competed for the carcass A 10-tonne elephant that died 2.6m years ago was carved up by early humans, researchers have discovered, in what they believe to be the oldest known case of elephant butchery. The remains of the elephant, discovered at a site in Ethiopia , showed both cut marks from stone tools as well as tooth marks from animals, revealing early humans competed with wild carnivores for the carcass, experts said.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia — The Guardian - World news",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/world/rss",
+        "reading_time_min": 3
+      },
+      "audio": {
+        "id": 7,
+        "title": "Nvidia Chip Smuggling, SCOTUS Third Country Deportations, Fed Interest Rates",
+        "source": "NPR Up First",
+        "source_id": "npr_up_first",
+        "category": "news",
+        "url": "https://www.npr.org/2026/12/09/nx-s1-6070438/nvidia-chip-smuggling-scotus-third-country-deportations-fed-interest-rates",
+        "published_at": "2026-12-09T10:34:10",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 79,
+        "duration_sec": 746,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/734bb436-3bf7-43ee-8e97-1bcac55fcc59/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_cF9mX3NraXA9aSAg_cba0936c22a2c6fe86ab081750bd8e97_12014687.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=734bb436-3bf7-43ee-8e97-1bcac55fcc59&feed=HMwRVgVt&t=podcast&e=nx-s1-6070438&p=510318&d=746&size=11950333&hash_redirect=1&x-total-bytes=12014687&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_342__000da3b2fcf6b46dd47856ce3ca248fee289e9e0",
+        "description": "A new federal indictment alleges that a Chinese businessman worked with Megaspeed, the company at the center of the Nvidia scandal, to smuggle advanced AI chips into China. The Supreme Court hears arguments over the Trump administration’s policy of deporting migrants to third countries and what legal protections those migrants have against persecution and torture. The Federal Reserve is expected to raise interest rates today to combat persistent inflation, putting additional financial pressure on Americans carrying credit card debt.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "37eb000854da50d121b3595d3f4317af2dda08cf",
+        "summary": "A new federal indictment alleges that a Chinese businessman worked with Megaspeed, the company at the center of the Nvidia scandal, to smuggle advanced AI chips into China. The Supreme Court hears arguments over the Trump administration’s policy of deporting migrants to third countries and what legal protections those migrants have against persecution and torture. The Federal Reserve is expected to raise interest rates today to combat persistent inflation, putting additional financial pressure on Americans carrying credit card debt.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Nvidia Chip Smuggling, SCOTUS Third Country Deportations, Fed Interest Rates — NPR Up First",
+        "duration_formatted": "12:26",
+        "source_url": "https://feeds.npr.org/510318/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": {
+        "id": 53,
+        "title": "Italy strikes deal with Nasa to build first home for humans on the moon",
+        "source": "The Guardian - Science",
+        "source_id": "guardian_science",
+        "category": "culture",
+        "url": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
+        "published_at": "2026-12-09T17:07:20",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 418,
+        "duration_sec": null,
+        "body_text": "Italy has struck a deal with the US to build the first home for humans on the moon – a move the Italian prime minister, Giorgia Meloni, hailed as a “significant achievement”.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "fd61243047bbde2849297b04b4e8f1e2bcfe7fa9",
+        "summary": "Giorgia Meloni calls agreement to develop pressurised habitat for astronauts ‘significant achievement’ Italy has struck a deal with the US to build the first home for humans on the moon – a move the Italian prime minister, Giorgia Meloni, hailed as a “significant achievement”. The deal between the Italian space agency and Nasa to develop a pressurised habitat on the lunar surface is the first big partnership agreement made by the US space agency since announcing plans earlier this year to build a permanent base on the moon by 2032 as part of an expansion of its Artemis programme.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Italy strikes deal with Nasa to build first home for humans on the moon — The Guardian - Science",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/science/rss",
+        "reading_time_min": 3
+      },
+      "audio": {
+        "id": 1007348994,
+        "title": "Poems Every Child Should Know - True Royalty; Playing Robinson Crusoe; My Shadow; Little White Lily",
+        "source": "LibriVox (culture)",
+        "source_id": "librivox_culture",
+        "category": "culture",
+        "url": "https://librivox.org/poems-every-child-should-know-edited-by-mary-e-burt/",
+        "published_at": "2026-12-07T16:41:38",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 48,
+        "duration_sec": 320,
+        "body_text": null,
+        "audio_url": "https://www.archive.org/download/poems_every_child_should_know_librivox/poems_every_child_03_burt_64kb.mp3",
+        "description": "Poems Every Child Should Know by , . This anthology of poetry, published in 1904, contains such favorites as The Raven, My Shadow, and The Village Blacksmith, as well as many lovely poems that may be unfamiliar. Most of the poems in this collection are short enough for children to memorize.",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "d580baf099b4856e6b3d4aac25c3880aaf621a55",
+        "summary": "Poems Every Child Should Know by , . This anthology of poetry, published in 1904, contains such favorites as The Raven, My Shadow, and The Village Blacksmith, as well as many lovely poems that may be unfamiliar. Most of the poems in this collection are short enough for children to memorize.",
+        "origin": "reserve",
+        "badges": [
+          "Reserve · LibriVox (culture)"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Poems Every Child Should Know - True Royalty; Playing Robinson Crusoe; My Shadow; Little White Lily — LibriVox (culture)",
+        "duration_formatted": "5:20",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": {
+        "id": 61,
+        "title": "How communism changed the world – and why its story isn't over",
+        "source": "HistoryExtra podcast",
+        "source_id": "historyextra",
+        "category": "history",
+        "url": "",
+        "published_at": "2026-12-09T00:00:00",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 215,
+        "duration_sec": 2940,
+        "body_text": null,
+        "audio_url": "https://dcs-cached.megaphone.fm/NSR3984053935.mp3?key=adc1921efea916544e18f0ef7f2c950f&request_event_id=42dbe12c-ce23-40da-84e4-8f4a8d9bf758&session_id=42dbe12c-ce23-40da-84e4-8f4a8d9bf758&timetoken=1796848971_E4040D7543202AAF291ED5635E32419F",
+        "description": "Communism is popularly associated with Karl Marx, the Russian Revolution and the People’s Republic of China. But what if its roots stretch back to prehistoric hunter-gatherers? Danny Bird speaks to journalist and author Paul Mason about his book Reds: A Global History of Communism, tracing communism from the French Revolution and the Paris Commune to Lenin’s seizure of power and the global struggle against imperialism. ----- GO BEYOND THE PODCAST Frank Dikötter unpicks the heroic myth of the plucky Chinese Communist Party's rise to power in this episode of the HistoryExtra podcast: https://bit.ly/4zvtkTk ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "a14a2964af3d21620543c2eca06986eecb561daf",
+        "summary": "Communism is popularly associated with Karl Marx, the Russian Revolution and the People’s Republic of China. But what if its roots stretch back to prehistoric hunter-gatherers? Danny Bird speaks to journalist and author Paul Mason about his book Reds: A Global History of Communism, tracing communism from the French Revolution and the Paris Commune to Lenin’s seizure of power and the global struggle against imperialism. ----- GO BEYOND THE PODCAST Frank Dikötter unpicks the heroic myth of the plucky Chinese Communist Party's rise to power in this episode of the HistoryExtra podcast: https://bit.ly/4zvtkTk ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "origin": "fresh",
+        "badges": [
+          "Outside preferred window"
+        ],
+        "periods": [
+          "General"
+        ],
+        "themes": [
+          "Culture",
+          "Revolution",
+          "Society"
+        ],
+        "history_terms": [
+          {
+            "text": "story",
+            "aliases": [
+              "story",
+              "tales"
+            ],
+            "level": "A1",
+            "meaning": "an account of past events",
+            "meaning_fr": "histoire, récit",
+            "period": "General",
+            "theme": "Culture",
+            "example": "She told us a story about the past.",
+            "tags": [
+              "culture"
+            ]
+          },
+          {
+            "text": "revolution",
+            "aliases": [
+              "revolution",
+              "revolt"
+            ],
+            "level": "A2",
+            "meaning": "a major change in government or society",
+            "meaning_fr": "révolution",
+            "period": "General",
+            "theme": "Revolution",
+            "example": "The revolution changed the country.",
+            "tags": [
+              "politics"
+            ]
+          },
+          {
+            "text": "home",
+            "aliases": [
+              "home",
+              "homes"
+            ],
+            "level": "A1",
+            "meaning": "the place where a person lives",
+            "meaning_fr": "foyer",
+            "period": "General",
+            "theme": "Society",
+            "example": "Families returned home after the war.",
+            "tags": [
+              "daily"
+            ]
+          },
+          {
+            "text": "book",
+            "aliases": [
+              "book",
+              "books"
+            ],
+            "level": "A1",
+            "meaning": "a written work with pages",
+            "meaning_fr": "livre",
+            "period": "General",
+            "theme": "Culture",
+            "example": "The book describes ancient Rome.",
+            "tags": [
+              "culture"
+            ]
+          }
+        ],
+        "alt_text": "How communism changed the world – and why its story isn't over — HistoryExtra podcast",
+        "duration_formatted": "49:00",
+        "source_url": "https://feeds.megaphone.fm/GLT5697813216",
+        "reading_time_min": 0
+      }
+    }
+  },
+  "phrase": {
+    "date": "2026-12-09",
+    "level": "C1",
+    "word": {
+      "text": "subtle",
+      "level": "C1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈsʌtl/",
+      "meaning": "not obvious, but still important",
+      "meaning_fr": "subtil",
+      "example": "There is a subtle difference in meaning.",
+      "anki_answer": "subtil",
+      "tags": [
+        "detail"
+      ],
+      "key": "8128c11168ce3aa69c79c8e6e88257dee4dc5bf1",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈsʌt(ə)l/",
+        "definitions": [
+          "Hard to grasp; not obvious or easily understood; barely noticeable.",
+          "(of a thing) Cleverly contrived.",
+          "(of a person or animal) Cunning, skillful.",
+          "Insidious."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/subtle-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"use-with-mention\" about=\"#mwt48\" typeof=\"mw:Transclusion\">Senses relating to <a rel=\"mw:WikiLink\" href=\"/wiki/tangible#Adjective\" title=\"tangible\">tangible</a> <a rel=\"mw:WikiLink\" href=\"/wiki/thing#English\" title=\"thing\">things</a>.</span>\n<ol><li>Of an <a rel=\"mw:WikiLink\" href=\"/wiki/action#Noun\" title=\"action\">action</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/movement\" title=\"movement\">movement</a>: very <a rel=\"mw:WikiLink\" href=\"/wiki/delicate#Adjective\" title=\"delicate\">delicate</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/slight#Adjective\" title=\"slight\">slight</a>, and thus <a rel=\"mw:WikiLink\" href=\"/wiki/barely\" title=\"barely\">barely</a> <a rel=\"mw:WikiLink\" href=\"/wiki/noticeable\" title=\"noticeable\">noticeable</a>; not <a rel=\"mw:WikiLink\" href=\"/wiki/obvious\" title=\"obvious\">obvious</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/inconspicuous\" title=\"inconspicuous\">inconspicuous</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/unintrusive\" title=\"unintrusive\">unintrusive</a>.\n</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt52\" typeof=\"mw:Transclusion\"></span> Having a delicate or <a rel=\"mw:WikiLink\" href=\"/wiki/fine#Adjective\" title=\"fine\">fine</a> <a rel=\"mw:WikiLink\" href=\"/wiki/substance#Noun\" title=\"substance\">substance</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/texture#Noun\" title=\"texture\">texture</a>; hence, <a rel=\"mw:WikiLink\" href=\"/wiki/exquisite#Adjective\" title=\"exquisite\">exquisite</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/refined#Adjective\" title=\"refined\">refined</a>.</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt53\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/slender\" title=\"slender\">Slender</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/thin#Adjective\" title=\"thin\">thin</a>.</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt54\" typeof=\"mw:Transclusion\"></span> Of a substance: <a rel=\"mw:WikiLink\" href=\"/wiki/finely\" title=\"finely\">finely</a> <a rel=\"mw:WikiLink\" href=\"/wiki/powdered#Adjective\" title=\"powdered\">powdered</a>; also, of <a rel=\"mw:WikiLink\" href=\"/wiki/particle\" title=\"particle\">particles</a> of a substance: very fine or <a rel=\"mw:WikiLink\" href=\"/wiki/small#Adjective\" title=\"small\">small</a>.</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt55\" typeof=\"mw:Transclusion\"></span> Of <a rel=\"mw:WikiLink\" href=\"/wiki/weight#Noun\" title=\"weight\">weight</a>: after the <span class=\"Latn\" lang=\"en\" about=\"#mwt56\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/tare#English\" title=\"tare\">tare</a></span><span about=\"#mwt56\"> </span><span class=\"mention-gloss-paren annotation-paren\" about=\"#mwt56\">(</span><span class=\"mention-gloss-double-quote\" about=\"#mwt56\">“</span><span class=\"mention-gloss\" about=\"#mwt56\">weight of an <a rel=\"mw:WikiLink\" href=\"/wiki/empty#Adjective\" title=\"empty\">empty</a> <a rel=\"mw:WikiLink\" href=\"/wiki/container\" title=\"container\">container</a></span><span class=\"mention-gloss-double-quote\" about=\"#mwt56\">”</span><span class=\"mention-gloss-paren annotation-paren\" about=\"#mwt56\">)</span> has been <a rel=\"mw:WikiLink\" href=\"/wiki/subtract\" title=\"subtract\">subtracted</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/net#Adjective\" title=\"net\">net</a>.",
+          "Of an <a rel=\"mw:WikiLink\" href=\"/wiki/action#Noun\" title=\"action\">action</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/movement\" title=\"movement\">movement</a>: very <a rel=\"mw:WikiLink\" href=\"/wiki/delicate#Adjective\" title=\"delicate\">delicate</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/slight#Adjective\" title=\"slight\">slight</a>, and thus <a rel=\"mw:WikiLink\" href=\"/wiki/barely\" title=\"barely\">barely</a> <a rel=\"mw:WikiLink\" href=\"/wiki/noticeable\" title=\"noticeable\">noticeable</a>; not <a rel=\"mw:WikiLink\" href=\"/wiki/obvious\" title=\"obvious\">obvious</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/inconspicuous\" title=\"inconspicuous\">inconspicuous</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/unintrusive\" title=\"unintrusive\">unintrusive</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt52\" typeof=\"mw:Transclusion\"></span> Having a delicate or <a rel=\"mw:WikiLink\" href=\"/wiki/fine#Adjective\" title=\"fine\">fine</a> <a rel=\"mw:WikiLink\" href=\"/wiki/substance#Noun\" title=\"substance\">substance</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/texture#Noun\" title=\"texture\">texture</a>; hence, <a rel=\"mw:WikiLink\" href=\"/wiki/exquisite#Adjective\" title=\"exquisite\">exquisite</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/refined#Adjective\" title=\"refined\">refined</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt53\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/slender\" title=\"slender\">Slender</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/thin#Adjective\" title=\"thin\">thin</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "keep something at bay",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "prevent something unpleasant from coming near",
+      "meaning_fr": "tenir à distance",
+      "example": "Exercise keeps illness at bay.",
+      "anki_answer": "tenir distance",
+      "tags": [
+        "prevention"
+      ],
+      "key": "1222099347826bd672ce3ce9b42a4706cd604764",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt6\" typeof=\"mw:Transclusion\"></span> Unable to come <a rel=\"mw:WikiLink\" href=\"/wiki/closer\" title=\"closer\">closer</a>; at a <a rel=\"mw:WikiLink\" href=\"/wiki/distance\" title=\"distance\">distance</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt13\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/cornered\" title=\"cornered\">Cornered</a>; unable to <a rel=\"mw:WikiLink\" href=\"/wiki/flee\" title=\"flee\">flee</a>.",
+          "<span class=\"usage-label-sense\"></span> Of an animal, especially a <a rel=\"mw:WikiLink\" href=\"/wiki/docile\" title=\"docile\">docile</a> animal in contrast to a predatory animal which would be blazoned <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/statant#English\" title=\"statant\">statant</a></span>: standing, in profile toward dexter, with all four feet on the ground."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "suzerainty",
+      "aliases": [
+        "suzerainty"
+      ],
+      "level": "C1",
+      "meaning": "the authority of a state over another",
+      "meaning_fr": "suzeraineté",
+      "period": "Middle Ages",
+      "theme": "Politics",
+      "example": "The kingdom claimed suzerainty over the duchy.",
+      "tags": [
+        "politics"
+      ],
+      "key": "48899a8fd967dbf564fcaeab67e0c895b2c0738d",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "434a87ac8832f3e2ee093fa85a3797722301dd0f",
+      "kind": "word",
+      "level": "A1",
+      "text": "quick",
+      "meaning": "moving or happening fast",
+      "meaning_fr": "rapide",
+      "example": "We took a quick walk.",
+      "phonetic": "/kwɪk/",
+      "anki_answer": "rapide",
+      "tags": [
+        "speed"
+      ]
+    },
+    {
+      "key": "5f5c90b1bcfd2d9967d92fca7af5f84a7a1a4582",
+      "kind": "expression",
+      "level": "A1",
+      "text": "feel well",
+      "meaning": "be in good health",
+      "meaning_fr": "se sentir bien",
+      "example": "I feel well today, thank you.",
+      "phonetic": "",
+      "anki_answer": "se sentir bien",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "key": "a314f0d5af713e1d8d95aa46ebe80e19bfefdc4a",
+      "kind": "history",
+      "level": "A1",
+      "text": "temple",
+      "meaning": "a building used for religious worship",
+      "meaning_fr": "temple",
+      "example": "The temple is very old.",
+      "phonetic": "",
+      "anki_answer": "temple",
+      "tags": [
+        "religion"
+      ]
+    },
+    {
+      "key": "3b5eb42fdefe777e9a8380e06ae21c85abeaf46e",
+      "kind": "word",
+      "level": "A2",
+      "text": "shield",
+      "meaning": "something used to protect against attack",
+      "meaning_fr": "bouclier",
+      "example": "The knight carried a shield.",
+      "phonetic": "/ʃiːld/",
+      "anki_answer": "bouclier",
+      "tags": [
+        "protection"
+      ]
+    },
+    {
+      "key": "99743b7a4e1a09244f47ebbbc26e57f3a9212be6",
+      "kind": "expression",
+      "level": "A2",
+      "text": "look after",
+      "meaning": "take care of someone",
+      "meaning_fr": "s'occuper de",
+      "example": "She looks after her little brother.",
+      "phonetic": "",
+      "anki_answer": "s'occuper",
+      "tags": [
+        "care"
+      ]
+    },
+    {
+      "key": "c593f9d4db19b5c8b8fa8a0325ca257b2470107b",
+      "kind": "history",
+      "level": "A2",
+      "text": "abbey",
+      "meaning": "a building where monks or nuns live",
+      "meaning_fr": "abbaye",
+      "example": "The abbey was rebuilt in stone.",
+      "phonetic": "",
+      "anki_answer": "abbaye",
+      "tags": [
+        "religion"
+      ]
+    },
+    {
+      "key": "712acbf37b95330be4a38b5602102fc8c5f1c1a5",
+      "kind": "word",
+      "level": "B1",
+      "text": "damage",
+      "meaning": "harm that makes something less useful",
+      "meaning_fr": "dégâts",
+      "example": "The storm caused a lot of damage.",
+      "phonetic": "/ˈdæmɪdʒ/",
+      "anki_answer": "dégâts",
+      "tags": [
+        "problems"
+      ]
+    },
+    {
+      "key": "c017bc0c70d441018ed44700e9ccf44d91a0bcce",
+      "kind": "expression",
+      "level": "B1",
+      "text": "make sure",
+      "meaning": "check that something is true",
+      "meaning_fr": "s'assurer que",
+      "example": "Make sure the door is locked.",
+      "phonetic": "",
+      "anki_answer": "s'assurer",
+      "tags": [
+        "checking"
+      ]
+    },
+    {
+      "key": "a6c327805a4a0c4a77ecc5b78d72c9d125c1f715",
+      "kind": "history",
+      "level": "B1",
+      "text": "colony",
+      "meaning": "a land controlled by another country",
+      "meaning_fr": "colonie",
+      "example": "The colony became independent in 1960.",
+      "phonetic": "",
+      "anki_answer": "colonie",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "4e396bf555f2f693489aa7d61c2cd75d9d9b8e2a",
+      "kind": "word",
+      "level": "B2",
+      "text": "consequence",
+      "meaning": "a result of an action",
+      "meaning_fr": "conséquence",
+      "example": "Every choice has consequences.",
+      "phonetic": "/ˈkɑːnsɪkwens/",
+      "anki_answer": "conséquence",
+      "tags": [
+        "causes"
+      ]
+    },
+    {
+      "key": "214fad96715625a27855a5c80ebc3c16e8a6d631",
+      "kind": "expression",
+      "level": "B2",
+      "text": "throw in the towel",
+      "meaning": "stop trying or give up",
+      "meaning_fr": "jeter l'éponge",
+      "example": "After three hours, we threw in the towel.",
+      "phonetic": "",
+      "anki_answer": "jeter éponge",
+      "tags": [
+        "giving up"
+      ]
+    },
+    {
+      "key": "9634d6c7047039631c2b2f7ede5e1c1c53befe73",
+      "kind": "history",
+      "level": "B2",
+      "text": "factory",
+      "meaning": "a building where goods are made",
+      "meaning_fr": "usine",
+      "example": "The factory employed hundreds of people.",
+      "phonetic": "",
+      "anki_answer": "usine",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "8128c11168ce3aa69c79c8e6e88257dee4dc5bf1",
+      "kind": "word",
+      "level": "C1",
+      "text": "subtle",
+      "meaning": "not obvious, but still important",
+      "meaning_fr": "subtil",
+      "example": "There is a subtle difference in meaning.",
+      "phonetic": "/ˈsʌtl/",
+      "anki_answer": "subtil",
+      "tags": [
+        "detail"
+      ]
+    },
+    {
+      "key": "1222099347826bd672ce3ce9b42a4706cd604764",
+      "kind": "expression",
+      "level": "C1",
+      "text": "keep something at bay",
+      "meaning": "prevent something unpleasant from coming near",
+      "meaning_fr": "tenir à distance",
+      "example": "Exercise keeps illness at bay.",
+      "phonetic": "",
+      "anki_answer": "tenir distance",
+      "tags": [
+        "prevention"
+      ]
+    },
+    {
+      "key": "48899a8fd967dbf564fcaeab67e0c895b2c0738d",
+      "kind": "history",
+      "level": "C1",
+      "text": "suzerainty",
+      "meaning": "the authority of a state over another",
+      "meaning_fr": "suzeraineté",
+      "example": "The kingdom claimed suzerainty over the duchy.",
+      "phonetic": "",
+      "anki_answer": "suzeraineté",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "3ed0a19f11d46c02b3531be435e558464c2add31",
+      "kind": "word",
+      "level": "C2",
+      "text": "obdurate",
+      "meaning": "stubbornly refusing to change",
+      "meaning_fr": "obstiné",
+      "example": "He remained obdurate despite the evidence.",
+      "phonetic": "/ˈɑːbdərət/",
+      "anki_answer": "obstiné",
+      "tags": [
+        "character"
+      ]
+    },
+    {
+      "key": "f8b466791405acac9e4806f64dc663d882f03c2f",
+      "kind": "expression",
+      "level": "C2",
+      "text": "nip something in the bud",
+      "meaning": "stop a problem early",
+      "meaning_fr": "étouffer dans l'œuf",
+      "example": "The dispute was nipped in the bud.",
+      "phonetic": "",
+      "anki_answer": "étouffer œuf",
+      "tags": [
+        "prevention"
+      ]
+    },
+    {
+      "key": "c9c38d6d214666a4287ed823d6f276dc380f15f6",
+      "kind": "history",
+      "level": "C2",
+      "text": "geopolitics",
+      "meaning": "the study of how geography affects politics and power",
+      "meaning_fr": "géopolitique",
+      "example": "Geopolitics shaped the alliance.",
+      "phonetic": "",
+      "anki_answer": "géopolitique",
+      "tags": [
+        "academic"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “quick” mean?",
+      "options": [
+        "bouclier",
+        "conséquence",
+        "dégâts",
+        "obstiné"
+      ],
+      "answer": "rapide",
+      "item_key": "434a87ac8832f3e2ee093fa85a3797722301dd0f"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: feel ____",
+      "options": [
+        "after",
+        "bay",
+        "bud",
+        "feel"
+      ],
+      "answer": "well",
+      "item_key": "5f5c90b1bcfd2d9967d92fca7af5f84a7a1a4582"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “temple” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Middle Ages"
+      ],
+      "answer": "Antiquity",
+      "item_key": "a314f0d5af713e1d8d95aa46ebe80e19bfefdc4a"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “shield” mean?",
+      "options": [
+        "bouclier",
+        "conséquence",
+        "dégâts",
+        "obstiné"
+      ],
+      "answer": "bouclier",
+      "item_key": "3b5eb42fdefe777e9a8380e06ae21c85abeaf46e"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: look ____",
+      "options": [
+        "after",
+        "bay",
+        "bud",
+        "feel"
+      ],
+      "answer": "after",
+      "item_key": "99743b7a4e1a09244f47ebbbc26e57f3a9212be6"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “abbey” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "c593f9d4db19b5c8b8fa8a0325ca257b2470107b"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “damage” mean?",
+      "options": [
+        "bouclier",
+        "conséquence",
+        "dégâts",
+        "obstiné"
+      ],
+      "answer": "dégâts",
+      "item_key": "712acbf37b95330be4a38b5602102fc8c5f1c1a5"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: make ____",
+      "options": [
+        "after",
+        "bay",
+        "bud",
+        "feel"
+      ],
+      "answer": "sure",
+      "item_key": "c017bc0c70d441018ed44700e9ccf44d91a0bcce"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “colony” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Middle Ages"
+      ],
+      "answer": "19th century",
+      "item_key": "a6c327805a4a0c4a77ecc5b78d72c9d125c1f715"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “consequence” mean?",
+      "options": [
+        "bouclier",
+        "conséquence",
+        "dégâts",
+        "obstiné"
+      ],
+      "answer": "conséquence",
+      "item_key": "4e396bf555f2f693489aa7d61c2cd75d9d9b8e2a"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: throw in the ____",
+      "options": [
+        "after",
+        "bay",
+        "bud",
+        "feel"
+      ],
+      "answer": "towel",
+      "item_key": "214fad96715625a27855a5c80ebc3c16e8a6d631"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “factory” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Middle Ages"
+      ],
+      "answer": "19th century",
+      "item_key": "9634d6c7047039631c2b2f7ede5e1c1c53befe73"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “subtle” mean?",
+      "options": [
+        "bouclier",
+        "conséquence",
+        "dégâts",
+        "obstiné"
+      ],
+      "answer": "subtil",
+      "item_key": "8128c11168ce3aa69c79c8e6e88257dee4dc5bf1"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: keep ____ at bay",
+      "options": [
+        "after",
+        "bay",
+        "bud",
+        "feel"
+      ],
+      "answer": "something",
+      "item_key": "1222099347826bd672ce3ce9b42a4706cd604764"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “suzerainty” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "48899a8fd967dbf564fcaeab67e0c895b2c0738d"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “obdurate” mean?",
+      "options": [
+        "bouclier",
+        "conséquence",
+        "dégâts",
+        "obstiné"
+      ],
+      "answer": "obstiné",
+      "item_key": "3ed0a19f11d46c02b3531be435e558464c2add31"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: nip ____ in the bud",
+      "options": [
+        "after",
+        "bay",
+        "bud",
+        "feel"
+      ],
+      "answer": "something",
+      "item_key": "f8b466791405acac9e4806f64dc663d882f03c2f"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “geopolitics” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Cold War",
+        "Middle Ages"
+      ],
+      "answer": "Cold War",
+      "item_key": "c9c38d6d214666a4287ed823d6f276dc380f15f6"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 5,
+    "total": 6,
+    "origins": {
+      "reserve": 1,
+      "fresh": 4
+    },
+    "source_count": 5,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [
+      "General"
+    ],
+    "history_themes": [
+      "Culture",
+      "Revolution",
+      "Society"
+    ],
+    "search_path": "./data/en/search/2026-12-09.json"
+  }
+}

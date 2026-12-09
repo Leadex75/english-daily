@@ -1,0 +1,51 @@
+{
+  "guid_hash": "bfb51ea454b9174e3d772697b452437307abdcf9",
+  "source_id": "librivox_history",
+  "kind": "audio",
+  "category": "history",
+  "title": "My Mark Twain - Chapter 2",
+  "url": "https://librivox.org/my-mark-twain-by-william-dean-howells/",
+  "summary": "My Mark Twain by . William Dean Howells (1837-1920) became fast friends with Mark Twain from the moment in 1869 when Twain strode into the office of The Atlantic Monthly in Boston to thank Howell, then its assistant editor, for his favorable review of Innocents Abroad. When Howells became editor a few years later, The Atlantic Monthly began serializing many of Twain's works, among them his non-fic",
+  "published_at": "2026-12-09T18:43:12",
+  "added_at": "2026-12-09T18:43:12",
+  "body_text": null,
+  "word_count": 140,
+  "duration_sec": 416,
+  "audio_remote_url": "https://www.archive.org/download/my_mark_twain_librivox/my_mark_twain_02_howells_64kb.mp3",
+  "score": 0.6893,
+  "fk_grade": 13.334,
+  "avg_sentence_len": 23.333,
+  "rare_word_ratio": 0.1143,
+  "level": "C1",
+  "level_method": "computed",
+  "license": "public_domain",
+  "attribution": "LibriVox (public domain recording)",
+  "origin": "reserve",
+  "lang": "en",
+  "periods": [
+    "General"
+  ],
+  "themes": [
+    "Society"
+  ],
+  "history_terms": [
+    {
+      "text": "year",
+      "aliases": [
+        "year",
+        "years"
+      ],
+      "level": "A1",
+      "meaning": "a period of twelve months",
+      "meaning_fr": "année",
+      "period": "General",
+      "theme": "Society",
+      "example": "The treaty lasted only one year.",
+      "tags": [
+        "time"
+      ]
+    }
+  ],
+  "transcript_url": null,
+  "transcript_text": null
+}

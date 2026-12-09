@@ -1,0 +1,758 @@
+{
+  "date": "2026-12-09",
+  "lang": "es",
+  "level": "B2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 1899962788,
+        "title": "\"Lo que documento es amor\": las imágenes que reflejan las lecciones de vida que aprendió el fotógrafo de guerra Giles Duley tras perder las piernas en Afganistán",
+        "source": "BBC Mundo (texto)",
+        "source_id": "es_bbc_mundo_text",
+        "category": "news",
+        "url": "https://www.bbc.com/mundo/articles/c5j9mwpdwmzzo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T11:35:12",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 2765,
+        "duration_sec": null,
+        "body_text": "\"Lo que documento es amor\": las imágenes que reflejan las lecciones de vida que aprendió el fotógrafo de guerra Giles Duley tras perder las piernas en Afganistán - Autor, Alejandra Martins - Título del autor, BBC News Mundo - Fecha de publicación - Tiempo de lectura: 14 min Pequeños actos pueden cambiar el rumbo de una vida.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "9bdd744e74728974a3eda58fb0c857e73dd0d841",
+        "summary": "El fotógrafo habló con BBC Mundo sobre sus imágenes, su misión en la vida, y la forma de pensar que tras su accidente lo salvó de la autodestrucción y lo sostiene cada día.",
+        "origin": "fresh",
+        "badges": [
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "\"Lo que documento es amor\": las imágenes que reflejan las lecciones de vida que aprendió el fotógrafo de guerra Giles Duley tras perder las piernas en Afganistán — BBC Mundo (texto)",
+        "duration_formatted": "",
+        "source_url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+        "reading_time_min": 14
+      },
+      "audio": {
+        "id": 1899962803,
+        "title": "24 Horas - Mirada Transversal - 08/12/26",
+        "source": "RNE 24 horas",
+        "source_id": "es_rne_24_horas",
+        "category": "news",
+        "url": "https://www.rtve.es/play/audios/24-horas/mirada-transversal-08-12-26/17348915/",
+        "published_at": "2026-12-08T20:30:00",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 1,
+        "duration_sec": 1801,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_S24HOR/mp3/3/9/1796764894393.mp3?idasset=17348915&download-token=1796842426_0x201be051dfcb978200c20238af7c51385a77a6b4",
+        "description": "null",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "4269bf5f824c5ebb0d60df0b992bf6febc7b3421",
+        "summary": "null",
+        "origin": "fresh",
+        "badges": [
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "24 Horas - Mirada Transversal - 08/12/26 — RNE 24 horas",
+        "duration_formatted": "30:01",
+        "source_url": "https://www.rtve.es/api/programas/1871/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": null,
+      "audio": {
+        "id": 1899962814,
+        "title": "No es un día cualquiera - Quinta hora - 06/12/26",
+        "source": "RNE No es un día cualquiera",
+        "source_id": "es_rne_no_es_un_dia_cualquiera",
+        "category": "culture",
+        "url": "https://www.rtve.es/play/audios/no-es-un-dia-cualquiera/quinta-hora-06-12-26/17346779/",
+        "published_at": "2026-12-06T11:00:00",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 1,
+        "duration_sec": 1484,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_SNOESU/mp3/4/3/1796558810734.mp3?idasset=17346779&download-token=1796842446_0x60d76a6361eb278e4d991778bd7d72c1c5b6cbcc",
+        "description": "null",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "4cf192a70cdb2c5874c0ca64fbd0adb4f6f5e30d",
+        "summary": "null",
+        "origin": "fresh",
+        "badges": [
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "No es un día cualquiera - Quinta hora - 06/12/26 — RNE No es un día cualquiera",
+        "duration_formatted": "24:44",
+        "source_url": "https://www.rtve.es/api/programas/2054/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-09",
+    "level": "B2",
+    "word": {
+      "text": "excavación",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ekskaβaˈθjon/",
+      "meaning": "la acción de desenterrar restos antiguos",
+      "meaning_fr": "fouille",
+      "example": "La excavación reveló un templo.",
+      "anki_answer": "excavación",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "68160228f0368ea15663f354abe39d2936c2198b",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "cerrar un acuerdo",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "finalizar un convenio",
+      "meaning_fr": "conclure un accord",
+      "example": "Cerraron un acuerdo comercial.",
+      "anki_answer": "cerrar un acuerdo",
+      "tags": [
+        "acuerdos"
+      ],
+      "key": "06675cc17ce02a88c50912c06e2e78d5c6e94b0c",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "sufragio",
+      "aliases": [
+        "sufragio",
+        "sufragios"
+      ],
+      "level": "B2",
+      "meaning": "el derecho a votar",
+      "meaning_fr": "suffrage",
+      "period": "Siglo XIX",
+      "theme": "Política",
+      "example": "El sufragio universal fue una conquista.",
+      "tags": [
+        "política"
+      ],
+      "key": "d03062a4d77b25ba16bcf54767769fc4ee582b36",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "f336097c1ec6033accdb1d5a5080759ec99fa0f3",
+      "kind": "word",
+      "level": "A1",
+      "text": "rápido",
+      "meaning": "que se mueve o ocurre deprisa",
+      "meaning_fr": "rapide",
+      "example": "Dimos un paseo rápido.",
+      "phonetic": "/ˈrapido/",
+      "anki_answer": "rápido",
+      "tags": [
+        "velocidad"
+      ]
+    },
+    {
+      "key": "9628cc003e681b3772276c9914aa0084c1114dde",
+      "kind": "expression",
+      "level": "A1",
+      "text": "ir a casa",
+      "meaning": "volver al lugar donde se vive",
+      "meaning_fr": "rentrer à la maison",
+      "example": "Vamos a casa a las cinco.",
+      "phonetic": "",
+      "anki_answer": "ir a casa",
+      "tags": [
+        "hogar"
+      ]
+    },
+    {
+      "key": "3d1d0f6d9be3d96d5f06d2e36ae824947a396d7d",
+      "kind": "history",
+      "level": "A1",
+      "text": "oro",
+      "meaning": "un metal precioso amarillo",
+      "meaning_fr": "or",
+      "example": "Encontraron oro en el río.",
+      "phonetic": "",
+      "anki_answer": "or",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "ce1557db8c1cf92f71f7d1299d3e86d690fb1a3f",
+      "kind": "word",
+      "level": "A2",
+      "text": "escudo",
+      "meaning": "un objeto para protegerse de un ataque",
+      "meaning_fr": "bouclier",
+      "example": "El caballero llevaba un escudo.",
+      "phonetic": "/esˈkuðo/",
+      "anki_answer": "escudo",
+      "tags": [
+        "protección"
+      ]
+    },
+    {
+      "key": "4862d084e8c50eff621da8cfd45c0988d05bc7cd",
+      "kind": "expression",
+      "level": "A2",
+      "text": "tener razón",
+      "meaning": "estar en lo cierto",
+      "meaning_fr": "avoir raison",
+      "example": "Tienes razón, el tren sale a las tres.",
+      "phonetic": "",
+      "anki_answer": "tener razón",
+      "tags": [
+        "opinión"
+      ]
+    },
+    {
+      "key": "4ec04da8d07d795a636e9acf33d710a3c85a0254",
+      "kind": "history",
+      "level": "A2",
+      "text": "ciudad",
+      "meaning": "un lugar grande con muchas personas",
+      "meaning_fr": "ville",
+      "example": "La ciudad amurallada resistió el sitio.",
+      "phonetic": "",
+      "anki_answer": "ville",
+      "tags": [
+        "lugares"
+      ]
+    },
+    {
+      "key": "954d87509dbcc6c6bf9637f2bb34366a18d324de",
+      "kind": "word",
+      "level": "B1",
+      "text": "cosecha",
+      "meaning": "la recogida de cultivos",
+      "meaning_fr": "récolte",
+      "example": "La cosecha fracasó tras la sequía.",
+      "phonetic": "/koˈseθa/",
+      "anki_answer": "cosecha",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "7291bfdf4d9af83525ef14847d4e477965f9e426",
+      "kind": "expression",
+      "level": "B1",
+      "text": "poner en marcha",
+      "meaning": "iniciar una actividad",
+      "meaning_fr": "mettre en route",
+      "example": "Pusieron en marcha un taller.",
+      "phonetic": "",
+      "anki_answer": "poner en marcha",
+      "tags": [
+        "inicio"
+      ]
+    },
+    {
+      "key": "66809f4f5e59168b7a1e792346579a204386bfff",
+      "kind": "history",
+      "level": "B1",
+      "text": "batalla",
+      "meaning": "un combate entre dos ejércitos",
+      "meaning_fr": "bataille",
+      "example": "La batalla empezó al amanecer.",
+      "phonetic": "",
+      "anki_answer": "bataille",
+      "tags": [
+        "guerra"
+      ]
+    },
+    {
+      "key": "68160228f0368ea15663f354abe39d2936c2198b",
+      "kind": "word",
+      "level": "B2",
+      "text": "excavación",
+      "meaning": "la acción de desenterrar restos antiguos",
+      "meaning_fr": "fouille",
+      "example": "La excavación reveló un templo.",
+      "phonetic": "/ekskaβaˈθjon/",
+      "anki_answer": "excavación",
+      "tags": [
+        "ciencia"
+      ]
+    },
+    {
+      "key": "06675cc17ce02a88c50912c06e2e78d5c6e94b0c",
+      "kind": "expression",
+      "level": "B2",
+      "text": "cerrar un acuerdo",
+      "meaning": "finalizar un convenio",
+      "meaning_fr": "conclure un accord",
+      "example": "Cerraron un acuerdo comercial.",
+      "phonetic": "",
+      "anki_answer": "cerrar un acuerdo",
+      "tags": [
+        "acuerdos"
+      ]
+    },
+    {
+      "key": "d03062a4d77b25ba16bcf54767769fc4ee582b36",
+      "kind": "history",
+      "level": "B2",
+      "text": "sufragio",
+      "meaning": "el derecho a votar",
+      "meaning_fr": "suffrage",
+      "example": "El sufragio universal fue una conquista.",
+      "phonetic": "",
+      "anki_answer": "suffrage",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "69b257262be083bfa7111aa9e0a29684e4b5cf04",
+      "kind": "word",
+      "level": "C1",
+      "text": "vasallo",
+      "meaning": "un poseedor de tierras que debe servicio a un señor",
+      "meaning_fr": "vassal",
+      "example": "Cada vasallo debía servicio militar.",
+      "phonetic": "/baˈsaʝo/",
+      "anki_answer": "vasallo",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "495fe574528141c04f863287e9e7f843373bcc5f",
+      "kind": "expression",
+      "level": "C1",
+      "text": "interpretar el silencio",
+      "meaning": "dar sentido a una ausencia de información",
+      "meaning_fr": "interpréter le silence",
+      "example": "Interpretaron el silencio del archivo.",
+      "phonetic": "",
+      "anki_answer": "interpretar el silencio",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "b911cf63aae2f13567e347527f1a39e963261bd0",
+      "kind": "history",
+      "level": "C1",
+      "text": "neutralidad",
+      "meaning": "la postura de no participar en un conflicto",
+      "meaning_fr": "neutralité",
+      "example": "El país declaró su neutralidad.",
+      "phonetic": "",
+      "anki_answer": "neutralité",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "1f3e7e751d51de2f365b6e5ad0648f8d4dde2d45",
+      "kind": "word",
+      "level": "C2",
+      "text": "hermenéutica",
+      "meaning": "el arte de interpretar textos",
+      "meaning_fr": "herméneutique",
+      "example": "La hermenéutica ayudó a leer el documento.",
+      "phonetic": "/eɾmeˈneutika/",
+      "anki_answer": "hermenéutica",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "184a29404856de477a10ee51c4525cd792bb55df",
+      "kind": "expression",
+      "level": "C2",
+      "text": "reinterpretar el metarrelato",
+      "meaning": "volver a explicar una narrativa global",
+      "meaning_fr": "réinterpréter le méta-récit",
+      "example": "Reinterpretaron el metarrelato nacional.",
+      "phonetic": "",
+      "anki_answer": "reinterpretar el metarrelato",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "5af1f62f3d51b896ce477bd18bb414fd1745c0b4",
+      "kind": "history",
+      "level": "C2",
+      "text": "periodización",
+      "meaning": "la división de la historia en períodos nombrados",
+      "meaning_fr": "périodisation",
+      "example": "La periodización marxista influyó en la escuela.",
+      "phonetic": "",
+      "anki_answer": "périodisation",
+      "tags": [
+        "ciencia"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “rápido”?",
+      "options": [
+        "bouclier",
+        "fouille",
+        "herméneutique",
+        "rapide"
+      ],
+      "answer": "rapide",
+      "item_key": "f336097c1ec6033accdb1d5a5080759ec99fa0f3"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: ir a ____",
+      "options": [
+        "acuerdo",
+        "casa",
+        "cerrar",
+        "interpretar"
+      ],
+      "answer": "casa",
+      "item_key": "9628cc003e681b3772276c9914aa0084c1114dde"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “oro”?",
+      "options": [
+        "Antigüedad",
+        "General",
+        "Primera Guerra Mundial",
+        "Siglo XIX"
+      ],
+      "answer": "Antigüedad",
+      "item_key": "3d1d0f6d9be3d96d5f06d2e36ae824947a396d7d"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “escudo”?",
+      "options": [
+        "bouclier",
+        "fouille",
+        "herméneutique",
+        "rapide"
+      ],
+      "answer": "bouclier",
+      "item_key": "ce1557db8c1cf92f71f7d1299d3e86d690fb1a3f"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: ____ razón",
+      "options": [
+        "acuerdo",
+        "casa",
+        "cerrar",
+        "interpretar"
+      ],
+      "answer": "tener",
+      "item_key": "4862d084e8c50eff621da8cfd45c0988d05bc7cd"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “ciudad”?",
+      "options": [
+        "Antigüedad",
+        "General",
+        "Primera Guerra Mundial",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "4ec04da8d07d795a636e9acf33d710a3c85a0254"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “cosecha”?",
+      "options": [
+        "bouclier",
+        "fouille",
+        "herméneutique",
+        "rapide"
+      ],
+      "answer": "récolte",
+      "item_key": "954d87509dbcc6c6bf9637f2bb34366a18d324de"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: poner en ____",
+      "options": [
+        "acuerdo",
+        "casa",
+        "cerrar",
+        "interpretar"
+      ],
+      "answer": "marcha",
+      "item_key": "7291bfdf4d9af83525ef14847d4e477965f9e426"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “batalla”?",
+      "options": [
+        "Antigüedad",
+        "General",
+        "Primera Guerra Mundial",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "66809f4f5e59168b7a1e792346579a204386bfff"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “excavación”?",
+      "options": [
+        "bouclier",
+        "fouille",
+        "herméneutique",
+        "rapide"
+      ],
+      "answer": "fouille",
+      "item_key": "68160228f0368ea15663f354abe39d2936c2198b"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: cerrar un ____",
+      "options": [
+        "acuerdo",
+        "casa",
+        "cerrar",
+        "interpretar"
+      ],
+      "answer": "acuerdo",
+      "item_key": "06675cc17ce02a88c50912c06e2e78d5c6e94b0c"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “sufragio”?",
+      "options": [
+        "Antigüedad",
+        "General",
+        "Primera Guerra Mundial",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "d03062a4d77b25ba16bcf54767769fc4ee582b36"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “vasallo”?",
+      "options": [
+        "bouclier",
+        "fouille",
+        "herméneutique",
+        "rapide"
+      ],
+      "answer": "vassal",
+      "item_key": "69b257262be083bfa7111aa9e0a29684e4b5cf04"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ el silencio",
+      "options": [
+        "acuerdo",
+        "casa",
+        "cerrar",
+        "interpretar"
+      ],
+      "answer": "interpretar",
+      "item_key": "495fe574528141c04f863287e9e7f843373bcc5f"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “neutralidad”?",
+      "options": [
+        "Antigüedad",
+        "General",
+        "Primera Guerra Mundial",
+        "Siglo XIX"
+      ],
+      "answer": "Primera Guerra Mundial",
+      "item_key": "b911cf63aae2f13567e347527f1a39e963261bd0"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “hermenéutica”?",
+      "options": [
+        "bouclier",
+        "fouille",
+        "herméneutique",
+        "rapide"
+      ],
+      "answer": "herméneutique",
+      "item_key": "1f3e7e751d51de2f365b6e5ad0648f8d4dde2d45"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: ____ el metarrelato",
+      "options": [
+        "acuerdo",
+        "casa",
+        "cerrar",
+        "interpretar"
+      ],
+      "answer": "reinterpretar",
+      "item_key": "184a29404856de477a10ee51c4525cd792bb55df"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “periodización”?",
+      "options": [
+        "Antigüedad",
+        "General",
+        "Primera Guerra Mundial",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "5af1f62f3d51b896ce477bd18bb414fd1745c0b4"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 3,
+    "total": 6,
+    "origins": {
+      "fresh": 3
+    },
+    "source_count": 3,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-09.json"
+  }
+}
