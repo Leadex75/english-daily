@@ -1,0 +1,786 @@
+{
+  "date": "2026-12-10",
+  "lang": "en",
+  "level": "A2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 28,
+        "title": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
+        "source": "BBC News - World",
+        "source_id": "bbc_news_world",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T23:05:22",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 2287,
+        "duration_sec": null,
+        "body_text": "On a drizzly morning in May 2025, 24-year-old Xiao Shai* hopped on to his rusty bike and made his way through Tianjin, past low-rise apartment blocks, convenience stores and the smell of fresh, steamed buns, before the streets widened into sleek avenues along the Haihe River. His destination: a gleaming skyscraper in the business hub.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "570b66f076f3040b94f90427c82bb939614a8bd5",
+        "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Chinese graduates are paying to secure office jobs - only to find they are being scammed — BBC News - World",
+        "duration_formatted": "",
+        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "reading_time_min": 12
+      },
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 40,
+        "title": "Jimmy Kimmel on Trump’s failure to curb interest rates: ‘The art of the deal strikes again’",
+        "source": "The Guardian - Culture",
+        "source_id": "guardian_culture",
+        "category": "culture",
+        "url": "https://www.theguardian.com/culture/2026/dec/10/jimmy-kimmel-trump-fed-interest-rates",
+        "published_at": "2026-12-10T16:45:52",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 534,
+        "duration_sec": null,
+        "body_text": "On his late-night show this week, Jimmy Kimmel discussed Donald Trump’s demands that the Federal Reserve lower interest rates and the threat of AI to humanity. Jimmy Kimmel On his ABC show Jimmy Kimmel Live!, the host addressed Microsoft’s plea to the government to make “dangerous AI capabilities” off-limits before they escalate into a problem unable to be controlled.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "8f9e08b34a9efe46707768dd9dc5dc95be83a3ea",
+        "summary": "Late-night host discussed the Federal Reserve, reports of missing Epstein files pages and the existential threat of AI On his late-night show this week, Jimmy Kimmel discussed Donald Trump ’s demands that the Federal Reserve lower interest rates and the threat of AI to humanity.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Jimmy Kimmel on Trump’s failure to curb interest rates: ‘The art of the deal strikes again’ — The Guardian - Culture",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/culture/rss",
+        "reading_time_min": 3
+      },
+      "audio": {
+        "id": 1796663822,
+        "title": "Story of a Stuffed Elephant - The Elephant And The Mouse",
+        "source": "LibriVox (culture)",
+        "source_id": "librivox_culture",
+        "category": "culture",
+        "url": "https://librivox.org/the-story-of-a-stuffed-elephant-by-laura-lee-hope/",
+        "published_at": "2026-12-10T20:37:05",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "A2",
+        "word_count": 71,
+        "duration_sec": 842,
+        "body_text": null,
+        "audio_url": "https://www.archive.org/download/stuffed_elephant_solo_librivox/stuffed_elephant_01_hope_64kb.mp3",
+        "description": "Story of a Stuffed Elephant by . The Story of a Stuffed Elephant is… well, the story of a Stuffed Elephant and the little boy who owns him, and his sister, and all their adventures. A delightful children's book by the author of The Bobbsey Twins series. (Summary by Vlooi and Kara)\r\n\r\nLaura Lee Hope is a pseudonym used by the Stratemeyer Syndicate for several series of children's and young adult no",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "b3c219d2feaa71c138e601d922ed256d066e9c15",
+        "summary": "Story of a Stuffed Elephant by . The Story of a Stuffed Elephant is… well, the story of a Stuffed Elephant and the little boy who owns him, and his sister, and all their adventures. A delightful children's book by the author of The Bobbsey Twins series. (Summary by Vlooi and Kara)\r\n\r\nLaura Lee Hope is a pseudonym used by the Stratemeyer Syndicate for several series of children's and young adult no",
+        "origin": "reserve",
+        "badges": [
+          "Reserve · LibriVox (culture)"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Story of a Stuffed Elephant - The Elephant And The Mouse — LibriVox (culture)",
+        "duration_formatted": "14:02",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-10",
+    "level": "A2",
+    "word": {
+      "text": "forget",
+      "level": "A2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/fərˈɡet/",
+      "meaning": "fail to keep something in mind",
+      "meaning_fr": "oublier",
+      "example": "Do not forget your keys.",
+      "anki_answer": "oublier",
+      "tags": [
+        "memory"
+      ],
+      "key": "71434316f63fba69a2e40e44bf7658ab4b91ae01",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/fəˈɡɛt/",
+        "definitions": [
+          "To lose remembrance of.",
+          "To unintentionally not do, neglect.",
+          "To unintentionally leave something behind.",
+          "To cease remembering."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/forget-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt44\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/lose\" title=\"lose\">lose</a> <a rel=\"mw:WikiLink\" href=\"/wiki/remembrance\" title=\"remembrance\">remembrance</a> of.",
+          "<span class=\"usage-label-sense\" about=\"#mwt52\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/unintentionally\" title=\"unintentionally\">unintentionally</a> not <a rel=\"mw:WikiLink\" href=\"/wiki/do\" title=\"do\">do</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/neglect\" title=\"neglect\">neglect</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt55\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/unintentionally\" title=\"unintentionally\">unintentionally</a> leave something behind.",
+          "<span class=\"usage-label-sense\" about=\"#mwt57\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/cease\" title=\"cease\">cease</a> <a rel=\"mw:WikiLink\" href=\"/wiki/remembering\" title=\"remembering\">remembering</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "wake up",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "stop sleeping",
+      "meaning_fr": "se réveiller",
+      "example": "I wake up early on Monday.",
+      "anki_answer": "se réveiller",
+      "tags": [
+        "daily"
+      ],
+      "key": "969b75687d7249ed5a90f3f31bf1826170ef5885",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> To stop sleeping; to <a rel=\"mw:WikiLink\" href=\"/wiki/awake\" title=\"awake\">awake</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/awaken\" title=\"awaken\">awaken</a> somebody.",
+          "<span class=\"usage-label-sense\" about=\"#mwt17\" typeof=\"mw:Transclusion\"></span> To become more aware of a real-life <a rel=\"mw:WikiLink\" href=\"/wiki/situation\" title=\"situation\">situation</a>; to concentrate on the matter in hand."
+        ]
+      },
+      "audio": {
+        "title": "Wake up and smell the coffee!",
+        "url": "http://www.bbc.co.uk/programmes/p02rry2h",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p02rry2m.mp3"
+      }
+    },
+    "history": {
+      "text": "treaty",
+      "aliases": [
+        "treaty",
+        "agreement"
+      ],
+      "level": "A2",
+      "meaning": "a formal agreement between countries",
+      "meaning_fr": "traité",
+      "period": "General",
+      "theme": "War",
+      "example": "They signed a treaty after the war.",
+      "tags": [
+        "diplomacy"
+      ],
+      "key": "9ee8b30d464c92089b00dd0dd3cee29ae4a83b3a",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "13a2df96ad90eaeab49beca35ae2026f317f7091",
+      "kind": "word",
+      "level": "A1",
+      "text": "river",
+      "meaning": "a long natural flow of water",
+      "meaning_fr": "rivière",
+      "example": "The river is very wide here.",
+      "phonetic": "/ˈrɪvər/",
+      "anki_answer": "rivière",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "key": "30d222fc767b99310a5cbcb1f3059ca7579d7cb8",
+      "kind": "expression",
+      "level": "A1",
+      "text": "nice to meet you",
+      "meaning": "a polite greeting when meeting someone",
+      "meaning_fr": "enchanté de vous rencontrer",
+      "example": "Hi, I am Anna. Nice to meet you.",
+      "phonetic": "",
+      "anki_answer": "enchanté",
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "key": "0d972cc4d81fea341ea058b4590a76ea36dd15b1",
+      "kind": "history",
+      "level": "A1",
+      "text": "story",
+      "meaning": "an account of past events",
+      "meaning_fr": "histoire, récit",
+      "example": "She told us a story about the past.",
+      "phonetic": "",
+      "anki_answer": "histoire, récit",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "key": "71434316f63fba69a2e40e44bf7658ab4b91ae01",
+      "kind": "word",
+      "level": "A2",
+      "text": "forget",
+      "meaning": "fail to keep something in mind",
+      "meaning_fr": "oublier",
+      "example": "Do not forget your keys.",
+      "phonetic": "/fərˈɡet/",
+      "anki_answer": "oublier",
+      "tags": [
+        "memory"
+      ]
+    },
+    {
+      "key": "969b75687d7249ed5a90f3f31bf1826170ef5885",
+      "kind": "expression",
+      "level": "A2",
+      "text": "wake up",
+      "meaning": "stop sleeping",
+      "meaning_fr": "se réveiller",
+      "example": "I wake up early on Monday.",
+      "phonetic": "",
+      "anki_answer": "se réveiller",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "9ee8b30d464c92089b00dd0dd3cee29ae4a83b3a",
+      "kind": "history",
+      "level": "A2",
+      "text": "treaty",
+      "meaning": "a formal agreement between countries",
+      "meaning_fr": "traité",
+      "example": "They signed a treaty after the war.",
+      "phonetic": "",
+      "anki_answer": "traité",
+      "tags": [
+        "diplomacy"
+      ]
+    },
+    {
+      "key": "be781f11417a9157eb6caa87cdc66214d6e6239a",
+      "kind": "word",
+      "level": "B1",
+      "text": "crowd",
+      "meaning": "a large group of people together",
+      "meaning_fr": "foule",
+      "example": "A crowd gathered in the square.",
+      "phonetic": "/kraʊd/",
+      "anki_answer": "foule",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "key": "711fe64ef25387d6773f9b26079a5681544d6b06",
+      "kind": "expression",
+      "level": "B1",
+      "text": "put up with",
+      "meaning": "tolerate something annoying",
+      "meaning_fr": "supporter, tolérer",
+      "example": "I cannot put up with the noise.",
+      "phonetic": "",
+      "anki_answer": "supporter",
+      "tags": [
+        "annoyance"
+      ]
+    },
+    {
+      "key": "e1d213ecb43ecd4f13828c452e10d6677945d614",
+      "kind": "history",
+      "level": "B1",
+      "text": "coronation",
+      "meaning": "the ceremony of crowning a ruler",
+      "meaning_fr": "couronnement",
+      "example": "The coronation took place in the cathedral.",
+      "phonetic": "",
+      "anki_answer": "couronnement",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "45ec9accbe0b0ce4fab9af49fd3ff950ae975361",
+      "kind": "word",
+      "level": "B2",
+      "text": "reasonable",
+      "meaning": "based on good sense",
+      "meaning_fr": "raisonnable",
+      "example": "That is a reasonable price.",
+      "phonetic": "/ˈriːznəbl/",
+      "anki_answer": "raisonnable",
+      "tags": [
+        "judgement"
+      ]
+    },
+    {
+      "key": "bf423859abd15d6480c06d55aaee63f41cf84516",
+      "kind": "expression",
+      "level": "B2",
+      "text": "be on the same page",
+      "meaning": "agree about a plan",
+      "meaning_fr": "être d'accord, sur la même longueur d'onde",
+      "example": "Let us make sure we are on the same page.",
+      "phonetic": "",
+      "anki_answer": "même page, accord",
+      "tags": [
+        "team"
+      ]
+    },
+    {
+      "key": "e0c5782598acdb91b8dde2a246650d7ccc28190d",
+      "kind": "history",
+      "level": "B2",
+      "text": "secular",
+      "meaning": "not connected with religion",
+      "meaning_fr": "laïque",
+      "example": "The schools became secular.",
+      "phonetic": "",
+      "anki_answer": "laïque",
+      "tags": [
+        "religion"
+      ]
+    },
+    {
+      "key": "7e12c3ab787b6733bd382cb1585930c46778984c",
+      "kind": "word",
+      "level": "C1",
+      "text": "undermine",
+      "meaning": "weaken something gradually",
+      "meaning_fr": "saper, miner",
+      "example": "Corruption undermines trust.",
+      "phonetic": "/ˌʌndərˈmaɪn/",
+      "anki_answer": "saper",
+      "tags": [
+        "weakening"
+      ]
+    },
+    {
+      "key": "4db55c858586cfbfaeff32f2c48880ebbf88c622",
+      "kind": "expression",
+      "level": "C1",
+      "text": "go down a rabbit hole",
+      "meaning": "start something that leads to unexpected complexity",
+      "meaning_fr": "aller trop loin dans une recherche",
+      "example": "I went down a rabbit hole of old articles.",
+      "phonetic": "",
+      "anki_answer": "recherche, complexité",
+      "tags": [
+        "curiosity"
+      ]
+    },
+    {
+      "key": "776382ac457c5efec9adb101de0d56ce5a0220aa",
+      "kind": "history",
+      "level": "C1",
+      "text": "trench",
+      "meaning": "a long ditch used as a defensive position",
+      "meaning_fr": "tranchée",
+      "example": "Soldiers lived in muddy trenches.",
+      "phonetic": "",
+      "anki_answer": "tranchée",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "0ba7249bf7b212e05afa57c50735b98ca1846cfa",
+      "kind": "word",
+      "level": "C2",
+      "text": "capitulate",
+      "meaning": "stop resisting and surrender",
+      "meaning_fr": "capituler",
+      "example": "The rebels eventually capitulated.",
+      "phonetic": "/kəˈpɪtʃuleɪt/",
+      "anki_answer": "capituler",
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "key": "11401a69564a3743c00630525760292391244957",
+      "kind": "expression",
+      "level": "C2",
+      "text": "a closed book",
+      "meaning": "a subject you know nothing about",
+      "meaning_fr": "un livre fermé, totally incompréhensible",
+      "example": "Modern physics is a closed book to me.",
+      "phonetic": "",
+      "anki_answer": "livre fermé",
+      "tags": [
+        "knowledge"
+      ]
+    },
+    {
+      "key": "59223baab11fde792a4791591b70262c6c82bd0f",
+      "kind": "history",
+      "level": "C2",
+      "text": "decolonization",
+      "meaning": "the process by which colonies become independent",
+      "meaning_fr": "décolonisation",
+      "example": "Decolonization reshaped the map.",
+      "phonetic": "",
+      "anki_answer": "décolonisation",
+      "tags": [
+        "politics"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “river” mean?",
+      "options": [
+        "capituler",
+        "foule",
+        "oublier",
+        "raisonnable"
+      ],
+      "answer": "rivière",
+      "item_key": "13a2df96ad90eaeab49beca35ae2026f317f7091"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ to meet you",
+      "options": [
+        "book",
+        "closed",
+        "down",
+        "hole"
+      ],
+      "answer": "nice",
+      "item_key": "30d222fc767b99310a5cbcb1f3059ca7579d7cb8"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “story” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "0d972cc4d81fea341ea058b4590a76ea36dd15b1"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “forget” mean?",
+      "options": [
+        "capituler",
+        "foule",
+        "oublier",
+        "raisonnable"
+      ],
+      "answer": "oublier",
+      "item_key": "71434316f63fba69a2e40e44bf7658ab4b91ae01"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: ____ up",
+      "options": [
+        "book",
+        "closed",
+        "down",
+        "hole"
+      ],
+      "answer": "wake",
+      "item_key": "969b75687d7249ed5a90f3f31bf1826170ef5885"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “treaty” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "9ee8b30d464c92089b00dd0dd3cee29ae4a83b3a"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “crowd” mean?",
+      "options": [
+        "capituler",
+        "foule",
+        "oublier",
+        "raisonnable"
+      ],
+      "answer": "foule",
+      "item_key": "be781f11417a9157eb6caa87cdc66214d6e6239a"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: ____ up with",
+      "options": [
+        "book",
+        "closed",
+        "down",
+        "hole"
+      ],
+      "answer": "put",
+      "item_key": "711fe64ef25387d6773f9b26079a5681544d6b06"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “coronation” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "e1d213ecb43ecd4f13828c452e10d6677945d614"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “reasonable” mean?",
+      "options": [
+        "capituler",
+        "foule",
+        "oublier",
+        "raisonnable"
+      ],
+      "answer": "raisonnable",
+      "item_key": "45ec9accbe0b0ce4fab9af49fd3ff950ae975361"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: be on the ____ page",
+      "options": [
+        "book",
+        "closed",
+        "down",
+        "hole"
+      ],
+      "answer": "same",
+      "item_key": "bf423859abd15d6480c06d55aaee63f41cf84516"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “secular” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "19th century",
+      "item_key": "e0c5782598acdb91b8dde2a246650d7ccc28190d"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “undermine” mean?",
+      "options": [
+        "capituler",
+        "foule",
+        "oublier",
+        "raisonnable"
+      ],
+      "answer": "saper, miner",
+      "item_key": "7e12c3ab787b6733bd382cb1585930c46778984c"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: go down a ____ hole",
+      "options": [
+        "book",
+        "closed",
+        "down",
+        "hole"
+      ],
+      "answer": "rabbit",
+      "item_key": "4db55c858586cfbfaeff32f2c48880ebbf88c622"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “trench” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "World War I",
+      "item_key": "776382ac457c5efec9adb101de0d56ce5a0220aa"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “capitulate” mean?",
+      "options": [
+        "capituler",
+        "foule",
+        "oublier",
+        "raisonnable"
+      ],
+      "answer": "capituler",
+      "item_key": "0ba7249bf7b212e05afa57c50735b98ca1846cfa"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: a ____ book",
+      "options": [
+        "book",
+        "closed",
+        "down",
+        "hole"
+      ],
+      "answer": "closed",
+      "item_key": "11401a69564a3743c00630525760292391244957"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “decolonization” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Cold War",
+      "item_key": "59223baab11fde792a4791591b70262c6c82bd0f"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 3,
+    "total": 6,
+    "origins": {
+      "reserve": 1,
+      "adjacent": 2
+    },
+    "source_count": 3,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-10.json"
+  }
+}

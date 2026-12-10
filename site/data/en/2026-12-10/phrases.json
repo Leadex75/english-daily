@@ -1,0 +1,463 @@
+{
+  "A1": {
+    "date": "2026-12-10",
+    "level": "A1",
+    "word": {
+      "text": "river",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈrɪvər/",
+      "meaning": "a long natural flow of water",
+      "meaning_fr": "rivière",
+      "example": "The river is very wide here.",
+      "anki_answer": "rivière",
+      "tags": [
+        "nature"
+      ],
+      "key": "13a2df96ad90eaeab49beca35ae2026f317f7091",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈɹɪvə/",
+        "definitions": [
+          "A large and often winding stream which drains a land mass, carrying water down from higher areas to a lower point, oftentimes ending in another body of water, such as an ocean or in an inland sea.",
+          "Any large flow of a liquid in a single body.",
+          "The last card dealt in a hand.",
+          "A visually undesirable effect of white space running down a page, caused by spaces between words on consecutive lines happening to coincide."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/river-1-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A large and often winding <a rel=\"mw:WikiLink\" href=\"/wiki/stream\" title=\"stream\">stream</a> which drains a land mass, carrying water down from higher areas to a lower point, oftentimes ending in another body of water, such as an ocean or in an inland sea.",
+          "Any large flow of a <a rel=\"mw:WikiLink\" href=\"/wiki/liquid\" title=\"liquid\">liquid</a> in a single body.",
+          "<span class=\"usage-label-sense\"></span> The last card <a rel=\"mw:WikiLink\" href=\"/wiki/deal\" title=\"deal\">dealt</a> in a <a rel=\"mw:WikiLink\" href=\"/wiki/hand\" title=\"hand\">hand</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt38\" typeof=\"mw:Transclusion\"></span> A visually undesirable effect of white space running down a page, caused by spaces between words on consecutive lines happening to coincide."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "nice to meet you",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "a polite greeting when meeting someone",
+      "meaning_fr": "enchanté de vous rencontrer",
+      "example": "Hi, I am Anna. Nice to meet you.",
+      "anki_answer": "enchanté",
+      "tags": [
+        "greeting"
+      ],
+      "key": "30d222fc767b99310a5cbcb1f3059ca7579d7cb8",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/polite\" title=\"polite\">polite</a> <a rel=\"mw:WikiLink\" href=\"/wiki/expression\" title=\"expression\">expression</a> used when the <a rel=\"mw:WikiLink\" href=\"/wiki/speaker\" title=\"speaker\">speaker</a> is first <a rel=\"mw:WikiLink\" href=\"/wiki/introduce\" title=\"introduce\">introduced</a> to someone."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "story",
+      "aliases": [
+        "story",
+        "tales"
+      ],
+      "level": "A1",
+      "meaning": "an account of past events",
+      "meaning_fr": "histoire, récit",
+      "period": "General",
+      "theme": "Culture",
+      "example": "She told us a story about the past.",
+      "tags": [
+        "culture"
+      ],
+      "key": "0d972cc4d81fea341ea058b4590a76ea36dd15b1",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-10",
+    "level": "A2",
+    "word": {
+      "text": "forget",
+      "level": "A2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/fərˈɡet/",
+      "meaning": "fail to keep something in mind",
+      "meaning_fr": "oublier",
+      "example": "Do not forget your keys.",
+      "anki_answer": "oublier",
+      "tags": [
+        "memory"
+      ],
+      "key": "71434316f63fba69a2e40e44bf7658ab4b91ae01",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/fəˈɡɛt/",
+        "definitions": [
+          "To lose remembrance of.",
+          "To unintentionally not do, neglect.",
+          "To unintentionally leave something behind.",
+          "To cease remembering."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/forget-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt44\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/lose\" title=\"lose\">lose</a> <a rel=\"mw:WikiLink\" href=\"/wiki/remembrance\" title=\"remembrance\">remembrance</a> of.",
+          "<span class=\"usage-label-sense\" about=\"#mwt52\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/unintentionally\" title=\"unintentionally\">unintentionally</a> not <a rel=\"mw:WikiLink\" href=\"/wiki/do\" title=\"do\">do</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/neglect\" title=\"neglect\">neglect</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt55\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/unintentionally\" title=\"unintentionally\">unintentionally</a> leave something behind.",
+          "<span class=\"usage-label-sense\" about=\"#mwt57\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/cease\" title=\"cease\">cease</a> <a rel=\"mw:WikiLink\" href=\"/wiki/remembering\" title=\"remembering\">remembering</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "wake up",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "stop sleeping",
+      "meaning_fr": "se réveiller",
+      "example": "I wake up early on Monday.",
+      "anki_answer": "se réveiller",
+      "tags": [
+        "daily"
+      ],
+      "key": "969b75687d7249ed5a90f3f31bf1826170ef5885",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> To stop sleeping; to <a rel=\"mw:WikiLink\" href=\"/wiki/awake\" title=\"awake\">awake</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/awaken\" title=\"awaken\">awaken</a> somebody.",
+          "<span class=\"usage-label-sense\" about=\"#mwt17\" typeof=\"mw:Transclusion\"></span> To become more aware of a real-life <a rel=\"mw:WikiLink\" href=\"/wiki/situation\" title=\"situation\">situation</a>; to concentrate on the matter in hand."
+        ]
+      },
+      "audio": {
+        "title": "Wake up and smell the coffee!",
+        "url": "http://www.bbc.co.uk/programmes/p02rry2h",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p02rry2m.mp3"
+      }
+    },
+    "history": {
+      "text": "treaty",
+      "aliases": [
+        "treaty",
+        "agreement"
+      ],
+      "level": "A2",
+      "meaning": "a formal agreement between countries",
+      "meaning_fr": "traité",
+      "period": "General",
+      "theme": "War",
+      "example": "They signed a treaty after the war.",
+      "tags": [
+        "diplomacy"
+      ],
+      "key": "9ee8b30d464c92089b00dd0dd3cee29ae4a83b3a",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-10",
+    "level": "B1",
+    "word": {
+      "text": "crowd",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/kraʊd/",
+      "meaning": "a large group of people together",
+      "meaning_fr": "foule",
+      "example": "A crowd gathered in the square.",
+      "anki_answer": "foule",
+      "tags": [
+        "people"
+      ],
+      "key": "be781f11417a9157eb6caa87cdc66214d6e6239a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/kɹaʊd/",
+        "definitions": [
+          "A group of people congregated or collected into a close body without order.",
+          "Several things collected or closely pressed together; also, some things adjacent to each other.",
+          "(with definite article) The so-called lower orders of people; the populace, vulgar.",
+          "A group of people united or at least characterised by a common interest."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/crowd-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt34\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/press\" title=\"press\">press</a> <a rel=\"mw:WikiLink\" href=\"/wiki/forward\" title=\"forward\">forward</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/advance\" title=\"advance\">advance</a> by <a rel=\"mw:WikiLink\" href=\"/wiki/push\" title=\"push\">pushing</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt37\" typeof=\"mw:Transclusion\"></span> To press together or <a rel=\"mw:WikiLink\" href=\"/wiki/collect\" title=\"collect\">collect</a> in numbers.",
+          "<span class=\"usage-label-sense\" about=\"#mwt42\" typeof=\"mw:Transclusion\"></span> To press or <a rel=\"mw:WikiLink\" href=\"/wiki/drive\" title=\"drive\">drive</a> together, especially into a small space; to <a rel=\"mw:WikiLink\" href=\"/wiki/cram\" title=\"cram\">cram</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt45\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/fill\" title=\"fill\">fill</a> by pressing or thronging together"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "put up with",
+      "level": "B1",
+      "type": "phrasal verb",
+      "meaning": "tolerate something annoying",
+      "meaning_fr": "supporter, tolérer",
+      "example": "I cannot put up with the noise.",
+      "anki_answer": "supporter",
+      "tags": [
+        "annoyance"
+      ],
+      "key": "711fe64ef25387d6773f9b26079a5681544d6b06",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt6\" typeof=\"mw:Transclusion\"></span> To <span class=\"Latn\" lang=\"en\" about=\"#mwt7\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/endure#English\" title=\"endure\">endure</a></span>, <span class=\"Latn\" lang=\"en\" about=\"#mwt8\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/tolerate#English\" title=\"tolerate\">tolerate</a></span>, <span class=\"Latn\" lang=\"en\" about=\"#mwt9\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/suffer#English\" title=\"suffer\">suffer</a></span> through, or allow, especially something <span class=\"Latn\" lang=\"en\" about=\"#mwt10\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/annoying#English\" title=\"annoying\">annoying</a></span>.",
+          "To be taken in; to be sheltered (<i><a rel=\"mw:WikiLink\" href=\"/wiki/put_up\" title=\"put up\">put up</a></i>)."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "coronation",
+      "aliases": [
+        "coronation",
+        "coronations"
+      ],
+      "level": "B1",
+      "meaning": "the ceremony of crowning a ruler",
+      "meaning_fr": "couronnement",
+      "period": "Middle Ages",
+      "theme": "Politics",
+      "example": "The coronation took place in the cathedral.",
+      "tags": [
+        "politics"
+      ],
+      "key": "e1d213ecb43ecd4f13828c452e10d6677945d614",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-10",
+    "level": "B2",
+    "word": {
+      "text": "reasonable",
+      "level": "B2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈriːznəbl/",
+      "meaning": "based on good sense",
+      "meaning_fr": "raisonnable",
+      "example": "That is a reasonable price.",
+      "anki_answer": "raisonnable",
+      "tags": [
+        "judgement"
+      ],
+      "key": "45ec9accbe0b0ce4fab9af49fd3ff950ae975361",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈɹiː.zən.ə.bəl/",
+        "definitions": [
+          "Having the faculty of reason; rational, reasoning.",
+          "Just; fair; agreeable to reason.",
+          "Not excessive or immoderate; within due limits; proper.",
+          "Not expensive; fairly priced."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/reasonable-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> Having the faculty of reason; <a rel=\"mw:WikiLink\" href=\"/wiki/rational\" title=\"rational\">rational</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/reasoning\" title=\"reasoning\">reasoning</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/just\" title=\"just\">Just</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/fair\" title=\"fair\">fair</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/agreeable\" title=\"agreeable\">agreeable</a> to reason.",
+          "Not excessive or immoderate; within due limits; <a rel=\"mw:WikiLink\" href=\"/wiki/proper\" title=\"proper\">proper</a>.",
+          "Not <a rel=\"mw:WikiLink\" href=\"/wiki/expensive\" title=\"expensive\">expensive</a>; fairly priced."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be on the same page",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "agree about a plan",
+      "meaning_fr": "être d'accord, sur la même longueur d'onde",
+      "example": "Let us make sure we are on the same page.",
+      "anki_answer": "même page, accord",
+      "tags": [
+        "team"
+      ],
+      "key": "bf423859abd15d6480c06d55aaee63f41cf84516",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "secular",
+      "aliases": [
+        "secular",
+        "secularism"
+      ],
+      "level": "B2",
+      "meaning": "not connected with religion",
+      "meaning_fr": "laïque",
+      "period": "19th century",
+      "theme": "Religion",
+      "example": "The schools became secular.",
+      "tags": [
+        "religion"
+      ],
+      "key": "e0c5782598acdb91b8dde2a246650d7ccc28190d",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-10",
+    "level": "C1",
+    "word": {
+      "text": "undermine",
+      "level": "C1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ˌʌndərˈmaɪn/",
+      "meaning": "weaken something gradually",
+      "meaning_fr": "saper, miner",
+      "example": "Corruption undermines trust.",
+      "anki_answer": "saper",
+      "tags": [
+        "weakening"
+      ],
+      "key": "7e12c3ab787b6733bd382cb1585930c46778984c",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ʌndəˈmaɪn/",
+        "definitions": [
+          "To dig underneath (something), to make a passage for destructive or military purposes; to sap.",
+          "To weaken or work against; to hinder, sabotage.",
+          "To erode the base or foundation of something, e.g. by the action of water."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/undermine-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/dig\" title=\"dig\">dig</a> underneath (something), to make a passage for destructive or military purposes; to <a rel=\"mw:WikiLink\" href=\"/wiki/sap\" title=\"sap\">sap</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt9\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "<span class=\"usage-label-sense\"></span> To weaken or work against; to <a rel=\"mw:WikiLink\" href=\"/wiki/hinder\" title=\"hinder\">hinder</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/sabotage\" title=\"sabotage\">sabotage</a>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt15\" typeof=\"mw:Extension/templatestyles\">",
+          "To erode the base or foundation of something, e.g. by the action of water.",
+          "<span class=\"usage-label-sense\" about=\"#mwt24\" typeof=\"mw:Transclusion\"></span> To regard an object as the sum of the parts that compose it, in <a rel=\"mw:WikiLink/Interwiki\" href=\"https://en.wikipedia.org/wiki/object-oriented%20ontology\" title=\"w:object-oriented ontology\" about=\"#mwt25\" typeof=\"mw:Transclusion\" class=\"extiw\">object-oriented ontology</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "go down a rabbit hole",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "start something that leads to unexpected complexity",
+      "meaning_fr": "aller trop loin dans une recherche",
+      "example": "I went down a rabbit hole of old articles.",
+      "anki_answer": "recherche, complexité",
+      "tags": [
+        "curiosity"
+      ],
+      "key": "4db55c858586cfbfaeff32f2c48880ebbf88c622",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "trench",
+      "aliases": [
+        "trench",
+        "trenches"
+      ],
+      "level": "C1",
+      "meaning": "a long ditch used as a defensive position",
+      "meaning_fr": "tranchée",
+      "period": "World War I",
+      "theme": "War",
+      "example": "Soldiers lived in muddy trenches.",
+      "tags": [
+        "war"
+      ],
+      "key": "776382ac457c5efec9adb101de0d56ce5a0220aa",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-10",
+    "level": "C2",
+    "word": {
+      "text": "capitulate",
+      "level": "C2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/kəˈpɪtʃuleɪt/",
+      "meaning": "stop resisting and surrender",
+      "meaning_fr": "capituler",
+      "example": "The rebels eventually capitulated.",
+      "anki_answer": "capituler",
+      "tags": [
+        "conflict"
+      ],
+      "key": "0ba7249bf7b212e05afa57c50735b98ca1846cfa",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/kəˈpɪ.tjʊ.leɪt/",
+        "definitions": [
+          "To surrender; to end all resistance, to give up; to go along with or comply.",
+          "To draw up in chapters; to enumerate.",
+          "To draw up the articles of treaty with; to treat, bargain, parley."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/capitulate-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt25\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/surrender\" title=\"surrender\">surrender</a> on <a rel=\"mw:WikiLink\" href=\"/wiki/stipulate\" title=\"stipulate\">stipulated</a> terms, end all <a rel=\"mw:WikiLink\" href=\"/wiki/resistance\" title=\"resistance\">resistance</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/give_up\" title=\"give up\">give up</a>, go along with or <a rel=\"mw:WikiLink\" href=\"/wiki/comply\" title=\"comply\">comply</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt26\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "<span class=\"usage-label-sense\" about=\"#mwt34\" typeof=\"mw:Transclusion\"></span> To draw up in <a rel=\"mw:WikiLink\" href=\"/wiki/chapter\" title=\"chapter\">chapters</a>, heads or articles; to <a rel=\"mw:WikiLink\" href=\"/wiki/enumerate\" title=\"enumerate\">enumerate</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/specify\" title=\"specify\">specify</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt37\" typeof=\"mw:Transclusion\"></span> To draw up articles of <a rel=\"mw:WikiLink\" href=\"/wiki/agreement\" title=\"agreement\">agreement</a> with; to propose <span class=\"Latn\" lang=\"en\" about=\"#mwt38\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/term#English:_condition,_legally,_in_general\" title=\"term\">term</a></span>s, <a rel=\"mw:WikiLink\" href=\"/wiki/treat\" title=\"treat\">treat</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/bargain\" title=\"bargain\">bargain</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/parley\" title=\"parley\">parley</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt40\" typeof=\"mw:Transclusion\"></span> To make conditions, <a rel=\"mw:WikiLink\" href=\"/wiki/stipulate\" title=\"stipulate\">stipulate</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/agree\" title=\"agree\">agree</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/formulate\" title=\"formulate\">formulate</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/conclude\" title=\"conclude\">conclude</a> (upon something)."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "a closed book",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "a subject you know nothing about",
+      "meaning_fr": "un livre fermé, totally incompréhensible",
+      "example": "Modern physics is a closed book to me.",
+      "anki_answer": "livre fermé",
+      "tags": [
+        "knowledge"
+      ],
+      "key": "11401a69564a3743c00630525760292391244957",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "decolonization",
+      "aliases": [
+        "decolonization",
+        "decolonisation"
+      ],
+      "level": "C2",
+      "meaning": "the process by which colonies become independent",
+      "meaning_fr": "décolonisation",
+      "period": "Cold War",
+      "theme": "Empire",
+      "example": "Decolonization reshaped the map.",
+      "tags": [
+        "politics"
+      ],
+      "key": "59223baab11fde792a4791591b70262c6c82bd0f",
+      "kind": "history"
+    }
+  }
+}

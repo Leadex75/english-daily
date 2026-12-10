@@ -2154,5 +2154,16 @@
     "url_rss": "https://librivox.org/rss/482",
     "fetched_at": "2026-12-09T18:43:12",
     "level_method": "computed"
+  },
+  "93": {
+    "title": "Story of a Stuffed Elephant",
+    "author": "",
+    "gutenberg_id": "19425",
+    "genre": "Action & Adventure",
+    "level": "A2",
+    "score": 0.2132,
+    "url_rss": "https://librivox.org/rss/93",
+    "fetched_at": "2026-12-10T20:37:05",
+    "level_method": "computed"
   }
 }

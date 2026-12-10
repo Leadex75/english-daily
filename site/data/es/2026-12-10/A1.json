@@ -1,0 +1,648 @@
+{
+  "date": "2026-12-10",
+  "lang": "es",
+  "level": "A1",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": null
+    },
+    "culture": {
+      "text": null,
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-10",
+    "level": "A1",
+    "word": {
+      "text": "escribir",
+      "level": "A1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/eskɾiˈbiɾ/",
+      "meaning": "producir palabras con un bolígrafo o teclado",
+      "meaning_fr": "écrire",
+      "example": "Escribo una carta cada semana.",
+      "anki_answer": "escribir",
+      "tags": [
+        "comunicación"
+      ],
+      "key": "a1547463fc0b880c8caa76dac5562743b89b4cd5",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "muchas gracias",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "una forma enfática de dar las gracias",
+      "meaning_fr": "merci beaucoup",
+      "example": "Muchas gracias por tu ayuda.",
+      "anki_answer": "muchas gracias",
+      "tags": [
+        "cortesía"
+      ],
+      "key": "4f28930c7aa006407a645ba8cc06fcbc2f94f210",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "pan",
+      "aliases": [
+        "pan",
+        "panes"
+      ],
+      "level": "A1",
+      "meaning": "un alimento hecho con harina",
+      "meaning_fr": "pain",
+      "period": "General",
+      "theme": "Economía",
+      "example": "El pan escaseó durante el sitio.",
+      "tags": [
+        "comida"
+      ],
+      "key": "d2a857a4f311b646b6b1cb8b85f4c7fefc8db2e7",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "a1547463fc0b880c8caa76dac5562743b89b4cd5",
+      "kind": "word",
+      "level": "A1",
+      "text": "escribir",
+      "meaning": "producir palabras con un bolígrafo o teclado",
+      "meaning_fr": "écrire",
+      "example": "Escribo una carta cada semana.",
+      "phonetic": "/eskɾiˈbiɾ/",
+      "anki_answer": "escribir",
+      "tags": [
+        "comunicación"
+      ]
+    },
+    {
+      "key": "4f28930c7aa006407a645ba8cc06fcbc2f94f210",
+      "kind": "expression",
+      "level": "A1",
+      "text": "muchas gracias",
+      "meaning": "una forma enfática de dar las gracias",
+      "meaning_fr": "merci beaucoup",
+      "example": "Muchas gracias por tu ayuda.",
+      "phonetic": "",
+      "anki_answer": "muchas gracias",
+      "tags": [
+        "cortesía"
+      ]
+    },
+    {
+      "key": "d2a857a4f311b646b6b1cb8b85f4c7fefc8db2e7",
+      "kind": "history",
+      "level": "A1",
+      "text": "pan",
+      "meaning": "un alimento hecho con harina",
+      "meaning_fr": "pain",
+      "example": "El pan escaseó durante el sitio.",
+      "phonetic": "",
+      "anki_answer": "pain",
+      "tags": [
+        "comida"
+      ]
+    },
+    {
+      "key": "ff4881c47131d37994a2f5efcd5684c64794d10f",
+      "kind": "word",
+      "level": "A2",
+      "text": "mercado",
+      "meaning": "un lugar donde se compran y venden productos",
+      "meaning_fr": "marché",
+      "example": "El mercado abre al amanecer.",
+      "phonetic": "/meɾˈkaðo/",
+      "anki_answer": "mercado",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "d86e0a625692c7f09db0571700f39cb1ffde17b2",
+      "kind": "expression",
+      "level": "A2",
+      "text": "interesarse por",
+      "meaning": "querer saber sobre algo",
+      "meaning_fr": "s'intéresser à",
+      "example": "Me intereso por la historia.",
+      "phonetic": "",
+      "anki_answer": "interesarse por",
+      "tags": [
+        "intereses"
+      ]
+    },
+    {
+      "key": "968f939ff16d4e610d600b6bcc1212f0a0819572",
+      "kind": "history",
+      "level": "A2",
+      "text": "templo",
+      "meaning": "un edificio para el culto religioso",
+      "meaning_fr": "temple",
+      "example": "El templo estaba dedicado a Apolo.",
+      "phonetic": "",
+      "anki_answer": "temple",
+      "tags": [
+        "religión"
+      ]
+    },
+    {
+      "key": "9341708844a1cdd72130f4570a1d91580e1975d2",
+      "kind": "word",
+      "level": "B1",
+      "text": "colono",
+      "meaning": "una persona que va a vivir a una tierra nueva",
+      "meaning_fr": "colon",
+      "example": "El colono construyó una casa pequeña.",
+      "phonetic": "/koˈlono/",
+      "anki_answer": "colono",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "8109cd36a970a47909bdafe2cf80582b32a697f2",
+      "kind": "expression",
+      "level": "B1",
+      "text": "llevar a cabo",
+      "meaning": "realizar una tarea",
+      "meaning_fr": "mener à bien",
+      "example": "Llevaron a cabo el proyecto.",
+      "phonetic": "",
+      "anki_answer": "llevar a cabo",
+      "tags": [
+        "trabajo"
+      ]
+    },
+    {
+      "key": "448671ab2ebd049cc48886687cbf665b9b8f0566",
+      "kind": "history",
+      "level": "B1",
+      "text": "revuelta",
+      "meaning": "una rebelión contra la autoridad",
+      "meaning_fr": "révolte",
+      "example": "La revuelta se extendió por el campo.",
+      "phonetic": "",
+      "anki_answer": "révolte",
+      "tags": [
+        "revolución"
+      ]
+    },
+    {
+      "key": "fd1b096667b38a78ccbd8f6edc88524a3af6ea11",
+      "kind": "word",
+      "level": "B2",
+      "text": "tratado",
+      "meaning": "un acuerdo formal entre Estados",
+      "meaning_fr": "traité",
+      "example": "El tratado puso fin a la guerra.",
+      "phonetic": "/tɾaˈtaðo/",
+      "anki_answer": "tratado",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "9b213a7394c49ab56759c3efcd43a95d96f66546",
+      "kind": "expression",
+      "level": "B2",
+      "text": "poner en entredicho",
+      "meaning": "cuestionar la verdad de algo",
+      "meaning_fr": "remettre en question",
+      "example": "El informe puso en entredicho la versión oficial.",
+      "phonetic": "",
+      "anki_answer": "poner en entredicho",
+      "tags": [
+        "duda"
+      ]
+    },
+    {
+      "key": "3a53db0047b0f06fd0f9e4318d2565ae27fd3ef6",
+      "kind": "history",
+      "level": "B2",
+      "text": "sociedad",
+      "meaning": "un grupo de personas que conviven",
+      "meaning_fr": "société",
+      "example": "La sociedad industrial cambió deprisa.",
+      "phonetic": "",
+      "anki_answer": "société",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "2f672c2fa74c8644dfb23cf83694c102d8fd7d23",
+      "kind": "word",
+      "level": "C1",
+      "text": "suzeranía",
+      "meaning": "la autoridad de un Estado sobre otro",
+      "meaning_fr": "suzeraineté",
+      "example": "El reino reclamaba la suzeranía del ducado.",
+      "phonetic": "/suθeɾaˈnia/",
+      "anki_answer": "suzeranía",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "c587b8597fb0f5a973aa2bb2cceacc4aca98ce83",
+      "kind": "expression",
+      "level": "C1",
+      "text": "cuestionar el consenso",
+      "meaning": "dudar de la opinión general",
+      "meaning_fr": "remettre en cause le consensus",
+      "example": "Cuestionaron el consenso historiográfico.",
+      "phonetic": "",
+      "anki_answer": "cuestionar el consenso",
+      "tags": [
+        "debate"
+      ]
+    },
+    {
+      "key": "0e3ae5d0508866d840454d560dfd7ee7c8bb0986",
+      "kind": "history",
+      "level": "C1",
+      "text": "arqueología",
+      "meaning": "el estudio de sociedades pasadas mediante restos materiales",
+      "meaning_fr": "archéologie",
+      "example": "La arqueología reveló la ciudad enterrada.",
+      "phonetic": "",
+      "anki_answer": "archéologie",
+      "tags": [
+        "ciencia"
+      ]
+    },
+    {
+      "key": "fbe49ce2fdf9307f135447c9d5dfe778ae5c3e66",
+      "kind": "word",
+      "level": "C2",
+      "text": "confederación",
+      "meaning": "una unión flexible de Estados o grupos",
+      "meaning_fr": "confédération",
+      "example": "La confederación se disolvió tras la guerra.",
+      "phonetic": "/konfeðeɾaˈθjon/",
+      "anki_answer": "confederación",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "bc57473a8b9484cc9e689dfa0b4fa4a22b0caba0",
+      "kind": "expression",
+      "level": "C2",
+      "text": "desmenuzar el discurso",
+      "meaning": "analizar un discurso pieza por pieza",
+      "meaning_fr": "décortiquer le discours",
+      "example": "Desmenuzaron el discurso real.",
+      "phonetic": "",
+      "anki_answer": "desmenuzar el discurso",
+      "tags": [
+        "análisis"
+      ]
+    },
+    {
+      "key": "202c10dbda54967de529cf2b5156f8445a4f4ef0",
+      "kind": "history",
+      "level": "C2",
+      "text": "palimpsesto",
+      "meaning": "un manuscrito raspado y escrito de nuevo",
+      "meaning_fr": "palimpseste",
+      "example": "El palimpsesto escondía un texto antiguo.",
+      "phonetic": "",
+      "anki_answer": "palimpseste",
+      "tags": [
+        "cultura"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “escribir”?",
+      "options": [
+        "colon",
+        "confédération",
+        "marché",
+        "suzeraineté"
+      ],
+      "answer": "écrire",
+      "item_key": "a1547463fc0b880c8caa76dac5562743b89b4cd5"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: muchas ____",
+      "options": [
+        "cabo",
+        "consenso",
+        "cuestionar",
+        "desmenuzar"
+      ],
+      "answer": "gracias",
+      "item_key": "4f28930c7aa006407a645ba8cc06fcbc2f94f210"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “pan”?",
+      "options": [
+        "Antigüedad",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "d2a857a4f311b646b6b1cb8b85f4c7fefc8db2e7"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “mercado”?",
+      "options": [
+        "colon",
+        "confédération",
+        "marché",
+        "suzeraineté"
+      ],
+      "answer": "marché",
+      "item_key": "ff4881c47131d37994a2f5efcd5684c64794d10f"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: ____ por",
+      "options": [
+        "cabo",
+        "consenso",
+        "cuestionar",
+        "desmenuzar"
+      ],
+      "answer": "interesarse",
+      "item_key": "d86e0a625692c7f09db0571700f39cb1ffde17b2"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “templo”?",
+      "options": [
+        "Antigüedad",
+        "General"
+      ],
+      "answer": "Antigüedad",
+      "item_key": "968f939ff16d4e610d600b6bcc1212f0a0819572"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “colono”?",
+      "options": [
+        "colon",
+        "confédération",
+        "marché",
+        "suzeraineté"
+      ],
+      "answer": "colon",
+      "item_key": "9341708844a1cdd72130f4570a1d91580e1975d2"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: ____ a cabo",
+      "options": [
+        "cabo",
+        "consenso",
+        "cuestionar",
+        "desmenuzar"
+      ],
+      "answer": "llevar",
+      "item_key": "8109cd36a970a47909bdafe2cf80582b32a697f2"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “revuelta”?",
+      "options": [
+        "Antigüedad",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "448671ab2ebd049cc48886687cbf665b9b8f0566"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “tratado”?",
+      "options": [
+        "colon",
+        "confédération",
+        "marché",
+        "suzeraineté"
+      ],
+      "answer": "traité",
+      "item_key": "fd1b096667b38a78ccbd8f6edc88524a3af6ea11"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: poner en ____",
+      "options": [
+        "cabo",
+        "consenso",
+        "cuestionar",
+        "desmenuzar"
+      ],
+      "answer": "entredicho",
+      "item_key": "9b213a7394c49ab56759c3efcd43a95d96f66546"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “sociedad”?",
+      "options": [
+        "Antigüedad",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "3a53db0047b0f06fd0f9e4318d2565ae27fd3ef6"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “suzeranía”?",
+      "options": [
+        "colon",
+        "confédération",
+        "marché",
+        "suzeraineté"
+      ],
+      "answer": "suzeraineté",
+      "item_key": "2f672c2fa74c8644dfb23cf83694c102d8fd7d23"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ el consenso",
+      "options": [
+        "cabo",
+        "consenso",
+        "cuestionar",
+        "desmenuzar"
+      ],
+      "answer": "cuestionar",
+      "item_key": "c587b8597fb0f5a973aa2bb2cceacc4aca98ce83"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “arqueología”?",
+      "options": [
+        "Antigüedad",
+        "General"
+      ],
+      "answer": "Antigüedad",
+      "item_key": "0e3ae5d0508866d840454d560dfd7ee7c8bb0986"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “confederación”?",
+      "options": [
+        "colon",
+        "confédération",
+        "marché",
+        "suzeraineté"
+      ],
+      "answer": "confédération",
+      "item_key": "fbe49ce2fdf9307f135447c9d5dfe778ae5c3e66"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: ____ el discurso",
+      "options": [
+        "cabo",
+        "consenso",
+        "cuestionar",
+        "desmenuzar"
+      ],
+      "answer": "desmenuzar",
+      "item_key": "bc57473a8b9484cc9e689dfa0b4fa4a22b0caba0"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “palimpsesto”?",
+      "options": [
+        "Antigüedad",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "202c10dbda54967de529cf2b5156f8445a4f4ef0"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 0,
+    "total": 6,
+    "origins": {},
+    "source_count": 0,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-10.json"
+  }
+}

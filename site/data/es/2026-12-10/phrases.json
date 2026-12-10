@@ -1,0 +1,350 @@
+{
+  "A1": {
+    "date": "2026-12-10",
+    "level": "A1",
+    "word": {
+      "text": "escribir",
+      "level": "A1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/eskɾiˈbiɾ/",
+      "meaning": "producir palabras con un bolígrafo o teclado",
+      "meaning_fr": "écrire",
+      "example": "Escribo una carta cada semana.",
+      "anki_answer": "escribir",
+      "tags": [
+        "comunicación"
+      ],
+      "key": "a1547463fc0b880c8caa76dac5562743b89b4cd5",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "muchas gracias",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "una forma enfática de dar las gracias",
+      "meaning_fr": "merci beaucoup",
+      "example": "Muchas gracias por tu ayuda.",
+      "anki_answer": "muchas gracias",
+      "tags": [
+        "cortesía"
+      ],
+      "key": "4f28930c7aa006407a645ba8cc06fcbc2f94f210",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "pan",
+      "aliases": [
+        "pan",
+        "panes"
+      ],
+      "level": "A1",
+      "meaning": "un alimento hecho con harina",
+      "meaning_fr": "pain",
+      "period": "General",
+      "theme": "Economía",
+      "example": "El pan escaseó durante el sitio.",
+      "tags": [
+        "comida"
+      ],
+      "key": "d2a857a4f311b646b6b1cb8b85f4c7fefc8db2e7",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-10",
+    "level": "A2",
+    "word": {
+      "text": "mercado",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/meɾˈkaðo/",
+      "meaning": "un lugar donde se compran y venden productos",
+      "meaning_fr": "marché",
+      "example": "El mercado abre al amanecer.",
+      "anki_answer": "mercado",
+      "tags": [
+        "economía"
+      ],
+      "key": "ff4881c47131d37994a2f5efcd5684c64794d10f",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "interesarse por",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "querer saber sobre algo",
+      "meaning_fr": "s'intéresser à",
+      "example": "Me intereso por la historia.",
+      "anki_answer": "interesarse por",
+      "tags": [
+        "intereses"
+      ],
+      "key": "d86e0a625692c7f09db0571700f39cb1ffde17b2",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "templo",
+      "aliases": [
+        "templo",
+        "templos"
+      ],
+      "level": "A2",
+      "meaning": "un edificio para el culto religioso",
+      "meaning_fr": "temple",
+      "period": "Antigüedad",
+      "theme": "Religión",
+      "example": "El templo estaba dedicado a Apolo.",
+      "tags": [
+        "religión"
+      ],
+      "key": "968f939ff16d4e610d600b6bcc1212f0a0819572",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-10",
+    "level": "B1",
+    "word": {
+      "text": "colono",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/koˈlono/",
+      "meaning": "una persona que va a vivir a una tierra nueva",
+      "meaning_fr": "colon",
+      "example": "El colono construyó una casa pequeña.",
+      "anki_answer": "colono",
+      "tags": [
+        "historia"
+      ],
+      "key": "9341708844a1cdd72130f4570a1d91580e1975d2",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "llevar a cabo",
+      "level": "B1",
+      "type": "phrasal verb",
+      "meaning": "realizar una tarea",
+      "meaning_fr": "mener à bien",
+      "example": "Llevaron a cabo el proyecto.",
+      "anki_answer": "llevar a cabo",
+      "tags": [
+        "trabajo"
+      ],
+      "key": "8109cd36a970a47909bdafe2cf80582b32a697f2",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "revuelta",
+      "aliases": [
+        "revuelta",
+        "revueltas"
+      ],
+      "level": "B1",
+      "meaning": "una rebelión contra la autoridad",
+      "meaning_fr": "révolte",
+      "period": "General",
+      "theme": "Revolución",
+      "example": "La revuelta se extendió por el campo.",
+      "tags": [
+        "revolución"
+      ],
+      "key": "448671ab2ebd049cc48886687cbf665b9b8f0566",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-10",
+    "level": "B2",
+    "word": {
+      "text": "tratado",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/tɾaˈtaðo/",
+      "meaning": "un acuerdo formal entre Estados",
+      "meaning_fr": "traité",
+      "example": "El tratado puso fin a la guerra.",
+      "anki_answer": "tratado",
+      "tags": [
+        "historia"
+      ],
+      "key": "fd1b096667b38a78ccbd8f6edc88524a3af6ea11",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "poner en entredicho",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "cuestionar la verdad de algo",
+      "meaning_fr": "remettre en question",
+      "example": "El informe puso en entredicho la versión oficial.",
+      "anki_answer": "poner en entredicho",
+      "tags": [
+        "duda"
+      ],
+      "key": "9b213a7394c49ab56759c3efcd43a95d96f66546",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "sociedad",
+      "aliases": [
+        "sociedad",
+        "sociedades"
+      ],
+      "level": "B2",
+      "meaning": "un grupo de personas que conviven",
+      "meaning_fr": "société",
+      "period": "General",
+      "theme": "Sociedad",
+      "example": "La sociedad industrial cambió deprisa.",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "3a53db0047b0f06fd0f9e4318d2565ae27fd3ef6",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-10",
+    "level": "C1",
+    "word": {
+      "text": "suzeranía",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/suθeɾaˈnia/",
+      "meaning": "la autoridad de un Estado sobre otro",
+      "meaning_fr": "suzeraineté",
+      "example": "El reino reclamaba la suzeranía del ducado.",
+      "anki_answer": "suzeranía",
+      "tags": [
+        "política"
+      ],
+      "key": "2f672c2fa74c8644dfb23cf83694c102d8fd7d23",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "cuestionar el consenso",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "dudar de la opinión general",
+      "meaning_fr": "remettre en cause le consensus",
+      "example": "Cuestionaron el consenso historiográfico.",
+      "anki_answer": "cuestionar el consenso",
+      "tags": [
+        "debate"
+      ],
+      "key": "c587b8597fb0f5a973aa2bb2cceacc4aca98ce83",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "arqueología",
+      "aliases": [
+        "arqueología",
+        "arqueologia"
+      ],
+      "level": "C1",
+      "meaning": "el estudio de sociedades pasadas mediante restos materiales",
+      "meaning_fr": "archéologie",
+      "period": "Antigüedad",
+      "theme": "Ciencia",
+      "example": "La arqueología reveló la ciudad enterrada.",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "0e3ae5d0508866d840454d560dfd7ee7c8bb0986",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-10",
+    "level": "C2",
+    "word": {
+      "text": "confederación",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/konfeðeɾaˈθjon/",
+      "meaning": "una unión flexible de Estados o grupos",
+      "meaning_fr": "confédération",
+      "example": "La confederación se disolvió tras la guerra.",
+      "anki_answer": "confederación",
+      "tags": [
+        "política"
+      ],
+      "key": "fbe49ce2fdf9307f135447c9d5dfe778ae5c3e66",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "desmenuzar el discurso",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "analizar un discurso pieza por pieza",
+      "meaning_fr": "décortiquer le discours",
+      "example": "Desmenuzaron el discurso real.",
+      "anki_answer": "desmenuzar el discurso",
+      "tags": [
+        "análisis"
+      ],
+      "key": "bc57473a8b9484cc9e689dfa0b4fa4a22b0caba0",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "palimpsesto",
+      "aliases": [
+        "palimpsesto",
+        "palimpsestos"
+      ],
+      "level": "C2",
+      "meaning": "un manuscrito raspado y escrito de nuevo",
+      "meaning_fr": "palimpseste",
+      "period": "General",
+      "theme": "Cultura",
+      "example": "El palimpsesto escondía un texto antiguo.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "202c10dbda54967de529cf2b5156f8445a4f4ef0",
+      "kind": "history"
+    }
+  }
+}
