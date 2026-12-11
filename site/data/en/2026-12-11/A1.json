@@ -1,0 +1,750 @@
+{
+  "date": "2026-12-11",
+  "lang": "en",
+  "level": "A1",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 1,
+        "title": "Talking about organising",
+        "source": "BBC Learning Easy English (text)",
+        "source_id": "bbc_learning_easy_english_text",
+        "category": "culture",
+        "url": "http://www.bbc.co.uk/programmes/p0psqbxy",
+        "published_at": "2026-12-11T12:29:00",
+        "level": "A1",
+        "slot_level": "A1",
+        "source_level": "A2",
+        "word_count": 120,
+        "duration_sec": null,
+        "body_text": "Learn easy English and find out what kitchen item Becca and Georgie find annoying to organise…! Becca and Georgie have a real conversation in easy English about organising – arranging, tidying and finding the proper places for your things.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "e90c891d0626370688491ac3fc5660913fc5253e",
+        "summary": "Becca and Georgie have a real conversation in easy English about organising – arranging, tidying and finding the proper places for your things. Learn the difference between hoarding and clearing things out, and find out what kitchen item Becca and Georgie find annoying to organise…! Get the video version of this podcast, plus a free worksheet and transcript here: https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/261211 Sign up to our email newsletter! It comes out weekly out Wednesdays: https://www.bbc.co.uk/send/u178220599 And improve your English with more programmes at your level: https://www.bbc.co.uk/learningenglish/easy_course",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: A2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Talking about organising — BBC Learning Easy English (text)",
+        "duration_formatted": "",
+        "source_url": "https://podcasts.files.bbci.co.uk/p0hsrwv5.rss",
+        "reading_time_min": 1
+      },
+      "audio": {
+        "id": 1042527176,
+        "title": "Story of a Stuffed Elephant - The Man And The Elephant",
+        "source": "LibriVox (culture)",
+        "source_id": "librivox_culture",
+        "category": "culture",
+        "url": "https://librivox.org/the-story-of-a-stuffed-elephant-by-laura-lee-hope/",
+        "published_at": "2026-12-10T20:37:05",
+        "level": "A1",
+        "slot_level": "A1",
+        "source_level": "A2",
+        "word_count": 71,
+        "duration_sec": 942,
+        "body_text": null,
+        "audio_url": "https://www.archive.org/download/stuffed_elephant_solo_librivox/stuffed_elephant_02_hope_64kb.mp3",
+        "description": "Story of a Stuffed Elephant by . The Story of a Stuffed Elephant is… well, the story of a Stuffed Elephant and the little boy who owns him, and his sister, and all their adventures. A delightful children's book by the author of The Bobbsey Twins series. (Summary by Vlooi and Kara)\r\n\r\nLaura Lee Hope is a pseudonym used by the Stratemeyer Syndicate for several series of children's and young adult no",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "e8086a7db57c0778e1855e410a89355f53d4456a",
+        "summary": "Story of a Stuffed Elephant by . The Story of a Stuffed Elephant is… well, the story of a Stuffed Elephant and the little boy who owns him, and his sister, and all their adventures. A delightful children's book by the author of The Bobbsey Twins series. (Summary by Vlooi and Kara)\r\n\r\nLaura Lee Hope is a pseudonym used by the Stratemeyer Syndicate for several series of children's and young adult no",
+        "origin": "adjacent",
+        "badges": [
+          "Reserve · LibriVox (culture)",
+          "Closest level: A2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Story of a Stuffed Elephant - The Man And The Elephant — LibriVox (culture)",
+        "duration_formatted": "15:42",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-11",
+    "level": "A1",
+    "word": {
+      "text": "apple",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈæpl/",
+      "meaning": "a round fruit with red or green skin",
+      "meaning_fr": "pomme",
+      "example": "She ate an apple after lunch.",
+      "anki_answer": "pomme",
+      "tags": [
+        "food"
+      ],
+      "key": "bc06a89022c740d410cc15a21325bd26d29ec10b",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈæp.əl/",
+        "definitions": [
+          "A common, round fruit produced by the tree Malus domestica, cultivated in temperate climates.",
+          "Any of various tree-borne fruits or vegetables especially considered as resembling an apple; also (with qualifying words) used to form the names of other specific fruits such as custard apple, rose apple, thorn apple etc.",
+          "The fruit of the Tree of Knowledge, eaten by Adam and Eve according to post-Biblical Christian tradition; the forbidden fruit.",
+          "A tree of the genus Malus, especially one cultivated for its edible fruit; the apple tree."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/apple-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/common#Adjective\" title=\"common\">common</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/firm#Adjective\" title=\"firm\">firm</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/round#Adjective\" title=\"round\">round</a> <a rel=\"mw:WikiLink\" href=\"/wiki/fruit#Noun\" title=\"fruit\">fruit</a> <a rel=\"mw:WikiLink\" href=\"/wiki/produce#Verb\" title=\"produce\">produced</a> by a <a rel=\"mw:WikiLink\" href=\"/wiki/tree#Noun\" title=\"tree\">tree</a> of the <a rel=\"mw:WikiLink\" href=\"/wiki/genus\" title=\"genus\">genus</a> <span class=\"biota\" about=\"#mwt103\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Malus#Translingual\" title=\"Malus\"><i>Malus</i></a></span>.",
+          "The fruit of the tree <span class=\"biota\"><a rel=\"mw:WikiLink\" href=\"/wiki/Malus_domestica#Translingual\" title=\"Malus domestica\"><i>Malus domestica</i></a></span>, chiefly with a <a rel=\"mw:WikiLink\" href=\"/wiki/green#Adjective\" title=\"green\">green</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/red#Adjective\" title=\"red\">red</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/yellow#Adjective\" title=\"yellow\">yellow</a> <a rel=\"mw:WikiLink\" href=\"/wiki/skin#Noun\" title=\"skin\">skin</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/cultivate\" title=\"cultivate\">cultivated</a> in <a rel=\"mw:WikiLink\" href=\"/wiki/temperate#Adjective\" title=\"temperate\">temperate</a> <a rel=\"mw:WikiLink\" href=\"/wiki/climate#Noun\" title=\"climate\">climates</a> for <a rel=\"mw:WikiLink\" href=\"/wiki/cidermaking\" title=\"cidermaking\">cidermaking</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/cooking#Noun\" title=\"cooking\">cooking</a>, and <a rel=\"mw:WikiLink\" href=\"/wiki/eating#Noun\" title=\"eating\">eating</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles\" about=\"#mwt108\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "<i>Often with a <a rel=\"mw:WikiLink\" href=\"/wiki/qualify\" title=\"qualify\">qualifying</a> <a rel=\"mw:WikiLink\" href=\"/wiki/word#Noun\" title=\"word\">word</a></i>: any fruit or <a rel=\"mw:WikiLink\" href=\"/wiki/vegetable#Noun\" title=\"vegetable\">vegetable</a>, or any other <a rel=\"mw:WikiLink\" href=\"/wiki/thing\" title=\"thing\">thing</a> (such as a <a rel=\"mw:WikiLink\" href=\"/wiki/cone#Noun\" title=\"cone\">cone</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/gall#Noun\" title=\"gall\">gall</a>) produced by a <a rel=\"mw:WikiLink\" href=\"/wiki/plant#Noun\" title=\"plant\">plant</a>, especially if from a tree and similar to the fruit of <span class=\"biota\" about=\"#mwt116\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Malus_domestica#Translingual\" title=\"Malus domestica\"><i>Malus domestica</i></a></span> <i>(<a rel=\"mw:WikiLink\" href=\"/wiki/apple#English:_Q89\" about=\"#mwt117\" typeof=\"mw:Transclusion\" class=\"mw-selflink-fragment\">noun sense<span typeof=\"mw:Entity\">&nbsp;</span>1.1</a>)</i>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt118\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "Something which <a rel=\"mw:WikiLink\" href=\"/wiki/resemble\" title=\"resemble\">resembles</a> the fruit of <span class=\"biota\" about=\"#mwt132\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Malus_domestica#Translingual\" title=\"Malus domestica\"><i>Malus domestica</i></a></span> <i>(<a rel=\"mw:WikiLink\" href=\"/wiki/apple#English:_Q89\" about=\"#mwt133\" typeof=\"mw:Transclusion\" class=\"mw-selflink-fragment\">noun sense<span typeof=\"mw:Entity\">&nbsp;</span>1.1</a>)</i> in <a rel=\"mw:WikiLink\" href=\"/wiki/shape#Noun\" title=\"shape\">shape</a> (such as a <a rel=\"mw:WikiLink\" href=\"/wiki/ball#Noun\" title=\"ball\">ball</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/breast#Noun\" title=\"breast\">breast</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/globe#Noun\" title=\"globe\">globe</a>) or <a rel=\"mw:WikiLink\" href=\"/wiki/color#Noun\" title=\"color\">colour</a>.\n\n<ol><li><span class=\"form-of-definition use-with-mention\" about=\"#mwt141\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#ellipsis\" title=\"Appendix:Glossary\">Ellipsis</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/Adam's_apple#English\" title=\"Adam's apple\">Adam's apple</a></i> <span class=\"mention-gloss-paren annotation-paren\">(</span><span class=\"mention-gloss-double-quote\">“</span><span class=\"mention-gloss\">the lump in the throat, usually more <a rel=\"mw:WikiLink\" href=\"/wiki/noticeable\" title=\"noticeable\">noticeable</a> in men than in women; the <a rel=\"mw:WikiLink\" href=\"/wiki/laryngeal_prominence\" title=\"laryngeal prominence\">laryngeal prominence</a></span><span class=\"mention-gloss-double-quote\">”</span><span class=\"mention-gloss-paren annotation-paren\">)</span></span></span><link rel=\"mw:PageProp/Category\" href=\"./Category:English_ellipses#APPLE\" about=\"#mwt141\">.\n</li>\n<li><span class=\"form-of-definition use-with-mention\" about=\"#mwt148\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#ellipsis\" title=\"Appendix:Glossary\">Ellipsis</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/apple-green#English\" title=\"apple-green\">apple-green</a></i> <span class=\"mention-gloss-paren annotation-paren\">(</span><span class=\"mention-gloss-double-quote\">“</span><span class=\"mention-gloss\">a bright green colour with a light tint of yellow, like that of a <a rel=\"mw:WikiLink\" href=\"/wiki/Granny_Smith\" title=\"Granny Smith\">Granny Smith</a> apple</span><span class=\"mention-gloss-double-quote\">”</span><span class=\"mention-gloss-paren annotation-paren\">)</span></span></span><link rel=\"mw:PageProp/Category\" href=\"./Category:English_ellipses#APPLE\" about=\"#mwt148\">."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "of course",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "yes, naturally",
+      "meaning_fr": "bien sûr",
+      "example": "Of course you can come with us.",
+      "anki_answer": "bien sûr",
+      "tags": [
+        "polite"
+      ],
+      "key": "760c9b8ec712547e3c7cb90a1c89b687f5c6a771",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt13\" typeof=\"mw:Transclusion\"></span> That is part of ordinary behaviour or custom; <a rel=\"mw:WikiLink\" href=\"/wiki/customary\" title=\"customary\">customary</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/natural\" title=\"natural\">natural</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt14\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "<span class=\"usage-label-sense\" about=\"#mwt20\" typeof=\"mw:Transclusion\"></span> <span class=\"Latn\" lang=\"en\" about=\"#mwt21\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/in_due_course#English\" title=\"in due course\">In due course</a></span>; as a <a rel=\"mw:WikiLink\" href=\"/wiki/matter_of_course\" title=\"matter of course\">matter of course</a>; as a natural result. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt22\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt27\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/naturally#English\" title=\"naturally\">Naturally</a></span>; as would be expected; for obvious reasons, <a rel=\"mw:WikiLink\" href=\"/wiki/obviously\" title=\"obviously\">obviously</a>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt28\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "<span class=\"use-with-mention\" about=\"#mwt234\" typeof=\"mw:Transclusion\">Indicates enthusiastic agreement.</span>"
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "year",
+      "aliases": [
+        "year",
+        "years"
+      ],
+      "level": "A1",
+      "meaning": "a period of twelve months",
+      "meaning_fr": "année",
+      "period": "General",
+      "theme": "Society",
+      "example": "The treaty lasted only one year.",
+      "tags": [
+        "time"
+      ],
+      "key": "2e86717f62a0f30e8039b476028365ed37fc7aa0",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "bc06a89022c740d410cc15a21325bd26d29ec10b",
+      "kind": "word",
+      "level": "A1",
+      "text": "apple",
+      "meaning": "a round fruit with red or green skin",
+      "meaning_fr": "pomme",
+      "example": "She ate an apple after lunch.",
+      "phonetic": "/ˈæpl/",
+      "anki_answer": "pomme",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "key": "760c9b8ec712547e3c7cb90a1c89b687f5c6a771",
+      "kind": "expression",
+      "level": "A1",
+      "text": "of course",
+      "meaning": "yes, naturally",
+      "meaning_fr": "bien sûr",
+      "example": "Of course you can come with us.",
+      "phonetic": "",
+      "anki_answer": "bien sûr",
+      "tags": [
+        "polite"
+      ]
+    },
+    {
+      "key": "2e86717f62a0f30e8039b476028365ed37fc7aa0",
+      "kind": "history",
+      "level": "A1",
+      "text": "year",
+      "meaning": "a period of twelve months",
+      "meaning_fr": "année",
+      "example": "The treaty lasted only one year.",
+      "phonetic": "",
+      "anki_answer": "année",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "71434316f63fba69a2e40e44bf7658ab4b91ae01",
+      "kind": "word",
+      "level": "A2",
+      "text": "forget",
+      "meaning": "fail to keep something in mind",
+      "meaning_fr": "oublier",
+      "example": "Do not forget your keys.",
+      "phonetic": "/fərˈɡet/",
+      "anki_answer": "oublier",
+      "tags": [
+        "memory"
+      ]
+    },
+    {
+      "key": "e80e0e16b69934382ae1b077a267080c5ab34585",
+      "kind": "expression",
+      "level": "A2",
+      "text": "do the shopping",
+      "meaning": "buy food and goods",
+      "meaning_fr": "faire les courses",
+      "example": "I do the shopping on Saturday.",
+      "phonetic": "",
+      "anki_answer": "courses",
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "key": "53ce9daec5b93e768f86b9932317ff4786c6f36c",
+      "kind": "history",
+      "level": "A2",
+      "text": "farmer",
+      "meaning": "a person who works on a farm",
+      "meaning_fr": "agriculteur",
+      "example": "The farmer paid taxes on the harvest.",
+      "phonetic": "",
+      "anki_answer": "agriculteur",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "c0c1410346064262457872955e7dd1338ac02c4a",
+      "kind": "word",
+      "level": "B1",
+      "text": "sensible",
+      "meaning": "showing good practical judgement",
+      "meaning_fr": "raisonnable",
+      "example": "That is a sensible decision.",
+      "phonetic": "/ˈsensəbl/",
+      "anki_answer": "raisonnable",
+      "tags": [
+        "judgement"
+      ]
+    },
+    {
+      "key": "3da04de3cfa218a24d2ac7d565778298f5724f98",
+      "kind": "expression",
+      "level": "B1",
+      "text": "be likely to",
+      "meaning": "probably will happen",
+      "meaning_fr": "être susceptible de",
+      "example": "It is likely to rain tonight.",
+      "phonetic": "",
+      "anki_answer": "probable",
+      "tags": [
+        "probability"
+      ]
+    },
+    {
+      "key": "e811aa420ff8a0dc2cdd3f0c8e3ba19efa7b2641",
+      "kind": "history",
+      "level": "B1",
+      "text": "dynasty",
+      "meaning": "a family of rulers from the same line",
+      "meaning_fr": "dynastie",
+      "example": "The dynasty ruled for two centuries.",
+      "phonetic": "",
+      "anki_answer": "dynastie",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "996e38eff776cbb5a6df9f74fa6b58ad41e3429c",
+      "kind": "word",
+      "level": "B2",
+      "text": "implement",
+      "meaning": "put a plan or decision into effect",
+      "meaning_fr": "mettre en œuvre",
+      "example": "The school will implement the new policy.",
+      "phonetic": "/ˈɪmplɪment/",
+      "anki_answer": "mettre en œuvre",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "2e21eb811faa619a3f0e1f6db6952c464b8943f7",
+      "kind": "expression",
+      "level": "B2",
+      "text": "keep an eye on",
+      "meaning": "watch carefully",
+      "meaning_fr": "garder un œil sur",
+      "example": "Could you keep an eye on my bag?",
+      "phonetic": "",
+      "anki_answer": "garder œil",
+      "tags": [
+        "watching"
+      ]
+    },
+    {
+      "key": "00cf0339fcb37038453f314f05ee8e72dbe3908b",
+      "kind": "history",
+      "level": "B2",
+      "text": "constitution",
+      "meaning": "the main set of laws and principles of a state",
+      "meaning_fr": "constitution",
+      "example": "The constitution protects citizens' rights.",
+      "phonetic": "",
+      "anki_answer": "constitution",
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "key": "f7b1e81b0b10453d6f35c234077a94cab256bd90",
+      "kind": "word",
+      "level": "C1",
+      "text": "plausible",
+      "meaning": "seeming reasonable and likely",
+      "meaning_fr": "plausible",
+      "example": "That is a plausible explanation.",
+      "phonetic": "/ˈplɔːzəbl/",
+      "anki_answer": "plausible",
+      "tags": [
+        "belief"
+      ]
+    },
+    {
+      "key": "0916631eb12686a78e37a8a9dd0a67915765a399",
+      "kind": "expression",
+      "level": "C1",
+      "text": "get a taste of your own medicine",
+      "meaning": "experience the bad treatment you gave others",
+      "meaning_fr": "recevoir sa propre médecine",
+      "example": "The bully got a taste of his own medicine.",
+      "phonetic": "",
+      "anki_answer": "propre médecine",
+      "tags": [
+        "justice"
+      ]
+    },
+    {
+      "key": "65862e7d958be7c181fa68a24829835c6d715b61",
+      "kind": "history",
+      "level": "C1",
+      "text": "absolutist",
+      "meaning": "supporting rule by a monarch with unrestricted power",
+      "meaning_fr": "absolutiste",
+      "example": "The absolutist monarch resisted reform.",
+      "phonetic": "",
+      "anki_answer": "absolutiste",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "cd2e7b2a6816ed55e8a5599109d4d3de5623fd23",
+      "kind": "word",
+      "level": "C2",
+      "text": "ameliorate",
+      "meaning": "make a bad situation better",
+      "meaning_fr": "améliorer, atténuer",
+      "example": "Reforms failed to ameliorate poverty.",
+      "phonetic": "/əˈmiːliəreɪt/",
+      "anki_answer": "améliorer",
+      "tags": [
+        "improvement"
+      ]
+    },
+    {
+      "key": "b3bff3a31f80489dbb31c1ff5e3f1967b29f9200",
+      "kind": "expression",
+      "level": "C2",
+      "text": "be hoist by your own petard",
+      "meaning": "be harmed by your own plan",
+      "meaning_fr": "être victime de son propre stratagème",
+      "example": "The fraudster was hoist by his own petard.",
+      "phonetic": "",
+      "anki_answer": "victime stratagème",
+      "tags": [
+        "irony"
+      ]
+    },
+    {
+      "key": "c9c38d6d214666a4287ed823d6f276dc380f15f6",
+      "kind": "history",
+      "level": "C2",
+      "text": "geopolitics",
+      "meaning": "the study of how geography affects politics and power",
+      "meaning_fr": "géopolitique",
+      "example": "Geopolitics shaped the alliance.",
+      "phonetic": "",
+      "anki_answer": "géopolitique",
+      "tags": [
+        "academic"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “apple” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "mettre en œuvre",
+        "oublier",
+        "plausible"
+      ],
+      "answer": "pomme",
+      "item_key": "bc06a89022c740d410cc15a21325bd26d29ec10b"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: of ____",
+      "options": [
+        "course",
+        "eye",
+        "get",
+        "hoist"
+      ],
+      "answer": "course",
+      "item_key": "760c9b8ec712547e3c7cb90a1c89b687f5c6a771"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “year” belong to?",
+      "options": [
+        "18th century",
+        "Cold War",
+        "Early modern",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "2e86717f62a0f30e8039b476028365ed37fc7aa0"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “forget” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "mettre en œuvre",
+        "oublier",
+        "plausible"
+      ],
+      "answer": "oublier",
+      "item_key": "71434316f63fba69a2e40e44bf7658ab4b91ae01"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: do the ____",
+      "options": [
+        "course",
+        "eye",
+        "get",
+        "hoist"
+      ],
+      "answer": "shopping",
+      "item_key": "e80e0e16b69934382ae1b077a267080c5ab34585"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “farmer” belong to?",
+      "options": [
+        "18th century",
+        "Cold War",
+        "Early modern",
+        "General"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "53ce9daec5b93e768f86b9932317ff4786c6f36c"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “sensible” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "mettre en œuvre",
+        "oublier",
+        "plausible"
+      ],
+      "answer": "raisonnable",
+      "item_key": "c0c1410346064262457872955e7dd1338ac02c4a"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: be ____ to",
+      "options": [
+        "course",
+        "eye",
+        "get",
+        "hoist"
+      ],
+      "answer": "likely",
+      "item_key": "3da04de3cfa218a24d2ac7d565778298f5724f98"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “dynasty” belong to?",
+      "options": [
+        "18th century",
+        "Cold War",
+        "Early modern",
+        "General"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "e811aa420ff8a0dc2cdd3f0c8e3ba19efa7b2641"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “implement” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "mettre en œuvre",
+        "oublier",
+        "plausible"
+      ],
+      "answer": "mettre en œuvre",
+      "item_key": "996e38eff776cbb5a6df9f74fa6b58ad41e3429c"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: ____ an eye on",
+      "options": [
+        "course",
+        "eye",
+        "get",
+        "hoist"
+      ],
+      "answer": "keep",
+      "item_key": "2e21eb811faa619a3f0e1f6db6952c464b8943f7"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “constitution” belong to?",
+      "options": [
+        "18th century",
+        "Cold War",
+        "Early modern",
+        "General"
+      ],
+      "answer": "18th century",
+      "item_key": "00cf0339fcb37038453f314f05ee8e72dbe3908b"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “plausible” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "mettre en œuvre",
+        "oublier",
+        "plausible"
+      ],
+      "answer": "plausible",
+      "item_key": "f7b1e81b0b10453d6f35c234077a94cab256bd90"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: get a taste of your own ____",
+      "options": [
+        "course",
+        "eye",
+        "get",
+        "hoist"
+      ],
+      "answer": "medicine",
+      "item_key": "0916631eb12686a78e37a8a9dd0a67915765a399"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “absolutist” belong to?",
+      "options": [
+        "18th century",
+        "Cold War",
+        "Early modern",
+        "General"
+      ],
+      "answer": "Early modern",
+      "item_key": "65862e7d958be7c181fa68a24829835c6d715b61"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “ameliorate” mean?",
+      "options": [
+        "améliorer, atténuer",
+        "mettre en œuvre",
+        "oublier",
+        "plausible"
+      ],
+      "answer": "améliorer, atténuer",
+      "item_key": "cd2e7b2a6816ed55e8a5599109d4d3de5623fd23"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: be hoist by your own ____",
+      "options": [
+        "course",
+        "eye",
+        "get",
+        "hoist"
+      ],
+      "answer": "petard",
+      "item_key": "b3bff3a31f80489dbb31c1ff5e3f1967b29f9200"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “geopolitics” belong to?",
+      "options": [
+        "18th century",
+        "Cold War",
+        "Early modern",
+        "General"
+      ],
+      "answer": "Cold War",
+      "item_key": "c9c38d6d214666a4287ed823d6f276dc380f15f6"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "adjacent": 2
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-11.json"
+  }
+}

@@ -1,0 +1,448 @@
+{
+  "A1": {
+    "date": "2026-12-11",
+    "level": "A1",
+    "word": {
+      "text": "apple",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈæpl/",
+      "meaning": "a round fruit with red or green skin",
+      "meaning_fr": "pomme",
+      "example": "She ate an apple after lunch.",
+      "anki_answer": "pomme",
+      "tags": [
+        "food"
+      ],
+      "key": "bc06a89022c740d410cc15a21325bd26d29ec10b",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈæp.əl/",
+        "definitions": [
+          "A common, round fruit produced by the tree Malus domestica, cultivated in temperate climates.",
+          "Any of various tree-borne fruits or vegetables especially considered as resembling an apple; also (with qualifying words) used to form the names of other specific fruits such as custard apple, rose apple, thorn apple etc.",
+          "The fruit of the Tree of Knowledge, eaten by Adam and Eve according to post-Biblical Christian tradition; the forbidden fruit.",
+          "A tree of the genus Malus, especially one cultivated for its edible fruit; the apple tree."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/apple-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/common#Adjective\" title=\"common\">common</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/firm#Adjective\" title=\"firm\">firm</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/round#Adjective\" title=\"round\">round</a> <a rel=\"mw:WikiLink\" href=\"/wiki/fruit#Noun\" title=\"fruit\">fruit</a> <a rel=\"mw:WikiLink\" href=\"/wiki/produce#Verb\" title=\"produce\">produced</a> by a <a rel=\"mw:WikiLink\" href=\"/wiki/tree#Noun\" title=\"tree\">tree</a> of the <a rel=\"mw:WikiLink\" href=\"/wiki/genus\" title=\"genus\">genus</a> <span class=\"biota\" about=\"#mwt103\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Malus#Translingual\" title=\"Malus\"><i>Malus</i></a></span>.",
+          "The fruit of the tree <span class=\"biota\"><a rel=\"mw:WikiLink\" href=\"/wiki/Malus_domestica#Translingual\" title=\"Malus domestica\"><i>Malus domestica</i></a></span>, chiefly with a <a rel=\"mw:WikiLink\" href=\"/wiki/green#Adjective\" title=\"green\">green</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/red#Adjective\" title=\"red\">red</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/yellow#Adjective\" title=\"yellow\">yellow</a> <a rel=\"mw:WikiLink\" href=\"/wiki/skin#Noun\" title=\"skin\">skin</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/cultivate\" title=\"cultivate\">cultivated</a> in <a rel=\"mw:WikiLink\" href=\"/wiki/temperate#Adjective\" title=\"temperate\">temperate</a> <a rel=\"mw:WikiLink\" href=\"/wiki/climate#Noun\" title=\"climate\">climates</a> for <a rel=\"mw:WikiLink\" href=\"/wiki/cidermaking\" title=\"cidermaking\">cidermaking</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/cooking#Noun\" title=\"cooking\">cooking</a>, and <a rel=\"mw:WikiLink\" href=\"/wiki/eating#Noun\" title=\"eating\">eating</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles\" about=\"#mwt108\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "<i>Often with a <a rel=\"mw:WikiLink\" href=\"/wiki/qualify\" title=\"qualify\">qualifying</a> <a rel=\"mw:WikiLink\" href=\"/wiki/word#Noun\" title=\"word\">word</a></i>: any fruit or <a rel=\"mw:WikiLink\" href=\"/wiki/vegetable#Noun\" title=\"vegetable\">vegetable</a>, or any other <a rel=\"mw:WikiLink\" href=\"/wiki/thing\" title=\"thing\">thing</a> (such as a <a rel=\"mw:WikiLink\" href=\"/wiki/cone#Noun\" title=\"cone\">cone</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/gall#Noun\" title=\"gall\">gall</a>) produced by a <a rel=\"mw:WikiLink\" href=\"/wiki/plant#Noun\" title=\"plant\">plant</a>, especially if from a tree and similar to the fruit of <span class=\"biota\" about=\"#mwt116\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Malus_domestica#Translingual\" title=\"Malus domestica\"><i>Malus domestica</i></a></span> <i>(<a rel=\"mw:WikiLink\" href=\"/wiki/apple#English:_Q89\" about=\"#mwt117\" typeof=\"mw:Transclusion\" class=\"mw-selflink-fragment\">noun sense<span typeof=\"mw:Entity\">&nbsp;</span>1.1</a>)</i>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt118\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "Something which <a rel=\"mw:WikiLink\" href=\"/wiki/resemble\" title=\"resemble\">resembles</a> the fruit of <span class=\"biota\" about=\"#mwt132\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Malus_domestica#Translingual\" title=\"Malus domestica\"><i>Malus domestica</i></a></span> <i>(<a rel=\"mw:WikiLink\" href=\"/wiki/apple#English:_Q89\" about=\"#mwt133\" typeof=\"mw:Transclusion\" class=\"mw-selflink-fragment\">noun sense<span typeof=\"mw:Entity\">&nbsp;</span>1.1</a>)</i> in <a rel=\"mw:WikiLink\" href=\"/wiki/shape#Noun\" title=\"shape\">shape</a> (such as a <a rel=\"mw:WikiLink\" href=\"/wiki/ball#Noun\" title=\"ball\">ball</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/breast#Noun\" title=\"breast\">breast</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/globe#Noun\" title=\"globe\">globe</a>) or <a rel=\"mw:WikiLink\" href=\"/wiki/color#Noun\" title=\"color\">colour</a>.\n\n<ol><li><span class=\"form-of-definition use-with-mention\" about=\"#mwt141\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#ellipsis\" title=\"Appendix:Glossary\">Ellipsis</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/Adam's_apple#English\" title=\"Adam's apple\">Adam's apple</a></i> <span class=\"mention-gloss-paren annotation-paren\">(</span><span class=\"mention-gloss-double-quote\">“</span><span class=\"mention-gloss\">the lump in the throat, usually more <a rel=\"mw:WikiLink\" href=\"/wiki/noticeable\" title=\"noticeable\">noticeable</a> in men than in women; the <a rel=\"mw:WikiLink\" href=\"/wiki/laryngeal_prominence\" title=\"laryngeal prominence\">laryngeal prominence</a></span><span class=\"mention-gloss-double-quote\">”</span><span class=\"mention-gloss-paren annotation-paren\">)</span></span></span><link rel=\"mw:PageProp/Category\" href=\"./Category:English_ellipses#APPLE\" about=\"#mwt141\">.\n</li>\n<li><span class=\"form-of-definition use-with-mention\" about=\"#mwt148\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#ellipsis\" title=\"Appendix:Glossary\">Ellipsis</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/apple-green#English\" title=\"apple-green\">apple-green</a></i> <span class=\"mention-gloss-paren annotation-paren\">(</span><span class=\"mention-gloss-double-quote\">“</span><span class=\"mention-gloss\">a bright green colour with a light tint of yellow, like that of a <a rel=\"mw:WikiLink\" href=\"/wiki/Granny_Smith\" title=\"Granny Smith\">Granny Smith</a> apple</span><span class=\"mention-gloss-double-quote\">”</span><span class=\"mention-gloss-paren annotation-paren\">)</span></span></span><link rel=\"mw:PageProp/Category\" href=\"./Category:English_ellipses#APPLE\" about=\"#mwt148\">."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "of course",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "yes, naturally",
+      "meaning_fr": "bien sûr",
+      "example": "Of course you can come with us.",
+      "anki_answer": "bien sûr",
+      "tags": [
+        "polite"
+      ],
+      "key": "760c9b8ec712547e3c7cb90a1c89b687f5c6a771",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt13\" typeof=\"mw:Transclusion\"></span> That is part of ordinary behaviour or custom; <a rel=\"mw:WikiLink\" href=\"/wiki/customary\" title=\"customary\">customary</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/natural\" title=\"natural\">natural</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt14\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "<span class=\"usage-label-sense\" about=\"#mwt20\" typeof=\"mw:Transclusion\"></span> <span class=\"Latn\" lang=\"en\" about=\"#mwt21\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/in_due_course#English\" title=\"in due course\">In due course</a></span>; as a <a rel=\"mw:WikiLink\" href=\"/wiki/matter_of_course\" title=\"matter of course\">matter of course</a>; as a natural result. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt22\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt27\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/naturally#English\" title=\"naturally\">Naturally</a></span>; as would be expected; for obvious reasons, <a rel=\"mw:WikiLink\" href=\"/wiki/obviously\" title=\"obviously\">obviously</a>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt28\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "<span class=\"use-with-mention\" about=\"#mwt234\" typeof=\"mw:Transclusion\">Indicates enthusiastic agreement.</span>"
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "year",
+      "aliases": [
+        "year",
+        "years"
+      ],
+      "level": "A1",
+      "meaning": "a period of twelve months",
+      "meaning_fr": "année",
+      "period": "General",
+      "theme": "Society",
+      "example": "The treaty lasted only one year.",
+      "tags": [
+        "time"
+      ],
+      "key": "2e86717f62a0f30e8039b476028365ed37fc7aa0",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-11",
+    "level": "A2",
+    "word": {
+      "text": "forget",
+      "level": "A2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/fərˈɡet/",
+      "meaning": "fail to keep something in mind",
+      "meaning_fr": "oublier",
+      "example": "Do not forget your keys.",
+      "anki_answer": "oublier",
+      "tags": [
+        "memory"
+      ],
+      "key": "71434316f63fba69a2e40e44bf7658ab4b91ae01",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/fəˈɡɛt/",
+        "definitions": [
+          "To lose remembrance of.",
+          "To unintentionally not do, neglect.",
+          "To unintentionally leave something behind.",
+          "To cease remembering."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/forget-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt44\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/lose\" title=\"lose\">lose</a> <a rel=\"mw:WikiLink\" href=\"/wiki/remembrance\" title=\"remembrance\">remembrance</a> of.",
+          "<span class=\"usage-label-sense\" about=\"#mwt52\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/unintentionally\" title=\"unintentionally\">unintentionally</a> not <a rel=\"mw:WikiLink\" href=\"/wiki/do\" title=\"do\">do</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/neglect\" title=\"neglect\">neglect</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt55\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/unintentionally\" title=\"unintentionally\">unintentionally</a> leave something behind.",
+          "<span class=\"usage-label-sense\" about=\"#mwt57\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/cease\" title=\"cease\">cease</a> <a rel=\"mw:WikiLink\" href=\"/wiki/remembering\" title=\"remembering\">remembering</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "do the shopping",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "buy food and goods",
+      "meaning_fr": "faire les courses",
+      "example": "I do the shopping on Saturday.",
+      "anki_answer": "courses",
+      "tags": [
+        "shopping"
+      ],
+      "key": "e80e0e16b69934382ae1b077a267080c5ab34585",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "farmer",
+      "aliases": [
+        "farmer",
+        "farmers"
+      ],
+      "level": "A2",
+      "meaning": "a person who works on a farm",
+      "meaning_fr": "agriculteur",
+      "period": "Middle Ages",
+      "theme": "Economy",
+      "example": "The farmer paid taxes on the harvest.",
+      "tags": [
+        "work"
+      ],
+      "key": "53ce9daec5b93e768f86b9932317ff4786c6f36c",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-11",
+    "level": "B1",
+    "word": {
+      "text": "sensible",
+      "level": "B1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈsensəbl/",
+      "meaning": "showing good practical judgement",
+      "meaning_fr": "raisonnable",
+      "example": "That is a sensible decision.",
+      "anki_answer": "raisonnable",
+      "tags": [
+        "judgement"
+      ],
+      "key": "c0c1410346064262457872955e7dd1338ac02c4a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈsen.sə.bl̩/",
+        "definitions": [
+          "Sensation; sensibility.",
+          "That which impresses itself on the senses; anything perceptible.",
+          "That which has sensibility; a sensitive being.",
+          "Perceptible by the senses."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/sensible-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/act\" title=\"act\">Acting</a> with or <a rel=\"mw:WikiLink\" href=\"/wiki/show\" title=\"show\">showing</a> good sense; able to make good <a rel=\"mw:WikiLink\" href=\"/wiki/judgement\" title=\"judgement\">judgements</a> based on <a rel=\"mw:WikiLink\" href=\"/wiki/reason\" title=\"reason\">reason</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/wisdom\" title=\"wisdom\">wisdom</a>, or reflecting such ability.",
+          "Characterized more by <a rel=\"mw:WikiLink\" href=\"/wiki/usefulness\" title=\"usefulness\">usefulness</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/practicality\" title=\"practicality\">practicality</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/comfort\" title=\"comfort\">comfort</a> than by <a rel=\"mw:WikiLink\" href=\"/wiki/attractiveness\" title=\"attractiveness\">attractiveness</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/formality\" title=\"formality\">formality</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/fashionableness\" title=\"fashionableness\">fashionableness</a>, especially of <a rel=\"mw:WikiLink\" href=\"/wiki/clothing\" title=\"clothing\">clothing</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt19\" typeof=\"mw:Transclusion\"></span> Able to be <a rel=\"mw:WikiLink\" href=\"/wiki/sense#Verb\" title=\"sense\">sensed</a> by the <a rel=\"mw:WikiLink\" href=\"/wiki/sense#Noun\" title=\"sense\">senses</a> or the <a rel=\"mw:WikiLink\" href=\"/wiki/psyche#Noun\" title=\"psyche\">psyche</a>; able to be <a rel=\"mw:WikiLink\" href=\"/wiki/perceive#Verb\" title=\"perceive\">perceived</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt28\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/able\" title=\"able\">Able</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/feel\" title=\"feel\">feel</a> or perceive."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be likely to",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "probably will happen",
+      "meaning_fr": "être susceptible de",
+      "example": "It is likely to rain tonight.",
+      "anki_answer": "probable",
+      "tags": [
+        "probability"
+      ],
+      "key": "3da04de3cfa218a24d2ac7d565778298f5724f98",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "dynasty",
+      "aliases": [
+        "dynasty",
+        "royal house"
+      ],
+      "level": "B1",
+      "meaning": "a family of rulers from the same line",
+      "meaning_fr": "dynastie",
+      "period": "Middle Ages",
+      "theme": "Politics",
+      "example": "The dynasty ruled for two centuries.",
+      "tags": [
+        "politics"
+      ],
+      "key": "e811aa420ff8a0dc2cdd3f0c8e3ba19efa7b2641",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-11",
+    "level": "B2",
+    "word": {
+      "text": "implement",
+      "level": "B2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ˈɪmplɪment/",
+      "meaning": "put a plan or decision into effect",
+      "meaning_fr": "mettre en œuvre",
+      "example": "The school will implement the new policy.",
+      "anki_answer": "mettre en œuvre",
+      "tags": [
+        "work"
+      ],
+      "key": "996e38eff776cbb5a6df9f74fa6b58ad41e3429c",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈɪmpləmənt/",
+        "definitions": [
+          "A tool or instrument for working with."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/implement-1-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/bring_about\" title=\"bring about\">bring about</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/put_into_practice\" title=\"put into practice\">put into practice</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/carry_out\" title=\"carry out\">carry out</a>.",
+          "<span class=\"usage-label-sense\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/realize#English:_make_real\" title=\"realize\">realize</a> a <a rel=\"mw:WikiLink\" href=\"/wiki/technical\" title=\"technical\">technical</a> <a rel=\"mw:WikiLink\" href=\"/wiki/specification\" title=\"specification\">specification</a>, e.g. of an <a rel=\"mw:WikiLink\" href=\"/wiki/algorithm\" title=\"algorithm\">algorithm</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/interface\" title=\"interface\">interface</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/protocol\" title=\"protocol\">protocol</a>.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/tool\" title=\"tool\">tool</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/instrument\" title=\"instrument\">instrument</a> for <a rel=\"mw:WikiLink\" href=\"/wiki/work\" title=\"work\">working</a> with."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "keep an eye on",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "watch carefully",
+      "meaning_fr": "garder un œil sur",
+      "example": "Could you keep an eye on my bag?",
+      "anki_answer": "garder œil",
+      "tags": [
+        "watching"
+      ],
+      "key": "2e21eb811faa619a3f0e1f6db6952c464b8943f7",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/watch\" title=\"watch\">watch</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/pay_attention\" title=\"pay attention\">pay attention</a> to, in case of misbehaviour or mishap."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "constitution",
+      "aliases": [
+        "constitution",
+        "charter"
+      ],
+      "level": "B2",
+      "meaning": "the main set of laws and principles of a state",
+      "meaning_fr": "constitution",
+      "period": "18th century",
+      "theme": "Politics",
+      "example": "The constitution protects citizens' rights.",
+      "tags": [
+        "law"
+      ],
+      "key": "00cf0339fcb37038453f314f05ee8e72dbe3908b",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-11",
+    "level": "C1",
+    "word": {
+      "text": "plausible",
+      "level": "C1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈplɔːzəbl/",
+      "meaning": "seeming reasonable and likely",
+      "meaning_fr": "plausible",
+      "example": "That is a plausible explanation.",
+      "anki_answer": "plausible",
+      "tags": [
+        "belief"
+      ],
+      "key": "f7b1e81b0b10453d6f35c234077a94cab256bd90",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈplɔːz.ə.bəl/",
+        "definitions": [
+          "Seemingly or apparently valid, likely, or acceptable; conceivably true or likely",
+          "Obtaining approbation; specifically pleasing; apparently right; specious.",
+          "Worthy of being applauded; praiseworthy; commendable; ready."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/plausible-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Seemingly or apparently valid, likely, or <a rel=\"mw:WikiLink\" href=\"/wiki/acceptable\" title=\"acceptable\">acceptable</a>; conceivably true or likely.",
+          "Obtaining <a rel=\"mw:WikiLink\" href=\"/wiki/approbation\" title=\"approbation\">approbation</a>; specifically <a rel=\"mw:WikiLink\" href=\"/wiki/pleasing\" title=\"pleasing\">pleasing</a>; apparently <a rel=\"mw:WikiLink\" href=\"/wiki/right\" title=\"right\">right</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/specious\" title=\"specious\">specious</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt24\" typeof=\"mw:Transclusion\"></span> Worthy of being <a rel=\"mw:WikiLink\" href=\"/wiki/applaud\" title=\"applaud\">applauded</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/praiseworthy\" title=\"praiseworthy\">praiseworthy</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/commendable\" title=\"commendable\">commendable</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/ready\" title=\"ready\">ready</a>.",
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt131\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/plausible#English\" class=\"mw-selflink-fragment\">plausible</a></span>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "get a taste of your own medicine",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "experience the bad treatment you gave others",
+      "meaning_fr": "recevoir sa propre médecine",
+      "example": "The bully got a taste of his own medicine.",
+      "anki_answer": "propre médecine",
+      "tags": [
+        "justice"
+      ],
+      "key": "0916631eb12686a78e37a8a9dd0a67915765a399",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "absolutist",
+      "aliases": [
+        "absolutist",
+        "absolutism"
+      ],
+      "level": "C1",
+      "meaning": "supporting rule by a monarch with unrestricted power",
+      "meaning_fr": "absolutiste",
+      "period": "Early modern",
+      "theme": "Politics",
+      "example": "The absolutist monarch resisted reform.",
+      "tags": [
+        "politics"
+      ],
+      "key": "65862e7d958be7c181fa68a24829835c6d715b61",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-11",
+    "level": "C2",
+    "word": {
+      "text": "ameliorate",
+      "level": "C2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/əˈmiːliəreɪt/",
+      "meaning": "make a bad situation better",
+      "meaning_fr": "améliorer, atténuer",
+      "example": "Reforms failed to ameliorate poverty.",
+      "anki_answer": "améliorer",
+      "tags": [
+        "improvement"
+      ],
+      "key": "cd2e7b2a6816ed55e8a5599109d4d3de5623fd23",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/əˈmiːli.əɹeɪt/",
+        "definitions": [
+          "To make better, or improve, something perceived to be in a negative condition.",
+          "To become better; improve."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/ameliorate-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> To make <a rel=\"mw:WikiLink\" href=\"/wiki/better\" title=\"better\">better</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/improve\" title=\"improve\">improve</a>, something perceived to be in a negative condition.",
+          "<span class=\"usage-label-sense\" about=\"#mwt18\" typeof=\"mw:Transclusion\"></span> To become better; <a rel=\"mw:WikiLink\" href=\"/wiki/improve\" title=\"improve\">improve</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be hoist by your own petard",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "be harmed by your own plan",
+      "meaning_fr": "être victime de son propre stratagème",
+      "example": "The fraudster was hoist by his own petard.",
+      "anki_answer": "victime stratagème",
+      "tags": [
+        "irony"
+      ],
+      "key": "b3bff3a31f80489dbb31c1ff5e3f1967b29f9200",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "geopolitics",
+      "aliases": [
+        "geopolitics",
+        "geopolitical"
+      ],
+      "level": "C2",
+      "meaning": "the study of how geography affects politics and power",
+      "meaning_fr": "géopolitique",
+      "period": "Cold War",
+      "theme": "Politics",
+      "example": "Geopolitics shaped the alliance.",
+      "tags": [
+        "academic"
+      ],
+      "key": "c9c38d6d214666a4287ed823d6f276dc380f15f6",
+      "kind": "history"
+    }
+  }
+}

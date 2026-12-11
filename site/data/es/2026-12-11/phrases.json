@@ -1,0 +1,349 @@
+{
+  "A1": {
+    "date": "2026-12-11",
+    "level": "A1",
+    "word": {
+      "text": "abrir",
+      "level": "A1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/aˈbɾiɾ/",
+      "meaning": "mover algo para que no esté cerrado",
+      "meaning_fr": "ouvrir",
+      "example": "Abre la ventana, por favor.",
+      "anki_answer": "abrir",
+      "tags": [
+        "diario"
+      ],
+      "key": "48ee28a25d2471705499d6fab797544bb7965e3a",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "un montón de",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "una gran cantidad de algo",
+      "meaning_fr": "beaucoup de",
+      "example": "Hay un montón de libros aquí.",
+      "anki_answer": "un montón de",
+      "tags": [
+        "cantidad"
+      ],
+      "key": "fa8060ae7ad129a497e0ae82916b7e5fbceb635e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "torre",
+      "aliases": [
+        "torre",
+        "torres"
+      ],
+      "level": "A1",
+      "meaning": "una construcción alta",
+      "meaning_fr": "tour",
+      "period": "Edad Media",
+      "theme": "Cultura",
+      "example": "La torre dominaba el paisaje.",
+      "tags": [
+        "arquitectura"
+      ],
+      "key": "3330fd6f50012c60e587503f1d48cdeca6f8a3bc",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-11",
+    "level": "A2",
+    "word": {
+      "text": "mercado",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/meɾˈkaðo/",
+      "meaning": "un lugar donde se compran y venden productos",
+      "meaning_fr": "marché",
+      "example": "El mercado abre al amanecer.",
+      "anki_answer": "mercado",
+      "tags": [
+        "economía"
+      ],
+      "key": "ff4881c47131d37994a2f5efcd5684c64794d10f",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "echar de menos",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "sentir la ausencia de alguien",
+      "meaning_fr": "avoir le mal du pays, regretter",
+      "example": "Echo de menos a mi familia.",
+      "anki_answer": "echar de menos",
+      "tags": [
+        "sentimientos"
+      ],
+      "key": "714348c8b4f4782814f0ef78e6ba345271ab5188",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "costumbre",
+      "aliases": [
+        "costumbre",
+        "costumbres"
+      ],
+      "level": "A2",
+      "meaning": "una tradición seguida por un grupo",
+      "meaning_fr": "coutume",
+      "period": "General",
+      "theme": "Sociedad",
+      "example": "La costumbre sobrevivió siglos.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "da94e46ac1aa9e66c158d7b6953ffc1f138cf52a",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-11",
+    "level": "B1",
+    "word": {
+      "text": "medieval",
+      "level": "B1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/meðiˈeβal/",
+      "meaning": "relativo a la Edad Media",
+      "meaning_fr": "médiéval",
+      "example": "El museo tiene armaduras medievales.",
+      "anki_answer": "medieval",
+      "tags": [
+        "tiempo"
+      ],
+      "key": "6867ad6688e19c630369f5ed2d5aaa36a6729ca3",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "ganar terreno",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "avanzar frente a otros",
+      "meaning_fr": "gagner du terrain",
+      "example": "La idea ganó terreno.",
+      "anki_answer": "ganar terreno",
+      "tags": [
+        "competencia"
+      ],
+      "key": "1712defdced250ad491ef25cac21fe72dfed9fce",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "coronación",
+      "aliases": [
+        "coronación",
+        "coronaciones"
+      ],
+      "level": "B1",
+      "meaning": "la ceremonia de coronar a un soberano",
+      "meaning_fr": "couronnement",
+      "period": "Edad Media",
+      "theme": "Política",
+      "example": "La coronación tuvo lugar en la catedral.",
+      "tags": [
+        "política"
+      ],
+      "key": "9718ef5d5304c2be2f6596bc7274897df5ccc7e8",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-11",
+    "level": "B2",
+    "word": {
+      "text": "ferrocarril",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/feɾokaˈril/",
+      "meaning": "una vía para trenes",
+      "meaning_fr": "chemin de fer",
+      "example": "El ferrocarril llegó a la costa.",
+      "anki_answer": "ferrocarril",
+      "tags": [
+        "transporte"
+      ],
+      "key": "3715f2940f4267e1081ba697f9bb1da0c6ba155f",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "ejercer presión",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "presionar para lograr algo",
+      "meaning_fr": "exercer une pression",
+      "example": "Los vecinos ejercieron presión.",
+      "anki_answer": "ejercer presión",
+      "tags": [
+        "influencia"
+      ],
+      "key": "642d73d7e808ebf212804f5eea912fe62d086fa3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "economía",
+      "aliases": [
+        "economía",
+        "economias"
+      ],
+      "level": "B2",
+      "meaning": "la producción y distribución de bienes",
+      "meaning_fr": "économie",
+      "period": "General",
+      "theme": "Economía",
+      "example": "La economía dependía del comercio.",
+      "tags": [
+        "economía"
+      ],
+      "key": "a2342d8ab63d9b1602b891a44c1d43afb22bcf01",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-11",
+    "level": "C1",
+    "word": {
+      "text": "nacionalismo",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/naθjonaˈlismo/",
+      "meaning": "la defensa de la identidad y los intereses de una nación",
+      "meaning_fr": "nationalisme",
+      "example": "El nacionalismo creció en el siglo XIX.",
+      "anki_answer": "nacionalismo",
+      "tags": [
+        "política"
+      ],
+      "key": "e55d2707b2aebc7a038a40179fc5442d5958bcee",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "interpretar el silencio",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "dar sentido a una ausencia de información",
+      "meaning_fr": "interpréter le silence",
+      "example": "Interpretaron el silencio del archivo.",
+      "anki_answer": "interpretar el silencio",
+      "tags": [
+        "historia"
+      ],
+      "key": "495fe574528141c04f863287e9e7f843373bcc5f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "anales",
+      "aliases": [
+        "anales"
+      ],
+      "level": "C1",
+      "meaning": "registros de sucesos año por año",
+      "meaning_fr": "annales",
+      "period": "Edad Media",
+      "theme": "Cultura",
+      "example": "Los anales citan una epidemia.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "a3ac2329845358b8d07c76dd9e3dd27826df258f",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-11",
+    "level": "C2",
+    "word": {
+      "text": "anacronismo",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/anaˈkɾonismo/",
+      "meaning": "algo que pertenece a una época distinta de su contexto",
+      "meaning_fr": "anachronisme",
+      "example": "La película tenía un anacronismo evidente.",
+      "anki_answer": "anacronismo",
+      "tags": [
+        "cultura"
+      ],
+      "key": "3a07c2f5922c901783a32400f48ff25afec13b32",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "poner en perspectiva",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "comparar un hecho con su contexto",
+      "meaning_fr": "mettre en perspective",
+      "example": "Puso el dato en perspectiva.",
+      "anki_answer": "poner en perspectiva",
+      "tags": [
+        "análisis"
+      ],
+      "key": "9f0f95fd32c316f0c3bcb12ab79120aaa3f4d864",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "epistemología",
+      "aliases": [
+        "epistemología",
+        "epistemologia"
+      ],
+      "level": "C2",
+      "meaning": "la rama de la filosofía que estudia el conocimiento",
+      "meaning_fr": "épistémologie",
+      "period": "Contemporáneo",
+      "theme": "Ciencia",
+      "example": "La epistemología histórica examina las fuentes.",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "8f88d72b531febe132811fe164d11391448a7649",
+      "kind": "history"
+    }
+  }
+}

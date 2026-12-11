@@ -1,0 +1,688 @@
+{
+  "date": "2026-12-11",
+  "lang": "es",
+  "level": "A2",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": {
+        "id": 1899962793,
+        "title": "1813. Cómo medir tu salud, con Sigrid",
+        "source": "Charlas Hispanas",
+        "source_id": "es_charlas_hispanas",
+        "category": "news",
+        "url": "https://charlashispanas.com/1813-como-medir-tu-salud-con-sigrid/?utm_source=rss&utm_medium=rss&utm_campaign=1813-como-medir-tu-salud-con-sigrid",
+        "published_at": "2026-12-11T09:50:48",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 17,
+        "duration_sec": 1164,
+        "body_text": null,
+        "audio_url": "https://content.blubrry.com/charlashispanas/Episodio_1813-Medir_tu_salud_mezcla.mp3",
+        "description": "El día de hoy Fredo y Sigrid charlan sobre la salud y las diferentes formas de medirla.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "e19c43ca5c6671b8c8950f6bfc179912f1af3ec9",
+        "summary": "El día de hoy Fredo y Sigrid charlan sobre la salud y las diferentes formas de medirla.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "1813. Cómo medir tu salud, con Sigrid — Charlas Hispanas",
+        "duration_formatted": "19:24",
+        "source_url": "https://charlashispanas.com/feed/podcast/",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": null,
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-11",
+    "level": "A2",
+    "word": {
+      "text": "mercado",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/meɾˈkaðo/",
+      "meaning": "un lugar donde se compran y venden productos",
+      "meaning_fr": "marché",
+      "example": "El mercado abre al amanecer.",
+      "anki_answer": "mercado",
+      "tags": [
+        "economía"
+      ],
+      "key": "ff4881c47131d37994a2f5efcd5684c64794d10f",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "echar de menos",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "sentir la ausencia de alguien",
+      "meaning_fr": "avoir le mal du pays, regretter",
+      "example": "Echo de menos a mi familia.",
+      "anki_answer": "echar de menos",
+      "tags": [
+        "sentimientos"
+      ],
+      "key": "714348c8b4f4782814f0ef78e6ba345271ab5188",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "costumbre",
+      "aliases": [
+        "costumbre",
+        "costumbres"
+      ],
+      "level": "A2",
+      "meaning": "una tradición seguida por un grupo",
+      "meaning_fr": "coutume",
+      "period": "General",
+      "theme": "Sociedad",
+      "example": "La costumbre sobrevivió siglos.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "da94e46ac1aa9e66c158d7b6953ffc1f138cf52a",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "48ee28a25d2471705499d6fab797544bb7965e3a",
+      "kind": "word",
+      "level": "A1",
+      "text": "abrir",
+      "meaning": "mover algo para que no esté cerrado",
+      "meaning_fr": "ouvrir",
+      "example": "Abre la ventana, por favor.",
+      "phonetic": "/aˈbɾiɾ/",
+      "anki_answer": "abrir",
+      "tags": [
+        "diario"
+      ]
+    },
+    {
+      "key": "fa8060ae7ad129a497e0ae82916b7e5fbceb635e",
+      "kind": "expression",
+      "level": "A1",
+      "text": "un montón de",
+      "meaning": "una gran cantidad de algo",
+      "meaning_fr": "beaucoup de",
+      "example": "Hay un montón de libros aquí.",
+      "phonetic": "",
+      "anki_answer": "un montón de",
+      "tags": [
+        "cantidad"
+      ]
+    },
+    {
+      "key": "3330fd6f50012c60e587503f1d48cdeca6f8a3bc",
+      "kind": "history",
+      "level": "A1",
+      "text": "torre",
+      "meaning": "una construcción alta",
+      "meaning_fr": "tour",
+      "example": "La torre dominaba el paisaje.",
+      "phonetic": "",
+      "anki_answer": "tour",
+      "tags": [
+        "arquitectura"
+      ]
+    },
+    {
+      "key": "ff4881c47131d37994a2f5efcd5684c64794d10f",
+      "kind": "word",
+      "level": "A2",
+      "text": "mercado",
+      "meaning": "un lugar donde se compran y venden productos",
+      "meaning_fr": "marché",
+      "example": "El mercado abre al amanecer.",
+      "phonetic": "/meɾˈkaðo/",
+      "anki_answer": "mercado",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "714348c8b4f4782814f0ef78e6ba345271ab5188",
+      "kind": "expression",
+      "level": "A2",
+      "text": "echar de menos",
+      "meaning": "sentir la ausencia de alguien",
+      "meaning_fr": "avoir le mal du pays, regretter",
+      "example": "Echo de menos a mi familia.",
+      "phonetic": "",
+      "anki_answer": "echar de menos",
+      "tags": [
+        "sentimientos"
+      ]
+    },
+    {
+      "key": "da94e46ac1aa9e66c158d7b6953ffc1f138cf52a",
+      "kind": "history",
+      "level": "A2",
+      "text": "costumbre",
+      "meaning": "una tradición seguida por un grupo",
+      "meaning_fr": "coutume",
+      "example": "La costumbre sobrevivió siglos.",
+      "phonetic": "",
+      "anki_answer": "coutume",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "6867ad6688e19c630369f5ed2d5aaa36a6729ca3",
+      "kind": "word",
+      "level": "B1",
+      "text": "medieval",
+      "meaning": "relativo a la Edad Media",
+      "meaning_fr": "médiéval",
+      "example": "El museo tiene armaduras medievales.",
+      "phonetic": "/meðiˈeβal/",
+      "anki_answer": "medieval",
+      "tags": [
+        "tiempo"
+      ]
+    },
+    {
+      "key": "1712defdced250ad491ef25cac21fe72dfed9fce",
+      "kind": "expression",
+      "level": "B1",
+      "text": "ganar terreno",
+      "meaning": "avanzar frente a otros",
+      "meaning_fr": "gagner du terrain",
+      "example": "La idea ganó terreno.",
+      "phonetic": "",
+      "anki_answer": "ganar terreno",
+      "tags": [
+        "competencia"
+      ]
+    },
+    {
+      "key": "9718ef5d5304c2be2f6596bc7274897df5ccc7e8",
+      "kind": "history",
+      "level": "B1",
+      "text": "coronación",
+      "meaning": "la ceremonia de coronar a un soberano",
+      "meaning_fr": "couronnement",
+      "example": "La coronación tuvo lugar en la catedral.",
+      "phonetic": "",
+      "anki_answer": "couronnement",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "3715f2940f4267e1081ba697f9bb1da0c6ba155f",
+      "kind": "word",
+      "level": "B2",
+      "text": "ferrocarril",
+      "meaning": "una vía para trenes",
+      "meaning_fr": "chemin de fer",
+      "example": "El ferrocarril llegó a la costa.",
+      "phonetic": "/feɾokaˈril/",
+      "anki_answer": "ferrocarril",
+      "tags": [
+        "transporte"
+      ]
+    },
+    {
+      "key": "642d73d7e808ebf212804f5eea912fe62d086fa3",
+      "kind": "expression",
+      "level": "B2",
+      "text": "ejercer presión",
+      "meaning": "presionar para lograr algo",
+      "meaning_fr": "exercer une pression",
+      "example": "Los vecinos ejercieron presión.",
+      "phonetic": "",
+      "anki_answer": "ejercer presión",
+      "tags": [
+        "influencia"
+      ]
+    },
+    {
+      "key": "a2342d8ab63d9b1602b891a44c1d43afb22bcf01",
+      "kind": "history",
+      "level": "B2",
+      "text": "economía",
+      "meaning": "la producción y distribución de bienes",
+      "meaning_fr": "économie",
+      "example": "La economía dependía del comercio.",
+      "phonetic": "",
+      "anki_answer": "économie",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "e55d2707b2aebc7a038a40179fc5442d5958bcee",
+      "kind": "word",
+      "level": "C1",
+      "text": "nacionalismo",
+      "meaning": "la defensa de la identidad y los intereses de una nación",
+      "meaning_fr": "nationalisme",
+      "example": "El nacionalismo creció en el siglo XIX.",
+      "phonetic": "/naθjonaˈlismo/",
+      "anki_answer": "nacionalismo",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "495fe574528141c04f863287e9e7f843373bcc5f",
+      "kind": "expression",
+      "level": "C1",
+      "text": "interpretar el silencio",
+      "meaning": "dar sentido a una ausencia de información",
+      "meaning_fr": "interpréter le silence",
+      "example": "Interpretaron el silencio del archivo.",
+      "phonetic": "",
+      "anki_answer": "interpretar el silencio",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "a3ac2329845358b8d07c76dd9e3dd27826df258f",
+      "kind": "history",
+      "level": "C1",
+      "text": "anales",
+      "meaning": "registros de sucesos año por año",
+      "meaning_fr": "annales",
+      "example": "Los anales citan una epidemia.",
+      "phonetic": "",
+      "anki_answer": "annales",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "3a07c2f5922c901783a32400f48ff25afec13b32",
+      "kind": "word",
+      "level": "C2",
+      "text": "anacronismo",
+      "meaning": "algo que pertenece a una época distinta de su contexto",
+      "meaning_fr": "anachronisme",
+      "example": "La película tenía un anacronismo evidente.",
+      "phonetic": "/anaˈkɾonismo/",
+      "anki_answer": "anacronismo",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "9f0f95fd32c316f0c3bcb12ab79120aaa3f4d864",
+      "kind": "expression",
+      "level": "C2",
+      "text": "poner en perspectiva",
+      "meaning": "comparar un hecho con su contexto",
+      "meaning_fr": "mettre en perspective",
+      "example": "Puso el dato en perspectiva.",
+      "phonetic": "",
+      "anki_answer": "poner en perspectiva",
+      "tags": [
+        "análisis"
+      ]
+    },
+    {
+      "key": "8f88d72b531febe132811fe164d11391448a7649",
+      "kind": "history",
+      "level": "C2",
+      "text": "epistemología",
+      "meaning": "la rama de la filosofía que estudia el conocimiento",
+      "meaning_fr": "épistémologie",
+      "example": "La epistemología histórica examina las fuentes.",
+      "phonetic": "",
+      "anki_answer": "épistémologie",
+      "tags": [
+        "ciencia"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “abrir”?",
+      "options": [
+        "anachronisme",
+        "chemin de fer",
+        "marché",
+        "médiéval"
+      ],
+      "answer": "ouvrir",
+      "item_key": "48ee28a25d2471705499d6fab797544bb7965e3a"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: un ____ de",
+      "options": [
+        "echar",
+        "ejercer",
+        "ganar",
+        "interpretar"
+      ],
+      "answer": "montón",
+      "item_key": "fa8060ae7ad129a497e0ae82916b7e5fbceb635e"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “torre”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "General"
+      ],
+      "answer": "Edad Media",
+      "item_key": "3330fd6f50012c60e587503f1d48cdeca6f8a3bc"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “mercado”?",
+      "options": [
+        "anachronisme",
+        "chemin de fer",
+        "marché",
+        "médiéval"
+      ],
+      "answer": "marché",
+      "item_key": "ff4881c47131d37994a2f5efcd5684c64794d10f"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: echar de ____",
+      "options": [
+        "echar",
+        "ejercer",
+        "ganar",
+        "interpretar"
+      ],
+      "answer": "menos",
+      "item_key": "714348c8b4f4782814f0ef78e6ba345271ab5188"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “costumbre”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "da94e46ac1aa9e66c158d7b6953ffc1f138cf52a"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “medieval”?",
+      "options": [
+        "anachronisme",
+        "chemin de fer",
+        "marché",
+        "médiéval"
+      ],
+      "answer": "médiéval",
+      "item_key": "6867ad6688e19c630369f5ed2d5aaa36a6729ca3"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: ganar ____",
+      "options": [
+        "echar",
+        "ejercer",
+        "ganar",
+        "interpretar"
+      ],
+      "answer": "terreno",
+      "item_key": "1712defdced250ad491ef25cac21fe72dfed9fce"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “coronación”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "General"
+      ],
+      "answer": "Edad Media",
+      "item_key": "9718ef5d5304c2be2f6596bc7274897df5ccc7e8"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “ferrocarril”?",
+      "options": [
+        "anachronisme",
+        "chemin de fer",
+        "marché",
+        "médiéval"
+      ],
+      "answer": "chemin de fer",
+      "item_key": "3715f2940f4267e1081ba697f9bb1da0c6ba155f"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: ejercer ____",
+      "options": [
+        "echar",
+        "ejercer",
+        "ganar",
+        "interpretar"
+      ],
+      "answer": "presión",
+      "item_key": "642d73d7e808ebf212804f5eea912fe62d086fa3"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “economía”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "a2342d8ab63d9b1602b891a44c1d43afb22bcf01"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “nacionalismo”?",
+      "options": [
+        "anachronisme",
+        "chemin de fer",
+        "marché",
+        "médiéval"
+      ],
+      "answer": "nationalisme",
+      "item_key": "e55d2707b2aebc7a038a40179fc5442d5958bcee"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ el silencio",
+      "options": [
+        "echar",
+        "ejercer",
+        "ganar",
+        "interpretar"
+      ],
+      "answer": "interpretar",
+      "item_key": "495fe574528141c04f863287e9e7f843373bcc5f"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “anales”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "General"
+      ],
+      "answer": "Edad Media",
+      "item_key": "a3ac2329845358b8d07c76dd9e3dd27826df258f"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “anacronismo”?",
+      "options": [
+        "anachronisme",
+        "chemin de fer",
+        "marché",
+        "médiéval"
+      ],
+      "answer": "anachronisme",
+      "item_key": "3a07c2f5922c901783a32400f48ff25afec13b32"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: poner en ____",
+      "options": [
+        "echar",
+        "ejercer",
+        "ganar",
+        "interpretar"
+      ],
+      "answer": "perspectiva",
+      "item_key": "9f0f95fd32c316f0c3bcb12ab79120aaa3f4d864"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “epistemología”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "General"
+      ],
+      "answer": "Contemporáneo",
+      "item_key": "8f88d72b531febe132811fe164d11391448a7649"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 1,
+    "total": 6,
+    "origins": {
+      "adjacent": 1
+    },
+    "source_count": 1,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-11.json"
+  }
+}
