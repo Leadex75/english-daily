@@ -1,0 +1,802 @@
+{
+  "date": "2026-12-12",
+  "lang": "en",
+  "level": "B1",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 22,
+        "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+        "source": "BBC News - World",
+        "source_id": "bbc_news_world",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-12T19:36:43",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 917,
+        "duration_sec": null,
+        "body_text": "Warning: This article contains distressing content. Witnesses to a deadly blast at an explosives factory in Serbia have told the BBC how they woke to screams and explosions shattering their windows early on Saturday, leaving some survivors bloodied and their homes destroyed. Radovan Simić was asleep in Barič, near Belgrade, when the first explosion hit.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "65bbabf05378d20f453955dbd22ad71b64150e5a",
+        "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Serbia explosion survivors describe waking to screams and blasts rocking homes — BBC News - World",
+        "duration_formatted": "",
+        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "reading_time_min": 5
+      },
+      "audio": {
+        "id": 3,
+        "title": "3pm ET, December 12 | The latest headlines from NPR",
+        "source": "NPR News Now",
+        "source_id": "npr_news_now",
+        "category": "news",
+        "url": "",
+        "published_at": "2026-12-12T20:09:29",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 23,
+        "duration_sec": 280,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/d2b779f2-792d-4d91-804b-43df6e38af9b/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_3d69577aa8f1ca160a68345a03419370_4875109.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=d2b779f2-792d-4d91-804b-43df6e38af9b&feed=O9WlY7a5&t=podcast&e=nx-s1-20261212-1500-long&p=500005&d=280&size=4586729&hash_redirect=1&x-total-bytes=4875109&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_345__cfab51a77c34c0ea85df6148cab3e006c59fcbd6",
+        "description": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "3985f4f1844bc85428afe67504a666800501a753",
+        "summary": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "3pm ET, December 12 | The latest headlines from NPR — NPR News Now",
+        "duration_formatted": "4:40",
+        "source_url": "https://feeds.npr.org/500005/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": {
+        "id": 1886804487,
+        "title": "Project Gutenberg #203",
+        "source": "Project Gutenberg",
+        "source_id": "gutenberg_text",
+        "category": "culture",
+        "url": "https://www.gutenberg.org/ebooks/203",
+        "published_at": "2026-12-12T20:27:16",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B1",
+        "word_count": 910,
+        "duration_sec": null,
+        "body_text": "come so near, to be almost in sight, and then lose all. I should never live under it, Eliza.” “Don’t fear,” said his wife, hopefully. “The good Lord would not have brought us so far, if he didn’t mean to carry us through. I seem to feel him with us, George.” “You are a blessed woman, Eliza!” said George, clasping her with a convulsive grasp. “But,—oh, tell me! can this great mercy be for us? Will these years and years of misery come to an end?—shall we be free? “I am sure of it, George,” said Eliza, looking upward, while tears of hope and enthusiasm shone on her long, dark lashes. “I feel it in me, that God is going to bring us out of bondage, this very day.” “I will believe you, Eliza,” said George, rising suddenly up, “I will believe,—come let’s be off. Well, indeed,” said he, holding her off at arm’s length, and looking admiringly at her, “you _are_ a pretty little fellow. That crop of little, short curls, is quite becoming. Put on your cap. So—a little to one side. I never saw you look quite so pretty. But, it’s almost time for the carriage;—I wonder if Mrs. Smyth has got Harry rigged?” The door opened, and a respectable, middle-aged woman entered, leading little Harry, dressed in girl’s clothes. “What a pretty girl he makes,” said Eliza, turning him round. “We call him Harriet, you see;—don’t the name come nicely?” The child stood gravely regarding his mother in her new and strange attire, observing a profound silence, and occasionally drawing deep sighs, and peeping at her from under his dark curls. “Does Harry know mamma?” said Eliza, stretching her hands toward him. The child clung shyly to the woman. “Come Eliza, why do you try to coax him, when you know that he has got to be kept away from you?” “I know it’s foolish,” said Eliza; “yet, I can’t bear to have him turn away from me. But come,—where’s my cloak? Here,—how is it men put on cloaks, George?” “You must wear it so,” said her husband, throwing it over his shoulders. “So, then,” said Eliza, imitating the motion,—“and I must stamp, and take long steps, and try to look saucy.” “Don’t exert yourself,” said George. “There is, now and then, a modest young man; and I think it would be easier for you to act that character.” “And these gloves! mercy upon us!” said Eliza; “why, my hands are lost in them.” “I advise you to keep them on pretty strictly,” said George. “Your slender paw might bring us all out. Now, Mrs. Smyth, you are to go under our charge, and be our aunty,—you mind.” “I’ve heard,” said Mrs. Smyth, “that there have been men down, warning all the packet captains against a man and woman, with a little boy.” “They have!” said George. “Well, if we see any such people, we can tell them.” A hack now drove to the door, and the friendly family who had received the fugitives crowded around them with farewell greetings. The disguises the party had assumed were in accordance with the hints of Tom Loker. Mrs. Smyth, a respectable woman from the settlement in Canada, whither they were fleeing, being fortunately about crossing the lake to return thither, had consented to appear as the aunt of little Harry; and, in order to attach him to her, he had been allowed to remain, the two last days, under her sole charge; and an extra amount of petting, jointed to an indefinite amount of seed-cakes and candy, had cemented a very close attachment on the part of the young gentleman. The hack drove to the wharf. The two young men, as they appeared, walked up the plank into the boat, Eliza gallantly giving her arm to Mrs. Smyth, and George attending to their baggage. George was standing at the captain’s office, settling for his party, when he overheard two men talking by his side. “I’ve watched every one that came on board,” said one, “and I know they’re not on this boat.” The voice was that of the clerk of the boat. The speaker whom he addressed was our sometime friend Marks, who, with that valuable perseverance which characterized him, had come on to Sandusky, seeking whom he might devour. “You would scarcely know the woman from a white one,” said Marks. “The man is a very light mulatto; he has a brand in one of his hands.” The hand with which George was taking the tickets and change trembled a little; but he turned coolly around, fixed an unconcerned glance on the face of the speaker, and walked leisurely toward another part of the boat, where Eliza stood waiting for him. Mrs. Smyth, with little Harry, sought the seclusion of the ladies’ cabin, where the dark beauty of the supposed little girl drew many flattering comments from the passengers. George had the satisfaction, as the bell rang out its farewell peal, to see Marks walk down the plank to the shore; and drew a long sigh of relief, when the boat had put a returnless distance between them. It was a superb day. The blue waves of Lake Erie danced, rippling and sparkling, in the sun-light. A fresh breeze blew from the shore, and the lordly boat ploughed her way right gallantly onward. O, what an untold",
+        "audio_url": null,
+        "description": null,
+        "license": "public_domain",
+        "attribution": "Project Gutenberg",
+        "truncated": false,
+        "guid_hash": "b262bf87e3c093db5e08e770d3b24a96644ed990",
+        "summary": "come so near, to be almost in sight, and then lose all. I should never live under it, Eliza.” “Don’t fear,” said his wife, hopefully. “The good Lord would not have brought us so far, if he didn’t mean to carry us through. I seem to feel him with us, George.” “You are a blessed woman, Eliza!” said George, clasping her with a convulsive grasp. “But,—oh, tell me! can this great mercy be for us? Will ",
+        "origin": "reserve",
+        "badges": [
+          "Reserve · Project Gutenberg"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Project Gutenberg #203 — Project Gutenberg",
+        "duration_formatted": "",
+        "source_url": "https://www.gutenberg.org/cache/epub/",
+        "reading_time_min": 5
+      },
+      "audio": {
+        "id": 1785658890,
+        "title": "Junior Classics Volume 1: Fairy and Wonder Tales - The Woodpecker",
+        "source": "LibriVox (culture)",
+        "source_id": "librivox_culture",
+        "category": "culture",
+        "url": "https://librivox.org/the-junior-classics-vol-1-by-william-patten/",
+        "published_at": "2026-12-07T16:41:37",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 89,
+        "duration_sec": 554,
+        "body_text": null,
+        "audio_url": "https://www.archive.org/download/junior_classics_vol1_librivox/junior-classics-vol1_002_patten_64kb.mp3",
+        "description": "Junior Classics Volume 1: Fairy and Wonder Tales by , . The purpose of The Junior Classics is to provide, in ten volumes containing about five thousand pages, a classified collection of tales, stories, and poems, both ancient and modern, suitable for boys and girls of from six to sixteen years of age. (summary from book introduction) This collection consists of Volume 1 of The Junior Classics, and",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "80a39ed46aaa966357ea3a1216612aeeadd49cf0",
+        "summary": "Junior Classics Volume 1: Fairy and Wonder Tales by , . The purpose of The Junior Classics is to provide, in ten volumes containing about five thousand pages, a classified collection of tales, stories, and poems, both ancient and modern, suitable for boys and girls of from six to sixteen years of age. (summary from book introduction) This collection consists of Volume 1 of The Junior Classics, and",
+        "origin": "adjacent",
+        "badges": [
+          "Reserve · LibriVox (culture)",
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Junior Classics Volume 1: Fairy and Wonder Tales - The Woodpecker — LibriVox (culture)",
+        "duration_formatted": "9:14",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-12",
+    "level": "B1",
+    "word": {
+      "text": "village",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈvɪlɪdʒ/",
+      "meaning": "a small community in the countryside",
+      "meaning_fr": "village",
+      "example": "The village has one shop.",
+      "anki_answer": "village",
+      "tags": [
+        "places"
+      ],
+      "key": "37f41b76494c65e96485ad7d2c8cb4f5763c65ab",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈvɪlɪd͡ʒ/",
+        "definitions": [
+          "A rural habitation of size between a hamlet and a town.",
+          "A rural habitation that has a church, but no market.",
+          "A planned community such as a retirement community or shopping district.",
+          "A gated community."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/village-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/rural\" title=\"rural\">rural</a> <a rel=\"mw:WikiLink\" href=\"/wiki/habitation\" title=\"habitation\">habitation</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/size\" title=\"size\">size</a> between a <a rel=\"mw:WikiLink\" href=\"/wiki/hamlet\" title=\"hamlet\">hamlet</a> and a <a rel=\"mw:WikiLink\" href=\"/wiki/town\" title=\"town\">town</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt27\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/rural\" title=\"rural\">rural</a> <a rel=\"mw:WikiLink\" href=\"/wiki/habitation\" title=\"habitation\">habitation</a> that has a <a rel=\"mw:WikiLink\" href=\"/wiki/church\" title=\"church\">church</a>, but no <a rel=\"mw:WikiLink\" href=\"/wiki/market\" title=\"market\">market</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt29\" typeof=\"mw:Transclusion\"></span> A planned <a rel=\"mw:WikiLink\" href=\"/wiki/community\" title=\"community\">community</a> such as a <a rel=\"mw:WikiLink\" href=\"/wiki/retirement\" title=\"retirement\">retirement</a> community or <a rel=\"mw:WikiLink\" href=\"/wiki/shopping\" title=\"shopping\">shopping</a> <a rel=\"mw:WikiLink\" href=\"/wiki/district\" title=\"district\">district</a>.",
+          "<span class=\"usage-label-sense\"></span> An exclusive <a rel=\"mw:WikiLink\" href=\"/wiki/gated_community\" title=\"gated community\">gated community</a>; a <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/subdivision#English:_Philippines\" title=\"subdivision\">subdivision</a></span>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be responsible for",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "have the duty for something",
+      "meaning_fr": "être responsable de",
+      "example": "Who is responsible for the project?",
+      "anki_answer": "responsable",
+      "tags": [
+        "work"
+      ],
+      "key": "17c62b984e3ee0d4a8ba7cb81e231061ddc6081f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "conquest",
+      "aliases": [
+        "conquest",
+        "conquests"
+      ],
+      "level": "B1",
+      "meaning": "the act of taking land by force",
+      "meaning_fr": "conquête",
+      "period": "Antiquity",
+      "theme": "War",
+      "example": "The conquest changed the region.",
+      "tags": [
+        "war"
+      ],
+      "key": "154bd5c281c5bbdcccc04fe4ed83708497fc3373",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "13a2df96ad90eaeab49beca35ae2026f317f7091",
+      "kind": "word",
+      "level": "A1",
+      "text": "river",
+      "meaning": "a long natural flow of water",
+      "meaning_fr": "rivière",
+      "example": "The river is very wide here.",
+      "phonetic": "/ˈrɪvər/",
+      "anki_answer": "rivière",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "key": "2916d4caa6ddfbdac4b30e09f52a1d8bca0d0c5b",
+      "kind": "expression",
+      "level": "A1",
+      "text": "have breakfast",
+      "meaning": "eat the first meal of the day",
+      "meaning_fr": "prendre le petit déjeuner",
+      "example": "We have breakfast at eight.",
+      "phonetic": "",
+      "anki_answer": "petit déjeuner",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "key": "0d972cc4d81fea341ea058b4590a76ea36dd15b1",
+      "kind": "history",
+      "level": "A1",
+      "text": "story",
+      "meaning": "an account of past events",
+      "meaning_fr": "histoire, récit",
+      "example": "She told us a story about the past.",
+      "phonetic": "",
+      "anki_answer": "histoire, récit",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "key": "f45e94b23e0528c793b6259e689546b5785238bf",
+      "kind": "word",
+      "level": "A2",
+      "text": "kitchen",
+      "meaning": "the room where food is prepared",
+      "meaning_fr": "cuisine",
+      "example": "She is cooking in the kitchen.",
+      "phonetic": "/ˈkɪtʃɪn/",
+      "anki_answer": "cuisine",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "f874c6371010e3e68fba568dec69234ddd4aa3f2",
+      "kind": "expression",
+      "level": "A2",
+      "text": "make a mistake",
+      "meaning": "do something incorrectly",
+      "meaning_fr": "faire une erreur",
+      "example": "Everyone makes a mistake sometimes.",
+      "phonetic": "",
+      "anki_answer": "erreur",
+      "tags": [
+        "mistakes"
+      ]
+    },
+    {
+      "key": "af7a30936fbaead3d630feb5ebdf063023879749",
+      "kind": "history",
+      "level": "A2",
+      "text": "soldier",
+      "meaning": "a person who fights in an army",
+      "meaning_fr": "soldat",
+      "example": "The soldier returned from the campaign.",
+      "phonetic": "",
+      "anki_answer": "soldat",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "37f41b76494c65e96485ad7d2c8cb4f5763c65ab",
+      "kind": "word",
+      "level": "B1",
+      "text": "village",
+      "meaning": "a small community in the countryside",
+      "meaning_fr": "village",
+      "example": "The village has one shop.",
+      "phonetic": "/ˈvɪlɪdʒ/",
+      "anki_answer": "village",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "17c62b984e3ee0d4a8ba7cb81e231061ddc6081f",
+      "kind": "expression",
+      "level": "B1",
+      "text": "be responsible for",
+      "meaning": "have the duty for something",
+      "meaning_fr": "être responsable de",
+      "example": "Who is responsible for the project?",
+      "phonetic": "",
+      "anki_answer": "responsable",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "154bd5c281c5bbdcccc04fe4ed83708497fc3373",
+      "kind": "history",
+      "level": "B1",
+      "text": "conquest",
+      "meaning": "the act of taking land by force",
+      "meaning_fr": "conquête",
+      "example": "The conquest changed the region.",
+      "phonetic": "",
+      "anki_answer": "conquête",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "50fc738342a2ad3a170a864cf08ac75a4e779a89",
+      "kind": "word",
+      "level": "B2",
+      "text": "decline",
+      "meaning": "politely refuse something",
+      "meaning_fr": "refuser poliment",
+      "example": "She declined the invitation.",
+      "phonetic": "/dɪˈklaɪn/",
+      "anki_answer": "refuser",
+      "tags": [
+        "polite"
+      ]
+    },
+    {
+      "key": "cdb3c753464ee6b3db9d0e51293982e6ef4bda50",
+      "kind": "expression",
+      "level": "B2",
+      "text": "cut corners",
+      "meaning": "do something badly to save time or money",
+      "meaning_fr": "prendre des raccourcis",
+      "example": "Do not cut corners on safety.",
+      "phonetic": "",
+      "anki_answer": "raccourcis",
+      "tags": [
+        "quality"
+      ]
+    },
+    {
+      "key": "a7fb6fe8610a64d8f599c8d4eca4ff4cbe61736d",
+      "kind": "history",
+      "level": "B2",
+      "text": "census",
+      "meaning": "an official count of a population",
+      "meaning_fr": "recensement",
+      "example": "The census listed every household.",
+      "phonetic": "",
+      "anki_answer": "recensement",
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "key": "e12056d41163aab4f5578334a2111e330dcbc67b",
+      "kind": "word",
+      "level": "C1",
+      "text": "tenuous",
+      "meaning": "very weak or slight",
+      "meaning_fr": "ténu",
+      "example": "The link between the two events is tenuous.",
+      "phonetic": "/ˈtenjuəs/",
+      "anki_answer": "ténu",
+      "tags": [
+        "strength"
+      ]
+    },
+    {
+      "key": "d7761f8a9648de3b65280d79dc314ae48300c129",
+      "kind": "expression",
+      "level": "C1",
+      "text": "a mixed blessing",
+      "meaning": "something with both good and bad aspects",
+      "meaning_fr": "un avantage mitigé",
+      "example": "Working from home is a mixed blessing.",
+      "phonetic": "",
+      "anki_answer": "avantage mitigé",
+      "tags": [
+        "balance"
+      ]
+    },
+    {
+      "key": "9e044e374b3bdceb18ded6222e3e5c7bd30f16f7",
+      "kind": "history",
+      "level": "C1",
+      "text": "chronology",
+      "meaning": "the arrangement of events in time order",
+      "meaning_fr": "chronologie",
+      "example": "The chronology was based on inscriptions.",
+      "phonetic": "",
+      "anki_answer": "chronologie",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "618ee0302adeed989252da900e51c393e4f72536",
+      "kind": "word",
+      "level": "C2",
+      "text": "exculpate",
+      "meaning": "show that someone is not guilty",
+      "meaning_fr": "disculper",
+      "example": "The evidence exculpated the driver.",
+      "phonetic": "/ˈekskʌlpeɪt/",
+      "anki_answer": "disculper",
+      "tags": [
+        "justice"
+      ]
+    },
+    {
+      "key": "44a5acdb4ebfc0805e877de6e66f93e6b077b724",
+      "kind": "expression",
+      "level": "C2",
+      "text": "a fait accompli",
+      "meaning": "something already done that cannot be changed",
+      "meaning_fr": "un fait accompli",
+      "example": "The decision was a fait accompli by morning.",
+      "phonetic": "",
+      "anki_answer": "fait accompli",
+      "tags": [
+        "certainty"
+      ]
+    },
+    {
+      "key": "a06ea8888643f503d76a568a8276622d94c21df7",
+      "kind": "history",
+      "level": "C2",
+      "text": "sovereignty",
+      "meaning": "the authority of a state to govern itself",
+      "meaning_fr": "souveraineté",
+      "example": "The treaty recognised national sovereignty.",
+      "phonetic": "",
+      "anki_answer": "souveraineté",
+      "tags": [
+        "law"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “river” mean?",
+      "options": [
+        "cuisine",
+        "disculper",
+        "refuser poliment",
+        "rivière"
+      ],
+      "answer": "rivière",
+      "item_key": "13a2df96ad90eaeab49beca35ae2026f317f7091"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: have ____",
+      "options": [
+        "accompli",
+        "blessing",
+        "breakfast",
+        "corners"
+      ],
+      "answer": "breakfast",
+      "item_key": "2916d4caa6ddfbdac4b30e09f52a1d8bca0d0c5b"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “story” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "0d972cc4d81fea341ea058b4590a76ea36dd15b1"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “kitchen” mean?",
+      "options": [
+        "cuisine",
+        "disculper",
+        "refuser poliment",
+        "rivière"
+      ],
+      "answer": "cuisine",
+      "item_key": "f45e94b23e0528c793b6259e689546b5785238bf"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: make a ____",
+      "options": [
+        "accompli",
+        "blessing",
+        "breakfast",
+        "corners"
+      ],
+      "answer": "mistake",
+      "item_key": "f874c6371010e3e68fba568dec69234ddd4aa3f2"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “soldier” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "af7a30936fbaead3d630feb5ebdf063023879749"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “village” mean?",
+      "options": [
+        "cuisine",
+        "disculper",
+        "refuser poliment",
+        "rivière"
+      ],
+      "answer": "village",
+      "item_key": "37f41b76494c65e96485ad7d2c8cb4f5763c65ab"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: be ____ for",
+      "options": [
+        "accompli",
+        "blessing",
+        "breakfast",
+        "corners"
+      ],
+      "answer": "responsible",
+      "item_key": "17c62b984e3ee0d4a8ba7cb81e231061ddc6081f"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “conquest” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General"
+      ],
+      "answer": "Antiquity",
+      "item_key": "154bd5c281c5bbdcccc04fe4ed83708497fc3373"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “decline” mean?",
+      "options": [
+        "cuisine",
+        "disculper",
+        "refuser poliment",
+        "rivière"
+      ],
+      "answer": "refuser poliment",
+      "item_key": "50fc738342a2ad3a170a864cf08ac75a4e779a89"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: cut ____",
+      "options": [
+        "accompli",
+        "blessing",
+        "breakfast",
+        "corners"
+      ],
+      "answer": "corners",
+      "item_key": "cdb3c753464ee6b3db9d0e51293982e6ef4bda50"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “census” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "a7fb6fe8610a64d8f599c8d4eca4ff4cbe61736d"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “tenuous” mean?",
+      "options": [
+        "cuisine",
+        "disculper",
+        "refuser poliment",
+        "rivière"
+      ],
+      "answer": "ténu",
+      "item_key": "e12056d41163aab4f5578334a2111e330dcbc67b"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: a mixed ____",
+      "options": [
+        "accompli",
+        "blessing",
+        "breakfast",
+        "corners"
+      ],
+      "answer": "blessing",
+      "item_key": "d7761f8a9648de3b65280d79dc314ae48300c129"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “chronology” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "9e044e374b3bdceb18ded6222e3e5c7bd30f16f7"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “exculpate” mean?",
+      "options": [
+        "cuisine",
+        "disculper",
+        "refuser poliment",
+        "rivière"
+      ],
+      "answer": "disculper",
+      "item_key": "618ee0302adeed989252da900e51c393e4f72536"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: a fait ____",
+      "options": [
+        "accompli",
+        "blessing",
+        "breakfast",
+        "corners"
+      ],
+      "answer": "accompli",
+      "item_key": "44a5acdb4ebfc0805e877de6e66f93e6b077b724"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “sovereignty” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General"
+      ],
+      "answer": "Early modern",
+      "item_key": "a06ea8888643f503d76a568a8276622d94c21df7"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 4,
+    "total": 6,
+    "origins": {
+      "adjacent": 3,
+      "reserve": 1
+    },
+    "source_count": 4,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-12.json"
+  }
+}

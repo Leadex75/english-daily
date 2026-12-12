@@ -1,0 +1,452 @@
+{
+  "A1": {
+    "date": "2026-12-12",
+    "level": "A1",
+    "word": {
+      "text": "river",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈrɪvər/",
+      "meaning": "a long natural flow of water",
+      "meaning_fr": "rivière",
+      "example": "The river is very wide here.",
+      "anki_answer": "rivière",
+      "tags": [
+        "nature"
+      ],
+      "key": "13a2df96ad90eaeab49beca35ae2026f317f7091",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈɹɪvə/",
+        "definitions": [
+          "A large and often winding stream which drains a land mass, carrying water down from higher areas to a lower point, oftentimes ending in another body of water, such as an ocean or in an inland sea.",
+          "Any large flow of a liquid in a single body.",
+          "The last card dealt in a hand.",
+          "A visually undesirable effect of white space running down a page, caused by spaces between words on consecutive lines happening to coincide."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/river-1-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A large and often winding <a rel=\"mw:WikiLink\" href=\"/wiki/stream\" title=\"stream\">stream</a> which drains a land mass, carrying water down from higher areas to a lower point, oftentimes ending in another body of water, such as an ocean or in an inland sea.",
+          "Any large flow of a <a rel=\"mw:WikiLink\" href=\"/wiki/liquid\" title=\"liquid\">liquid</a> in a single body.",
+          "<span class=\"usage-label-sense\"></span> The last card <a rel=\"mw:WikiLink\" href=\"/wiki/deal\" title=\"deal\">dealt</a> in a <a rel=\"mw:WikiLink\" href=\"/wiki/hand\" title=\"hand\">hand</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt37\" typeof=\"mw:Transclusion\"></span> A visually undesirable effect of white space running down a page, caused by spaces between words on consecutive lines happening to coincide."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "have breakfast",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "eat the first meal of the day",
+      "meaning_fr": "prendre le petit déjeuner",
+      "example": "We have breakfast at eight.",
+      "anki_answer": "petit déjeuner",
+      "tags": [
+        "food"
+      ],
+      "key": "2916d4caa6ddfbdac4b30e09f52a1d8bca0d0c5b",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "story",
+      "aliases": [
+        "story",
+        "tales"
+      ],
+      "level": "A1",
+      "meaning": "an account of past events",
+      "meaning_fr": "histoire, récit",
+      "period": "General",
+      "theme": "Culture",
+      "example": "She told us a story about the past.",
+      "tags": [
+        "culture"
+      ],
+      "key": "0d972cc4d81fea341ea058b4590a76ea36dd15b1",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-12",
+    "level": "A2",
+    "word": {
+      "text": "kitchen",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈkɪtʃɪn/",
+      "meaning": "the room where food is prepared",
+      "meaning_fr": "cuisine",
+      "example": "She is cooking in the kitchen.",
+      "anki_answer": "cuisine",
+      "tags": [
+        "home"
+      ],
+      "key": "f45e94b23e0528c793b6259e689546b5785238bf",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈkɪt͡ʃən/",
+        "definitions": [
+          "A room or area for preparing food.",
+          "Cuisine.",
+          "The nape of a person's hairline, often referring to its uncombed or \"nappy\" look.",
+          "The percussion section of an orchestra."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/kitchen-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/room\" title=\"room\">room</a> or area for preparing food.",
+          "<span class=\"usage-label-sense\" about=\"#mwt36\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/cuisine\" title=\"cuisine\">Cuisine</a>; style of cooking.",
+          "<span class=\"usage-label-sense\" about=\"#mwt41\" typeof=\"mw:Transclusion\"></span> The <a rel=\"mw:WikiLink\" href=\"/wiki/nape\" title=\"nape\">nape</a> of a person's <a rel=\"mw:WikiLink\" href=\"/wiki/hairline\" title=\"hairline\">hairline</a>, often referring to its uncombed or \"nappy\" look.",
+          "<span class=\"usage-label-sense\" about=\"#mwt42\" typeof=\"mw:Transclusion\"></span> The <a rel=\"mw:WikiLink\" href=\"/wiki/percussion\" title=\"percussion\">percussion</a> section of an <a rel=\"mw:WikiLink\" href=\"/wiki/orchestra\" title=\"orchestra\">orchestra</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "make a mistake",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "do something incorrectly",
+      "meaning_fr": "faire une erreur",
+      "example": "Everyone makes a mistake sometimes.",
+      "anki_answer": "erreur",
+      "tags": [
+        "mistakes"
+      ],
+      "key": "f874c6371010e3e68fba568dec69234ddd4aa3f2",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/err\" title=\"err\">err</a>, to be <a rel=\"mw:WikiLink\" href=\"/wiki/wrong\" title=\"wrong\">wrong</a>. <span class=\"use-with-mention\" about=\"#mwt6\" typeof=\"mw:Transclusion\">(This entry is a <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#translation_hub\" title=\"Appendix:Glossary\">translation hub</a>.)</span><link rel=\"mw:PageProp/Category\" href=\"./Category:English_translation_hubs\" about=\"#mwt6\">"
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "soldier",
+      "aliases": [
+        "soldier",
+        "soldiers"
+      ],
+      "level": "A2",
+      "meaning": "a person who fights in an army",
+      "meaning_fr": "soldat",
+      "period": "General",
+      "theme": "War",
+      "example": "The soldier returned from the campaign.",
+      "tags": [
+        "war"
+      ],
+      "key": "af7a30936fbaead3d630feb5ebdf063023879749",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-12",
+    "level": "B1",
+    "word": {
+      "text": "village",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈvɪlɪdʒ/",
+      "meaning": "a small community in the countryside",
+      "meaning_fr": "village",
+      "example": "The village has one shop.",
+      "anki_answer": "village",
+      "tags": [
+        "places"
+      ],
+      "key": "37f41b76494c65e96485ad7d2c8cb4f5763c65ab",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈvɪlɪd͡ʒ/",
+        "definitions": [
+          "A rural habitation of size between a hamlet and a town.",
+          "A rural habitation that has a church, but no market.",
+          "A planned community such as a retirement community or shopping district.",
+          "A gated community."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/village-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/rural\" title=\"rural\">rural</a> <a rel=\"mw:WikiLink\" href=\"/wiki/habitation\" title=\"habitation\">habitation</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/size\" title=\"size\">size</a> between a <a rel=\"mw:WikiLink\" href=\"/wiki/hamlet\" title=\"hamlet\">hamlet</a> and a <a rel=\"mw:WikiLink\" href=\"/wiki/town\" title=\"town\">town</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt27\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/rural\" title=\"rural\">rural</a> <a rel=\"mw:WikiLink\" href=\"/wiki/habitation\" title=\"habitation\">habitation</a> that has a <a rel=\"mw:WikiLink\" href=\"/wiki/church\" title=\"church\">church</a>, but no <a rel=\"mw:WikiLink\" href=\"/wiki/market\" title=\"market\">market</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt29\" typeof=\"mw:Transclusion\"></span> A planned <a rel=\"mw:WikiLink\" href=\"/wiki/community\" title=\"community\">community</a> such as a <a rel=\"mw:WikiLink\" href=\"/wiki/retirement\" title=\"retirement\">retirement</a> community or <a rel=\"mw:WikiLink\" href=\"/wiki/shopping\" title=\"shopping\">shopping</a> <a rel=\"mw:WikiLink\" href=\"/wiki/district\" title=\"district\">district</a>.",
+          "<span class=\"usage-label-sense\"></span> An exclusive <a rel=\"mw:WikiLink\" href=\"/wiki/gated_community\" title=\"gated community\">gated community</a>; a <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/subdivision#English:_Philippines\" title=\"subdivision\">subdivision</a></span>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be responsible for",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "have the duty for something",
+      "meaning_fr": "être responsable de",
+      "example": "Who is responsible for the project?",
+      "anki_answer": "responsable",
+      "tags": [
+        "work"
+      ],
+      "key": "17c62b984e3ee0d4a8ba7cb81e231061ddc6081f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "conquest",
+      "aliases": [
+        "conquest",
+        "conquests"
+      ],
+      "level": "B1",
+      "meaning": "the act of taking land by force",
+      "meaning_fr": "conquête",
+      "period": "Antiquity",
+      "theme": "War",
+      "example": "The conquest changed the region.",
+      "tags": [
+        "war"
+      ],
+      "key": "154bd5c281c5bbdcccc04fe4ed83708497fc3373",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-12",
+    "level": "B2",
+    "word": {
+      "text": "decline",
+      "level": "B2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/dɪˈklaɪn/",
+      "meaning": "politely refuse something",
+      "meaning_fr": "refuser poliment",
+      "example": "She declined the invitation.",
+      "anki_answer": "refuser",
+      "tags": [
+        "polite"
+      ],
+      "key": "50fc738342a2ad3a170a864cf08ac75a4e779a89",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/dɪˈklaɪn/",
+        "definitions": [
+          "Downward movement, fall.",
+          "A sloping downward, e.g. of a hill or road.",
+          "A weakening.",
+          "A reduction or diminution of activity."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/decline-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"ib-colon sense-qualifier-colon\" about=\"#mwt16\">:</span> <a rel=\"mw:WikiLink\" href=\"/wiki/downward\" title=\"downward\">Downward</a> <a rel=\"mw:WikiLink\" href=\"/wiki/movement\" title=\"movement\">movement</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/fall\" title=\"fall\">fall</a>.",
+          "<span class=\"ib-colon sense-qualifier-colon\" about=\"#mwt19\">:</span> A <a rel=\"mw:WikiLink\" href=\"/wiki/sloping\" title=\"sloping\">sloping</a> <a rel=\"mw:WikiLink\" href=\"/wiki/downward\" title=\"downward\">downward</a>, e.g. of a hill or road.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/deterioration\" title=\"deterioration\">deterioration</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/condition\" title=\"condition\">condition</a>; a <a rel=\"mw:WikiLink\" href=\"/wiki/weakening\" title=\"weakening\">weakening</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/worsening\" title=\"worsening\">worsening</a>.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/reduction\" title=\"reduction\">reduction</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/diminution\" title=\"diminution\">diminution</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/activity\" title=\"activity\">activity</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/prevalence\" title=\"prevalence\">prevalence</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/quantity\" title=\"quantity\">quantity</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "cut corners",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "do something badly to save time or money",
+      "meaning_fr": "prendre des raccourcis",
+      "example": "Do not cut corners on safety.",
+      "anki_answer": "raccourcis",
+      "tags": [
+        "quality"
+      ],
+      "key": "cdb3c753464ee6b3db9d0e51293982e6ef4bda50",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/bypass\" title=\"bypass\">bypass</a> a <a rel=\"mw:WikiLink\" href=\"/wiki/prescribed\" title=\"prescribed\">prescribed</a> <a rel=\"mw:WikiLink\" href=\"/wiki/route\" title=\"route\">route</a> so as to gain a <a rel=\"mw:WikiLink\" href=\"/wiki/competitive\" title=\"competitive\">competitive</a> <a rel=\"mw:WikiLink\" href=\"/wiki/advantage\" title=\"advantage\">advantage</a> or to <a rel=\"mw:WikiLink\" href=\"/wiki/circumvent\" title=\"circumvent\">circumvent</a> <a rel=\"mw:WikiLink\" href=\"/wiki/traffic_signal\" title=\"traffic signal\">traffic signals</a> or other <a rel=\"mw:WikiLink\" href=\"/wiki/rules_of_the_road\" title=\"rules of the road\">rules of the road</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt7\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/reduce\" title=\"reduce\">reduce</a> the <a rel=\"mw:WikiLink\" href=\"/wiki/time\" title=\"time\">time</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/cost\" title=\"cost\">cost</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/effort\" title=\"effort\">effort</a> <a rel=\"mw:WikiLink\" href=\"/wiki/required\" title=\"required\">required</a> for an <a rel=\"mw:WikiLink\" href=\"/wiki/undertaking\" title=\"undertaking\">undertaking</a> by <a rel=\"mw:WikiLink\" href=\"/wiki/omit\" title=\"omit\">omitting</a> <a rel=\"mw:WikiLink\" href=\"/wiki/necessary\" title=\"necessary\">necessary</a> <a rel=\"mw:WikiLink\" href=\"/wiki/step\" title=\"step\">steps</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/neglecting\" title=\"neglecting\">neglecting</a> <a rel=\"mw:WikiLink\" href=\"/wiki/relevant\" title=\"relevant\">relevant</a> <a rel=\"mw:WikiLink\" href=\"/wiki/detail\" title=\"detail\">details</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/compromising\" title=\"compromising\">compromising</a> <a rel=\"mw:WikiLink\" href=\"/wiki/established\" title=\"established\">established</a> <a rel=\"mw:WikiLink\" href=\"/wiki/standard\" title=\"standard\">standards</a>, thereby <a rel=\"mw:WikiLink\" href=\"/wiki/diminish\" title=\"diminish\">diminishing</a> the <a rel=\"mw:WikiLink\" href=\"/wiki/quality\" title=\"quality\">quality</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/adequacy\" title=\"adequacy\">adequacy</a> of the <a rel=\"mw:WikiLink\" href=\"/wiki/result\" title=\"result\">result</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> Breaking rules about a <a rel=\"mw:WikiLink\" href=\"/wiki/racetrack\" title=\"racetrack\">racetrack</a> corner's <a rel=\"mw:WikiLink\" href=\"/wiki/track_limit\" title=\"track limit\">track limits</a> by driving too far on the inside."
+        ]
+      },
+      "audio": {
+        "title": "The English We Speak: Cut corners",
+        "url": "http://www.bbc.co.uk/programmes/p0n5r4t1",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0n5r38c.mp3"
+      }
+    },
+    "history": {
+      "text": "census",
+      "aliases": [
+        "census",
+        "censuses"
+      ],
+      "level": "B2",
+      "meaning": "an official count of a population",
+      "meaning_fr": "recensement",
+      "period": "General",
+      "theme": "Society",
+      "example": "The census listed every household.",
+      "tags": [
+        "society"
+      ],
+      "key": "a7fb6fe8610a64d8f599c8d4eca4ff4cbe61736d",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-12",
+    "level": "C1",
+    "word": {
+      "text": "tenuous",
+      "level": "C1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈtenjuəs/",
+      "meaning": "very weak or slight",
+      "meaning_fr": "ténu",
+      "example": "The link between the two events is tenuous.",
+      "anki_answer": "ténu",
+      "tags": [
+        "strength"
+      ],
+      "key": "e12056d41163aab4f5578334a2111e330dcbc67b",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈtɛn.ju.əs/",
+        "definitions": [
+          "Thin in substance or consistency.",
+          "Insubstantial."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "Thin in <a rel=\"mw:WikiLink\" href=\"/wiki/substance\" title=\"substance\">substance</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/consistency\" title=\"consistency\">consistency</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/insubstantial\" title=\"insubstantial\">Insubstantial</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/precarious\" title=\"precarious\">Precarious</a>, dependent upon unreliable things."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "a mixed blessing",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "something with both good and bad aspects",
+      "meaning_fr": "un avantage mitigé",
+      "example": "Working from home is a mixed blessing.",
+      "anki_answer": "avantage mitigé",
+      "tags": [
+        "balance"
+      ],
+      "key": "d7761f8a9648de3b65280d79dc314ae48300c129",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "chronology",
+      "aliases": [
+        "chronology",
+        "chronologies"
+      ],
+      "level": "C1",
+      "meaning": "the arrangement of events in time order",
+      "meaning_fr": "chronologie",
+      "period": "General",
+      "theme": "Science",
+      "example": "The chronology was based on inscriptions.",
+      "tags": [
+        "time"
+      ],
+      "key": "9e044e374b3bdceb18ded6222e3e5c7bd30f16f7",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-12",
+    "level": "C2",
+    "word": {
+      "text": "exculpate",
+      "level": "C2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ˈekskʌlpeɪt/",
+      "meaning": "show that someone is not guilty",
+      "meaning_fr": "disculper",
+      "example": "The evidence exculpated the driver.",
+      "anki_answer": "disculper",
+      "tags": [
+        "justice"
+      ],
+      "key": "618ee0302adeed989252da900e51c393e4f72536",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈɛkskəlpeɪt/",
+        "definitions": [
+          "To clear of or to free from guilt; exonerate."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "To clear of or to free from <a rel=\"mw:WikiLink\" href=\"/wiki/guilt\" title=\"guilt\">guilt</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/exonerate\" title=\"exonerate\">exonerate</a>.",
+          "<span class=\"form-of-definition use-with-mention\" about=\"#mwt43\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#second_person\" title=\"Appendix:Glossary\">second-person</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#singular_number\" title=\"Appendix:Glossary\">singular</a> <i><span class=\"Latn\" lang=\"es\"><a rel=\"mw:WikiLink\" href=\"/wiki/voseo#Spanish\" title=\"voseo\">voseo</a></span></i> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#imperative_mood\" title=\"Appendix:Glossary\">imperative</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"es\"><a rel=\"mw:WikiLink\" href=\"/wiki/exculpar#Spanish\" title=\"exculpar\">exculpar</a></i></span> combined with <i class=\"Latn mention\" lang=\"es\"><a rel=\"mw:WikiLink\" href=\"/wiki/te#Spanish\" title=\"te\">te</a></i></span>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "a fait accompli",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "something already done that cannot be changed",
+      "meaning_fr": "un fait accompli",
+      "example": "The decision was a fait accompli by morning.",
+      "anki_answer": "fait accompli",
+      "tags": [
+        "certainty"
+      ],
+      "key": "44a5acdb4ebfc0805e877de6e66f93e6b077b724",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "sovereignty",
+      "aliases": [
+        "sovereignty",
+        "sovereign state"
+      ],
+      "level": "C2",
+      "meaning": "the authority of a state to govern itself",
+      "meaning_fr": "souveraineté",
+      "period": "Early modern",
+      "theme": "Politics",
+      "example": "The treaty recognised national sovereignty.",
+      "tags": [
+        "law"
+      ],
+      "key": "a06ea8888643f503d76a568a8276622d94c21df7",
+      "kind": "history"
+    }
+  }
+}

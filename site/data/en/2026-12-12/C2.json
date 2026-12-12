@@ -1,0 +1,732 @@
+{
+  "date": "2026-12-12",
+  "lang": "en",
+  "level": "C2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 32,
+        "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+        "source": "The Guardian - World news",
+        "source_id": "guardian_world",
+        "category": "news",
+        "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+        "published_at": "2026-12-10T12:00:27",
+        "level": "C2",
+        "slot_level": "C2",
+        "source_level": "C1",
+        "word_count": 815,
+        "duration_sec": null,
+        "body_text": "The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a report on the conflict. The investigation by the Centre for Information Resilience (CIR) blames the government’s Sudanese Armed Forces for exploiting food shortages.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "fc65dd20dee75108f035b50302471065f587849d",
+        "summary": "Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’ The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a report on the conflict. The investigation by the Centre for Information Resilience (CIR) blames the government’s Sudanese Armed Forces for exploiting food shortages. But it says their paramilitary enemies – the Rapid Support Forces – are even more guilty.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: C1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister — The Guardian - World news",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/world/rss",
+        "reading_time_min": 5
+      },
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 1741211166,
+        "title": "Project Gutenberg #1900",
+        "source": "Project Gutenberg",
+        "source_id": "gutenberg_text",
+        "category": "culture",
+        "url": "https://www.gutenberg.org/ebooks/1900",
+        "published_at": "2026-12-10T20:36:58",
+        "level": "C2",
+        "slot_level": "C2",
+        "source_level": "C2",
+        "word_count": 910,
+        "duration_sec": null,
+        "body_text": "landscape there reigned the most hushed repose, which I almost feared to break, lest, like the enchanted gardens in the fairy tale, a single syllable might dissolve the spell. For a long time, forgetful alike of my own situation, and the vicinity of my still slumbering companion, I remained gazing around me, hardly able to comprehend by what means I had thus suddenly been made a spectator of such a scene. CHAPTER EIGHT THE IMPORTANT QUESTION, TYPEE OR HAPPAR?--A WILD GOOSE CHASE--MY SUFFERINGS--DISHEARTENING SITUATION--A NIGHT IN A RAVINE--MORNING MEAL--HAPPY IDEA OF TOBY--JOURNEY TOWARDS THE VALLEY Recovering from my astonishment at the beautiful scene before me, I quickly awakened Toby, and informed him of the discovery I had made. Together we now repaired to the border of the precipice, and my companion’s admiration was equal to my own. A little reflection, however, abated our surprise at coming so unexpectedly upon this valley, since the large vales of Happar and Typee, lying upon this side of Nukuheva, and extending a considerable distance from the sea towards the interior, must necessarily terminate somewhere about this point. The question now was as to which of those two places we were looking down upon. Toby insisted that it was the abode of the Happar, and I that it was tenanted by their enemies the ferocious Typees. To be sure I was not entirely convinced by my own arguments, but Toby’s proposition to descend at once into the valley, and partake of the hospitality of its inmates, seemed to me to be risking so much upon the strength of a mere supposition, that I resolved to oppose it until we had more evidence to proceed upon. The point was one of vital importance, as the natives of Happar were not only at peace with Nukuheva, but cultivated with its inhabitants the most friendly relations, and enjoyed besides a reputation for gentleness and humanity which led us to expect from them, if not a cordial reception, at least a shelter during the short period we should remain in their territory. On the other hand, the very name of Typee struck a panic into my heart which I did not attempt to disguise. The thought of voluntarily throwing ourselves into the hands of these cruel savages, seemed to me an act of mere madness; and almost equally so the idea of venturing into the valley, uncertain by which of these two tribes it was inhabited. That the vale at our feet was tenanted by one of them, was a point that appeared to us past all doubt, since we knew that they resided in this quarter, although our information did not enlighten us further. My companion, however, incapable of resisting the tempting prospect which the place held out of an abundant supply of food and other means of enjoyment, still clung to his own inconsiderate view of the subject, nor could all my reasoning shake it. When I reminded him that it was impossible for either of us to know anything with certainty, and when I dwelt upon the horrible fate we should encounter were we rashly to descend into the valley, and discover too late the error we had committed, he replied by detailing all the evils of our present condition, and the sufferings we must undergo should we continue to remain where we then were. Anxious to draw him away from the subject, if possible--for I saw that it would be in vain to attempt changing his mind--I directed his attention to a long bright unwooded tract of land which, sweeping down from the elevations in the interior, descended into the valley before us. I then suggested to him that beyond this ridge might lie a capacious and untenanted valley, abounding with all manner of delicious fruits; for I had heard that there were several such upon the island, and proposed that we should endeavour to reach it, and if we found our expectations realized we should at once take refuge in it and remain there as long as we pleased. He acquiesced in the suggestion; and we immediately, therefore, began surveying the country lying before us, with a view of determining upon the best route for us to pursue; but it presented little choice, the whole interval being broken into steep ridges, divided by dark ravines, extending in parallel lines at right angles to our direct course. All these we would be obliged to cross before we could hope to arrive at our destination. A weary journey! But we decided to undertake it, though, for my own part, I felt little prepared to encounter its fatigues, shivering and burning by turns with the ague and fever; for I know not how else to describe the alternate sensations I experienced, and suffering not a little from the lameness which afflicted me. Added to this was the faintness consequent on our meagre diet--a calamity in which Toby participated to the same extent as myself. These circumstances, however, only augmented my anxiety to reach a place which promised us plenty and repose, before I should be reduced to a state which would render me altogether unable to perform the journey. Accordingly we now commenced it by descending the almost perpendicular side of a steep and narrow gorge, bristling with a thick growth of reeds. Here there was but one mode for us to adopt. We seated ourselves upon",
+        "audio_url": null,
+        "description": null,
+        "license": "public_domain",
+        "attribution": "Project Gutenberg",
+        "truncated": false,
+        "guid_hash": "2b4cc79622e02aae7157e23944a0db4b715d182d",
+        "summary": "landscape there reigned the most hushed repose, which I almost feared to break, lest, like the enchanted gardens in the fairy tale, a single syllable might dissolve the spell. For a long time, forgetful alike of my own situation, and the vicinity of my still slumbering companion, I remained gazing around me, hardly able to comprehend by what means I had thus suddenly been made a spectator of such ",
+        "origin": "reserve",
+        "badges": [
+          "Reserve · Project Gutenberg"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Project Gutenberg #1900 — Project Gutenberg",
+        "duration_formatted": "",
+        "source_url": "https://www.gutenberg.org/cache/epub/",
+        "reading_time_min": 5
+      },
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-12",
+    "level": "C2",
+    "word": {
+      "text": "exculpate",
+      "level": "C2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ˈekskʌlpeɪt/",
+      "meaning": "show that someone is not guilty",
+      "meaning_fr": "disculper",
+      "example": "The evidence exculpated the driver.",
+      "anki_answer": "disculper",
+      "tags": [
+        "justice"
+      ],
+      "key": "618ee0302adeed989252da900e51c393e4f72536",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈɛkskəlpeɪt/",
+        "definitions": [
+          "To clear of or to free from guilt; exonerate."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "To clear of or to free from <a rel=\"mw:WikiLink\" href=\"/wiki/guilt\" title=\"guilt\">guilt</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/exonerate\" title=\"exonerate\">exonerate</a>.",
+          "<span class=\"form-of-definition use-with-mention\" about=\"#mwt43\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#second_person\" title=\"Appendix:Glossary\">second-person</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#singular_number\" title=\"Appendix:Glossary\">singular</a> <i><span class=\"Latn\" lang=\"es\"><a rel=\"mw:WikiLink\" href=\"/wiki/voseo#Spanish\" title=\"voseo\">voseo</a></span></i> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#imperative_mood\" title=\"Appendix:Glossary\">imperative</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"es\"><a rel=\"mw:WikiLink\" href=\"/wiki/exculpar#Spanish\" title=\"exculpar\">exculpar</a></i></span> combined with <i class=\"Latn mention\" lang=\"es\"><a rel=\"mw:WikiLink\" href=\"/wiki/te#Spanish\" title=\"te\">te</a></i></span>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "a fait accompli",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "something already done that cannot be changed",
+      "meaning_fr": "un fait accompli",
+      "example": "The decision was a fait accompli by morning.",
+      "anki_answer": "fait accompli",
+      "tags": [
+        "certainty"
+      ],
+      "key": "44a5acdb4ebfc0805e877de6e66f93e6b077b724",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "sovereignty",
+      "aliases": [
+        "sovereignty",
+        "sovereign state"
+      ],
+      "level": "C2",
+      "meaning": "the authority of a state to govern itself",
+      "meaning_fr": "souveraineté",
+      "period": "Early modern",
+      "theme": "Politics",
+      "example": "The treaty recognised national sovereignty.",
+      "tags": [
+        "law"
+      ],
+      "key": "a06ea8888643f503d76a568a8276622d94c21df7",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "13a2df96ad90eaeab49beca35ae2026f317f7091",
+      "kind": "word",
+      "level": "A1",
+      "text": "river",
+      "meaning": "a long natural flow of water",
+      "meaning_fr": "rivière",
+      "example": "The river is very wide here.",
+      "phonetic": "/ˈrɪvər/",
+      "anki_answer": "rivière",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "key": "2916d4caa6ddfbdac4b30e09f52a1d8bca0d0c5b",
+      "kind": "expression",
+      "level": "A1",
+      "text": "have breakfast",
+      "meaning": "eat the first meal of the day",
+      "meaning_fr": "prendre le petit déjeuner",
+      "example": "We have breakfast at eight.",
+      "phonetic": "",
+      "anki_answer": "petit déjeuner",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "key": "0d972cc4d81fea341ea058b4590a76ea36dd15b1",
+      "kind": "history",
+      "level": "A1",
+      "text": "story",
+      "meaning": "an account of past events",
+      "meaning_fr": "histoire, récit",
+      "example": "She told us a story about the past.",
+      "phonetic": "",
+      "anki_answer": "histoire, récit",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "key": "f45e94b23e0528c793b6259e689546b5785238bf",
+      "kind": "word",
+      "level": "A2",
+      "text": "kitchen",
+      "meaning": "the room where food is prepared",
+      "meaning_fr": "cuisine",
+      "example": "She is cooking in the kitchen.",
+      "phonetic": "/ˈkɪtʃɪn/",
+      "anki_answer": "cuisine",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "f874c6371010e3e68fba568dec69234ddd4aa3f2",
+      "kind": "expression",
+      "level": "A2",
+      "text": "make a mistake",
+      "meaning": "do something incorrectly",
+      "meaning_fr": "faire une erreur",
+      "example": "Everyone makes a mistake sometimes.",
+      "phonetic": "",
+      "anki_answer": "erreur",
+      "tags": [
+        "mistakes"
+      ]
+    },
+    {
+      "key": "af7a30936fbaead3d630feb5ebdf063023879749",
+      "kind": "history",
+      "level": "A2",
+      "text": "soldier",
+      "meaning": "a person who fights in an army",
+      "meaning_fr": "soldat",
+      "example": "The soldier returned from the campaign.",
+      "phonetic": "",
+      "anki_answer": "soldat",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "37f41b76494c65e96485ad7d2c8cb4f5763c65ab",
+      "kind": "word",
+      "level": "B1",
+      "text": "village",
+      "meaning": "a small community in the countryside",
+      "meaning_fr": "village",
+      "example": "The village has one shop.",
+      "phonetic": "/ˈvɪlɪdʒ/",
+      "anki_answer": "village",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "17c62b984e3ee0d4a8ba7cb81e231061ddc6081f",
+      "kind": "expression",
+      "level": "B1",
+      "text": "be responsible for",
+      "meaning": "have the duty for something",
+      "meaning_fr": "être responsable de",
+      "example": "Who is responsible for the project?",
+      "phonetic": "",
+      "anki_answer": "responsable",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "154bd5c281c5bbdcccc04fe4ed83708497fc3373",
+      "kind": "history",
+      "level": "B1",
+      "text": "conquest",
+      "meaning": "the act of taking land by force",
+      "meaning_fr": "conquête",
+      "example": "The conquest changed the region.",
+      "phonetic": "",
+      "anki_answer": "conquête",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "50fc738342a2ad3a170a864cf08ac75a4e779a89",
+      "kind": "word",
+      "level": "B2",
+      "text": "decline",
+      "meaning": "politely refuse something",
+      "meaning_fr": "refuser poliment",
+      "example": "She declined the invitation.",
+      "phonetic": "/dɪˈklaɪn/",
+      "anki_answer": "refuser",
+      "tags": [
+        "polite"
+      ]
+    },
+    {
+      "key": "cdb3c753464ee6b3db9d0e51293982e6ef4bda50",
+      "kind": "expression",
+      "level": "B2",
+      "text": "cut corners",
+      "meaning": "do something badly to save time or money",
+      "meaning_fr": "prendre des raccourcis",
+      "example": "Do not cut corners on safety.",
+      "phonetic": "",
+      "anki_answer": "raccourcis",
+      "tags": [
+        "quality"
+      ]
+    },
+    {
+      "key": "a7fb6fe8610a64d8f599c8d4eca4ff4cbe61736d",
+      "kind": "history",
+      "level": "B2",
+      "text": "census",
+      "meaning": "an official count of a population",
+      "meaning_fr": "recensement",
+      "example": "The census listed every household.",
+      "phonetic": "",
+      "anki_answer": "recensement",
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "key": "e12056d41163aab4f5578334a2111e330dcbc67b",
+      "kind": "word",
+      "level": "C1",
+      "text": "tenuous",
+      "meaning": "very weak or slight",
+      "meaning_fr": "ténu",
+      "example": "The link between the two events is tenuous.",
+      "phonetic": "/ˈtenjuəs/",
+      "anki_answer": "ténu",
+      "tags": [
+        "strength"
+      ]
+    },
+    {
+      "key": "d7761f8a9648de3b65280d79dc314ae48300c129",
+      "kind": "expression",
+      "level": "C1",
+      "text": "a mixed blessing",
+      "meaning": "something with both good and bad aspects",
+      "meaning_fr": "un avantage mitigé",
+      "example": "Working from home is a mixed blessing.",
+      "phonetic": "",
+      "anki_answer": "avantage mitigé",
+      "tags": [
+        "balance"
+      ]
+    },
+    {
+      "key": "9e044e374b3bdceb18ded6222e3e5c7bd30f16f7",
+      "kind": "history",
+      "level": "C1",
+      "text": "chronology",
+      "meaning": "the arrangement of events in time order",
+      "meaning_fr": "chronologie",
+      "example": "The chronology was based on inscriptions.",
+      "phonetic": "",
+      "anki_answer": "chronologie",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "618ee0302adeed989252da900e51c393e4f72536",
+      "kind": "word",
+      "level": "C2",
+      "text": "exculpate",
+      "meaning": "show that someone is not guilty",
+      "meaning_fr": "disculper",
+      "example": "The evidence exculpated the driver.",
+      "phonetic": "/ˈekskʌlpeɪt/",
+      "anki_answer": "disculper",
+      "tags": [
+        "justice"
+      ]
+    },
+    {
+      "key": "44a5acdb4ebfc0805e877de6e66f93e6b077b724",
+      "kind": "expression",
+      "level": "C2",
+      "text": "a fait accompli",
+      "meaning": "something already done that cannot be changed",
+      "meaning_fr": "un fait accompli",
+      "example": "The decision was a fait accompli by morning.",
+      "phonetic": "",
+      "anki_answer": "fait accompli",
+      "tags": [
+        "certainty"
+      ]
+    },
+    {
+      "key": "a06ea8888643f503d76a568a8276622d94c21df7",
+      "kind": "history",
+      "level": "C2",
+      "text": "sovereignty",
+      "meaning": "the authority of a state to govern itself",
+      "meaning_fr": "souveraineté",
+      "example": "The treaty recognised national sovereignty.",
+      "phonetic": "",
+      "anki_answer": "souveraineté",
+      "tags": [
+        "law"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “river” mean?",
+      "options": [
+        "cuisine",
+        "disculper",
+        "refuser poliment",
+        "rivière"
+      ],
+      "answer": "rivière",
+      "item_key": "13a2df96ad90eaeab49beca35ae2026f317f7091"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: have ____",
+      "options": [
+        "accompli",
+        "blessing",
+        "breakfast",
+        "corners"
+      ],
+      "answer": "breakfast",
+      "item_key": "2916d4caa6ddfbdac4b30e09f52a1d8bca0d0c5b"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “story” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "0d972cc4d81fea341ea058b4590a76ea36dd15b1"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “kitchen” mean?",
+      "options": [
+        "cuisine",
+        "disculper",
+        "refuser poliment",
+        "rivière"
+      ],
+      "answer": "cuisine",
+      "item_key": "f45e94b23e0528c793b6259e689546b5785238bf"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: make a ____",
+      "options": [
+        "accompli",
+        "blessing",
+        "breakfast",
+        "corners"
+      ],
+      "answer": "mistake",
+      "item_key": "f874c6371010e3e68fba568dec69234ddd4aa3f2"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “soldier” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "af7a30936fbaead3d630feb5ebdf063023879749"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “village” mean?",
+      "options": [
+        "cuisine",
+        "disculper",
+        "refuser poliment",
+        "rivière"
+      ],
+      "answer": "village",
+      "item_key": "37f41b76494c65e96485ad7d2c8cb4f5763c65ab"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: be ____ for",
+      "options": [
+        "accompli",
+        "blessing",
+        "breakfast",
+        "corners"
+      ],
+      "answer": "responsible",
+      "item_key": "17c62b984e3ee0d4a8ba7cb81e231061ddc6081f"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “conquest” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General"
+      ],
+      "answer": "Antiquity",
+      "item_key": "154bd5c281c5bbdcccc04fe4ed83708497fc3373"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “decline” mean?",
+      "options": [
+        "cuisine",
+        "disculper",
+        "refuser poliment",
+        "rivière"
+      ],
+      "answer": "refuser poliment",
+      "item_key": "50fc738342a2ad3a170a864cf08ac75a4e779a89"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: cut ____",
+      "options": [
+        "accompli",
+        "blessing",
+        "breakfast",
+        "corners"
+      ],
+      "answer": "corners",
+      "item_key": "cdb3c753464ee6b3db9d0e51293982e6ef4bda50"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “census” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "a7fb6fe8610a64d8f599c8d4eca4ff4cbe61736d"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “tenuous” mean?",
+      "options": [
+        "cuisine",
+        "disculper",
+        "refuser poliment",
+        "rivière"
+      ],
+      "answer": "ténu",
+      "item_key": "e12056d41163aab4f5578334a2111e330dcbc67b"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: a mixed ____",
+      "options": [
+        "accompli",
+        "blessing",
+        "breakfast",
+        "corners"
+      ],
+      "answer": "blessing",
+      "item_key": "d7761f8a9648de3b65280d79dc314ae48300c129"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “chronology” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "9e044e374b3bdceb18ded6222e3e5c7bd30f16f7"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “exculpate” mean?",
+      "options": [
+        "cuisine",
+        "disculper",
+        "refuser poliment",
+        "rivière"
+      ],
+      "answer": "disculper",
+      "item_key": "618ee0302adeed989252da900e51c393e4f72536"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: a fait ____",
+      "options": [
+        "accompli",
+        "blessing",
+        "breakfast",
+        "corners"
+      ],
+      "answer": "accompli",
+      "item_key": "44a5acdb4ebfc0805e877de6e66f93e6b077b724"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “sovereignty” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General"
+      ],
+      "answer": "Early modern",
+      "item_key": "a06ea8888643f503d76a568a8276622d94c21df7"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "reserve": 1,
+      "adjacent": 1
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-12.json"
+  }
+}

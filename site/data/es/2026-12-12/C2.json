@@ -1,0 +1,716 @@
+{
+  "date": "2026-12-12",
+  "lang": "es",
+  "level": "C2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 1899962790,
+        "title": "El sextante, el utensilio de hace 300 años clave en el espacio si falla la tecnología más sofisticada",
+        "source": "BBC Mundo (texto)",
+        "source_id": "es_bbc_mundo_text",
+        "category": "news",
+        "url": "https://www.bbc.com/mundo/articles/cr50vzm6e3no?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-12T11:39:31",
+        "level": "C2",
+        "slot_level": "C2",
+        "source_level": "C2",
+        "word_count": 1586,
+        "duration_sec": null,
+        "body_text": "El sextante, el utensilio de hace 300 años clave en el espacio si falla la tecnología más sofisticada - Autor, - Título del autor, BBC News - Fecha de publicación - Tiempo de lectura: 7 min Imagina que eres un astronauta viajando a Marte. De repente, ocurre una catástrofe: todos tus sistemas electrónicos de navegación fallan.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "cffadc3abcc5c627dcddc5bbb8a482a0746b691a",
+        "summary": "Un antiguo instrumento de navegación marítima ha resultado ser una alternativa para los astronautas en sus misiones cada vez más lejanas y peligrosas.",
+        "origin": "fresh",
+        "badges": [
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "El sextante, el utensilio de hace 300 años clave en el espacio si falla la tecnología más sofisticada — BBC Mundo (texto)",
+        "duration_formatted": "",
+        "source_url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+        "reading_time_min": 8
+      },
+      "audio": null
+    },
+    "culture": {
+      "text": null,
+      "audio": {
+        "id": 1899962821,
+        "title": "A hombros de gigantes - BepiColombo, Gaia y Nancy Grace Roman: Tres misiones para descubrir los secretos del universo - (13/12/2026)",
+        "source": "RNE A hombros de gigantes",
+        "source_id": "es_rne_a_hombros_de_gigantes",
+        "category": "culture",
+        "url": "https://www.rtve.es/play/audios/a-hombros-de-gigantes/hombros-gigantes-bepicolombo-gaia-nancy-grace-roman-tres-misiones-para-descubrir-secretos-del-universo-13-12-2026/17353281/",
+        "published_at": "2026-12-12T03:00:11",
+        "level": "C2",
+        "slot_level": "C2",
+        "source_level": "C1",
+        "word_count": 307,
+        "duration_sec": 2997,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_SAHOMB/mp3/6/8/1796983271486.mp3?idasset=17353281&download-token=1797107907_0xfa0f5ff5e6ed77896537156169f28bac43e669d0",
+        "description": "En las últimas semanas estamos asistiendo a un extraordinario viaje por las fronteras del cosmos de la mano de tres protagonistas que están redibujando el mapa de estrellas y galaxias, desde nuestro vecindario más próximo a los confines del universo. La misión BepiColombo ha llegado a Mercurio para desvelar los secretos de los mundos rocosos más extremos. Gaia , el gran cartógrafo estelar, ha desvelado un colosal paquete de datos para mostrar cómo se mueve y respira nuestra galaxia. Y el telescopio espacial Nancy Grace Roman ha ofrecido sus primeras imágenes, que nos asoman a mundos lejanos y a los mayores misterios oscuros del universo. Y dentro de unos meses se lanzará la misión PLATO para el descubrimiento de exoplanetas. Hemos hablado con Miguel Mas-Hesse , astrofísico del Centro de Astrobiología (INTA/CSIC), participante en alguna de estas misiones. Álvaro Martínez del Pozo ha dedicado su sección de “Moléculas imprescindibles para la vida” a la termogenina, una proteína necesaria para el mantenimiento de la temperatura en los animales de sangre caliente. María Barber nos ha hablado de unas baldosas cerámicas desarrolladas por el Instituto de Tecnología Química del CSIC baldosas cerámicas que mejoran la calidad del aire, eliminan malos olores y dificultan la proliferación de hongos. Con testimonios de Marta Feliz , investigadora del ITQ. Javier Cacho nos ha recordado unas de las aventuras extremas de la exploración polar que tuvo lugar en el primer tercio del siglo XVII: La primera invernada en una de las islas del archipiélago de las Svalbard llevada a cabo por un grupo de ocho personas que tuvo que permanecer durante un año en un ambiente hostil, abandonado a su suerte, sin medios ni provisiones. Con Fernando Blasco hemos hablado de la necesidad de que la Inteligencia Artificial no solo produzca resultados, sino que ayude a comprender como se obtienen y las demostraciones. Escuchar audio",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "54a90a597c192b3a7b227091f8a6c6a4055f3e1e",
+        "summary": "En las últimas semanas estamos asistiendo a un extraordinario viaje por las fronteras del cosmos de la mano de tres protagonistas que están redibujando el mapa de estrellas y galaxias, desde nuestro vecindario más próximo a los confines del universo. La misión BepiColombo ha llegado a Mercurio para desvelar los secretos de los mundos rocosos más extremos. Gaia , el gran cartógrafo estelar, ha desvelado un colosal paquete de datos para mostrar cómo se mueve y respira nuestra galaxia. Y el telescopio espacial Nancy Grace Roman ha ofrecido sus primeras imágenes, que nos asoman a mundos lejanos y a los mayores misterios oscuros del universo. Y dentro de unos meses se lanzará la misión PLATO para el descubrimiento de exoplanetas. Hemos hablado con Miguel Mas-Hesse , astrofísico del Centro de Astrobiología (INTA/CSIC), participante en alguna de estas misiones. Álvaro Martínez del Pozo ha dedicado su sección de “Moléculas imprescindibles para la vida” a la termogenina, una proteína necesaria para el mantenimiento de la temperatura en los animales de sangre caliente. María Barber nos ha hablado de unas baldosas cerámicas desarrolladas por el Instituto de Tecnología Química del CSIC baldosas cerámicas que mejoran la calidad del aire, eliminan malos olores y dificultan la proliferación de hongos. Con testimonios de Marta Feliz , investigadora del ITQ. Javier Cacho nos ha recordado unas de las aventuras extremas de la exploración polar que tuvo lugar en el primer tercio del siglo XVII: La primera invernada en una de las islas del archipiélago de las Svalbard llevada a cabo por un grupo de ocho personas que tuvo que permanecer durante un año en un ambiente hostil, abandonado a su suerte, sin medios ni provisiones. Con Fernando Blasco hemos hablado de la necesidad de que la Inteligencia Artificial no solo produzca resultados, sino que ayude a comprender como se obtienen y las demostraciones. Escuchar audio",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: C1",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "A hombros de gigantes - BepiColombo, Gaia y Nancy Grace Roman: Tres misiones para descubrir los secretos del universo - (13/12/2026) — RNE A hombros de gigantes",
+        "duration_formatted": "49:57",
+        "source_url": "https://www.rtve.es/api/programas/1873/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-12",
+    "level": "C2",
+    "word": {
+      "text": "causalidad",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/kausaˈliðað/",
+      "meaning": "la relación entre una causa y su efecto",
+      "meaning_fr": "causalité",
+      "example": "Los historiadores debatieron la causalidad de la crisis.",
+      "anki_answer": "causalidad",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "5a3785b84713b98a75e990e5014ee69cf2962f40",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "desmenuzar el discurso",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "analizar un discurso pieza por pieza",
+      "meaning_fr": "décortiquer le discours",
+      "example": "Desmenuzaron el discurso real.",
+      "anki_answer": "desmenuzar el discurso",
+      "tags": [
+        "análisis"
+      ],
+      "key": "bc57473a8b9484cc9e689dfa0b4fa4a22b0caba0",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "sincronía",
+      "aliases": [
+        "sincronía",
+        "sincronia"
+      ],
+      "level": "C2",
+      "meaning": "el estudio de un fenómeno en un momento dado",
+      "meaning_fr": "synchronie",
+      "period": "General",
+      "theme": "Ciencia",
+      "example": "La sincronía describía la lengua en 1900.",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "86a64716a69c51776b3c2ec479e50507b089ae05",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "fba366bdadedf332ab1bfe492671374c4fa49fcd",
+      "kind": "word",
+      "level": "A1",
+      "text": "negro",
+      "meaning": "del color más oscuro",
+      "meaning_fr": "noir",
+      "example": "Tiene un gato negro.",
+      "phonetic": "/ˈneɣɾo/",
+      "anki_answer": "negro",
+      "tags": [
+        "colores"
+      ]
+    },
+    {
+      "key": "72de282bce0683faab663fb5a33ef6720e1fa618",
+      "kind": "expression",
+      "level": "A1",
+      "text": "por favor",
+      "meaning": "se usa para pedir algo con cortesía",
+      "meaning_fr": "s'il vous plaît",
+      "example": "Un café, por favor.",
+      "phonetic": "",
+      "anki_answer": "por favor",
+      "tags": [
+        "cortesía"
+      ]
+    },
+    {
+      "key": "db7612ad0b7461713e002a6fb16c57adc38057c8",
+      "kind": "history",
+      "level": "A1",
+      "text": "nombre",
+      "meaning": "la palabra que identifica a alguien o algo",
+      "meaning_fr": "nom",
+      "example": "La ciudad cambió de nombre.",
+      "phonetic": "",
+      "anki_answer": "nom",
+      "tags": [
+        "lenguaje"
+      ]
+    },
+    {
+      "key": "f95821e1707f3f5cc70290b4e9dcf3686e0f320e",
+      "kind": "word",
+      "level": "A2",
+      "text": "pesado",
+      "meaning": "que pesa mucho",
+      "meaning_fr": "lourd",
+      "example": "Esta caja es demasiado pesada.",
+      "phonetic": "/peˈsaðo/",
+      "anki_answer": "pesado",
+      "tags": [
+        "peso"
+      ]
+    },
+    {
+      "key": "2b3fd5b31786badef3865d5ab5ffdc6f64989f28",
+      "kind": "expression",
+      "level": "A2",
+      "text": "quedar en",
+      "meaning": "acordar una cita",
+      "meaning_fr": "donner rendez-vous",
+      "example": "Quedamos en la plaza a las cinco.",
+      "phonetic": "",
+      "anki_answer": "quedar en",
+      "tags": [
+        "planes"
+      ]
+    },
+    {
+      "key": "d2db10bdfde3c304114b00f1d733a0f80682655c",
+      "kind": "history",
+      "level": "A2",
+      "text": "soldado",
+      "meaning": "una persona que lucha en un ejército",
+      "meaning_fr": "soldat",
+      "example": "El soldado volvió de la campaña.",
+      "phonetic": "",
+      "anki_answer": "soldat",
+      "tags": [
+        "guerra"
+      ]
+    },
+    {
+      "key": "74165018824fa684a17e7a297f1adf331318ca81",
+      "kind": "word",
+      "level": "B1",
+      "text": "vecino",
+      "meaning": "una persona que vive cerca",
+      "meaning_fr": "voisin",
+      "example": "Mi vecino tiene un jardín pequeño.",
+      "phonetic": "/beˈθino/",
+      "anki_answer": "vecino",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "169c51afd3ec85ccfcb54b60324a0b7a1c88d10e",
+      "kind": "expression",
+      "level": "B1",
+      "text": "echar un vistazo",
+      "meaning": "mirar algo rápidamente",
+      "meaning_fr": "jeter un œil",
+      "example": "Echa un vistazo al mapa.",
+      "phonetic": "",
+      "anki_answer": "echar un vistazo",
+      "tags": [
+        "observación"
+      ]
+    },
+    {
+      "key": "579105cb6487909caee03df8eb9a0640c242e250",
+      "kind": "history",
+      "level": "B1",
+      "text": "colono",
+      "meaning": "una persona que se establece en una tierra nueva",
+      "meaning_fr": "colon",
+      "example": "El colono construyó una casa pequeña.",
+      "phonetic": "",
+      "anki_answer": "colon",
+      "tags": [
+        "imperio"
+      ]
+    },
+    {
+      "key": "23a4f220ec09cd7bb4490f8a15414e709ad71026",
+      "kind": "word",
+      "level": "B2",
+      "text": "censo",
+      "meaning": "un recuento oficial de la población",
+      "meaning_fr": "recensement",
+      "example": "El censo incluía a todas las familias.",
+      "phonetic": "/ˈθenso/",
+      "anki_answer": "censo",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "06675cc17ce02a88c50912c06e2e78d5c6e94b0c",
+      "kind": "expression",
+      "level": "B2",
+      "text": "cerrar un acuerdo",
+      "meaning": "finalizar un convenio",
+      "meaning_fr": "conclure un accord",
+      "example": "Cerraron un acuerdo comercial.",
+      "phonetic": "",
+      "anki_answer": "cerrar un acuerdo",
+      "tags": [
+        "acuerdos"
+      ]
+    },
+    {
+      "key": "e7a57aa3ce444e497518ac2975e855cd82ed02f2",
+      "kind": "history",
+      "level": "B2",
+      "text": "canal",
+      "meaning": "una vía de agua artificial",
+      "meaning_fr": "canal",
+      "example": "El canal unía dos ríos.",
+      "phonetic": "",
+      "anki_answer": "canal",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "6f555758e1edc42f2d04c2d43d0956d8d8d55b4a",
+      "kind": "word",
+      "level": "C1",
+      "text": "urbanización",
+      "meaning": "el crecimiento de ciudades",
+      "meaning_fr": "urbanisation",
+      "example": "Las ciudades industriales sufrieron una urbanización rápida.",
+      "phonetic": "/uɾβaniθaˈθjon/",
+      "anki_answer": "urbanización",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "63eeb30f09aa71ef8f6573c4a482c50603985f86",
+      "kind": "expression",
+      "level": "C1",
+      "text": "consolidar el poder",
+      "meaning": "hacer más firme el poder",
+      "meaning_fr": "consolider le pouvoir",
+      "example": "Consolidó el poder tras la victoria.",
+      "phonetic": "",
+      "anki_answer": "consolidar el poder",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "66c84be226754dbb82f024a8b94913fec89ad426",
+      "kind": "history",
+      "level": "C1",
+      "text": "diplomacia",
+      "meaning": "la gestión de relaciones entre Estados",
+      "meaning_fr": "diplomatie",
+      "example": "La diplomacia evitó un nuevo conflicto.",
+      "phonetic": "",
+      "anki_answer": "diplomatie",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "5a3785b84713b98a75e990e5014ee69cf2962f40",
+      "kind": "word",
+      "level": "C2",
+      "text": "causalidad",
+      "meaning": "la relación entre una causa y su efecto",
+      "meaning_fr": "causalité",
+      "example": "Los historiadores debatieron la causalidad de la crisis.",
+      "phonetic": "/kausaˈliðað/",
+      "anki_answer": "causalidad",
+      "tags": [
+        "ciencia"
+      ]
+    },
+    {
+      "key": "bc57473a8b9484cc9e689dfa0b4fa4a22b0caba0",
+      "kind": "expression",
+      "level": "C2",
+      "text": "desmenuzar el discurso",
+      "meaning": "analizar un discurso pieza por pieza",
+      "meaning_fr": "décortiquer le discours",
+      "example": "Desmenuzaron el discurso real.",
+      "phonetic": "",
+      "anki_answer": "desmenuzar el discurso",
+      "tags": [
+        "análisis"
+      ]
+    },
+    {
+      "key": "86a64716a69c51776b3c2ec479e50507b089ae05",
+      "kind": "history",
+      "level": "C2",
+      "text": "sincronía",
+      "meaning": "el estudio de un fenómeno en un momento dado",
+      "meaning_fr": "synchronie",
+      "example": "La sincronía describía la lengua en 1900.",
+      "phonetic": "",
+      "anki_answer": "synchronie",
+      "tags": [
+        "ciencia"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “negro”?",
+      "options": [
+        "causalité",
+        "lourd",
+        "noir",
+        "recensement"
+      ],
+      "answer": "noir",
+      "item_key": "fba366bdadedf332ab1bfe492671374c4fa49fcd"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: por ____",
+      "options": [
+        "acuerdo",
+        "cerrar",
+        "consolidar",
+        "desmenuzar"
+      ],
+      "answer": "favor",
+      "item_key": "72de282bce0683faab663fb5a33ef6720e1fa618"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “nombre”?",
+      "options": [
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "db7612ad0b7461713e002a6fb16c57adc38057c8"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “pesado”?",
+      "options": [
+        "causalité",
+        "lourd",
+        "noir",
+        "recensement"
+      ],
+      "answer": "lourd",
+      "item_key": "f95821e1707f3f5cc70290b4e9dcf3686e0f320e"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: ____ en",
+      "options": [
+        "acuerdo",
+        "cerrar",
+        "consolidar",
+        "desmenuzar"
+      ],
+      "answer": "quedar",
+      "item_key": "2b3fd5b31786badef3865d5ab5ffdc6f64989f28"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “soldado”?",
+      "options": [
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "d2db10bdfde3c304114b00f1d733a0f80682655c"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “vecino”?",
+      "options": [
+        "causalité",
+        "lourd",
+        "noir",
+        "recensement"
+      ],
+      "answer": "voisin",
+      "item_key": "74165018824fa684a17e7a297f1adf331318ca81"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: echar un ____",
+      "options": [
+        "acuerdo",
+        "cerrar",
+        "consolidar",
+        "desmenuzar"
+      ],
+      "answer": "vistazo",
+      "item_key": "169c51afd3ec85ccfcb54b60324a0b7a1c88d10e"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “colono”?",
+      "options": [
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "579105cb6487909caee03df8eb9a0640c242e250"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “censo”?",
+      "options": [
+        "causalité",
+        "lourd",
+        "noir",
+        "recensement"
+      ],
+      "answer": "recensement",
+      "item_key": "23a4f220ec09cd7bb4490f8a15414e709ad71026"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: cerrar un ____",
+      "options": [
+        "acuerdo",
+        "cerrar",
+        "consolidar",
+        "desmenuzar"
+      ],
+      "answer": "acuerdo",
+      "item_key": "06675cc17ce02a88c50912c06e2e78d5c6e94b0c"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “canal”?",
+      "options": [
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "e7a57aa3ce444e497518ac2975e855cd82ed02f2"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “urbanización”?",
+      "options": [
+        "causalité",
+        "lourd",
+        "noir",
+        "recensement"
+      ],
+      "answer": "urbanisation",
+      "item_key": "6f555758e1edc42f2d04c2d43d0956d8d8d55b4a"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ el poder",
+      "options": [
+        "acuerdo",
+        "cerrar",
+        "consolidar",
+        "desmenuzar"
+      ],
+      "answer": "consolidar",
+      "item_key": "63eeb30f09aa71ef8f6573c4a482c50603985f86"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “diplomacia”?",
+      "options": [
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "66c84be226754dbb82f024a8b94913fec89ad426"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “causalidad”?",
+      "options": [
+        "causalité",
+        "lourd",
+        "noir",
+        "recensement"
+      ],
+      "answer": "causalité",
+      "item_key": "5a3785b84713b98a75e990e5014ee69cf2962f40"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: ____ el discurso",
+      "options": [
+        "acuerdo",
+        "cerrar",
+        "consolidar",
+        "desmenuzar"
+      ],
+      "answer": "desmenuzar",
+      "item_key": "bc57473a8b9484cc9e689dfa0b4fa4a22b0caba0"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “sincronía”?",
+      "options": [
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "86a64716a69c51776b3c2ec479e50507b089ae05"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "adjacent": 1,
+      "fresh": 1
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-12.json"
+  }
+}

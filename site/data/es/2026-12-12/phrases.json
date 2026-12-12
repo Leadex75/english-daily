@@ -1,0 +1,349 @@
+{
+  "A1": {
+    "date": "2026-12-12",
+    "level": "A1",
+    "word": {
+      "text": "negro",
+      "level": "A1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈneɣɾo/",
+      "meaning": "del color más oscuro",
+      "meaning_fr": "noir",
+      "example": "Tiene un gato negro.",
+      "anki_answer": "negro",
+      "tags": [
+        "colores"
+      ],
+      "key": "fba366bdadedf332ab1bfe492671374c4fa49fcd",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "por favor",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "se usa para pedir algo con cortesía",
+      "meaning_fr": "s'il vous plaît",
+      "example": "Un café, por favor.",
+      "anki_answer": "por favor",
+      "tags": [
+        "cortesía"
+      ],
+      "key": "72de282bce0683faab663fb5a33ef6720e1fa618",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "nombre",
+      "aliases": [
+        "nombre",
+        "nombres"
+      ],
+      "level": "A1",
+      "meaning": "la palabra que identifica a alguien o algo",
+      "meaning_fr": "nom",
+      "period": "General",
+      "theme": "Sociedad",
+      "example": "La ciudad cambió de nombre.",
+      "tags": [
+        "lenguaje"
+      ],
+      "key": "db7612ad0b7461713e002a6fb16c57adc38057c8",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-12",
+    "level": "A2",
+    "word": {
+      "text": "pesado",
+      "level": "A2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/peˈsaðo/",
+      "meaning": "que pesa mucho",
+      "meaning_fr": "lourd",
+      "example": "Esta caja es demasiado pesada.",
+      "anki_answer": "pesado",
+      "tags": [
+        "peso"
+      ],
+      "key": "f95821e1707f3f5cc70290b4e9dcf3686e0f320e",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "quedar en",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "acordar una cita",
+      "meaning_fr": "donner rendez-vous",
+      "example": "Quedamos en la plaza a las cinco.",
+      "anki_answer": "quedar en",
+      "tags": [
+        "planes"
+      ],
+      "key": "2b3fd5b31786badef3865d5ab5ffdc6f64989f28",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "soldado",
+      "aliases": [
+        "soldado",
+        "soldados"
+      ],
+      "level": "A2",
+      "meaning": "una persona que lucha en un ejército",
+      "meaning_fr": "soldat",
+      "period": "General",
+      "theme": "Guerra",
+      "example": "El soldado volvió de la campaña.",
+      "tags": [
+        "guerra"
+      ],
+      "key": "d2db10bdfde3c304114b00f1d733a0f80682655c",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-12",
+    "level": "B1",
+    "word": {
+      "text": "vecino",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/beˈθino/",
+      "meaning": "una persona que vive cerca",
+      "meaning_fr": "voisin",
+      "example": "Mi vecino tiene un jardín pequeño.",
+      "anki_answer": "vecino",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "74165018824fa684a17e7a297f1adf331318ca81",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "echar un vistazo",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "mirar algo rápidamente",
+      "meaning_fr": "jeter un œil",
+      "example": "Echa un vistazo al mapa.",
+      "anki_answer": "echar un vistazo",
+      "tags": [
+        "observación"
+      ],
+      "key": "169c51afd3ec85ccfcb54b60324a0b7a1c88d10e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "colono",
+      "aliases": [
+        "colono",
+        "colonos"
+      ],
+      "level": "B1",
+      "meaning": "una persona que se establece en una tierra nueva",
+      "meaning_fr": "colon",
+      "period": "Siglo XIX",
+      "theme": "Imperio",
+      "example": "El colono construyó una casa pequeña.",
+      "tags": [
+        "imperio"
+      ],
+      "key": "579105cb6487909caee03df8eb9a0640c242e250",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-12",
+    "level": "B2",
+    "word": {
+      "text": "censo",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈθenso/",
+      "meaning": "un recuento oficial de la población",
+      "meaning_fr": "recensement",
+      "example": "El censo incluía a todas las familias.",
+      "anki_answer": "censo",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "23a4f220ec09cd7bb4490f8a15414e709ad71026",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "cerrar un acuerdo",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "finalizar un convenio",
+      "meaning_fr": "conclure un accord",
+      "example": "Cerraron un acuerdo comercial.",
+      "anki_answer": "cerrar un acuerdo",
+      "tags": [
+        "acuerdos"
+      ],
+      "key": "06675cc17ce02a88c50912c06e2e78d5c6e94b0c",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "canal",
+      "aliases": [
+        "canal",
+        "canales"
+      ],
+      "level": "B2",
+      "meaning": "una vía de agua artificial",
+      "meaning_fr": "canal",
+      "period": "Siglo XIX",
+      "theme": "Economía",
+      "example": "El canal unía dos ríos.",
+      "tags": [
+        "economía"
+      ],
+      "key": "e7a57aa3ce444e497518ac2975e855cd82ed02f2",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-12",
+    "level": "C1",
+    "word": {
+      "text": "urbanización",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/uɾβaniθaˈθjon/",
+      "meaning": "el crecimiento de ciudades",
+      "meaning_fr": "urbanisation",
+      "example": "Las ciudades industriales sufrieron una urbanización rápida.",
+      "anki_answer": "urbanización",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "6f555758e1edc42f2d04c2d43d0956d8d8d55b4a",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "consolidar el poder",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "hacer más firme el poder",
+      "meaning_fr": "consolider le pouvoir",
+      "example": "Consolidó el poder tras la victoria.",
+      "anki_answer": "consolidar el poder",
+      "tags": [
+        "política"
+      ],
+      "key": "63eeb30f09aa71ef8f6573c4a482c50603985f86",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "diplomacia",
+      "aliases": [
+        "diplomacia"
+      ],
+      "level": "C1",
+      "meaning": "la gestión de relaciones entre Estados",
+      "meaning_fr": "diplomatie",
+      "period": "General",
+      "theme": "Política",
+      "example": "La diplomacia evitó un nuevo conflicto.",
+      "tags": [
+        "política"
+      ],
+      "key": "66c84be226754dbb82f024a8b94913fec89ad426",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-12",
+    "level": "C2",
+    "word": {
+      "text": "causalidad",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/kausaˈliðað/",
+      "meaning": "la relación entre una causa y su efecto",
+      "meaning_fr": "causalité",
+      "example": "Los historiadores debatieron la causalidad de la crisis.",
+      "anki_answer": "causalidad",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "5a3785b84713b98a75e990e5014ee69cf2962f40",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "desmenuzar el discurso",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "analizar un discurso pieza por pieza",
+      "meaning_fr": "décortiquer le discours",
+      "example": "Desmenuzaron el discurso real.",
+      "anki_answer": "desmenuzar el discurso",
+      "tags": [
+        "análisis"
+      ],
+      "key": "bc57473a8b9484cc9e689dfa0b4fa4a22b0caba0",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "sincronía",
+      "aliases": [
+        "sincronía",
+        "sincronia"
+      ],
+      "level": "C2",
+      "meaning": "el estudio de un fenómeno en un momento dado",
+      "meaning_fr": "synchronie",
+      "period": "General",
+      "theme": "Ciencia",
+      "example": "La sincronía describía la lengua en 1900.",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "86a64716a69c51776b3c2ec479e50507b089ae05",
+      "kind": "history"
+    }
+  }
+}
