@@ -1,0 +1,68 @@
+{
+  "guid_hash": "868cfd939ebfe7080bd24ae280b91866b16664c6",
+  "source_id": "librivox_history",
+  "kind": "audio",
+  "category": "history",
+  "title": "History of England, from the Accession of James II - (Volume 1, Chapter 01) - Chapter I, Part 2",
+  "url": "https://librivox.org/history-of-england-volume-1-chapter-1/",
+  "summary": "History of England, from the Accession of James II - (Volume 1, Chapter 01) by . This is chapter 1 of volume 1 of a series of books written by the Baron Macaulay in the 19th century. It starts with a brief resume of the history of England up until the Stuart kings and then starts to delve into a little more detail. Macaulay is primarily fascinated by ending of any claim to divine right of kings an",
+  "published_at": "2026-12-13T19:45:40",
+  "added_at": "2026-12-13T19:45:40",
+  "body_text": null,
+  "word_count": 137,
+  "duration_sec": 1656,
+  "audio_remote_url": "https://www.archive.org/download/history_of_england_v1_ch1_librivox/historyofengland01ch01_02_macaulay_64kb.mp3",
+  "score": 0.6839,
+  "fk_grade": 10.008,
+  "avg_sentence_len": 19.571,
+  "rare_word_ratio": 0.0609,
+  "level": "C1",
+  "level_method": "computed",
+  "license": "public_domain",
+  "attribution": "LibriVox (public domain recording)",
+  "origin": "reserve",
+  "lang": "en",
+  "periods": [
+    "General"
+  ],
+  "themes": [
+    "Society",
+    "Culture"
+  ],
+  "history_terms": [
+    {
+      "text": "century",
+      "aliases": [
+        "century",
+        "centuries"
+      ],
+      "level": "A2",
+      "meaning": "a period of one hundred years",
+      "meaning_fr": "siècle",
+      "period": "General",
+      "theme": "Society",
+      "example": "This bridge is from the nineteenth century.",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "text": "book",
+      "aliases": [
+        "book",
+        "books"
+      ],
+      "level": "A1",
+      "meaning": "a written work with pages",
+      "meaning_fr": "livre",
+      "period": "General",
+      "theme": "Culture",
+      "example": "The book describes ancient Rome.",
+      "tags": [
+        "culture"
+      ]
+    }
+  ],
+  "transcript_url": null,
+  "transcript_text": null
+}

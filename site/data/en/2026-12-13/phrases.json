@@ -1,0 +1,467 @@
+{
+  "A1": {
+    "date": "2026-12-13",
+    "level": "A1",
+    "word": {
+      "text": "school",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/skuːl/",
+      "meaning": "a place where children learn",
+      "meaning_fr": "école",
+      "example": "The school opens at eight.",
+      "anki_answer": "école",
+      "tags": [
+        "education"
+      ],
+      "key": "45ec82195c5bc0379f855bfa44b17f87f9939f48",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/skuːl/",
+        "definitions": [
+          "(collective) A group of fish or a group of marine mammals such as porpoises, dolphins, or whales.",
+          "A multitude.",
+          "(of fish) To form into, or travel in a school."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/school-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt40\" typeof=\"mw:Transclusion\"></span> An <a rel=\"mw:WikiLink\" href=\"/wiki/institution\" title=\"institution\">institution</a> dedicated to <a rel=\"mw:WikiLink\" href=\"/wiki/teaching\" title=\"teaching\">teaching</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/learning\" title=\"learning\">learning</a>; an <a rel=\"mw:WikiLink\" href=\"/wiki/educational\" title=\"educational\">educational</a> institution.",
+          "<span class=\"usage-label-sense\" about=\"#mwt45\" typeof=\"mw:Transclusion\"></span> An <a rel=\"mw:WikiLink\" href=\"/wiki/educational_institution\" title=\"educational institution\">educational institution</a> providing <a rel=\"mw:WikiLink\" href=\"/wiki/primary_education\" title=\"primary education\">primary</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/secondary_education\" title=\"secondary education\">secondary education</a>, prior to <a rel=\"mw:WikiLink\" href=\"/wiki/tertiary_education\" title=\"tertiary education\">tertiary education</a> (<a rel=\"mw:WikiLink\" href=\"/wiki/college\" title=\"college\">college</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/university\" title=\"university\">university</a>).",
+          "<span class=\"usage-label-sense\" about=\"#mwt47\" typeof=\"mw:Transclusion\"></span> At <a rel=\"mw:WikiLink/Interwiki\" href=\"https://en.wikipedia.org/wiki/Eton%20College\" title=\"w:Eton College\" about=\"#mwt48\" typeof=\"mw:Transclusion\" class=\"extiw\">Eton College</a>, a <a rel=\"mw:WikiLink\" href=\"/wiki/period\" title=\"period\">period</a> or session of teaching.",
+          "Within a larger educational institution, an organizational unit, such as a <a rel=\"mw:WikiLink\" href=\"/wiki/department\" title=\"department\">department</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/institute\" title=\"institute\">institute</a>, which is dedicated to a specific subject area."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "excuse me",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "used to get attention or apologise",
+      "meaning_fr": "excusez-moi",
+      "example": "Excuse me, where is the station?",
+      "anki_answer": "excusez-moi",
+      "tags": [
+        "polite"
+      ],
+      "key": "9795ad74f6543f983626a2a5af4ae6e6bd5f19e4",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> <span class=\"use-with-mention\" about=\"#mwt6\" typeof=\"mw:Transclusion\">Said as a request to repeat information.</span>",
+          "<span class=\"usage-label-sense\" about=\"#mwt7\" typeof=\"mw:Transclusion\"></span> <span class=\"use-with-mention\" about=\"#mwt8\" typeof=\"mw:Transclusion\">Said, as though as a request to repeat information, in order to indicate disbelief or indignation.</span>",
+          "<span class=\"use-with-mention\" about=\"#mwt10\" typeof=\"mw:Transclusion\">Said as a request for an individual's attention.</span>",
+          "<span class=\"use-with-mention\" about=\"#mwt11\" typeof=\"mw:Transclusion\">Said as a request to pass somebody.</span>"
+        ]
+      },
+      "audio": {
+        "title": "Excuse me!",
+        "url": "http://www.bbc.co.uk/programmes/p05lkpfz",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p05lgrmj.mp3"
+      }
+    },
+    "history": {
+      "text": "horse",
+      "aliases": [
+        "horse",
+        "horses"
+      ],
+      "level": "A1",
+      "meaning": "a large animal used for riding and transport",
+      "meaning_fr": "cheval",
+      "period": "Middle Ages",
+      "theme": "War",
+      "example": "The knight rode a horse into battle.",
+      "tags": [
+        "animals"
+      ],
+      "key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-13",
+    "level": "A2",
+    "word": {
+      "text": "strong",
+      "level": "A2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/strɔːŋ/",
+      "meaning": "having great physical power",
+      "meaning_fr": "fort",
+      "example": "He is strong enough to lift it.",
+      "anki_answer": "fort",
+      "tags": [
+        "strength"
+      ],
+      "key": "cf2e38a864428ecb6cb29449dfdfca92e6e445dc",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/stɹɑŋ/",
+        "definitions": [
+          "Capable of producing great physical force.",
+          "Capable of withstanding great physical force.",
+          "(of water, wind, etc.) Having a lot of power.",
+          "Determined; unyielding."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/strong-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Capable of <a rel=\"mw:WikiLink\" href=\"/wiki/produce\" title=\"produce\">producing</a> great <a rel=\"mw:WikiLink\" href=\"/wiki/physical\" title=\"physical\">physical</a> <a rel=\"mw:WikiLink\" href=\"/wiki/force\" title=\"force\">force</a>.",
+          "Capable of <a rel=\"mw:WikiLink\" href=\"/wiki/withstand\" title=\"withstand\">withstanding</a> great physical force.",
+          "<span class=\"usage-label-sense\"></span> Possessing <a rel=\"mw:WikiLink\" href=\"/wiki/power\" title=\"power\">power</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/might\" title=\"might\">might</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/strength\" title=\"strength\">strength</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/determined\" title=\"determined\">Determined</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/unyielding\" title=\"unyielding\">unyielding</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "have a look",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "look briefly at something",
+      "meaning_fr": "jeter un coup d'œil",
+      "example": "Can I have a look at your photo?",
+      "anki_answer": "coup d'œil",
+      "tags": [
+        "seeing"
+      ],
+      "key": "3f8c517834d0892139823c8ba9a8f5a37b0c8fad",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/examine\" title=\"examine\">examine</a>, to <a rel=\"mw:WikiLink\" href=\"/wiki/observe\" title=\"observe\">observe</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144471\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt4\">.mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}</style><span about=\"#mwt4\">[</span><i about=\"#mwt4\">with</i><span about=\"#mwt4\"> </span><b class=\"Latn\" lang=\"en\" about=\"#mwt4\"><a rel=\"mw:WikiLink\" href=\"/wiki/at#English\" title=\"at\">at</a></b><span about=\"#mwt4\">]</span>",
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/search\" title=\"search\">search</a> for <span class=\"mention-gloss-paren\" about=\"#mwt7\" typeof=\"mw:Transclusion\">(</span><span class=\"mention-gloss\" about=\"#mwt7\">something</span><span class=\"mention-gloss-paren\" about=\"#mwt7\">)</span>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144471\" about=\"#mwt8\" typeof=\"mw:Extension/templatestyles mw:Transclusion\"><span about=\"#mwt8\">[</span><i about=\"#mwt8\">with</i><span about=\"#mwt8\"> </span><b class=\"Latn\" lang=\"en\" about=\"#mwt8\"><a rel=\"mw:WikiLink\" href=\"/wiki/for#English\" title=\"for\">for</a></b><span about=\"#mwt8\">]</span>"
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "abbey",
+      "aliases": [
+        "abbey",
+        "abbeys"
+      ],
+      "level": "A2",
+      "meaning": "a building where monks or nuns live",
+      "meaning_fr": "abbaye",
+      "period": "Middle Ages",
+      "theme": "Religion",
+      "example": "The abbey was rebuilt in stone.",
+      "tags": [
+        "religion"
+      ],
+      "key": "c593f9d4db19b5c8b8fa8a0325ca257b2470107b",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-13",
+    "level": "B1",
+    "word": {
+      "text": "fuel",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈfjuːəl/",
+      "meaning": "a substance used to produce energy",
+      "meaning_fr": "carburant",
+      "example": "The price of fuel has risen.",
+      "anki_answer": "carburant",
+      "tags": [
+        "energy"
+      ],
+      "key": "003e781e17e4336f16fa0e8262eacda29eff4ece",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈfjuːl/",
+        "definitions": [
+          "Substance consumed to provide energy through combustion, or through chemical or nuclear reaction.",
+          "Substance that provides nourishment for a living organism; food.",
+          "Something that stimulates, encourages or maintains an action.",
+          "To provide with fuel."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/fuel-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/substance\" title=\"substance\">Substance</a> consumed to provide <a rel=\"mw:WikiLink\" href=\"/wiki/energy\" title=\"energy\">energy</a> through <a rel=\"mw:WikiLink\" href=\"/wiki/combustion\" title=\"combustion\">combustion</a>, or through <a rel=\"mw:WikiLink\" href=\"/wiki/chemical\" title=\"chemical\">chemical</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/nuclear_reaction\" title=\"nuclear reaction\">nuclear reaction</a>.",
+          "Substance that provides nourishment for a living organism; <a rel=\"mw:WikiLink\" href=\"/wiki/food\" title=\"food\">food</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt23\" typeof=\"mw:Transclusion\"></span> Something that stimulates, encourages or maintains an action.",
+          "<span class=\"usage-label-sense\" about=\"#mwt178\" typeof=\"mw:Transclusion\"></span> To provide with fuel."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "get used to",
+      "level": "B1",
+      "type": "phrasal verb",
+      "meaning": "become accustomed to something",
+      "meaning_fr": "s'habituer à",
+      "example": "I am getting used to the cold weather.",
+      "anki_answer": "s'habituer",
+      "tags": [
+        "change"
+      ],
+      "key": "40337d364e367cc09745f0663f82dad015e195ff",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/become\" title=\"become\">become</a> <a rel=\"mw:WikiLink\" href=\"/wiki/accustomed\" title=\"accustomed\">accustomed</a> to something; to <a rel=\"mw:WikiLink\" href=\"/wiki/acclimate\" title=\"acclimate\">acclimate</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/adjust\" title=\"adjust\">adjust</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt7\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/make\" title=\"make\">make</a> <a rel=\"mw:WikiLink\" href=\"/wiki/accustomed\" title=\"accustomed\">accustomed</a>, to <a rel=\"mw:WikiLink\" href=\"/wiki/accustom\" title=\"accustom\">accustom</a>, to <a rel=\"mw:WikiLink\" href=\"/wiki/habituate\" title=\"habituate\">habituate</a> .",
+          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> <span class=\"use-with-mention\" about=\"#mwt11\" typeof=\"mw:Transclusion\">Used other than figuratively or idiomatically<span typeof=\"mw:Entity\">:</span> <i>see</i> <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/get#English\" title=\"get\">get</a></span>,<span typeof=\"mw:Entity\">‎</span> <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/used#English\" title=\"used\">used</a></span>.</span>"
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "merchant",
+      "aliases": [
+        "merchant",
+        "merchants"
+      ],
+      "level": "B1",
+      "meaning": "a person who buys and sells goods",
+      "meaning_fr": "marchand",
+      "period": "General",
+      "theme": "Economy",
+      "example": "The merchant travelled with silk.",
+      "tags": [
+        "economy"
+      ],
+      "key": "23ccc7db2f77ca9b53a1481302c1fd46ffdbad9a",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-13",
+    "level": "B2",
+    "word": {
+      "text": "challenge",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈtʃælɪndʒ/",
+      "meaning": "a difficult task or situation",
+      "meaning_fr": "défi",
+      "example": "The job is an interesting challenge.",
+      "anki_answer": "défi",
+      "tags": [
+        "difficulty"
+      ],
+      "key": "af8a1c3dabc8f03b3f4ec18d95d7c5db4858e473",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈtʃæl.əndʒ/",
+        "definitions": [
+          "A confrontation; a dare.",
+          "A difficult task, especially one that the person making the attempt finds more enjoyable because of that difficulty.",
+          "A procedure or action.",
+          "The opening and crying of hounds at first finding the scent of their game."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/challenge-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/confrontation\" title=\"confrontation\">confrontation</a>; a <a rel=\"mw:WikiLink\" href=\"/wiki/dare\" title=\"dare\">dare</a>.\n<ol><li>An <a rel=\"mw:WikiLink\" href=\"/wiki/antagonization\" title=\"antagonization\">antagonization</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/instigation\" title=\"instigation\">instigation</a> intended to convince a <a rel=\"mw:WikiLink\" href=\"/wiki/person\" title=\"person\">person</a> to perform an <a rel=\"mw:WikiLink\" href=\"/wiki/action\" title=\"action\">action</a> they otherwise would not.\n</li>\n<li>A <a rel=\"mw:WikiLink\" href=\"/wiki/bid\" title=\"bid\">bid</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/overcome\" title=\"overcome\">overcome</a> something.",
+          "An <a rel=\"mw:WikiLink\" href=\"/wiki/antagonization\" title=\"antagonization\">antagonization</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/instigation\" title=\"instigation\">instigation</a> intended to convince a <a rel=\"mw:WikiLink\" href=\"/wiki/person\" title=\"person\">person</a> to perform an <a rel=\"mw:WikiLink\" href=\"/wiki/action\" title=\"action\">action</a> they otherwise would not.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/bid\" title=\"bid\">bid</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/overcome\" title=\"overcome\">overcome</a> something.",
+          "<span class=\"usage-label-sense\" about=\"#mwt24\" typeof=\"mw:Transclusion\"></span> An <a rel=\"mw:WikiLink\" href=\"/wiki/attempt\" title=\"attempt\">attempt</a> to take <a rel=\"mw:WikiLink\" href=\"/wiki/possession\" title=\"possession\">possession</a>; a <a rel=\"mw:WikiLink\" href=\"/wiki/tackle\" title=\"tackle\">tackle</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "have a lot on your plate",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "have many things to deal with",
+      "meaning_fr": "avoir beaucoup à faire",
+      "example": "I cannot help, I have a lot on my plate.",
+      "anki_answer": "beaucoup à faire",
+      "tags": [
+        "work"
+      ],
+      "key": "dd4e21a8a3bbe1620b885c4b13818da9ddea64b5",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "secular",
+      "aliases": [
+        "secular",
+        "secularism"
+      ],
+      "level": "B2",
+      "meaning": "not connected with religion",
+      "meaning_fr": "laïque",
+      "period": "19th century",
+      "theme": "Religion",
+      "example": "The schools became secular.",
+      "tags": [
+        "religion"
+      ],
+      "key": "e0c5782598acdb91b8dde2a246650d7ccc28190d",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-13",
+    "level": "C1",
+    "word": {
+      "text": "advocate",
+      "level": "C1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ˈædvəkeɪt/",
+      "meaning": "publicly support a policy or idea",
+      "meaning_fr": "préconiser",
+      "example": "She advocates shorter working hours.",
+      "anki_answer": "préconiser",
+      "tags": [
+        "opinion"
+      ],
+      "key": "29e68837011084c08a050afb8a6f11e32f51ddea",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈæd.və.keɪt/",
+        "definitions": [
+          "Someone whose job is to speak for someone's case in a court of law; a counsel.",
+          "Anyone who argues the case of another; an intercessor.",
+          "A person who speaks in support of something.",
+          "A person who supports others to make their voices heard, or ideally for them to speak up for themselves."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/advocate-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Someone whose job is to speak for someone's case in a court of law; a <a rel=\"mw:WikiLink\" href=\"/wiki/counsel\" title=\"counsel\">counsel</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt28\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "Anyone who argues the case of another; an <a rel=\"mw:WikiLink\" href=\"/wiki/intercessor\" title=\"intercessor\">intercessor</a>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt31\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "A person who speaks in support of something, or someone; proponent <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt34\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "A person who supports others to make their voices heard, or ideally for them to speak up for themselves."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "sail close to the wind",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "behave close to what is allowed",
+      "meaning_fr": "frôler la limite",
+      "example": "The report sails close to the wind.",
+      "anki_answer": "frôler limite",
+      "tags": [
+        "rules"
+      ],
+      "key": "206bbae81f5d9220748d03508ef770e001929cce",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/sail#Verb\" title=\"sail\">sail</a> in a <a rel=\"mw:WikiLink\" href=\"/wiki/direction\" title=\"direction\">direction</a> <a rel=\"mw:WikiLink\" href=\"/wiki/close#Adjective\" title=\"close\">close</a> to that from which the <a rel=\"mw:WikiLink\" href=\"/wiki/wind#Noun\" title=\"wind\">wind</a> is <a rel=\"mw:WikiLink\" href=\"/wiki/blow#Verb\" title=\"blow\">blowing</a>, while still <a rel=\"mw:WikiLink\" href=\"/wiki/make_headway\" title=\"make headway\">making headway</a>.",
+          "<span class=\"usage-label-sense\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/behave\" title=\"behave\">behave</a> in a <a rel=\"mw:WikiLink\" href=\"/wiki/manner#Noun\" title=\"manner\">manner</a> that is <a rel=\"mw:WikiLink\" href=\"/wiki/on_the_verge_of\" title=\"on the verge of\">on the verge of</a> being <a rel=\"mw:WikiLink\" href=\"/wiki/dangerous\" title=\"dangerous\">dangerous</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/illegal#Adjective\" title=\"illegal\">illegal</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/improper#Adjective\" title=\"improper\">improper</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "suffrage",
+      "aliases": [
+        "suffrage",
+        "voting rights"
+      ],
+      "level": "C1",
+      "meaning": "the right to vote in elections",
+      "meaning_fr": "suffrage",
+      "period": "19th century",
+      "theme": "Society",
+      "example": "Women's suffrage expanded democracy.",
+      "tags": [
+        "rights"
+      ],
+      "key": "fe85c4e8aeb6fa212e9ee6f384ce41b296e950ff",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-13",
+    "level": "C2",
+    "word": {
+      "text": "perfunctory",
+      "level": "C2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/pərˈfʌŋktəri/",
+      "meaning": "done quickly without real care",
+      "meaning_fr": "expéditif, superficiel",
+      "example": "She gave a perfunctory smile.",
+      "anki_answer": "superficiel",
+      "tags": [
+        "attitude"
+      ],
+      "key": "37d8ea130bf379e3dba5dab102eb49c98c928873",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/pəˈfʌŋk.t(ə)ɹɪ/",
+        "definitions": [
+          "Done only to fulfil a duty, or in a careless or indifferent manner; performed mechanically and as a thing of rote."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/perfunctory-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Done only or merely to conform to a minimal standard or to fulfill a <a rel=\"mw:WikiLink\" href=\"/wiki/protocol\" title=\"protocol\">protocol</a> or presumptive duty.",
+          "Performed in a <a rel=\"mw:WikiLink\" href=\"/wiki/careless\" title=\"careless\">careless</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/indifferent\" title=\"indifferent\">indifferent</a> manner as a thing of <a rel=\"mw:WikiLink\" href=\"/wiki/rote\" title=\"rote\">rote</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be the epitome of",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "be a perfect example of something",
+      "meaning_fr": "être l'incarnation de",
+      "example": "He is the epitome of courtesy.",
+      "anki_answer": "incarnation",
+      "tags": [
+        "example"
+      ],
+      "key": "14b90ea0d29f9e7d9622bc52bf76d277d465df52",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "totalitarianism",
+      "aliases": [
+        "totalitarianism",
+        "totalitarian"
+      ],
+      "level": "C2",
+      "meaning": "a system where the state controls almost all aspects of life",
+      "meaning_fr": "totalitarisme",
+      "period": "World War II",
+      "theme": "Politics",
+      "example": "Totalitarianism emerged in the 1930s.",
+      "tags": [
+        "government"
+      ],
+      "key": "78d59e300f758097279ec9e2052d80d42135e651",
+      "kind": "history"
+    }
+  }
+}

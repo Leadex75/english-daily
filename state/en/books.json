@@ -2165,5 +2165,49 @@
     "url_rss": "https://librivox.org/rss/93",
     "fetched_at": "2026-12-10T20:37:05",
     "level_method": "computed"
+  },
+  "493": {
+    "title": "History of England, from the Accession of James II - (Volume 1, Chapter 01)",
+    "author": "",
+    "gutenberg_id": "1468",
+    "genre": "*Non-fiction, History",
+    "level": "C1",
+    "score": 0.6839,
+    "url_rss": "https://librivox.org/rss/493",
+    "fetched_at": "2026-12-13T19:45:40",
+    "level_method": "computed"
+  },
+  "494": {
+    "title": "History of England, from the Accession of James II - (Volume 1, Chapter 02)",
+    "author": "",
+    "gutenberg_id": "1468",
+    "genre": "*Non-fiction, History",
+    "level": "C1",
+    "score": 0.6839,
+    "url_rss": "https://librivox.org/rss/494",
+    "fetched_at": "2026-12-13T19:45:40",
+    "level_method": "computed"
+  },
+  "495": {
+    "title": "History of England, from the Accession of James II - (Volume 1, Chapter 03)",
+    "author": "",
+    "gutenberg_id": "1468",
+    "genre": "*Non-fiction, History",
+    "level": "C1",
+    "score": 0.6839,
+    "url_rss": "https://librivox.org/rss/495",
+    "fetched_at": "2026-12-13T19:45:40",
+    "level_method": "computed"
+  },
+  "496": {
+    "title": "History of England, from the Accession of James II - (Volume 1, Chapter 04)",
+    "author": "",
+    "gutenberg_id": "1468",
+    "genre": "*Non-fiction, History",
+    "level": "C1",
+    "score": 0.6839,
+    "url_rss": "https://librivox.org/rss/496",
+    "fetched_at": "2026-12-13T19:45:41",
+    "level_method": "computed"
   }
 }

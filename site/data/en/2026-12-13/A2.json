@@ -1,0 +1,749 @@
+{
+  "date": "2026-12-13",
+  "lang": "en",
+  "level": "A2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 19,
+        "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+        "source": "BBC News - World",
+        "source_id": "bbc_news_world",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-13T10:38:08",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 95,
+        "duration_sec": null,
+        "body_text": "Smoke rises from site of Serbia blast as cause remains unclear Smoke continues to rise from the site of a deadly blast at a Serbian explosives factory on Saturday which killed 13 people and injured nearly 1,800 others.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "0c4f71803e8667cbe8c79de860479a654e3c48f7",
+        "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Smoke rises from site of Serbia blast as cause remains unclear — BBC News - World",
+        "duration_formatted": "",
+        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "reading_time_min": 1
+      },
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 1725073162,
+        "title": "Project Gutenberg #3796",
+        "source": "Project Gutenberg",
+        "source_id": "gutenberg_text",
+        "category": "culture",
+        "url": "https://www.gutenberg.org/ebooks/3796",
+        "published_at": "2026-12-13T19:45:45",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 902,
+        "duration_sec": null,
+        "body_text": "consider it an insult and if I could have thought of any way of preventing it I would. But just then, Mrs. Dr. dear, you will see I was at a disadvantage, being taken so completely by surprise. Some men, I am told, consider a little preliminary courting the proper thing before a proposal, if only to give fair warning of their intentions; but Whiskers-on-the-moon probably thought it was any port in a storm for me and that I would jump at him. Well, he is undeceived--yes, he is undeceived, Mrs. Dr. dear. I wonder if he has stopped running yet.\" \"I understand that you don't feel flattered, Susan. But couldn't you have refused him a little more delicately than by chasing him off the premises in such a fashion?\" \"Well, maybe I might have, Mrs. Dr. dear, and I intended to, but one remark he made aggravated me beyond my powers of endurance. If it had not been for that I would not have chased him with my dye-pot. I will tell you the whole interview. Whiskers sat down, as I have said, and right beside him on another chair Doc was lying. The animal was pretending to be asleep but I knew very well he was not, for he has been Hyde all day and Hyde never sleeps. By the way, Mrs. Dr. dear, have you noticed that that cat is far oftener Hyde than Jekyll now? The more victories Germany wins the Hyder he becomes. I leave you to draw your own conclusions from that. I suppose Whiskers thought he might curry favour with me by praising the creature, little dreaming what my real sentiments towards it were, so he stuck out his pudgy hand and stroked Mr. Hyde's back. 'What a nice cat,' he said. The nice cat flew at him and bit him. Then it gave a fearful yowl, and bounded out of the door. Whiskers looked after it quite amazed. 'That is a queer kind of a varmint,' he said. I agreed with him on that point, but I was not going to let him see it. Besides, what business had he to call our cat a varmint? 'It may be a varmint or it may not,' I said, 'but it knows the difference between a Canadian and a Hun.' You would have thought, would you not, Mrs. Dr. dear, that a hint like that would have been enough for him! But it went no deeper than his skin. I saw him settling back quite comfortable, as if for a good talk, and thought I, 'If there is anything coming it may as well come soon and be done with, for with all these rags to dye before supper I have no time to waste in flirting,' so I spoke right out. 'If you have anything particular to discuss with me, Mr. Pryor, I would feel obliged if you would mention it without loss of time, because I am very busy this afternoon.' He fairly beamed at me out of that circle of red whisker, and said, 'You are a business-like woman and I agree with you. There is no use in wasting time beating around the bush. I came up here today to ask you to marry me.' So there it was, Mrs. Dr. dear. I had a proposal at last, after waiting sixty-four years for one. \"I just glared at that presumptuous creature and I said, 'I would not marry you if you were the last man on earth, Josiah Pryor. So there you have my answer and you can take it away forthwith.' You never saw a man so taken aback as he was, Mrs. Dr. dear. He was so flabbergasted that he just blurted out the truth. 'Why, I thought you'd be only too glad to get a chance to be married,' he said. That was when I lost my head, Mrs. Dr. dear. Do you think I had a good excuse, when a Hun and a pacifist made such an insulting remark to me? 'Go,' I thundered, and I just caught up that iron pot. I could see that he thought I had suddenly gone insane, and I suppose he considered an iron pot full of boiling dye was a dangerous weapon in the hands of a lunatic. At any rate he went, and stood not upon the order of his going, as you saw for yourself. And I do not think we will see him back here proposing to us again in a hurry. No, I think he has learned that there is at least one single woman in Glen St. Mary who has no hankering to become Mrs. Whiskers-on-the-moon.\" CHAPTER XXVII WAITING Ingleside, 1st November 1917 \"It is November--and the Glen is all grey and brown, except where the Lombardy poplars stand up here and there like great golden torches in the sombre landscape, although every other tree has shed its leaves. It has been very hard to keep our courage alight of late. The Caporetto disaster is a dreadful thing and not even Susan can extract much consolation out of the present state of affairs. The rest of us don't try. Gertrude keeps saying desperately, 'They must not get Venice--they must not get Venice,' as if by saying it often enough she can prevent them. But what is to prevent them from getting Venice I cannot",
+        "audio_url": null,
+        "description": null,
+        "license": "public_domain",
+        "attribution": "Project Gutenberg",
+        "truncated": false,
+        "guid_hash": "a6479831e885f16767ece6fe493083a70f347b65",
+        "summary": "consider it an insult and if I could have thought of any way of preventing it I would. But just then, Mrs. Dr. dear, you will see I was at a disadvantage, being taken so completely by surprise. Some men, I am told, consider a little preliminary courting the proper thing before a proposal, if only to give fair warning of their intentions; but Whiskers-on-the-moon probably thought it was any port in",
+        "origin": "adjacent",
+        "badges": [
+          "Reserve · Project Gutenberg",
+          "Closest level: B1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Project Gutenberg #3796 — Project Gutenberg",
+        "duration_formatted": "",
+        "source_url": "https://www.gutenberg.org/cache/epub/",
+        "reading_time_min": 5
+      },
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-13",
+    "level": "A2",
+    "word": {
+      "text": "strong",
+      "level": "A2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/strɔːŋ/",
+      "meaning": "having great physical power",
+      "meaning_fr": "fort",
+      "example": "He is strong enough to lift it.",
+      "anki_answer": "fort",
+      "tags": [
+        "strength"
+      ],
+      "key": "cf2e38a864428ecb6cb29449dfdfca92e6e445dc",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/stɹɑŋ/",
+        "definitions": [
+          "Capable of producing great physical force.",
+          "Capable of withstanding great physical force.",
+          "(of water, wind, etc.) Having a lot of power.",
+          "Determined; unyielding."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/strong-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Capable of <a rel=\"mw:WikiLink\" href=\"/wiki/produce\" title=\"produce\">producing</a> great <a rel=\"mw:WikiLink\" href=\"/wiki/physical\" title=\"physical\">physical</a> <a rel=\"mw:WikiLink\" href=\"/wiki/force\" title=\"force\">force</a>.",
+          "Capable of <a rel=\"mw:WikiLink\" href=\"/wiki/withstand\" title=\"withstand\">withstanding</a> great physical force.",
+          "<span class=\"usage-label-sense\"></span> Possessing <a rel=\"mw:WikiLink\" href=\"/wiki/power\" title=\"power\">power</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/might\" title=\"might\">might</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/strength\" title=\"strength\">strength</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/determined\" title=\"determined\">Determined</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/unyielding\" title=\"unyielding\">unyielding</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "have a look",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "look briefly at something",
+      "meaning_fr": "jeter un coup d'œil",
+      "example": "Can I have a look at your photo?",
+      "anki_answer": "coup d'œil",
+      "tags": [
+        "seeing"
+      ],
+      "key": "3f8c517834d0892139823c8ba9a8f5a37b0c8fad",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/examine\" title=\"examine\">examine</a>, to <a rel=\"mw:WikiLink\" href=\"/wiki/observe\" title=\"observe\">observe</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144471\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt4\">.mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}</style><span about=\"#mwt4\">[</span><i about=\"#mwt4\">with</i><span about=\"#mwt4\"> </span><b class=\"Latn\" lang=\"en\" about=\"#mwt4\"><a rel=\"mw:WikiLink\" href=\"/wiki/at#English\" title=\"at\">at</a></b><span about=\"#mwt4\">]</span>",
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/search\" title=\"search\">search</a> for <span class=\"mention-gloss-paren\" about=\"#mwt7\" typeof=\"mw:Transclusion\">(</span><span class=\"mention-gloss\" about=\"#mwt7\">something</span><span class=\"mention-gloss-paren\" about=\"#mwt7\">)</span>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144471\" about=\"#mwt8\" typeof=\"mw:Extension/templatestyles mw:Transclusion\"><span about=\"#mwt8\">[</span><i about=\"#mwt8\">with</i><span about=\"#mwt8\"> </span><b class=\"Latn\" lang=\"en\" about=\"#mwt8\"><a rel=\"mw:WikiLink\" href=\"/wiki/for#English\" title=\"for\">for</a></b><span about=\"#mwt8\">]</span>"
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "abbey",
+      "aliases": [
+        "abbey",
+        "abbeys"
+      ],
+      "level": "A2",
+      "meaning": "a building where monks or nuns live",
+      "meaning_fr": "abbaye",
+      "period": "Middle Ages",
+      "theme": "Religion",
+      "example": "The abbey was rebuilt in stone.",
+      "tags": [
+        "religion"
+      ],
+      "key": "c593f9d4db19b5c8b8fa8a0325ca257b2470107b",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "45ec82195c5bc0379f855bfa44b17f87f9939f48",
+      "kind": "word",
+      "level": "A1",
+      "text": "school",
+      "meaning": "a place where children learn",
+      "meaning_fr": "école",
+      "example": "The school opens at eight.",
+      "phonetic": "/skuːl/",
+      "anki_answer": "école",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "key": "9795ad74f6543f983626a2a5af4ae6e6bd5f19e4",
+      "kind": "expression",
+      "level": "A1",
+      "text": "excuse me",
+      "meaning": "used to get attention or apologise",
+      "meaning_fr": "excusez-moi",
+      "example": "Excuse me, where is the station?",
+      "phonetic": "",
+      "anki_answer": "excusez-moi",
+      "tags": [
+        "polite"
+      ]
+    },
+    {
+      "key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a",
+      "kind": "history",
+      "level": "A1",
+      "text": "horse",
+      "meaning": "a large animal used for riding and transport",
+      "meaning_fr": "cheval",
+      "example": "The knight rode a horse into battle.",
+      "phonetic": "",
+      "anki_answer": "cheval",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "key": "cf2e38a864428ecb6cb29449dfdfca92e6e445dc",
+      "kind": "word",
+      "level": "A2",
+      "text": "strong",
+      "meaning": "having great physical power",
+      "meaning_fr": "fort",
+      "example": "He is strong enough to lift it.",
+      "phonetic": "/strɔːŋ/",
+      "anki_answer": "fort",
+      "tags": [
+        "strength"
+      ]
+    },
+    {
+      "key": "3f8c517834d0892139823c8ba9a8f5a37b0c8fad",
+      "kind": "expression",
+      "level": "A2",
+      "text": "have a look",
+      "meaning": "look briefly at something",
+      "meaning_fr": "jeter un coup d'œil",
+      "example": "Can I have a look at your photo?",
+      "phonetic": "",
+      "anki_answer": "coup d'œil",
+      "tags": [
+        "seeing"
+      ]
+    },
+    {
+      "key": "c593f9d4db19b5c8b8fa8a0325ca257b2470107b",
+      "kind": "history",
+      "level": "A2",
+      "text": "abbey",
+      "meaning": "a building where monks or nuns live",
+      "meaning_fr": "abbaye",
+      "example": "The abbey was rebuilt in stone.",
+      "phonetic": "",
+      "anki_answer": "abbaye",
+      "tags": [
+        "religion"
+      ]
+    },
+    {
+      "key": "003e781e17e4336f16fa0e8262eacda29eff4ece",
+      "kind": "word",
+      "level": "B1",
+      "text": "fuel",
+      "meaning": "a substance used to produce energy",
+      "meaning_fr": "carburant",
+      "example": "The price of fuel has risen.",
+      "phonetic": "/ˈfjuːəl/",
+      "anki_answer": "carburant",
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "key": "40337d364e367cc09745f0663f82dad015e195ff",
+      "kind": "expression",
+      "level": "B1",
+      "text": "get used to",
+      "meaning": "become accustomed to something",
+      "meaning_fr": "s'habituer à",
+      "example": "I am getting used to the cold weather.",
+      "phonetic": "",
+      "anki_answer": "s'habituer",
+      "tags": [
+        "change"
+      ]
+    },
+    {
+      "key": "23ccc7db2f77ca9b53a1481302c1fd46ffdbad9a",
+      "kind": "history",
+      "level": "B1",
+      "text": "merchant",
+      "meaning": "a person who buys and sells goods",
+      "meaning_fr": "marchand",
+      "example": "The merchant travelled with silk.",
+      "phonetic": "",
+      "anki_answer": "marchand",
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "key": "af8a1c3dabc8f03b3f4ec18d95d7c5db4858e473",
+      "kind": "word",
+      "level": "B2",
+      "text": "challenge",
+      "meaning": "a difficult task or situation",
+      "meaning_fr": "défi",
+      "example": "The job is an interesting challenge.",
+      "phonetic": "/ˈtʃælɪndʒ/",
+      "anki_answer": "défi",
+      "tags": [
+        "difficulty"
+      ]
+    },
+    {
+      "key": "dd4e21a8a3bbe1620b885c4b13818da9ddea64b5",
+      "kind": "expression",
+      "level": "B2",
+      "text": "have a lot on your plate",
+      "meaning": "have many things to deal with",
+      "meaning_fr": "avoir beaucoup à faire",
+      "example": "I cannot help, I have a lot on my plate.",
+      "phonetic": "",
+      "anki_answer": "beaucoup à faire",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "e0c5782598acdb91b8dde2a246650d7ccc28190d",
+      "kind": "history",
+      "level": "B2",
+      "text": "secular",
+      "meaning": "not connected with religion",
+      "meaning_fr": "laïque",
+      "example": "The schools became secular.",
+      "phonetic": "",
+      "anki_answer": "laïque",
+      "tags": [
+        "religion"
+      ]
+    },
+    {
+      "key": "29e68837011084c08a050afb8a6f11e32f51ddea",
+      "kind": "word",
+      "level": "C1",
+      "text": "advocate",
+      "meaning": "publicly support a policy or idea",
+      "meaning_fr": "préconiser",
+      "example": "She advocates shorter working hours.",
+      "phonetic": "/ˈædvəkeɪt/",
+      "anki_answer": "préconiser",
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "key": "206bbae81f5d9220748d03508ef770e001929cce",
+      "kind": "expression",
+      "level": "C1",
+      "text": "sail close to the wind",
+      "meaning": "behave close to what is allowed",
+      "meaning_fr": "frôler la limite",
+      "example": "The report sails close to the wind.",
+      "phonetic": "",
+      "anki_answer": "frôler limite",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "key": "fe85c4e8aeb6fa212e9ee6f384ce41b296e950ff",
+      "kind": "history",
+      "level": "C1",
+      "text": "suffrage",
+      "meaning": "the right to vote in elections",
+      "meaning_fr": "suffrage",
+      "example": "Women's suffrage expanded democracy.",
+      "phonetic": "",
+      "anki_answer": "suffrage",
+      "tags": [
+        "rights"
+      ]
+    },
+    {
+      "key": "37d8ea130bf379e3dba5dab102eb49c98c928873",
+      "kind": "word",
+      "level": "C2",
+      "text": "perfunctory",
+      "meaning": "done quickly without real care",
+      "meaning_fr": "expéditif, superficiel",
+      "example": "She gave a perfunctory smile.",
+      "phonetic": "/pərˈfʌŋktəri/",
+      "anki_answer": "superficiel",
+      "tags": [
+        "attitude"
+      ]
+    },
+    {
+      "key": "14b90ea0d29f9e7d9622bc52bf76d277d465df52",
+      "kind": "expression",
+      "level": "C2",
+      "text": "be the epitome of",
+      "meaning": "be a perfect example of something",
+      "meaning_fr": "être l'incarnation de",
+      "example": "He is the epitome of courtesy.",
+      "phonetic": "",
+      "anki_answer": "incarnation",
+      "tags": [
+        "example"
+      ]
+    },
+    {
+      "key": "78d59e300f758097279ec9e2052d80d42135e651",
+      "kind": "history",
+      "level": "C2",
+      "text": "totalitarianism",
+      "meaning": "a system where the state controls almost all aspects of life",
+      "meaning_fr": "totalitarisme",
+      "example": "Totalitarianism emerged in the 1930s.",
+      "phonetic": "",
+      "anki_answer": "totalitarisme",
+      "tags": [
+        "government"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “school” mean?",
+      "options": [
+        "carburant",
+        "défi",
+        "expéditif, superficiel",
+        "fort"
+      ],
+      "answer": "école",
+      "item_key": "45ec82195c5bc0379f855bfa44b17f87f9939f48"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ me",
+      "options": [
+        "close",
+        "epitome",
+        "excuse",
+        "get"
+      ],
+      "answer": "excuse",
+      "item_key": "9795ad74f6543f983626a2a5af4ae6e6bd5f19e4"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “horse” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “strong” mean?",
+      "options": [
+        "carburant",
+        "défi",
+        "expéditif, superficiel",
+        "fort"
+      ],
+      "answer": "fort",
+      "item_key": "cf2e38a864428ecb6cb29449dfdfca92e6e445dc"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: have a ____",
+      "options": [
+        "close",
+        "epitome",
+        "excuse",
+        "get"
+      ],
+      "answer": "look",
+      "item_key": "3f8c517834d0892139823c8ba9a8f5a37b0c8fad"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “abbey” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "c593f9d4db19b5c8b8fa8a0325ca257b2470107b"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “fuel” mean?",
+      "options": [
+        "carburant",
+        "défi",
+        "expéditif, superficiel",
+        "fort"
+      ],
+      "answer": "carburant",
+      "item_key": "003e781e17e4336f16fa0e8262eacda29eff4ece"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: get ____ to",
+      "options": [
+        "close",
+        "epitome",
+        "excuse",
+        "get"
+      ],
+      "answer": "used",
+      "item_key": "40337d364e367cc09745f0663f82dad015e195ff"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “merchant” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "General",
+      "item_key": "23ccc7db2f77ca9b53a1481302c1fd46ffdbad9a"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “challenge” mean?",
+      "options": [
+        "carburant",
+        "défi",
+        "expéditif, superficiel",
+        "fort"
+      ],
+      "answer": "défi",
+      "item_key": "af8a1c3dabc8f03b3f4ec18d95d7c5db4858e473"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: have a lot on your ____",
+      "options": [
+        "close",
+        "epitome",
+        "excuse",
+        "get"
+      ],
+      "answer": "plate",
+      "item_key": "dd4e21a8a3bbe1620b885c4b13818da9ddea64b5"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “secular” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "19th century",
+      "item_key": "e0c5782598acdb91b8dde2a246650d7ccc28190d"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “advocate” mean?",
+      "options": [
+        "carburant",
+        "défi",
+        "expéditif, superficiel",
+        "fort"
+      ],
+      "answer": "préconiser",
+      "item_key": "29e68837011084c08a050afb8a6f11e32f51ddea"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: sail ____ to the wind",
+      "options": [
+        "close",
+        "epitome",
+        "excuse",
+        "get"
+      ],
+      "answer": "close",
+      "item_key": "206bbae81f5d9220748d03508ef770e001929cce"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “suffrage” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "19th century",
+      "item_key": "fe85c4e8aeb6fa212e9ee6f384ce41b296e950ff"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “perfunctory” mean?",
+      "options": [
+        "carburant",
+        "défi",
+        "expéditif, superficiel",
+        "fort"
+      ],
+      "answer": "expéditif, superficiel",
+      "item_key": "37d8ea130bf379e3dba5dab102eb49c98c928873"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: be the ____ of",
+      "options": [
+        "close",
+        "epitome",
+        "excuse",
+        "get"
+      ],
+      "answer": "epitome",
+      "item_key": "14b90ea0d29f9e7d9622bc52bf76d277d465df52"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “totalitarianism” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "World War II",
+      "item_key": "78d59e300f758097279ec9e2052d80d42135e651"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "adjacent": 2
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-13.json"
+  }
+}

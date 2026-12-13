@@ -1,0 +1,721 @@
+{
+  "date": "2026-12-13",
+  "lang": "en",
+  "level": "A1",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 1387295019,
+        "title": "Project Gutenberg #146",
+        "source": "Project Gutenberg",
+        "source_id": "gutenberg_text",
+        "category": "culture",
+        "url": "https://www.gutenberg.org/ebooks/146",
+        "published_at": "2026-12-12T20:27:08",
+        "level": "A1",
+        "slot_level": "A1",
+        "source_level": "A2",
+        "word_count": 911,
+        "duration_sec": null,
+        "body_text": "the end of all things had come. \"It's--the missus!\" choked Becky, and dropped her piece of cake upon the floor. \"Yes,\" said Sara, her eyes growing shocked and large in her small white face. \"Miss Minchin has found us out.\" Miss Minchin struck the door open with a blow of her hand. She was pale herself, but it was with rage. She looked from the frightened faces to the banquet table, and from the banquet table to the last flicker of the burnt paper in the grate. \"I have been suspecting something of this sort,\" she exclaimed; \"but I did not dream of such audacity. Lavinia was telling the truth.\" So they knew that it was Lavinia who had somehow guessed their secret and had betrayed them. Miss Minchin strode over to Becky and boxed her ears for a second time. \"You impudent creature!\" she said. \"You leave the house in the morning!\" Sara stood quite still, her eyes growing larger, her face paler. Ermengarde burst into tears. \"Oh, don't send her away,\" she sobbed. \"My aunt sent me the hamper. We're--only--having a party.\" \"So I see,\" said Miss Minchin, witheringly. \"With the Princess Sara at the head of the table.\" She turned fiercely on Sara. \"It is your doing, I know,\" she cried. \"Ermengarde would never have thought of such a thing. You decorated the table, I suppose--with this rubbish.\" She stamped her foot at Becky. \"Go to your attic!\" she commanded, and Becky stole away, her face hidden in her apron, her shoulders shaking. Then it was Sara's turn again. \"I will attend to you tomorrow. You shall have neither breakfast, dinner, nor supper!\" \"I have not had either dinner or supper today, Miss Minchin,\" said Sara, rather faintly. \"Then all the better. You will have something to remember. Don't stand there. Put those things into the hamper again.\" She began to sweep them off the table into the hamper herself, and caught sight of Ermengarde's new books. \"And you\"--to Ermengarde--\"have brought your beautiful new books into this dirty attic. Take them up and go back to bed. You will stay there all day tomorrow, and I shall write to your papa. What would HE say if he knew where you are tonight?\" Something she saw in Sara's grave, fixed gaze at this moment made her turn on her fiercely. \"What are you thinking of?\" she demanded. \"Why do you look at me like that?\" \"I was wondering,\" answered Sara, as she had answered that notable day in the schoolroom. \"What were you wondering?\" It was very like the scene in the schoolroom. There was no pertness in Sara's manner. It was only sad and quiet. \"I was wondering,\" she said in a low voice, \"what MY papa would say if he knew where I am tonight.\" Miss Minchin was infuriated just as she had been before and her anger expressed itself, as before, in an intemperate fashion. She flew at her and shook her. \"You insolent, unmanageable child!\" she cried. \"How dare you! How dare you!\" She picked up the books, swept the rest of the feast back into the hamper in a jumbled heap, thrust it into Ermengarde's arms, and pushed her before her toward the door. \"I will leave you to wonder,\" she said. \"Go to bed this instant.\" And she shut the door behind herself and poor stumbling Ermengarde, and left Sara standing quite alone. The dream was quite at an end. The last spark had died out of the paper in the grate and left only black tinder; the table was left bare, the golden plates and richly embroidered napkins, and the garlands were transformed again into old handkerchiefs, scraps of red and white paper, and discarded artificial flowers all scattered on the floor; the minstrels in the minstrel gallery had stolen away, and the viols and bassoons were still. Emily was sitting with her back against the wall, staring very hard. Sara saw her, and went and picked her up with trembling hands. \"There isn't any banquet left, Emily,\" she said. \"And there isn't any princess. There is nothing left but the prisoners in the Bastille.\" And she sat down and hid her face. What would have happened if she had not hidden it just then, and if she had chanced to look up at the skylight at the wrong moment, I do not know--perhaps the end of this chapter might have been quite different--because if she had glanced at the skylight she would certainly have been startled by what she would have seen. She would have seen exactly the same face pressed against the glass and peering in at her as it had peered in earlier in the evening when she had been talking to Ermengarde. But she did not look up. She sat with her little black head in her arms for some time. She always sat like that when she was trying to bear something in silence. Then she got up and went slowly to the bed. \"I can't pretend anything else--while I am awake,\" she said. \"There wouldn't be any use in trying. If I go to sleep, perhaps a dream will come and pretend for me.\" She suddenly felt so tired--perhaps through want of food--that she sat down on the edge of the bed quite weakly. \"Suppose there was a bright fire in the grate, with lots",
+        "audio_url": null,
+        "description": null,
+        "license": "public_domain",
+        "attribution": "Project Gutenberg",
+        "truncated": false,
+        "guid_hash": "8806232d050ac2b390d4ca955d4cbc7ad22e0980",
+        "summary": "the end of all things had come. \"It's--the missus!\" choked Becky, and dropped her piece of cake upon the floor. \"Yes,\" said Sara, her eyes growing shocked and large in her small white face. \"Miss Minchin has found us out.\" Miss Minchin struck the door open with a blow of her hand. She was pale herself, but it was with rage. She looked from the frightened faces to the banquet table, and from the ba",
+        "origin": "adjacent",
+        "badges": [
+          "Reserve · Project Gutenberg",
+          "Closest level: A2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Project Gutenberg #146 — Project Gutenberg",
+        "duration_formatted": "",
+        "source_url": "https://www.gutenberg.org/cache/epub/",
+        "reading_time_min": 5
+      },
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-13",
+    "level": "A1",
+    "word": {
+      "text": "school",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/skuːl/",
+      "meaning": "a place where children learn",
+      "meaning_fr": "école",
+      "example": "The school opens at eight.",
+      "anki_answer": "école",
+      "tags": [
+        "education"
+      ],
+      "key": "45ec82195c5bc0379f855bfa44b17f87f9939f48",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/skuːl/",
+        "definitions": [
+          "(collective) A group of fish or a group of marine mammals such as porpoises, dolphins, or whales.",
+          "A multitude.",
+          "(of fish) To form into, or travel in a school."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/school-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt40\" typeof=\"mw:Transclusion\"></span> An <a rel=\"mw:WikiLink\" href=\"/wiki/institution\" title=\"institution\">institution</a> dedicated to <a rel=\"mw:WikiLink\" href=\"/wiki/teaching\" title=\"teaching\">teaching</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/learning\" title=\"learning\">learning</a>; an <a rel=\"mw:WikiLink\" href=\"/wiki/educational\" title=\"educational\">educational</a> institution.",
+          "<span class=\"usage-label-sense\" about=\"#mwt45\" typeof=\"mw:Transclusion\"></span> An <a rel=\"mw:WikiLink\" href=\"/wiki/educational_institution\" title=\"educational institution\">educational institution</a> providing <a rel=\"mw:WikiLink\" href=\"/wiki/primary_education\" title=\"primary education\">primary</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/secondary_education\" title=\"secondary education\">secondary education</a>, prior to <a rel=\"mw:WikiLink\" href=\"/wiki/tertiary_education\" title=\"tertiary education\">tertiary education</a> (<a rel=\"mw:WikiLink\" href=\"/wiki/college\" title=\"college\">college</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/university\" title=\"university\">university</a>).",
+          "<span class=\"usage-label-sense\" about=\"#mwt47\" typeof=\"mw:Transclusion\"></span> At <a rel=\"mw:WikiLink/Interwiki\" href=\"https://en.wikipedia.org/wiki/Eton%20College\" title=\"w:Eton College\" about=\"#mwt48\" typeof=\"mw:Transclusion\" class=\"extiw\">Eton College</a>, a <a rel=\"mw:WikiLink\" href=\"/wiki/period\" title=\"period\">period</a> or session of teaching.",
+          "Within a larger educational institution, an organizational unit, such as a <a rel=\"mw:WikiLink\" href=\"/wiki/department\" title=\"department\">department</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/institute\" title=\"institute\">institute</a>, which is dedicated to a specific subject area."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "excuse me",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "used to get attention or apologise",
+      "meaning_fr": "excusez-moi",
+      "example": "Excuse me, where is the station?",
+      "anki_answer": "excusez-moi",
+      "tags": [
+        "polite"
+      ],
+      "key": "9795ad74f6543f983626a2a5af4ae6e6bd5f19e4",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> <span class=\"use-with-mention\" about=\"#mwt6\" typeof=\"mw:Transclusion\">Said as a request to repeat information.</span>",
+          "<span class=\"usage-label-sense\" about=\"#mwt7\" typeof=\"mw:Transclusion\"></span> <span class=\"use-with-mention\" about=\"#mwt8\" typeof=\"mw:Transclusion\">Said, as though as a request to repeat information, in order to indicate disbelief or indignation.</span>",
+          "<span class=\"use-with-mention\" about=\"#mwt10\" typeof=\"mw:Transclusion\">Said as a request for an individual's attention.</span>",
+          "<span class=\"use-with-mention\" about=\"#mwt11\" typeof=\"mw:Transclusion\">Said as a request to pass somebody.</span>"
+        ]
+      },
+      "audio": {
+        "title": "Excuse me!",
+        "url": "http://www.bbc.co.uk/programmes/p05lkpfz",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p05lgrmj.mp3"
+      }
+    },
+    "history": {
+      "text": "horse",
+      "aliases": [
+        "horse",
+        "horses"
+      ],
+      "level": "A1",
+      "meaning": "a large animal used for riding and transport",
+      "meaning_fr": "cheval",
+      "period": "Middle Ages",
+      "theme": "War",
+      "example": "The knight rode a horse into battle.",
+      "tags": [
+        "animals"
+      ],
+      "key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "45ec82195c5bc0379f855bfa44b17f87f9939f48",
+      "kind": "word",
+      "level": "A1",
+      "text": "school",
+      "meaning": "a place where children learn",
+      "meaning_fr": "école",
+      "example": "The school opens at eight.",
+      "phonetic": "/skuːl/",
+      "anki_answer": "école",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "key": "9795ad74f6543f983626a2a5af4ae6e6bd5f19e4",
+      "kind": "expression",
+      "level": "A1",
+      "text": "excuse me",
+      "meaning": "used to get attention or apologise",
+      "meaning_fr": "excusez-moi",
+      "example": "Excuse me, where is the station?",
+      "phonetic": "",
+      "anki_answer": "excusez-moi",
+      "tags": [
+        "polite"
+      ]
+    },
+    {
+      "key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a",
+      "kind": "history",
+      "level": "A1",
+      "text": "horse",
+      "meaning": "a large animal used for riding and transport",
+      "meaning_fr": "cheval",
+      "example": "The knight rode a horse into battle.",
+      "phonetic": "",
+      "anki_answer": "cheval",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "key": "cf2e38a864428ecb6cb29449dfdfca92e6e445dc",
+      "kind": "word",
+      "level": "A2",
+      "text": "strong",
+      "meaning": "having great physical power",
+      "meaning_fr": "fort",
+      "example": "He is strong enough to lift it.",
+      "phonetic": "/strɔːŋ/",
+      "anki_answer": "fort",
+      "tags": [
+        "strength"
+      ]
+    },
+    {
+      "key": "3f8c517834d0892139823c8ba9a8f5a37b0c8fad",
+      "kind": "expression",
+      "level": "A2",
+      "text": "have a look",
+      "meaning": "look briefly at something",
+      "meaning_fr": "jeter un coup d'œil",
+      "example": "Can I have a look at your photo?",
+      "phonetic": "",
+      "anki_answer": "coup d'œil",
+      "tags": [
+        "seeing"
+      ]
+    },
+    {
+      "key": "c593f9d4db19b5c8b8fa8a0325ca257b2470107b",
+      "kind": "history",
+      "level": "A2",
+      "text": "abbey",
+      "meaning": "a building where monks or nuns live",
+      "meaning_fr": "abbaye",
+      "example": "The abbey was rebuilt in stone.",
+      "phonetic": "",
+      "anki_answer": "abbaye",
+      "tags": [
+        "religion"
+      ]
+    },
+    {
+      "key": "003e781e17e4336f16fa0e8262eacda29eff4ece",
+      "kind": "word",
+      "level": "B1",
+      "text": "fuel",
+      "meaning": "a substance used to produce energy",
+      "meaning_fr": "carburant",
+      "example": "The price of fuel has risen.",
+      "phonetic": "/ˈfjuːəl/",
+      "anki_answer": "carburant",
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "key": "40337d364e367cc09745f0663f82dad015e195ff",
+      "kind": "expression",
+      "level": "B1",
+      "text": "get used to",
+      "meaning": "become accustomed to something",
+      "meaning_fr": "s'habituer à",
+      "example": "I am getting used to the cold weather.",
+      "phonetic": "",
+      "anki_answer": "s'habituer",
+      "tags": [
+        "change"
+      ]
+    },
+    {
+      "key": "23ccc7db2f77ca9b53a1481302c1fd46ffdbad9a",
+      "kind": "history",
+      "level": "B1",
+      "text": "merchant",
+      "meaning": "a person who buys and sells goods",
+      "meaning_fr": "marchand",
+      "example": "The merchant travelled with silk.",
+      "phonetic": "",
+      "anki_answer": "marchand",
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "key": "af8a1c3dabc8f03b3f4ec18d95d7c5db4858e473",
+      "kind": "word",
+      "level": "B2",
+      "text": "challenge",
+      "meaning": "a difficult task or situation",
+      "meaning_fr": "défi",
+      "example": "The job is an interesting challenge.",
+      "phonetic": "/ˈtʃælɪndʒ/",
+      "anki_answer": "défi",
+      "tags": [
+        "difficulty"
+      ]
+    },
+    {
+      "key": "dd4e21a8a3bbe1620b885c4b13818da9ddea64b5",
+      "kind": "expression",
+      "level": "B2",
+      "text": "have a lot on your plate",
+      "meaning": "have many things to deal with",
+      "meaning_fr": "avoir beaucoup à faire",
+      "example": "I cannot help, I have a lot on my plate.",
+      "phonetic": "",
+      "anki_answer": "beaucoup à faire",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "e0c5782598acdb91b8dde2a246650d7ccc28190d",
+      "kind": "history",
+      "level": "B2",
+      "text": "secular",
+      "meaning": "not connected with religion",
+      "meaning_fr": "laïque",
+      "example": "The schools became secular.",
+      "phonetic": "",
+      "anki_answer": "laïque",
+      "tags": [
+        "religion"
+      ]
+    },
+    {
+      "key": "29e68837011084c08a050afb8a6f11e32f51ddea",
+      "kind": "word",
+      "level": "C1",
+      "text": "advocate",
+      "meaning": "publicly support a policy or idea",
+      "meaning_fr": "préconiser",
+      "example": "She advocates shorter working hours.",
+      "phonetic": "/ˈædvəkeɪt/",
+      "anki_answer": "préconiser",
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "key": "206bbae81f5d9220748d03508ef770e001929cce",
+      "kind": "expression",
+      "level": "C1",
+      "text": "sail close to the wind",
+      "meaning": "behave close to what is allowed",
+      "meaning_fr": "frôler la limite",
+      "example": "The report sails close to the wind.",
+      "phonetic": "",
+      "anki_answer": "frôler limite",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "key": "fe85c4e8aeb6fa212e9ee6f384ce41b296e950ff",
+      "kind": "history",
+      "level": "C1",
+      "text": "suffrage",
+      "meaning": "the right to vote in elections",
+      "meaning_fr": "suffrage",
+      "example": "Women's suffrage expanded democracy.",
+      "phonetic": "",
+      "anki_answer": "suffrage",
+      "tags": [
+        "rights"
+      ]
+    },
+    {
+      "key": "37d8ea130bf379e3dba5dab102eb49c98c928873",
+      "kind": "word",
+      "level": "C2",
+      "text": "perfunctory",
+      "meaning": "done quickly without real care",
+      "meaning_fr": "expéditif, superficiel",
+      "example": "She gave a perfunctory smile.",
+      "phonetic": "/pərˈfʌŋktəri/",
+      "anki_answer": "superficiel",
+      "tags": [
+        "attitude"
+      ]
+    },
+    {
+      "key": "14b90ea0d29f9e7d9622bc52bf76d277d465df52",
+      "kind": "expression",
+      "level": "C2",
+      "text": "be the epitome of",
+      "meaning": "be a perfect example of something",
+      "meaning_fr": "être l'incarnation de",
+      "example": "He is the epitome of courtesy.",
+      "phonetic": "",
+      "anki_answer": "incarnation",
+      "tags": [
+        "example"
+      ]
+    },
+    {
+      "key": "78d59e300f758097279ec9e2052d80d42135e651",
+      "kind": "history",
+      "level": "C2",
+      "text": "totalitarianism",
+      "meaning": "a system where the state controls almost all aspects of life",
+      "meaning_fr": "totalitarisme",
+      "example": "Totalitarianism emerged in the 1930s.",
+      "phonetic": "",
+      "anki_answer": "totalitarisme",
+      "tags": [
+        "government"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “school” mean?",
+      "options": [
+        "carburant",
+        "défi",
+        "expéditif, superficiel",
+        "fort"
+      ],
+      "answer": "école",
+      "item_key": "45ec82195c5bc0379f855bfa44b17f87f9939f48"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ me",
+      "options": [
+        "close",
+        "epitome",
+        "excuse",
+        "get"
+      ],
+      "answer": "excuse",
+      "item_key": "9795ad74f6543f983626a2a5af4ae6e6bd5f19e4"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “horse” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “strong” mean?",
+      "options": [
+        "carburant",
+        "défi",
+        "expéditif, superficiel",
+        "fort"
+      ],
+      "answer": "fort",
+      "item_key": "cf2e38a864428ecb6cb29449dfdfca92e6e445dc"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: have a ____",
+      "options": [
+        "close",
+        "epitome",
+        "excuse",
+        "get"
+      ],
+      "answer": "look",
+      "item_key": "3f8c517834d0892139823c8ba9a8f5a37b0c8fad"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “abbey” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "c593f9d4db19b5c8b8fa8a0325ca257b2470107b"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “fuel” mean?",
+      "options": [
+        "carburant",
+        "défi",
+        "expéditif, superficiel",
+        "fort"
+      ],
+      "answer": "carburant",
+      "item_key": "003e781e17e4336f16fa0e8262eacda29eff4ece"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: get ____ to",
+      "options": [
+        "close",
+        "epitome",
+        "excuse",
+        "get"
+      ],
+      "answer": "used",
+      "item_key": "40337d364e367cc09745f0663f82dad015e195ff"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “merchant” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "General",
+      "item_key": "23ccc7db2f77ca9b53a1481302c1fd46ffdbad9a"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “challenge” mean?",
+      "options": [
+        "carburant",
+        "défi",
+        "expéditif, superficiel",
+        "fort"
+      ],
+      "answer": "défi",
+      "item_key": "af8a1c3dabc8f03b3f4ec18d95d7c5db4858e473"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: have a lot on your ____",
+      "options": [
+        "close",
+        "epitome",
+        "excuse",
+        "get"
+      ],
+      "answer": "plate",
+      "item_key": "dd4e21a8a3bbe1620b885c4b13818da9ddea64b5"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “secular” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "19th century",
+      "item_key": "e0c5782598acdb91b8dde2a246650d7ccc28190d"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “advocate” mean?",
+      "options": [
+        "carburant",
+        "défi",
+        "expéditif, superficiel",
+        "fort"
+      ],
+      "answer": "préconiser",
+      "item_key": "29e68837011084c08a050afb8a6f11e32f51ddea"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: sail ____ to the wind",
+      "options": [
+        "close",
+        "epitome",
+        "excuse",
+        "get"
+      ],
+      "answer": "close",
+      "item_key": "206bbae81f5d9220748d03508ef770e001929cce"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “suffrage” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "19th century",
+      "item_key": "fe85c4e8aeb6fa212e9ee6f384ce41b296e950ff"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “perfunctory” mean?",
+      "options": [
+        "carburant",
+        "défi",
+        "expéditif, superficiel",
+        "fort"
+      ],
+      "answer": "expéditif, superficiel",
+      "item_key": "37d8ea130bf379e3dba5dab102eb49c98c928873"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: be the ____ of",
+      "options": [
+        "close",
+        "epitome",
+        "excuse",
+        "get"
+      ],
+      "answer": "epitome",
+      "item_key": "14b90ea0d29f9e7d9622bc52bf76d277d465df52"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “totalitarianism” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "World War II",
+      "item_key": "78d59e300f758097279ec9e2052d80d42135e651"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 1,
+    "total": 6,
+    "origins": {
+      "adjacent": 1
+    },
+    "source_count": 1,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-13.json"
+  }
+}

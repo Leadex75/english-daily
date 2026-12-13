@@ -1,0 +1,869 @@
+{
+  "date": "2026-12-13",
+  "lang": "en",
+  "level": "C1",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 30,
+        "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+        "source": "The Guardian - World news",
+        "source_id": "guardian_world",
+        "category": "news",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+        "published_at": "2026-12-10T17:42:51",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 896,
+        "duration_sec": null,
+        "body_text": "All Eritreans have been banned from visiting the UK in an unprecedented move by the UK government, prompting concern from refugee and human rights organisations.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "54afb54d69ea0b27a1c5a3e58fc6b8585c9b3309",
+        "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea? All Eritreans have been banned from visiting the UK in an unprecedented move by the UK government, prompting concern from refugee and human rights organisations. The Home Office said it was the first time visas had been suspended for an entire country and followed the Eritrean government’s refusal to take back criminals and those whose applications for refuge had been dismissed.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Home Office bans all Eritreans from visiting UK in unprecedented move — The Guardian - World news",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/world/rss",
+        "reading_time_min": 5
+      },
+      "audio": {
+        "id": 6,
+        "title": "More Americans are dying from heat. NPR finds the U.S. underestimates the number",
+        "source": "NPR Up First",
+        "source_id": "npr_up_first",
+        "category": "news",
+        "url": "https://www.npr.org/2026/12/13/nx-s1-6075591/more-americans-are-dying-from-heat-npr-finds-the-u-s-underestimates-the-number",
+        "published_at": "2026-12-13T08:00:00",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "B2",
+        "word_count": 128,
+        "duration_sec": 1551,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/c6b37180-41b6-416e-8929-b345808433e0/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_8af8c31e4c9b89700ffe449e67eb1d12_28522859.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=c6b37180-41b6-416e-8929-b345808433e0&feed=HMwRVgVt&t=podcast&e=nx-s1-6075591&p=510318&d=1551&size=24823100&hash_redirect=1&x-total-bytes=28522859&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_346__32c089629ce9b701a40ed98ef9c88c6d3e13dbec",
+        "description": "Every year, more and more Americans are dying from heat. But government statistics aren’t capturing the scale of the problem. The official count of heat-related deaths in the U.S. misses many people. In Arizona, for example, people who died in trailer homes without air conditioning were not counted as heat-related deaths, despite evidence to the contrary. This year, NPR climate reporter Alejandra Borunda spearheaded research that found groundbreaking new numbers that show heat’s actual toll. Borunda and a team of scientists found that about 9,000 people die from heat each year, roughly five times the number reported to the Centers for Disease Control and Prevention. She explains why accurate numbers can help prevent heat-related deaths in the future. For more of Alejandra’s reporting on heat-related deaths, click here .",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "9b7a959de530dac740cad65fab599d01a41eb7cc",
+        "summary": "Every year, more and more Americans are dying from heat. But government statistics aren’t capturing the scale of the problem. The official count of heat-related deaths in the U.S. misses many people. In Arizona, for example, people who died in trailer homes without air conditioning were not counted as heat-related deaths, despite evidence to the contrary. This year, NPR climate reporter Alejandra Borunda spearheaded research that found groundbreaking new numbers that show heat’s actual toll. Borunda and a team of scientists found that about 9,000 people die from heat each year, roughly five times the number reported to the Centers for Disease Control and Prevention. She explains why accurate numbers can help prevent heat-related deaths in the future. For more of Alejandra’s reporting on heat-related deaths, click here .",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "More Americans are dying from heat. NPR finds the U.S. underestimates the number — NPR Up First",
+        "duration_formatted": "25:51",
+        "source_url": "https://feeds.npr.org/510318/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": {
+        "id": 43,
+        "title": "The Russos are begging fans not to give away spoilers for Avengers: Doomsday. But it’s Marvel who are really to blame",
+        "source": "The Guardian - Culture",
+        "source_id": "guardian_culture",
+        "category": "culture",
+        "url": "https://www.theguardian.com/film/2026/dec/11/avengers-doomsday-spoilers-russo-brothers",
+        "published_at": "2026-12-11T12:41:42",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 730,
+        "duration_sec": null,
+        "body_text": "Imagine Marvel selling us a jigsaw puzzle in instalments, charging us for the privilege of acquiring the corner pieces, then asking us not to tell anyone what the picture looks like.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "0d8e65d8e9cc2029cf0707c7241dc8774fe62eb7",
+        "summary": "A heartfelt appeal for audiences not to spoil the movie won’t erase the flood of post-credit scenes, trailer easter eggs and titbits from the directors themselves that hint at what’s to come Imagine Marvel selling us a jigsaw puzzle in instalments, charging us for the privilege of acquiring the corner pieces, then asking us not to tell anyone what the picture looks like. Actually, you don’t have to imagine too much, because this is essentially the position the studio finds itself in this week following a heartfelt appeal by the directors of the upcoming Avengers: Doomsday, Joe and Anthony Russo, for fans not to spoil the movie . Fair enough, you might think; it is never fun to discover your favourite movie character has been killed off before it starts. The problem here is that Marvel seems determined to throw us as many spoilers as possible. The Russos have a track record with this stuff: they didn’t want anyone to spoil the fact that Robert Downey Jr’s Iron Man got killed off in Avengers: Endgame. Quentin Tarantino issued an open letter asking audiences at Cannes to keep the plot of 2019’s Once Upon a Time … in Hollywood to themselves. In fact, the history of directors telling us not to ruin the film for everyone else goes back at least as far as Psycho in 1960, for which Alfred Hitchcock made it part of the publicity campaign itself. “Please don’t give away the ending,” he implored audiences. “It’s the only one we have.”",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "The Russos are begging fans not to give away spoilers for Avengers: Doomsday. But it’s Marvel who are really to blame — The Guardian - Culture",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/culture/rss",
+        "reading_time_min": 4
+      },
+      "audio": {
+        "id": 1474623991,
+        "title": "Song of Wandering Aengus - Song of Wandering Aengus - read by CD",
+        "source": "LibriVox (culture)",
+        "source_id": "librivox_culture",
+        "category": "culture",
+        "url": "https://librivox.org/the-song-of-wandering-aengus-by-william-butler-yeats/",
+        "published_at": "2026-12-05T14:01:25",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "B2",
+        "word_count": 67,
+        "duration_sec": 90,
+        "body_text": null,
+        "audio_url": "https://www.archive.org/download/song_of_wandering_aengus_librivox/wandering_aengus_yeats_chip_64kb.mp3",
+        "description": "Song of Wandering Aengus by . LibriVox volunteers bring you eighteen different readings of The Song of Wandering Aengus , by Irish poet William Butler Yeats, to celebrate St. Patrick's Day. This is Yeats in his faerie folklore vein, and he paints an evocative picture of a beautiful brush with the supernatural. This was the weekly poetry project for the week of March 12, 2006. (Summary by Fox in th",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "ad0ae9e9f22843711682d2fee076fb7582f1e1e1",
+        "summary": "Song of Wandering Aengus by . LibriVox volunteers bring you eighteen different readings of The Song of Wandering Aengus , by Irish poet William Butler Yeats, to celebrate St. Patrick's Day. This is Yeats in his faerie folklore vein, and he paints an evocative picture of a beautiful brush with the supernatural. This was the weekly poetry project for the week of March 12, 2006. (Summary by Fox in th",
+        "origin": "adjacent",
+        "badges": [
+          "Reserve · LibriVox (culture)",
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Song of Wandering Aengus - Song of Wandering Aengus - read by CD — LibriVox (culture)",
+        "duration_formatted": "1:30",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": {
+        "id": 1266622062,
+        "title": "History of England, from the Accession of James II - (Volume 1, Chapter 03) - Chapter III, Part 3",
+        "source": "LibriVox (history & biography)",
+        "source_id": "librivox_history",
+        "category": "history",
+        "url": "https://librivox.org/history-of-england-volume-1-chapter-3/",
+        "published_at": "2026-12-13T19:45:40",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 99,
+        "duration_sec": 577,
+        "body_text": null,
+        "audio_url": "https://www.archive.org/download/history_of_england_chap03_librivox/historyofengland01ch03_03_macaulay_64kb.mp3",
+        "description": "History of England, from the Accession of James II - (Volume 1, Chapter 03) by . This is the third chapter in Macaulay’s great History of England from the Accession of James II. In this chapter Macaulay looks at the state of the nation in 1685. He discusses the population, the revenue, the military system, the roads, the inns, the coaches, the great cities and, of course London, its coffee houses ",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "5e01c1fd6cac72d93c4c3778c8567c4568a5e285",
+        "summary": "History of England, from the Accession of James II - (Volume 1, Chapter 03) by . This is the third chapter in Macaulay’s great History of England from the Accession of James II. In this chapter Macaulay looks at the state of the nation in 1685. He discusses the population, the revenue, the military system, the roads, the inns, the coaches, the great cities and, of course London, its coffee houses ",
+        "origin": "reserve",
+        "badges": [
+          "Reserve · LibriVox (history & biography)"
+        ],
+        "periods": [
+          "Antiquity"
+        ],
+        "themes": [
+          "Society"
+        ],
+        "history_terms": [
+          {
+            "text": "road",
+            "aliases": [
+              "road",
+              "roads"
+            ],
+            "level": "A1",
+            "meaning": "a route for travelling between places",
+            "meaning_fr": "route",
+            "period": "Antiquity",
+            "theme": "Society",
+            "example": "The old road crossed the mountains.",
+            "tags": [
+              "places"
+            ]
+          }
+        ],
+        "alt_text": "History of England, from the Accession of James II - (Volume 1, Chapter 03) - Chapter III, Part 3 — LibriVox (history & biography)",
+        "duration_formatted": "9:37",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
+    }
+  },
+  "phrase": {
+    "date": "2026-12-13",
+    "level": "C1",
+    "word": {
+      "text": "advocate",
+      "level": "C1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ˈædvəkeɪt/",
+      "meaning": "publicly support a policy or idea",
+      "meaning_fr": "préconiser",
+      "example": "She advocates shorter working hours.",
+      "anki_answer": "préconiser",
+      "tags": [
+        "opinion"
+      ],
+      "key": "29e68837011084c08a050afb8a6f11e32f51ddea",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈæd.və.keɪt/",
+        "definitions": [
+          "Someone whose job is to speak for someone's case in a court of law; a counsel.",
+          "Anyone who argues the case of another; an intercessor.",
+          "A person who speaks in support of something.",
+          "A person who supports others to make their voices heard, or ideally for them to speak up for themselves."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/advocate-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Someone whose job is to speak for someone's case in a court of law; a <a rel=\"mw:WikiLink\" href=\"/wiki/counsel\" title=\"counsel\">counsel</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt28\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "Anyone who argues the case of another; an <a rel=\"mw:WikiLink\" href=\"/wiki/intercessor\" title=\"intercessor\">intercessor</a>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt31\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "A person who speaks in support of something, or someone; proponent <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt34\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "A person who supports others to make their voices heard, or ideally for them to speak up for themselves."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "sail close to the wind",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "behave close to what is allowed",
+      "meaning_fr": "frôler la limite",
+      "example": "The report sails close to the wind.",
+      "anki_answer": "frôler limite",
+      "tags": [
+        "rules"
+      ],
+      "key": "206bbae81f5d9220748d03508ef770e001929cce",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/sail#Verb\" title=\"sail\">sail</a> in a <a rel=\"mw:WikiLink\" href=\"/wiki/direction\" title=\"direction\">direction</a> <a rel=\"mw:WikiLink\" href=\"/wiki/close#Adjective\" title=\"close\">close</a> to that from which the <a rel=\"mw:WikiLink\" href=\"/wiki/wind#Noun\" title=\"wind\">wind</a> is <a rel=\"mw:WikiLink\" href=\"/wiki/blow#Verb\" title=\"blow\">blowing</a>, while still <a rel=\"mw:WikiLink\" href=\"/wiki/make_headway\" title=\"make headway\">making headway</a>.",
+          "<span class=\"usage-label-sense\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/behave\" title=\"behave\">behave</a> in a <a rel=\"mw:WikiLink\" href=\"/wiki/manner#Noun\" title=\"manner\">manner</a> that is <a rel=\"mw:WikiLink\" href=\"/wiki/on_the_verge_of\" title=\"on the verge of\">on the verge of</a> being <a rel=\"mw:WikiLink\" href=\"/wiki/dangerous\" title=\"dangerous\">dangerous</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/illegal#Adjective\" title=\"illegal\">illegal</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/improper#Adjective\" title=\"improper\">improper</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "suffrage",
+      "aliases": [
+        "suffrage",
+        "voting rights"
+      ],
+      "level": "C1",
+      "meaning": "the right to vote in elections",
+      "meaning_fr": "suffrage",
+      "period": "19th century",
+      "theme": "Society",
+      "example": "Women's suffrage expanded democracy.",
+      "tags": [
+        "rights"
+      ],
+      "key": "fe85c4e8aeb6fa212e9ee6f384ce41b296e950ff",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "45ec82195c5bc0379f855bfa44b17f87f9939f48",
+      "kind": "word",
+      "level": "A1",
+      "text": "school",
+      "meaning": "a place where children learn",
+      "meaning_fr": "école",
+      "example": "The school opens at eight.",
+      "phonetic": "/skuːl/",
+      "anki_answer": "école",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "key": "9795ad74f6543f983626a2a5af4ae6e6bd5f19e4",
+      "kind": "expression",
+      "level": "A1",
+      "text": "excuse me",
+      "meaning": "used to get attention or apologise",
+      "meaning_fr": "excusez-moi",
+      "example": "Excuse me, where is the station?",
+      "phonetic": "",
+      "anki_answer": "excusez-moi",
+      "tags": [
+        "polite"
+      ]
+    },
+    {
+      "key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a",
+      "kind": "history",
+      "level": "A1",
+      "text": "horse",
+      "meaning": "a large animal used for riding and transport",
+      "meaning_fr": "cheval",
+      "example": "The knight rode a horse into battle.",
+      "phonetic": "",
+      "anki_answer": "cheval",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "key": "cf2e38a864428ecb6cb29449dfdfca92e6e445dc",
+      "kind": "word",
+      "level": "A2",
+      "text": "strong",
+      "meaning": "having great physical power",
+      "meaning_fr": "fort",
+      "example": "He is strong enough to lift it.",
+      "phonetic": "/strɔːŋ/",
+      "anki_answer": "fort",
+      "tags": [
+        "strength"
+      ]
+    },
+    {
+      "key": "3f8c517834d0892139823c8ba9a8f5a37b0c8fad",
+      "kind": "expression",
+      "level": "A2",
+      "text": "have a look",
+      "meaning": "look briefly at something",
+      "meaning_fr": "jeter un coup d'œil",
+      "example": "Can I have a look at your photo?",
+      "phonetic": "",
+      "anki_answer": "coup d'œil",
+      "tags": [
+        "seeing"
+      ]
+    },
+    {
+      "key": "c593f9d4db19b5c8b8fa8a0325ca257b2470107b",
+      "kind": "history",
+      "level": "A2",
+      "text": "abbey",
+      "meaning": "a building where monks or nuns live",
+      "meaning_fr": "abbaye",
+      "example": "The abbey was rebuilt in stone.",
+      "phonetic": "",
+      "anki_answer": "abbaye",
+      "tags": [
+        "religion"
+      ]
+    },
+    {
+      "key": "003e781e17e4336f16fa0e8262eacda29eff4ece",
+      "kind": "word",
+      "level": "B1",
+      "text": "fuel",
+      "meaning": "a substance used to produce energy",
+      "meaning_fr": "carburant",
+      "example": "The price of fuel has risen.",
+      "phonetic": "/ˈfjuːəl/",
+      "anki_answer": "carburant",
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "key": "40337d364e367cc09745f0663f82dad015e195ff",
+      "kind": "expression",
+      "level": "B1",
+      "text": "get used to",
+      "meaning": "become accustomed to something",
+      "meaning_fr": "s'habituer à",
+      "example": "I am getting used to the cold weather.",
+      "phonetic": "",
+      "anki_answer": "s'habituer",
+      "tags": [
+        "change"
+      ]
+    },
+    {
+      "key": "23ccc7db2f77ca9b53a1481302c1fd46ffdbad9a",
+      "kind": "history",
+      "level": "B1",
+      "text": "merchant",
+      "meaning": "a person who buys and sells goods",
+      "meaning_fr": "marchand",
+      "example": "The merchant travelled with silk.",
+      "phonetic": "",
+      "anki_answer": "marchand",
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "key": "af8a1c3dabc8f03b3f4ec18d95d7c5db4858e473",
+      "kind": "word",
+      "level": "B2",
+      "text": "challenge",
+      "meaning": "a difficult task or situation",
+      "meaning_fr": "défi",
+      "example": "The job is an interesting challenge.",
+      "phonetic": "/ˈtʃælɪndʒ/",
+      "anki_answer": "défi",
+      "tags": [
+        "difficulty"
+      ]
+    },
+    {
+      "key": "dd4e21a8a3bbe1620b885c4b13818da9ddea64b5",
+      "kind": "expression",
+      "level": "B2",
+      "text": "have a lot on your plate",
+      "meaning": "have many things to deal with",
+      "meaning_fr": "avoir beaucoup à faire",
+      "example": "I cannot help, I have a lot on my plate.",
+      "phonetic": "",
+      "anki_answer": "beaucoup à faire",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "e0c5782598acdb91b8dde2a246650d7ccc28190d",
+      "kind": "history",
+      "level": "B2",
+      "text": "secular",
+      "meaning": "not connected with religion",
+      "meaning_fr": "laïque",
+      "example": "The schools became secular.",
+      "phonetic": "",
+      "anki_answer": "laïque",
+      "tags": [
+        "religion"
+      ]
+    },
+    {
+      "key": "29e68837011084c08a050afb8a6f11e32f51ddea",
+      "kind": "word",
+      "level": "C1",
+      "text": "advocate",
+      "meaning": "publicly support a policy or idea",
+      "meaning_fr": "préconiser",
+      "example": "She advocates shorter working hours.",
+      "phonetic": "/ˈædvəkeɪt/",
+      "anki_answer": "préconiser",
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "key": "206bbae81f5d9220748d03508ef770e001929cce",
+      "kind": "expression",
+      "level": "C1",
+      "text": "sail close to the wind",
+      "meaning": "behave close to what is allowed",
+      "meaning_fr": "frôler la limite",
+      "example": "The report sails close to the wind.",
+      "phonetic": "",
+      "anki_answer": "frôler limite",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "key": "fe85c4e8aeb6fa212e9ee6f384ce41b296e950ff",
+      "kind": "history",
+      "level": "C1",
+      "text": "suffrage",
+      "meaning": "the right to vote in elections",
+      "meaning_fr": "suffrage",
+      "example": "Women's suffrage expanded democracy.",
+      "phonetic": "",
+      "anki_answer": "suffrage",
+      "tags": [
+        "rights"
+      ]
+    },
+    {
+      "key": "37d8ea130bf379e3dba5dab102eb49c98c928873",
+      "kind": "word",
+      "level": "C2",
+      "text": "perfunctory",
+      "meaning": "done quickly without real care",
+      "meaning_fr": "expéditif, superficiel",
+      "example": "She gave a perfunctory smile.",
+      "phonetic": "/pərˈfʌŋktəri/",
+      "anki_answer": "superficiel",
+      "tags": [
+        "attitude"
+      ]
+    },
+    {
+      "key": "14b90ea0d29f9e7d9622bc52bf76d277d465df52",
+      "kind": "expression",
+      "level": "C2",
+      "text": "be the epitome of",
+      "meaning": "be a perfect example of something",
+      "meaning_fr": "être l'incarnation de",
+      "example": "He is the epitome of courtesy.",
+      "phonetic": "",
+      "anki_answer": "incarnation",
+      "tags": [
+        "example"
+      ]
+    },
+    {
+      "key": "78d59e300f758097279ec9e2052d80d42135e651",
+      "kind": "history",
+      "level": "C2",
+      "text": "totalitarianism",
+      "meaning": "a system where the state controls almost all aspects of life",
+      "meaning_fr": "totalitarisme",
+      "example": "Totalitarianism emerged in the 1930s.",
+      "phonetic": "",
+      "anki_answer": "totalitarisme",
+      "tags": [
+        "government"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “school” mean?",
+      "options": [
+        "carburant",
+        "défi",
+        "expéditif, superficiel",
+        "fort"
+      ],
+      "answer": "école",
+      "item_key": "45ec82195c5bc0379f855bfa44b17f87f9939f48"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ me",
+      "options": [
+        "close",
+        "epitome",
+        "excuse",
+        "get"
+      ],
+      "answer": "excuse",
+      "item_key": "9795ad74f6543f983626a2a5af4ae6e6bd5f19e4"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “horse” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “strong” mean?",
+      "options": [
+        "carburant",
+        "défi",
+        "expéditif, superficiel",
+        "fort"
+      ],
+      "answer": "fort",
+      "item_key": "cf2e38a864428ecb6cb29449dfdfca92e6e445dc"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: have a ____",
+      "options": [
+        "close",
+        "epitome",
+        "excuse",
+        "get"
+      ],
+      "answer": "look",
+      "item_key": "3f8c517834d0892139823c8ba9a8f5a37b0c8fad"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “abbey” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "c593f9d4db19b5c8b8fa8a0325ca257b2470107b"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “fuel” mean?",
+      "options": [
+        "carburant",
+        "défi",
+        "expéditif, superficiel",
+        "fort"
+      ],
+      "answer": "carburant",
+      "item_key": "003e781e17e4336f16fa0e8262eacda29eff4ece"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: get ____ to",
+      "options": [
+        "close",
+        "epitome",
+        "excuse",
+        "get"
+      ],
+      "answer": "used",
+      "item_key": "40337d364e367cc09745f0663f82dad015e195ff"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “merchant” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "General",
+      "item_key": "23ccc7db2f77ca9b53a1481302c1fd46ffdbad9a"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “challenge” mean?",
+      "options": [
+        "carburant",
+        "défi",
+        "expéditif, superficiel",
+        "fort"
+      ],
+      "answer": "défi",
+      "item_key": "af8a1c3dabc8f03b3f4ec18d95d7c5db4858e473"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: have a lot on your ____",
+      "options": [
+        "close",
+        "epitome",
+        "excuse",
+        "get"
+      ],
+      "answer": "plate",
+      "item_key": "dd4e21a8a3bbe1620b885c4b13818da9ddea64b5"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “secular” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "19th century",
+      "item_key": "e0c5782598acdb91b8dde2a246650d7ccc28190d"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “advocate” mean?",
+      "options": [
+        "carburant",
+        "défi",
+        "expéditif, superficiel",
+        "fort"
+      ],
+      "answer": "préconiser",
+      "item_key": "29e68837011084c08a050afb8a6f11e32f51ddea"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: sail ____ to the wind",
+      "options": [
+        "close",
+        "epitome",
+        "excuse",
+        "get"
+      ],
+      "answer": "close",
+      "item_key": "206bbae81f5d9220748d03508ef770e001929cce"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “suffrage” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "19th century",
+      "item_key": "fe85c4e8aeb6fa212e9ee6f384ce41b296e950ff"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “perfunctory” mean?",
+      "options": [
+        "carburant",
+        "défi",
+        "expéditif, superficiel",
+        "fort"
+      ],
+      "answer": "expéditif, superficiel",
+      "item_key": "37d8ea130bf379e3dba5dab102eb49c98c928873"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: be the ____ of",
+      "options": [
+        "close",
+        "epitome",
+        "excuse",
+        "get"
+      ],
+      "answer": "epitome",
+      "item_key": "14b90ea0d29f9e7d9622bc52bf76d277d465df52"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “totalitarianism” belong to?",
+      "options": [
+        "19th century",
+        "General",
+        "Middle Ages",
+        "World War II"
+      ],
+      "answer": "World War II",
+      "item_key": "78d59e300f758097279ec9e2052d80d42135e651"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 5,
+    "total": 6,
+    "origins": {
+      "adjacent": 2,
+      "fresh": 2,
+      "reserve": 1
+    },
+    "source_count": 5,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [
+      "Antiquity"
+    ],
+    "history_themes": [
+      "Society"
+    ],
+    "search_path": "./data/en/search/2026-12-13.json"
+  }
+}

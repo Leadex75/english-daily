@@ -1,0 +1,727 @@
+{
+  "date": "2026-12-13",
+  "lang": "es",
+  "level": "B1",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": {
+        "id": 1899962805,
+        "title": "VerificaRTVE: desinformación sobre el voto CERA en el informativo 24 Horas de RNE",
+        "source": "RNE 24 horas",
+        "source_id": "es_rne_24_horas",
+        "category": "news",
+        "url": "https://www.rtve.es/play/audios/24-horas/verificartve-24-horas-voto-cera/17353231/",
+        "published_at": "2026-12-10T22:59:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 87,
+        "duration_sec": 163,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_S24HOR/mp3/6/3/1796984522136.mp3?idasset=17353231&download-token=1797191794_0x20746cc03504583b5f691c32019a6afdc5f3f11e",
+        "description": "Vox ha recurrido el voto CERA en todas las provincias por el aumento de votos del PSOE y mensajes en redes hablan de pucherazo. VerificaRTVE explica en el informativo 24 Horas de RNE que Vox es el partido que más ha crecido en las provincias con datos publicados y que el escenario de vuelco electoral por la ley de nietos no es posible. Más información, en la página web de VerificaRTVE. Envía tus consultas al 659 800 555 o a verificartve@rtve.es. Y recuerda, mejor verificar que reenviar. Escuchar audio",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "4f97c149c6c65c65094027bced44b3710ed2c4dc",
+        "summary": "Vox ha recurrido el voto CERA en todas las provincias por el aumento de votos del PSOE y mensajes en redes hablan de pucherazo. VerificaRTVE explica en el informativo 24 Horas de RNE que Vox es el partido que más ha crecido en las provincias con datos publicados y que el escenario de vuelco electoral por la ley de nietos no es posible. Más información, en la página web de VerificaRTVE. Envía tus consultas al 659 800 555 o a verificartve@rtve.es. Y recuerda, mejor verificar que reenviar. Escuchar audio",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "VerificaRTVE: desinformación sobre el voto CERA en el informativo 24 Horas de RNE — RNE 24 horas",
+        "duration_formatted": "2:43",
+        "source_url": "https://www.rtve.es/api/programas/1871/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": null,
+      "audio": {
+        "id": 1899962813,
+        "title": "No es un día cualquiera - Verba Volant con Emilio del Río: Acuicultura",
+        "source": "RNE No es un día cualquiera",
+        "source_id": "es_rne_no_es_un_dia_cualquiera",
+        "category": "culture",
+        "url": "https://www.rtve.es/play/audios/no-es-un-dia-cualquiera/no-dia-cualquiera-verba-volant-emilio-del-rio-acuicultura/17355468/",
+        "published_at": "2026-12-13T11:00:36",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 68,
+        "duration_sec": 1122,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_SNEDCSD/mp3/1/7/1797159300871.mp3?idasset=17355468&download-token=1797191805_0xff7f6739b8c053c4fc4f8a8438eebc815ea996b5",
+        "description": "La palabra acuicultura es latín en estado puro y Emilio del Río nos cuenta por qué en ` Verba Volant ´. La pregunta para la próxima semana es: ¿Cómo se llamaba el general cartaginés que, en el año 218 a.C. emprendió desde Cartagena una expedición militar contra Roma y atravesó los Alpes con elefantes?. Podéis mandar las respuestas a verbavolant@rtve.es y a las redes de Emilio. Escuchar audio",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "4f547e1e978046688a7f78f858116c510b5eaf03",
+        "summary": "La palabra acuicultura es latín en estado puro y Emilio del Río nos cuenta por qué en ` Verba Volant ´. La pregunta para la próxima semana es: ¿Cómo se llamaba el general cartaginés que, en el año 218 a.C. emprendió desde Cartagena una expedición militar contra Roma y atravesó los Alpes con elefantes?. Podéis mandar las respuestas a verbavolant@rtve.es y a las redes de Emilio. Escuchar audio",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "No es un día cualquiera - Verba Volant con Emilio del Río: Acuicultura — RNE No es un día cualquiera",
+        "duration_formatted": "18:42",
+        "source_url": "https://www.rtve.es/api/programas/2054/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-13",
+    "level": "B1",
+    "word": {
+      "text": "parlamento",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/paɾlaˈmento/",
+      "meaning": "un grupo que hace las leyes de un país",
+      "meaning_fr": "parlement",
+      "example": "El parlamento debatió el nuevo impuesto.",
+      "anki_answer": "parlamento",
+      "tags": [
+        "política"
+      ],
+      "key": "deb5567aa8ee8421417f9612f75118fcec434555",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "ganar terreno",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "avanzar frente a otros",
+      "meaning_fr": "gagner du terrain",
+      "example": "La idea ganó terreno.",
+      "anki_answer": "ganar terreno",
+      "tags": [
+        "competencia"
+      ],
+      "key": "1712defdced250ad491ef25cac21fe72dfed9fce",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "impresor",
+      "aliases": [
+        "impresor",
+        "impresores"
+      ],
+      "level": "B1",
+      "meaning": "una persona que imprime libros",
+      "meaning_fr": "imprimeur",
+      "period": "Edad Moderna",
+      "theme": "Cultura",
+      "example": "El impresor publicó un folleto.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "530ecdf5fa18cc968ade374db24a99676181cc49",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "4bd4dae8d29fa09894ed94be8532349f5c3a13ea",
+      "kind": "word",
+      "level": "A1",
+      "text": "pan",
+      "meaning": "un alimento común hecho con harina",
+      "meaning_fr": "pain",
+      "example": "Compramos pan y queso.",
+      "phonetic": "/pan/",
+      "anki_answer": "pan",
+      "tags": [
+        "comida"
+      ]
+    },
+    {
+      "key": "86e9623979beb2495ad268a78b92aafcf92e0a16",
+      "kind": "expression",
+      "level": "A1",
+      "text": "desayunar",
+      "meaning": "comer la primera comida del día",
+      "meaning_fr": "prendre le petit déjeuner",
+      "example": "Desayunamos a las ocho.",
+      "phonetic": "",
+      "anki_answer": "desayunar",
+      "tags": [
+        "comida"
+      ]
+    },
+    {
+      "key": "a2cc2344bef900db755643dced347ebd9dabb123",
+      "kind": "history",
+      "level": "A1",
+      "text": "espada",
+      "meaning": "un arma con hoja larga",
+      "meaning_fr": "épée",
+      "example": "La espada colgaba en la pared.",
+      "phonetic": "",
+      "anki_answer": "épée",
+      "tags": [
+        "armas"
+      ]
+    },
+    {
+      "key": "8e9fad91533b5ace75ce24c8ef7eecc44b8fe9c9",
+      "kind": "word",
+      "level": "A2",
+      "text": "tranquilo",
+      "meaning": "que hace poco ruido",
+      "meaning_fr": "calme",
+      "example": "La calle estaba tranquila por la noche.",
+      "phonetic": "/tɾanˈkilo/",
+      "anki_answer": "tranquilo",
+      "tags": [
+        "sonido"
+      ]
+    },
+    {
+      "key": "f4a7327ae9cfb721722f6f2ca7a4de613564f0a3",
+      "kind": "expression",
+      "level": "A2",
+      "text": "ponerse la ropa",
+      "meaning": "vestirse",
+      "meaning_fr": "s'habiller",
+      "example": "Me pongo la ropa antes de desayunar.",
+      "phonetic": "",
+      "anki_answer": "ponerse la ropa",
+      "tags": [
+        "diario"
+      ]
+    },
+    {
+      "key": "60509dd5a52fd9d17a8ae96f490c6b5fb73e4d7d",
+      "kind": "history",
+      "level": "A2",
+      "text": "abadía",
+      "meaning": "un edificio donde viven monjes o monjas",
+      "meaning_fr": "abbaye",
+      "example": "La abadía se reconstruyó en piedra.",
+      "phonetic": "",
+      "anki_answer": "abbaye",
+      "tags": [
+        "religión"
+      ]
+    },
+    {
+      "key": "deb5567aa8ee8421417f9612f75118fcec434555",
+      "kind": "word",
+      "level": "B1",
+      "text": "parlamento",
+      "meaning": "un grupo que hace las leyes de un país",
+      "meaning_fr": "parlement",
+      "example": "El parlamento debatió el nuevo impuesto.",
+      "phonetic": "/paɾlaˈmento/",
+      "anki_answer": "parlamento",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "1712defdced250ad491ef25cac21fe72dfed9fce",
+      "kind": "expression",
+      "level": "B1",
+      "text": "ganar terreno",
+      "meaning": "avanzar frente a otros",
+      "meaning_fr": "gagner du terrain",
+      "example": "La idea ganó terreno.",
+      "phonetic": "",
+      "anki_answer": "ganar terreno",
+      "tags": [
+        "competencia"
+      ]
+    },
+    {
+      "key": "530ecdf5fa18cc968ade374db24a99676181cc49",
+      "kind": "history",
+      "level": "B1",
+      "text": "impresor",
+      "meaning": "una persona que imprime libros",
+      "meaning_fr": "imprimeur",
+      "example": "El impresor publicó un folleto.",
+      "phonetic": "",
+      "anki_answer": "imprimeur",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "c2e68a38f78cc2b21b48e97d0fa5415508b16e14",
+      "kind": "word",
+      "level": "B2",
+      "text": "artefacto",
+      "meaning": "un objeto hecho por una persona",
+      "meaning_fr": "artefact",
+      "example": "El artefacto data del año 300 a. C.",
+      "phonetic": "/aɾteˈfakto/",
+      "anki_answer": "artefacto",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "c46f0d4fb5025fd0f944d15ebd1c4d05f176001a",
+      "kind": "expression",
+      "level": "B2",
+      "text": "abrir un debate",
+      "meaning": "iniciar una discusión pública",
+      "meaning_fr": "ouvrir un débat",
+      "example": "El libro abrió un debate.",
+      "phonetic": "",
+      "anki_answer": "abrir un debate",
+      "tags": [
+        "debate"
+      ]
+    },
+    {
+      "key": "3a53db0047b0f06fd0f9e4318d2565ae27fd3ef6",
+      "kind": "history",
+      "level": "B2",
+      "text": "sociedad",
+      "meaning": "un grupo de personas que conviven",
+      "meaning_fr": "société",
+      "example": "La sociedad industrial cambió deprisa.",
+      "phonetic": "",
+      "anki_answer": "société",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "1c1e40473a611b3ca762243a03f1ad51342b20b2",
+      "kind": "word",
+      "level": "C1",
+      "text": "absolutista",
+      "meaning": "que defiende el poder sin límites del monarca",
+      "meaning_fr": "absolutiste",
+      "example": "El monarca absolutista rechazó la reforma.",
+      "phonetic": "/absoluˈtista/",
+      "anki_answer": "absolutista",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "2cf32ec50b347cd872ac70d8dc3cd84cd379b9a8",
+      "kind": "expression",
+      "level": "C1",
+      "text": "romper con el pasado",
+      "meaning": "separarse de una tradición anterior",
+      "meaning_fr": "rompre avec le passé",
+      "example": "La reforma rompió con el pasado.",
+      "phonetic": "",
+      "anki_answer": "romper con el pasado",
+      "tags": [
+        "cambio"
+      ]
+    },
+    {
+      "key": "0442b99f899d1bd70964280791bfc10ddcca595f",
+      "kind": "history",
+      "level": "C1",
+      "text": "secularización",
+      "meaning": "el proceso de separar una institución de la religión",
+      "meaning_fr": "laïcisation",
+      "example": "La secularización de la escuela fue lenta.",
+      "phonetic": "",
+      "anki_answer": "laïcisation",
+      "tags": [
+        "religión"
+      ]
+    },
+    {
+      "key": "0cde6a0fe62be897a5692e124990c0a1afd3e46a",
+      "kind": "word",
+      "level": "C2",
+      "text": "historiometría",
+      "meaning": "el uso de métodos cuantitativos para estudiar la historia",
+      "meaning_fr": "historiométrie",
+      "example": "El estudio historiométrico contó reales decretos.",
+      "phonetic": "/istoɾjomeˈtɾia/",
+      "anki_answer": "historiometría",
+      "tags": [
+        "ciencia"
+      ]
+    },
+    {
+      "key": "385f2001dd9a752772dd0477a1323dcdfbad8bc8",
+      "kind": "expression",
+      "level": "C2",
+      "text": "desvelar una continuidad",
+      "meaning": "revelar una continuidad oculta",
+      "meaning_fr": "révéler une continuité",
+      "example": "Desvelaron una continuidad institucional.",
+      "phonetic": "",
+      "anki_answer": "desvelar una continuidad",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "9131d0f351f7c2a8c003e4a0ddbaac1977764325",
+      "kind": "history",
+      "level": "C2",
+      "text": "teleología",
+      "meaning": "la explicación de los hechos por su finalidad",
+      "meaning_fr": "téléologie",
+      "example": "La teleología veía el imperio como un destino.",
+      "phonetic": "",
+      "anki_answer": "téléologie",
+      "tags": [
+        "cultura"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “pan”?",
+      "options": [
+        "absolutiste",
+        "artefact",
+        "calme",
+        "historiométrie"
+      ],
+      "answer": "pain",
+      "item_key": "4bd4dae8d29fa09894ed94be8532349f5c3a13ea"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: ____",
+      "options": [
+        "abrir",
+        "continuidad",
+        "debate",
+        "desayunar"
+      ],
+      "answer": "desayunar",
+      "item_key": "86e9623979beb2495ad268a78b92aafcf92e0a16"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “espada”?",
+      "options": [
+        "Edad Media",
+        "Edad Moderna",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Edad Media",
+      "item_key": "a2cc2344bef900db755643dced347ebd9dabb123"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “tranquilo”?",
+      "options": [
+        "absolutiste",
+        "artefact",
+        "calme",
+        "historiométrie"
+      ],
+      "answer": "calme",
+      "item_key": "8e9fad91533b5ace75ce24c8ef7eecc44b8fe9c9"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: ____ la ropa",
+      "options": [
+        "abrir",
+        "continuidad",
+        "debate",
+        "desayunar"
+      ],
+      "answer": "ponerse",
+      "item_key": "f4a7327ae9cfb721722f6f2ca7a4de613564f0a3"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “abadía”?",
+      "options": [
+        "Edad Media",
+        "Edad Moderna",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Edad Media",
+      "item_key": "60509dd5a52fd9d17a8ae96f490c6b5fb73e4d7d"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “parlamento”?",
+      "options": [
+        "absolutiste",
+        "artefact",
+        "calme",
+        "historiométrie"
+      ],
+      "answer": "parlement",
+      "item_key": "deb5567aa8ee8421417f9612f75118fcec434555"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: ganar ____",
+      "options": [
+        "abrir",
+        "continuidad",
+        "debate",
+        "desayunar"
+      ],
+      "answer": "terreno",
+      "item_key": "1712defdced250ad491ef25cac21fe72dfed9fce"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “impresor”?",
+      "options": [
+        "Edad Media",
+        "Edad Moderna",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Edad Moderna",
+      "item_key": "530ecdf5fa18cc968ade374db24a99676181cc49"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “artefacto”?",
+      "options": [
+        "absolutiste",
+        "artefact",
+        "calme",
+        "historiométrie"
+      ],
+      "answer": "artefact",
+      "item_key": "c2e68a38f78cc2b21b48e97d0fa5415508b16e14"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: abrir un ____",
+      "options": [
+        "abrir",
+        "continuidad",
+        "debate",
+        "desayunar"
+      ],
+      "answer": "debate",
+      "item_key": "c46f0d4fb5025fd0f944d15ebd1c4d05f176001a"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “sociedad”?",
+      "options": [
+        "Edad Media",
+        "Edad Moderna",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "3a53db0047b0f06fd0f9e4318d2565ae27fd3ef6"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “absolutista”?",
+      "options": [
+        "absolutiste",
+        "artefact",
+        "calme",
+        "historiométrie"
+      ],
+      "answer": "absolutiste",
+      "item_key": "1c1e40473a611b3ca762243a03f1ad51342b20b2"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ con el pasado",
+      "options": [
+        "abrir",
+        "continuidad",
+        "debate",
+        "desayunar"
+      ],
+      "answer": "romper",
+      "item_key": "2cf32ec50b347cd872ac70d8dc3cd84cd379b9a8"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “secularización”?",
+      "options": [
+        "Edad Media",
+        "Edad Moderna",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "0442b99f899d1bd70964280791bfc10ddcca595f"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “historiometría”?",
+      "options": [
+        "absolutiste",
+        "artefact",
+        "calme",
+        "historiométrie"
+      ],
+      "answer": "historiométrie",
+      "item_key": "0cde6a0fe62be897a5692e124990c0a1afd3e46a"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: desvelar una ____",
+      "options": [
+        "abrir",
+        "continuidad",
+        "debate",
+        "desayunar"
+      ],
+      "answer": "continuidad",
+      "item_key": "385f2001dd9a752772dd0477a1323dcdfbad8bc8"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “teleología”?",
+      "options": [
+        "Edad Media",
+        "Edad Moderna",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "9131d0f351f7c2a8c003e4a0ddbaac1977764325"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "adjacent": 2
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-13.json"
+  }
+}

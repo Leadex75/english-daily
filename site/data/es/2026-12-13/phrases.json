@@ -1,0 +1,350 @@
+{
+  "A1": {
+    "date": "2026-12-13",
+    "level": "A1",
+    "word": {
+      "text": "pan",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/pan/",
+      "meaning": "un alimento común hecho con harina",
+      "meaning_fr": "pain",
+      "example": "Compramos pan y queso.",
+      "anki_answer": "pan",
+      "tags": [
+        "comida"
+      ],
+      "key": "4bd4dae8d29fa09894ed94be8532349f5c3a13ea",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "desayunar",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "comer la primera comida del día",
+      "meaning_fr": "prendre le petit déjeuner",
+      "example": "Desayunamos a las ocho.",
+      "anki_answer": "desayunar",
+      "tags": [
+        "comida"
+      ],
+      "key": "86e9623979beb2495ad268a78b92aafcf92e0a16",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "espada",
+      "aliases": [
+        "espada",
+        "espadas"
+      ],
+      "level": "A1",
+      "meaning": "un arma con hoja larga",
+      "meaning_fr": "épée",
+      "period": "Edad Media",
+      "theme": "Guerra",
+      "example": "La espada colgaba en la pared.",
+      "tags": [
+        "armas"
+      ],
+      "key": "a2cc2344bef900db755643dced347ebd9dabb123",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-13",
+    "level": "A2",
+    "word": {
+      "text": "tranquilo",
+      "level": "A2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/tɾanˈkilo/",
+      "meaning": "que hace poco ruido",
+      "meaning_fr": "calme",
+      "example": "La calle estaba tranquila por la noche.",
+      "anki_answer": "tranquilo",
+      "tags": [
+        "sonido"
+      ],
+      "key": "8e9fad91533b5ace75ce24c8ef7eecc44b8fe9c9",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "ponerse la ropa",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "vestirse",
+      "meaning_fr": "s'habiller",
+      "example": "Me pongo la ropa antes de desayunar.",
+      "anki_answer": "ponerse la ropa",
+      "tags": [
+        "diario"
+      ],
+      "key": "f4a7327ae9cfb721722f6f2ca7a4de613564f0a3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "abadía",
+      "aliases": [
+        "abadía",
+        "abadías"
+      ],
+      "level": "A2",
+      "meaning": "un edificio donde viven monjes o monjas",
+      "meaning_fr": "abbaye",
+      "period": "Edad Media",
+      "theme": "Religión",
+      "example": "La abadía se reconstruyó en piedra.",
+      "tags": [
+        "religión"
+      ],
+      "key": "60509dd5a52fd9d17a8ae96f490c6b5fb73e4d7d",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-13",
+    "level": "B1",
+    "word": {
+      "text": "parlamento",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/paɾlaˈmento/",
+      "meaning": "un grupo que hace las leyes de un país",
+      "meaning_fr": "parlement",
+      "example": "El parlamento debatió el nuevo impuesto.",
+      "anki_answer": "parlamento",
+      "tags": [
+        "política"
+      ],
+      "key": "deb5567aa8ee8421417f9612f75118fcec434555",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "ganar terreno",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "avanzar frente a otros",
+      "meaning_fr": "gagner du terrain",
+      "example": "La idea ganó terreno.",
+      "anki_answer": "ganar terreno",
+      "tags": [
+        "competencia"
+      ],
+      "key": "1712defdced250ad491ef25cac21fe72dfed9fce",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "impresor",
+      "aliases": [
+        "impresor",
+        "impresores"
+      ],
+      "level": "B1",
+      "meaning": "una persona que imprime libros",
+      "meaning_fr": "imprimeur",
+      "period": "Edad Moderna",
+      "theme": "Cultura",
+      "example": "El impresor publicó un folleto.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "530ecdf5fa18cc968ade374db24a99676181cc49",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-13",
+    "level": "B2",
+    "word": {
+      "text": "artefacto",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/aɾteˈfakto/",
+      "meaning": "un objeto hecho por una persona",
+      "meaning_fr": "artefact",
+      "example": "El artefacto data del año 300 a. C.",
+      "anki_answer": "artefacto",
+      "tags": [
+        "cultura"
+      ],
+      "key": "c2e68a38f78cc2b21b48e97d0fa5415508b16e14",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "abrir un debate",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "iniciar una discusión pública",
+      "meaning_fr": "ouvrir un débat",
+      "example": "El libro abrió un debate.",
+      "anki_answer": "abrir un debate",
+      "tags": [
+        "debate"
+      ],
+      "key": "c46f0d4fb5025fd0f944d15ebd1c4d05f176001a",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "sociedad",
+      "aliases": [
+        "sociedad",
+        "sociedades"
+      ],
+      "level": "B2",
+      "meaning": "un grupo de personas que conviven",
+      "meaning_fr": "société",
+      "period": "General",
+      "theme": "Sociedad",
+      "example": "La sociedad industrial cambió deprisa.",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "3a53db0047b0f06fd0f9e4318d2565ae27fd3ef6",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-13",
+    "level": "C1",
+    "word": {
+      "text": "absolutista",
+      "level": "C1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/absoluˈtista/",
+      "meaning": "que defiende el poder sin límites del monarca",
+      "meaning_fr": "absolutiste",
+      "example": "El monarca absolutista rechazó la reforma.",
+      "anki_answer": "absolutista",
+      "tags": [
+        "política"
+      ],
+      "key": "1c1e40473a611b3ca762243a03f1ad51342b20b2",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "romper con el pasado",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "separarse de una tradición anterior",
+      "meaning_fr": "rompre avec le passé",
+      "example": "La reforma rompió con el pasado.",
+      "anki_answer": "romper con el pasado",
+      "tags": [
+        "cambio"
+      ],
+      "key": "2cf32ec50b347cd872ac70d8dc3cd84cd379b9a8",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "secularización",
+      "aliases": [
+        "secularización",
+        "secularizacion"
+      ],
+      "level": "C1",
+      "meaning": "el proceso de separar una institución de la religión",
+      "meaning_fr": "laïcisation",
+      "period": "Siglo XIX",
+      "theme": "Religión",
+      "example": "La secularización de la escuela fue lenta.",
+      "tags": [
+        "religión"
+      ],
+      "key": "0442b99f899d1bd70964280791bfc10ddcca595f",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-13",
+    "level": "C2",
+    "word": {
+      "text": "historiometría",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/istoɾjomeˈtɾia/",
+      "meaning": "el uso de métodos cuantitativos para estudiar la historia",
+      "meaning_fr": "historiométrie",
+      "example": "El estudio historiométrico contó reales decretos.",
+      "anki_answer": "historiometría",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "0cde6a0fe62be897a5692e124990c0a1afd3e46a",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "desvelar una continuidad",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "revelar una continuidad oculta",
+      "meaning_fr": "révéler une continuité",
+      "example": "Desvelaron una continuidad institucional.",
+      "anki_answer": "desvelar una continuidad",
+      "tags": [
+        "historia"
+      ],
+      "key": "385f2001dd9a752772dd0477a1323dcdfbad8bc8",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "teleología",
+      "aliases": [
+        "teleología",
+        "teleologia"
+      ],
+      "level": "C2",
+      "meaning": "la explicación de los hechos por su finalidad",
+      "meaning_fr": "téléologie",
+      "period": "General",
+      "theme": "Cultura",
+      "example": "La teleología veía el imperio como un destino.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "9131d0f351f7c2a8c003e4a0ddbaac1977764325",
+      "kind": "history"
+    }
+  }
+}
