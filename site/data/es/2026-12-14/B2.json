@@ -1,0 +1,831 @@
+{
+  "date": "2026-12-14",
+  "lang": "es",
+  "level": "B2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 1899962785,
+        "title": "Me infectaron con VIH en el hospital cuando tenía 7 años y ahora me quedan semanas de vida",
+        "source": "BBC Mundo (texto)",
+        "source_id": "es_bbc_mundo_text",
+        "category": "news",
+        "url": "https://www.bbc.com/mundo/articles/cky86z246d6go?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T18:41:28",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 1248,
+        "duration_sec": null,
+        "body_text": "Me infectaron con VIH en el hospital cuando tenía 7 años y ahora me quedan semanas de vida - Autor, - Título del autor, BBC Escocia - Fecha de publicación - Tiempo de lectura: 7 min Andy Gunn, de 51 años…",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "d87462d1b4b990ab036f06ccfdbd3bb03ea1491f",
+        "summary": "El músico y activista escocés recibió una transfusión de sangre infectada en un hospital infantil cuando tenía 7 años.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Me infectaron con VIH en el hospital cuando tenía 7 años y ahora me quedan semanas de vida — BBC Mundo (texto)",
+        "duration_formatted": "",
+        "source_url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+        "reading_time_min": 7
+      },
+      "audio": {
+        "id": 1899962803,
+        "title": "24 Horas - Informativo - 14/12/26",
+        "source": "RNE 24 horas",
+        "source_id": "es_rne_24_horas",
+        "category": "news",
+        "url": "https://www.rtve.es/play/audios/24-horas/informativo-14-12-26/17357772/",
+        "published_at": "2026-12-14T19:00:00",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 1,
+        "duration_sec": 1800,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_S24HOR/mp3/7/8/1797280039487.mp3?idasset=17357772&download-token=1797286264_0x0817fef641365765c707b57ec813ed60af2b968e",
+        "description": "null",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "f15f5d2640f25557b264678a6f465dc71e57eeb2",
+        "summary": "null",
+        "origin": "fresh",
+        "badges": [
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "24 Horas - Informativo - 14/12/26 — RNE 24 horas",
+        "duration_formatted": "30:00",
+        "source_url": "https://www.rtve.es/api/programas/1871/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": null,
+      "audio": {
+        "id": 1899962818,
+        "title": "No es un día cualquiera - Pienso, luego estorbo con Toño Fraguas: el origen de los derechos humanos",
+        "source": "RNE No es un día cualquiera",
+        "source_id": "es_rne_no_es_un_dia_cualquiera",
+        "category": "culture",
+        "url": "https://www.rtve.es/play/audios/no-es-un-dia-cualquiera/no-dia-cualquiera-pienso-luego-estorbo-tono-fraguas-origen-derechos-humanos/17355433/",
+        "published_at": "2026-12-13T10:08:42",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 56,
+        "duration_sec": 949,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_SNEDCSD/mp3/5/6/1797155829465.mp3?idasset=17355433&download-token=1797286294_0x7da0f1aef08a1f8095cd97a161021d479ea4c23c",
+        "description": "El 10 de diciembre se celebró el Día de los Derechos Humanos , que conmemora la proclamación de la Declaración Universal en la Asamblea General de la ONU , en París , en 1948 . Esa fecha se convierte en protagonista hoy de ` Pienso, luego estorbo ´. Toño Fraguas pone sobre la mesa el origen los derechos humanos para hacernos reflexionar. Escuchar audio",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "b7a35c51ba0d030f18bdba5ebcbb3fde2a24dd0a",
+        "summary": "El 10 de diciembre se celebró el Día de los Derechos Humanos , que conmemora la proclamación de la Declaración Universal en la Asamblea General de la ONU , en París , en 1948 . Esa fecha se convierte en protagonista hoy de ` Pienso, luego estorbo ´. Toño Fraguas pone sobre la mesa el origen los derechos humanos para hacernos reflexionar. Escuchar audio",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "No es un día cualquiera - Pienso, luego estorbo con Toño Fraguas: el origen de los derechos humanos — RNE No es un día cualquiera",
+        "duration_formatted": "15:49",
+        "source_url": "https://www.rtve.es/api/programas/2054/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": {
+        "id": 1899962832,
+        "title": "Documentos RNE - La vivienda en España: del 'boom' a la burbuja - 14/12/26",
+        "source": "RNE Documentos RNE",
+        "source_id": "es_rne_documentos_rne",
+        "category": "history",
+        "url": "https://www.rtve.es/play/audios/documentos-rne/vivienda-espana-boom-burbuja/17354390/",
+        "published_at": "2026-12-13T23:55:40",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "C1",
+        "word_count": 234,
+        "duration_sec": 3441,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_SRDOCU/mp3/0/2/1797006827720.mp3?idasset=17354390&download-token=1797286324_0x7f41ceb14f600bec5ad5cc64accadec69c3e1dd1",
+        "description": "Los altos precios del alquiler y de la compra, la dificultad para acceder a un hogar y la presión de los grandes fondos de inversión han convertido a la vivienda en una de las principales preocupaciones actuales. Pero las raíces del problema hay que buscarlas en décadas de políticas, transformaciones económicas y cambios sociales. Tras la Guerra Civil, el franquismo impulsó un modelo que aspiraba a transformar España en un país de propietarios. Detrás había un proyecto ideológico: utilizar el hogar como instrumento de estabilidad social. Con las ayudas públicas a los promotores y el boom de la construcción a partir de los años 60, la compra fue ganando terreno al alquiler. El crecimiento desordenado de los barrios periféricos tras el éxodo rural impulsó el movimiento vecinal y las primeras movilizaciones por el derecho a una vivienda digna. Con el fin de la dictadura, la liberalización del mercado y el crédito fácil alimentaron una burbuja cuyo estallido en 2008 cambió definitivamente el mercado inmobiliario en nuestro país. Este documental sonoro, con guion de Minerva Oso y realización de Alejandro Martínez del Hoyo , analiza el origen de la actual crisis con los economistas José Candela Ochotorena y Javier Moreno Zacarés , profesor de la Universidad de Durham. Intervienen también los sociólogos Javier Gil (CSIC) y Jorge Galindo (director del Centro de Políticas Económicas de ESADE), junto a Hannah Fakir , portavoz del Sindicato de Inquilinas de Madrid. Escuchar audio",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "ed474ff35862d507ef1a38f415b0d0b23fb1d824",
+        "summary": "Los altos precios del alquiler y de la compra, la dificultad para acceder a un hogar y la presión de los grandes fondos de inversión han convertido a la vivienda en una de las principales preocupaciones actuales. Pero las raíces del problema hay que buscarlas en décadas de políticas, transformaciones económicas y cambios sociales. Tras la Guerra Civil, el franquismo impulsó un modelo que aspiraba a transformar España en un país de propietarios. Detrás había un proyecto ideológico: utilizar el hogar como instrumento de estabilidad social. Con las ayudas públicas a los promotores y el boom de la construcción a partir de los años 60, la compra fue ganando terreno al alquiler. El crecimiento desordenado de los barrios periféricos tras el éxodo rural impulsó el movimiento vecinal y las primeras movilizaciones por el derecho a una vivienda digna. Con el fin de la dictadura, la liberalización del mercado y el crédito fácil alimentaron una burbuja cuyo estallido en 2008 cambió definitivamente el mercado inmobiliario en nuestro país. Este documental sonoro, con guion de Minerva Oso y realización de Alejandro Martínez del Hoyo , analiza el origen de la actual crisis con los economistas José Candela Ochotorena y Javier Moreno Zacarés , profesor de la Universidad de Durham. Intervienen también los sociólogos Javier Gil (CSIC) y Jorge Galindo (director del Centro de Políticas Económicas de ESADE), junto a Hannah Fakir , portavoz del Sindicato de Inquilinas de Madrid. Escuchar audio",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: C1",
+          "Outside preferred window"
+        ],
+        "periods": [
+          "General"
+        ],
+        "themes": [
+          "Economía",
+          "Sociedad"
+        ],
+        "history_terms": [
+          {
+            "text": "mercado",
+            "aliases": [
+              "mercado",
+              "mercados"
+            ],
+            "level": "A1",
+            "meaning": "un lugar donde se compra y vende",
+            "meaning_fr": "marché",
+            "period": "General",
+            "theme": "Economía",
+            "example": "El mercado abría al amanecer.",
+            "tags": [
+              "economía"
+            ]
+          },
+          {
+            "text": "año",
+            "aliases": [
+              "año",
+              "años"
+            ],
+            "level": "A1",
+            "meaning": "un período de doce meses",
+            "meaning_fr": "année",
+            "period": "General",
+            "theme": "Sociedad",
+            "example": "El tratado duró solo un año.",
+            "tags": [
+              "tiempo"
+            ]
+          }
+        ],
+        "alt_text": "Documentos RNE - La vivienda en España: del 'boom' a la burbuja - 14/12/26 — RNE Documentos RNE",
+        "duration_formatted": "57:21",
+        "source_url": "https://www.rtve.es/api/programas/1938/audios.rss",
+        "reading_time_min": 0
+      }
+    }
+  },
+  "phrase": {
+    "date": "2026-12-14",
+    "level": "B2",
+    "word": {
+      "text": "civilización",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/θiβiliθaˈθjon/",
+      "meaning": "una sociedad humana avanzada",
+      "meaning_fr": "civilisation",
+      "example": "La civilización dejó grandes monumentos.",
+      "anki_answer": "civilización",
+      "tags": [
+        "cultura"
+      ],
+      "key": "e3ce2f30d94360e63d3325589ab2790a1250b197",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "cerrar un acuerdo",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "finalizar un convenio",
+      "meaning_fr": "conclure un accord",
+      "example": "Cerraron un acuerdo comercial.",
+      "anki_answer": "cerrar un acuerdo",
+      "tags": [
+        "acuerdos"
+      ],
+      "key": "06675cc17ce02a88c50912c06e2e78d5c6e94b0c",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "civilización",
+      "aliases": [
+        "civilización",
+        "civilizaciones"
+      ],
+      "level": "B2",
+      "meaning": "una sociedad humana avanzada",
+      "meaning_fr": "civilisation",
+      "period": "Antigüedad",
+      "theme": "Cultura",
+      "example": "La civilización dejó grandes monumentos.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "5286c476c737af93cf9b017f1c116af98eda1482",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "1cce6c9790fc89feff3218ee3f4a94cdc02543f8",
+      "kind": "word",
+      "level": "A1",
+      "text": "caminar",
+      "meaning": "moverse a pie",
+      "meaning_fr": "marcher",
+      "example": "Caminamos hasta la estación.",
+      "phonetic": "/kamiˈnaɾ/",
+      "anki_answer": "caminar",
+      "tags": [
+        "movimiento"
+      ]
+    },
+    {
+      "key": "fa8060ae7ad129a497e0ae82916b7e5fbceb635e",
+      "kind": "expression",
+      "level": "A1",
+      "text": "un montón de",
+      "meaning": "una gran cantidad de algo",
+      "meaning_fr": "beaucoup de",
+      "example": "Hay un montón de libros aquí.",
+      "phonetic": "",
+      "anki_answer": "un montón de",
+      "tags": [
+        "cantidad"
+      ]
+    },
+    {
+      "key": "a2cc2344bef900db755643dced347ebd9dabb123",
+      "kind": "history",
+      "level": "A1",
+      "text": "espada",
+      "meaning": "un arma con hoja larga",
+      "meaning_fr": "épée",
+      "example": "La espada colgaba en la pared.",
+      "phonetic": "",
+      "anki_answer": "épée",
+      "tags": [
+        "armas"
+      ]
+    },
+    {
+      "key": "f95821e1707f3f5cc70290b4e9dcf3686e0f320e",
+      "kind": "word",
+      "level": "A2",
+      "text": "pesado",
+      "meaning": "que pesa mucho",
+      "meaning_fr": "lourd",
+      "example": "Esta caja es demasiado pesada.",
+      "phonetic": "/peˈsaðo/",
+      "anki_answer": "pesado",
+      "tags": [
+        "peso"
+      ]
+    },
+    {
+      "key": "d86e0a625692c7f09db0571700f39cb1ffde17b2",
+      "kind": "expression",
+      "level": "A2",
+      "text": "interesarse por",
+      "meaning": "querer saber sobre algo",
+      "meaning_fr": "s'intéresser à",
+      "example": "Me intereso por la historia.",
+      "phonetic": "",
+      "anki_answer": "interesarse por",
+      "tags": [
+        "intereses"
+      ]
+    },
+    {
+      "key": "4204ed4ec3e181f73f9b5beb0f55b52294ee822f",
+      "kind": "history",
+      "level": "A2",
+      "text": "alcalde",
+      "meaning": "la autoridad principal de un municipio",
+      "meaning_fr": "maire",
+      "example": "El alcalde abrió el mercado.",
+      "phonetic": "",
+      "anki_answer": "maire",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "74165018824fa684a17e7a297f1adf331318ca81",
+      "kind": "word",
+      "level": "B1",
+      "text": "vecino",
+      "meaning": "una persona que vive cerca",
+      "meaning_fr": "voisin",
+      "example": "Mi vecino tiene un jardín pequeño.",
+      "phonetic": "/beˈθino/",
+      "anki_answer": "vecino",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "ea86fd6ad303fef94325c8f096c4926d112ea094",
+      "kind": "expression",
+      "level": "B1",
+      "text": "hacer frente a",
+      "meaning": "afrontar una dificultad",
+      "meaning_fr": "faire face à",
+      "example": "Hicieron frente a la sequía.",
+      "phonetic": "",
+      "anki_answer": "hacer frente a",
+      "tags": [
+        "problemas"
+      ]
+    },
+    {
+      "key": "8fa999f03c017151f01cf7b5f5fe5a793d0835c7",
+      "kind": "history",
+      "level": "B1",
+      "text": "colonia",
+      "meaning": "un territorio controlado por otro país",
+      "meaning_fr": "colonie",
+      "example": "La colonia exportaba azúcar.",
+      "phonetic": "",
+      "anki_answer": "colonie",
+      "tags": [
+        "imperio"
+      ]
+    },
+    {
+      "key": "e3ce2f30d94360e63d3325589ab2790a1250b197",
+      "kind": "word",
+      "level": "B2",
+      "text": "civilización",
+      "meaning": "una sociedad humana avanzada",
+      "meaning_fr": "civilisation",
+      "example": "La civilización dejó grandes monumentos.",
+      "phonetic": "/θiβiliθaˈθjon/",
+      "anki_answer": "civilización",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "06675cc17ce02a88c50912c06e2e78d5c6e94b0c",
+      "kind": "expression",
+      "level": "B2",
+      "text": "cerrar un acuerdo",
+      "meaning": "finalizar un convenio",
+      "meaning_fr": "conclure un accord",
+      "example": "Cerraron un acuerdo comercial.",
+      "phonetic": "",
+      "anki_answer": "cerrar un acuerdo",
+      "tags": [
+        "acuerdos"
+      ]
+    },
+    {
+      "key": "5286c476c737af93cf9b017f1c116af98eda1482",
+      "kind": "history",
+      "level": "B2",
+      "text": "civilización",
+      "meaning": "una sociedad humana avanzada",
+      "meaning_fr": "civilisation",
+      "example": "La civilización dejó grandes monumentos.",
+      "phonetic": "",
+      "anki_answer": "civilisation",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "69b257262be083bfa7111aa9e0a29684e4b5cf04",
+      "kind": "word",
+      "level": "C1",
+      "text": "vasallo",
+      "meaning": "un poseedor de tierras que debe servicio a un señor",
+      "meaning_fr": "vassal",
+      "example": "Cada vasallo debía servicio militar.",
+      "phonetic": "/baˈsaʝo/",
+      "anki_answer": "vasallo",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "975de09ea116cd5a333b7e6df82175a60b13884d",
+      "kind": "expression",
+      "level": "C1",
+      "text": "contextualizar un documento",
+      "meaning": "situar un texto en su contexto",
+      "meaning_fr": "contextualiser un document",
+      "example": "Contextualizaron el documento antes de citarlo.",
+      "phonetic": "",
+      "anki_answer": "contextualizar un documento",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "66c84be226754dbb82f024a8b94913fec89ad426",
+      "kind": "history",
+      "level": "C1",
+      "text": "diplomacia",
+      "meaning": "la gestión de relaciones entre Estados",
+      "meaning_fr": "diplomatie",
+      "example": "La diplomacia evitó un nuevo conflicto.",
+      "phonetic": "",
+      "anki_answer": "diplomatie",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "5a3785b84713b98a75e990e5014ee69cf2962f40",
+      "kind": "word",
+      "level": "C2",
+      "text": "causalidad",
+      "meaning": "la relación entre una causa y su efecto",
+      "meaning_fr": "causalité",
+      "example": "Los historiadores debatieron la causalidad de la crisis.",
+      "phonetic": "/kausaˈliðað/",
+      "anki_answer": "causalidad",
+      "tags": [
+        "ciencia"
+      ]
+    },
+    {
+      "key": "1c4a411f97b8123bb31aef1b7be8c2c52dd58ca0",
+      "kind": "expression",
+      "level": "C2",
+      "text": "reconstruir la trama",
+      "meaning": "recrear la secuencia de hechos",
+      "meaning_fr": "reconstituer l'intrigue",
+      "example": "Reconstruyeron la trama diplomática.",
+      "phonetic": "",
+      "anki_answer": "reconstruir la trama",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "92299f8f11b810d361dc928f62bc61dacb40a942",
+      "kind": "history",
+      "level": "C2",
+      "text": "diacronía",
+      "meaning": "el estudio de un fenómeno a lo largo del tiempo",
+      "meaning_fr": "diachronie",
+      "example": "La diacronía mostró cambios en la lengua.",
+      "phonetic": "",
+      "anki_answer": "diachronie",
+      "tags": [
+        "ciencia"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “caminar”?",
+      "options": [
+        "causalité",
+        "civilisation",
+        "lourd",
+        "marcher"
+      ],
+      "answer": "marcher",
+      "item_key": "1cce6c9790fc89feff3218ee3f4a94cdc02543f8"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: un ____ de",
+      "options": [
+        "acuerdo",
+        "cerrar",
+        "contextualizar",
+        "documento"
+      ],
+      "answer": "montón",
+      "item_key": "fa8060ae7ad129a497e0ae82916b7e5fbceb635e"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “espada”?",
+      "options": [
+        "Antigüedad",
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Edad Media",
+      "item_key": "a2cc2344bef900db755643dced347ebd9dabb123"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “pesado”?",
+      "options": [
+        "causalité",
+        "civilisation",
+        "lourd",
+        "marcher"
+      ],
+      "answer": "lourd",
+      "item_key": "f95821e1707f3f5cc70290b4e9dcf3686e0f320e"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: ____ por",
+      "options": [
+        "acuerdo",
+        "cerrar",
+        "contextualizar",
+        "documento"
+      ],
+      "answer": "interesarse",
+      "item_key": "d86e0a625692c7f09db0571700f39cb1ffde17b2"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “alcalde”?",
+      "options": [
+        "Antigüedad",
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Edad Media",
+      "item_key": "4204ed4ec3e181f73f9b5beb0f55b52294ee822f"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “vecino”?",
+      "options": [
+        "causalité",
+        "civilisation",
+        "lourd",
+        "marcher"
+      ],
+      "answer": "voisin",
+      "item_key": "74165018824fa684a17e7a297f1adf331318ca81"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: hacer ____ a",
+      "options": [
+        "acuerdo",
+        "cerrar",
+        "contextualizar",
+        "documento"
+      ],
+      "answer": "frente",
+      "item_key": "ea86fd6ad303fef94325c8f096c4926d112ea094"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “colonia”?",
+      "options": [
+        "Antigüedad",
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "8fa999f03c017151f01cf7b5f5fe5a793d0835c7"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “civilización”?",
+      "options": [
+        "causalité",
+        "civilisation",
+        "lourd",
+        "marcher"
+      ],
+      "answer": "civilisation",
+      "item_key": "e3ce2f30d94360e63d3325589ab2790a1250b197"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: cerrar un ____",
+      "options": [
+        "acuerdo",
+        "cerrar",
+        "contextualizar",
+        "documento"
+      ],
+      "answer": "acuerdo",
+      "item_key": "06675cc17ce02a88c50912c06e2e78d5c6e94b0c"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “civilización”?",
+      "options": [
+        "Antigüedad",
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Antigüedad",
+      "item_key": "5286c476c737af93cf9b017f1c116af98eda1482"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “vasallo”?",
+      "options": [
+        "causalité",
+        "civilisation",
+        "lourd",
+        "marcher"
+      ],
+      "answer": "vassal",
+      "item_key": "69b257262be083bfa7111aa9e0a29684e4b5cf04"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ un documento",
+      "options": [
+        "acuerdo",
+        "cerrar",
+        "contextualizar",
+        "documento"
+      ],
+      "answer": "contextualizar",
+      "item_key": "975de09ea116cd5a333b7e6df82175a60b13884d"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “diplomacia”?",
+      "options": [
+        "Antigüedad",
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "66c84be226754dbb82f024a8b94913fec89ad426"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “causalidad”?",
+      "options": [
+        "causalité",
+        "civilisation",
+        "lourd",
+        "marcher"
+      ],
+      "answer": "causalité",
+      "item_key": "5a3785b84713b98a75e990e5014ee69cf2962f40"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: ____ la trama",
+      "options": [
+        "acuerdo",
+        "cerrar",
+        "contextualizar",
+        "documento"
+      ],
+      "answer": "reconstruir",
+      "item_key": "1c4a411f97b8123bb31aef1b7be8c2c52dd58ca0"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “diacronía”?",
+      "options": [
+        "Antigüedad",
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "92299f8f11b810d361dc928f62bc61dacb40a942"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 4,
+    "total": 6,
+    "origins": {
+      "fresh": 3,
+      "adjacent": 1
+    },
+    "source_count": 4,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [
+      "General"
+    ],
+    "history_themes": [
+      "Economía",
+      "Sociedad"
+    ],
+    "search_path": "./data/es/search/2026-12-14.json"
+  }
+}

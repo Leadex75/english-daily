@@ -1,0 +1,1008 @@
+{
+  "date": "2026-12-14",
+  "lang": "en",
+  "level": "B1",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 21,
+        "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+        "source": "BBC News - World",
+        "source_id": "bbc_news_world",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T15:03:43",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 387,
+        "duration_sec": null,
+        "body_text": "At least 61 people have died and more than 100 others injured after a magnitude 5.8 earthquake struck the mountainous province of Gansu in China's north-west, state media report. The quake hit Huining county in Baiyin city at 05:13 local time on Monday (21:13 GMT on Sunday) at a depth of 10km.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "3f8cc790e5bd0454eb63037c790de07eaadbd354",
+        "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "China earthquake kills 61 as rescuers search for survivors in freezing weather — BBC News - World",
+        "duration_formatted": "",
+        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "reading_time_min": 2
+      },
+      "audio": {
+        "id": 5,
+        "title": "2pm ET, December 14 | The latest headlines from NPR",
+        "source": "NPR News Now",
+        "source_id": "npr_news_now",
+        "category": "news",
+        "url": "",
+        "published_at": "2026-12-14T19:09:32",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 23,
+        "duration_sec": 280,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/7d140eab-ad2e-475e-8c5d-d281414813fb/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_0962957cd7b40e3b79acc0e1fb480ee8_4802802.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=7d140eab-ad2e-475e-8c5d-d281414813fb&feed=O9WlY7a5&t=podcast&e=nx-s1-20261214-1400-long&p=500005&d=280&size=4586728&hash_redirect=1&x-total-bytes=4802802&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_347__cfd8ecd5b0ae720f0cd81e27eb9f0e7efd619818",
+        "description": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "2a236e34691aefe482e18b01108fcf538be3f3d1",
+        "summary": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "2pm ET, December 14 | The latest headlines from NPR — NPR News Now",
+        "duration_formatted": "4:40",
+        "source_url": "https://feeds.npr.org/500005/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": {
+        "id": 46,
+        "title": "Rob Reiner’s son Jake says parents did not argue with his brother Nick before their killing",
+        "source": "The Guardian - Culture",
+        "source_id": "guardian_culture",
+        "category": "culture",
+        "url": "https://www.theguardian.com/film/2026/dec/14/rob-reiner-son-jake-nick-conan-obrien",
+        "published_at": "2026-12-14T12:25:52",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B1",
+        "word_count": 356,
+        "duration_sec": null,
+        "body_text": "On the first anniversary of the deaths of Rob Reiner and Michele Singer Reiner, their son Jake has said, contrary to initial reports, there was no argument between them and his younger brother Nick, who is set to go on trial for their murder in 2027.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "d382f8ff6b6d6ebd9dfd2ae3f44e7061d8bfbfa0",
+        "summary": "On first anniversary of parents’ death, Jake says reported argument at Conan O’Brien’s party ‘didn’t happen’ On the first anniversary of the deaths of Rob Reiner and Michele Singer Reiner, their son Jake has said, contrary to initial reports , there was no argument between them and his younger brother Nick, who is set to go on trial for their murder in 2027. In an interview with NBC , Reiner said, referring to the day his parents’ bodies were discovered: “The first day of my new life happened on December 14th, 2025.” Reiner and Singer Reiner had attended a Christmas party with Nick Reiner at Conan O’Brien’s house on the evening of 13 December, where it was suggested Nick’s “erratic” behaviour had resulted in a “heated argument” between him and his father.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Rob Reiner’s son Jake says parents did not argue with his brother Nick before their killing — The Guardian - Culture",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/culture/rss",
+        "reading_time_min": 2
+      },
+      "audio": {
+        "id": 15,
+        "title": "What's wrong with the carbon cycle?",
+        "source": "NPR Short Wave",
+        "source_id": "npr_short_wave",
+        "category": "culture",
+        "url": "https://www.npr.org/2026/12/14/nx-s1-6050979/carbon-earth-climate-change-fossil-fuel",
+        "published_at": "2026-12-14T08:00:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 101,
+        "duration_sec": 800,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/0a4dcc0b-70c2-4d58-886e-eddd658a79e4/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_fb1b59331b8d4d267a84d3f6de62dea3_14815847.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=0a4dcc0b-70c2-4d58-886e-eddd658a79e4&feed=F0qJcgXZ&t=podcast&e=nx-s1-6050979&p=510351&d=800&size=12805059&hash_redirect=1&x-total-bytes=14815847&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_347__9b2d6c160b23c40d8f715338d12630fe5e20ce22",
+        "description": "Carbon is all around us – in the ground below us, the trees above us, and the air we breathe. But where does it go? In this episode, taped during Short Wave’s live event with Carnegie Science, biogeochemist Emily Zakem introduces us to the carbon cycle and its delicate balance on Earth. Plus, how we humans have been disrupting it, and what we could do to fix that. If you liked this episode, check out the first episode of our series with Carnegie Science, on the origin of carbon . Interested in more earth and environmental science? Email us at shortwave@npr.org .",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "41ec21cfcf386e8e79504abcdb73f1303074b3e2",
+        "summary": "Carbon is all around us – in the ground below us, the trees above us, and the air we breathe. But where does it go? In this episode, taped during Short Wave’s live event with Carnegie Science, biogeochemist Emily Zakem introduces us to the carbon cycle and its delicate balance on Earth. Plus, how we humans have been disrupting it, and what we could do to fix that. If you liked this episode, check out the first episode of our series with Carnegie Science, on the origin of carbon . Interested in more earth and environmental science? Email us at shortwave@npr.org .",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "What's wrong with the carbon cycle? — NPR Short Wave",
+        "duration_formatted": "13:20",
+        "source_url": "https://feeds.npr.org/510351/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": {
+        "id": 65,
+        "title": "On this day: 14 December",
+        "source": "Wikipedia On this day",
+        "source_id": "wikipedia_onthisday",
+        "category": "history",
+        "url": "https://en.wikipedia.org/wiki/December_14",
+        "published_at": "2026-12-14T00:00:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 101,
+        "duration_sec": null,
+        "body_text": "2025 — At least 16 people are killed, including one gunman, and 43 injured in a mass shooting during a Hanukkah celebration at Bondi Beach in the deadliest terror incident in Australia.\n\n2020 — A total solar eclipse is visible from parts of the South Pacific Ocean, southern South America, and the South Atlantic Ocean.\n\n2017 — The Walt Disney Company announces that it would acquire 21st Century Fox, including the 20th Century Fox movie studio, for $52.4 billion.\n\n2013 — A reported coup attempt in South Sudan leads to continued fighting and hundreds of casualties.\n\n2012 — Sandy Hook Elementary School shooting: Twenty-eight people, including the gunman, are killed in Sandy Hook, Connecticut.",
+        "audio_url": null,
+        "description": null,
+        "license": "cc_by_sa",
+        "attribution": "Wikipedia, CC BY-SA 4.0",
+        "truncated": false,
+        "guid_hash": "caa70841f632d7407f15c07c869097760f4a927f",
+        "summary": "2025 — At least 16 people are killed, including one gunman, and 43 injured in a mass shooting during a Hanukkah celebration at Bondi Beach in the deadliest terror incident in Australia.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [
+          "General"
+        ],
+        "themes": [
+          "Society"
+        ],
+        "history_terms": [
+          {
+            "text": "century",
+            "aliases": [
+              "century",
+              "centuries"
+            ],
+            "level": "A2",
+            "meaning": "a period of one hundred years",
+            "meaning_fr": "siècle",
+            "period": "General",
+            "theme": "Society",
+            "example": "This bridge is from the nineteenth century.",
+            "tags": [
+              "time"
+            ]
+          }
+        ],
+        "alt_text": "On this day: 14 December — Wikipedia On this day",
+        "duration_formatted": "",
+        "source_url": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/events/MM/DD",
+        "reading_time_min": 1
+      },
+      "audio": {
+        "id": 61,
+        "title": "Drunk parsons and rowdy revellers: a short history of Christmas carols",
+        "source": "HistoryExtra podcast",
+        "source_id": "historyextra",
+        "category": "history",
+        "url": "",
+        "published_at": "2026-12-14T00:00:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 227,
+        "duration_sec": 1502,
+        "body_text": null,
+        "audio_url": "https://dcs-cached.megaphone.fm/NSR9863900939.mp3?key=66aa162ffd11cd18505c30b3817d9850&request_event_id=c6c5373c-8e4c-4d43-8ae9-0b1a594abe4a&session_id=c6c5373c-8e4c-4d43-8ae9-0b1a594abe4a&timetoken=1797292801_F0F7C052E0CCD27255D6A9BD4C6C2AEF",
+        "description": "For many, carols are an essential part of the festive season. However, in the early 19th century, a small group of music fans feared these tunes might disappear forever - and set about trying to save them. As John Potter explains to Lauren Good in this episode, carols were once more commonly heard in fields than churches, were often a raucous all-night affair, and didn't even have to have festive lyrics. ----- GO BEYOND THE PODCAST Don't miss John's previous episode with us, charting the evolution of songs and songwriting over the past thousand years, covering medieval troubadours, English folk music and more: https://bit.ly/4f0J6ha ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "38d72a28195fc78e57276657a0e2b1ddfb38089c",
+        "summary": "For many, carols are an essential part of the festive season. However, in the early 19th century, a small group of music fans feared these tunes might disappear forever - and set about trying to save them. As John Potter explains to Lauren Good in this episode, carols were once more commonly heard in fields than churches, were often a raucous all-night affair, and didn't even have to have festive lyrics. ----- GO BEYOND THE PODCAST Don't miss John's previous episode with us, charting the evolution of songs and songwriting over the past thousand years, covering medieval troubadours, English folk music and more: https://bit.ly/4f0J6ha ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [
+          "General",
+          "Middle Ages"
+        ],
+        "themes": [
+          "Culture",
+          "Society",
+          "Economy"
+        ],
+        "history_terms": [
+          {
+            "text": "story",
+            "aliases": [
+              "story",
+              "tales"
+            ],
+            "level": "A1",
+            "meaning": "an account of past events",
+            "meaning_fr": "histoire, récit",
+            "period": "General",
+            "theme": "Culture",
+            "example": "She told us a story about the past.",
+            "tags": [
+              "culture"
+            ]
+          },
+          {
+            "text": "century",
+            "aliases": [
+              "century",
+              "centuries"
+            ],
+            "level": "A2",
+            "meaning": "a period of one hundred years",
+            "meaning_fr": "siècle",
+            "period": "General",
+            "theme": "Society",
+            "example": "This bridge is from the nineteenth century.",
+            "tags": [
+              "time"
+            ]
+          },
+          {
+            "text": "home",
+            "aliases": [
+              "home",
+              "homes"
+            ],
+            "level": "A1",
+            "meaning": "the place where a person lives",
+            "meaning_fr": "foyer",
+            "period": "General",
+            "theme": "Society",
+            "example": "Families returned home after the war.",
+            "tags": [
+              "daily"
+            ]
+          },
+          {
+            "text": "field",
+            "aliases": [
+              "field",
+              "fields"
+            ],
+            "level": "A1",
+            "meaning": "an open area of land",
+            "meaning_fr": "champ",
+            "period": "General",
+            "theme": "Economy",
+            "example": "The farmers worked in the field.",
+            "tags": [
+              "nature"
+            ]
+          },
+          {
+            "text": "year",
+            "aliases": [
+              "year",
+              "years"
+            ],
+            "level": "A1",
+            "meaning": "a period of twelve months",
+            "meaning_fr": "année",
+            "period": "General",
+            "theme": "Society",
+            "example": "The treaty lasted only one year.",
+            "tags": [
+              "time"
+            ]
+          },
+          {
+            "text": "medieval",
+            "aliases": [
+              "medieval",
+              "mediaeval"
+            ],
+            "level": "B1",
+            "meaning": "relating to the Middle Ages",
+            "meaning_fr": "médiéval",
+            "period": "Middle Ages",
+            "theme": "Culture",
+            "example": "The museum has medieval armour.",
+            "tags": [
+              "time"
+            ]
+          }
+        ],
+        "alt_text": "Drunk parsons and rowdy revellers: a short history of Christmas carols — HistoryExtra podcast",
+        "duration_formatted": "25:02",
+        "source_url": "https://feeds.megaphone.fm/GLT5697813216",
+        "reading_time_min": 0
+      }
+    }
+  },
+  "phrase": {
+    "date": "2026-12-14",
+    "level": "B1",
+    "word": {
+      "text": "reduce",
+      "level": "B1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/rɪˈduːs/",
+      "meaning": "make something smaller",
+      "meaning_fr": "réduire",
+      "example": "We must reduce waste.",
+      "anki_answer": "réduire",
+      "tags": [
+        "quantity"
+      ],
+      "key": "1f64c0f04a3496dfbfbd6caf5a048a9a5103c82f",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ɹɪˈdjuːs/",
+        "definitions": [
+          "To bring down the size, quantity, quality, value or intensity of something; to diminish, to lower.",
+          "To lose weight.",
+          "To bring to an inferior rank; to degrade, to demote.",
+          "To humble; to conquer; to subdue; to capture."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/reduce-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> To bring down the size, quantity, quality, value or intensity of something; to <a rel=\"mw:WikiLink\" href=\"/wiki/diminish\" title=\"diminish\">diminish</a>, to <a rel=\"mw:WikiLink\" href=\"/wiki/lower\" title=\"lower\">lower</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt29\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/lose\" title=\"lose\">lose</a> weight.",
+          "<span class=\"usage-label-sense\" about=\"#mwt30\" typeof=\"mw:Transclusion\"></span> To bring to an inferior rank; to <a rel=\"mw:WikiLink\" href=\"/wiki/degrade\" title=\"degrade\">degrade</a>, to <a rel=\"mw:WikiLink\" href=\"/wiki/demote\" title=\"demote\">demote</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt38\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/humble\" title=\"humble\">humble</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/conquer\" title=\"conquer\">conquer</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/subdue\" title=\"subdue\">subdue</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/capture\" title=\"capture\">capture</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "keep in touch",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "continue to communicate",
+      "meaning_fr": "garder le contact",
+      "example": "We keep in touch by email.",
+      "anki_answer": "garder contact",
+      "tags": [
+        "social"
+      ],
+      "key": "598aede1e2ce418da1be149c6edf82b67944ce44",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> In <a rel=\"mw:WikiLink\" href=\"/wiki/contact\" title=\"contact\">contact</a>, or in <a rel=\"mw:WikiLink\" href=\"/wiki/communication\" title=\"communication\">communication</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> outside the playing area or touching the <a rel=\"mw:WikiLink\" href=\"/wiki/touchline\" title=\"touchline\">touchlines</a> of the playing area."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "colony",
+      "aliases": [
+        "colony",
+        "settlement"
+      ],
+      "level": "B1",
+      "meaning": "a land controlled by another country",
+      "meaning_fr": "colonie",
+      "period": "19th century",
+      "theme": "Empire",
+      "example": "The colony became independent in 1960.",
+      "tags": [
+        "politics"
+      ],
+      "key": "a6c327805a4a0c4a77ecc5b78d72c9d125c1f715",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "4370339a3c1248b1f4475e97732ad4036f8acf39",
+      "kind": "word",
+      "level": "A1",
+      "text": "chair",
+      "meaning": "a seat for one person",
+      "meaning_fr": "chaise",
+      "example": "Please take a chair.",
+      "phonetic": "/tʃeər/",
+      "anki_answer": "chaise",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "13b85a24fea480fc61eede4ab4e4c87f6d11c4f3",
+      "kind": "expression",
+      "level": "A1",
+      "text": "no problem",
+      "meaning": "it is not a problem",
+      "meaning_fr": "pas de problème",
+      "example": "Thanks! No problem.",
+      "phonetic": "",
+      "anki_answer": "pas problème",
+      "tags": [
+        "polite"
+      ]
+    },
+    {
+      "key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a",
+      "kind": "history",
+      "level": "A1",
+      "text": "horse",
+      "meaning": "a large animal used for riding and transport",
+      "meaning_fr": "cheval",
+      "example": "The knight rode a horse into battle.",
+      "phonetic": "",
+      "anki_answer": "cheval",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "key": "f45e94b23e0528c793b6259e689546b5785238bf",
+      "kind": "word",
+      "level": "A2",
+      "text": "kitchen",
+      "meaning": "the room where food is prepared",
+      "meaning_fr": "cuisine",
+      "example": "She is cooking in the kitchen.",
+      "phonetic": "/ˈkɪtʃɪn/",
+      "anki_answer": "cuisine",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "ee517825b5be98b18d6547c253913b9112ba6590",
+      "kind": "expression",
+      "level": "A2",
+      "text": "make friends",
+      "meaning": "become friends with people",
+      "meaning_fr": "se lier d'amitié",
+      "example": "He made friends at his new school.",
+      "phonetic": "",
+      "anki_answer": "amitié",
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "key": "b06b660f24007d3c4fa00d6e881fdcf4fc4c8ee1",
+      "kind": "history",
+      "level": "A2",
+      "text": "captain",
+      "meaning": "an officer who leads a group",
+      "meaning_fr": "capitaine",
+      "example": "The captain commanded the ship.",
+      "phonetic": "",
+      "anki_answer": "capitaine",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "1f64c0f04a3496dfbfbd6caf5a048a9a5103c82f",
+      "kind": "word",
+      "level": "B1",
+      "text": "reduce",
+      "meaning": "make something smaller",
+      "meaning_fr": "réduire",
+      "example": "We must reduce waste.",
+      "phonetic": "/rɪˈduːs/",
+      "anki_answer": "réduire",
+      "tags": [
+        "quantity"
+      ]
+    },
+    {
+      "key": "598aede1e2ce418da1be149c6edf82b67944ce44",
+      "kind": "expression",
+      "level": "B1",
+      "text": "keep in touch",
+      "meaning": "continue to communicate",
+      "meaning_fr": "garder le contact",
+      "example": "We keep in touch by email.",
+      "phonetic": "",
+      "anki_answer": "garder contact",
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "key": "a6c327805a4a0c4a77ecc5b78d72c9d125c1f715",
+      "kind": "history",
+      "level": "B1",
+      "text": "colony",
+      "meaning": "a land controlled by another country",
+      "meaning_fr": "colonie",
+      "example": "The colony became independent in 1960.",
+      "phonetic": "",
+      "anki_answer": "colonie",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "9c6f7b1fad49012a89905b1b1c82b392095ce6dd",
+      "kind": "word",
+      "level": "B2",
+      "text": "efficient",
+      "meaning": "working well without waste",
+      "meaning_fr": "efficace",
+      "example": "The new system is more efficient.",
+      "phonetic": "/ɪˈfɪʃnt/",
+      "anki_answer": "efficace",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "e64d0228817624c9b7e6199e8d7a9a31d1a27148",
+      "kind": "expression",
+      "level": "B2",
+      "text": "miss the boat",
+      "meaning": "lose an opportunity",
+      "meaning_fr": "rater le coche",
+      "example": "Book early or you will miss the boat.",
+      "phonetic": "",
+      "anki_answer": "rater occasion",
+      "tags": [
+        "opportunity"
+      ]
+    },
+    {
+      "key": "afb9d9d408755936927a09c7e58fc59ee6de4e91",
+      "kind": "history",
+      "level": "B2",
+      "text": "colonialism",
+      "meaning": "a system in which a powerful country controls other territories",
+      "meaning_fr": "colonialisme",
+      "example": "Colonialism transformed the African map.",
+      "phonetic": "",
+      "anki_answer": "colonialisme",
+      "tags": [
+        "empire"
+      ]
+    },
+    {
+      "key": "7e12c3ab787b6733bd382cb1585930c46778984c",
+      "kind": "word",
+      "level": "C1",
+      "text": "undermine",
+      "meaning": "weaken something gradually",
+      "meaning_fr": "saper, miner",
+      "example": "Corruption undermines trust.",
+      "phonetic": "/ˌʌndərˈmaɪn/",
+      "anki_answer": "saper",
+      "tags": [
+        "weakening"
+      ]
+    },
+    {
+      "key": "50a8188bc548b0070abee013febabdeaaccd07af",
+      "kind": "expression",
+      "level": "C1",
+      "text": "fall on deaf ears",
+      "meaning": "be ignored by listeners",
+      "meaning_fr": "tomber dans l'oreille d'un sourd",
+      "example": "His warnings fell on deaf ears.",
+      "phonetic": "",
+      "anki_answer": "oreille sourd",
+      "tags": [
+        "listening"
+      ]
+    },
+    {
+      "key": "9e044e374b3bdceb18ded6222e3e5c7bd30f16f7",
+      "kind": "history",
+      "level": "C1",
+      "text": "chronology",
+      "meaning": "the arrangement of events in time order",
+      "meaning_fr": "chronologie",
+      "example": "The chronology was based on inscriptions.",
+      "phonetic": "",
+      "anki_answer": "chronologie",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "618ee0302adeed989252da900e51c393e4f72536",
+      "kind": "word",
+      "level": "C2",
+      "text": "exculpate",
+      "meaning": "show that someone is not guilty",
+      "meaning_fr": "disculper",
+      "example": "The evidence exculpated the driver.",
+      "phonetic": "/ˈekskʌlpeɪt/",
+      "anki_answer": "disculper",
+      "tags": [
+        "justice"
+      ]
+    },
+    {
+      "key": "9e153b88dd7cc91f5e1c9081792bcbde6aa426a3",
+      "kind": "expression",
+      "level": "C2",
+      "text": "take the wind out of someone's sails",
+      "meaning": "suddenly destroy someone's confidence",
+      "meaning_fr": "couper l'élan de quelqu'un",
+      "example": "His criticism took the wind out of her sails.",
+      "phonetic": "",
+      "anki_answer": "couper élan",
+      "tags": [
+        "confidence"
+      ]
+    },
+    {
+      "key": "85f920914f0ef5f5e98fc03f8a9ba72a85f5855e",
+      "kind": "history",
+      "level": "C2",
+      "text": "determinism",
+      "meaning": "the belief that events are fixed by prior causes",
+      "meaning_fr": "déterminisme",
+      "example": "Economic determinism shaped his theory.",
+      "phonetic": "",
+      "anki_answer": "déterminisme",
+      "tags": [
+        "science"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “chair” mean?",
+      "options": [
+        "chaise",
+        "cuisine",
+        "disculper",
+        "efficace"
+      ],
+      "answer": "chaise",
+      "item_key": "4370339a3c1248b1f4475e97732ad4036f8acf39"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: no ____",
+      "options": [
+        "boat",
+        "deaf",
+        "ears",
+        "fall"
+      ],
+      "answer": "problem",
+      "item_key": "13b85a24fea480fc61eede4ab4e4c87f6d11c4f3"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “horse” belong to?",
+      "options": [
+        "19th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “kitchen” mean?",
+      "options": [
+        "chaise",
+        "cuisine",
+        "disculper",
+        "efficace"
+      ],
+      "answer": "cuisine",
+      "item_key": "f45e94b23e0528c793b6259e689546b5785238bf"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: make ____",
+      "options": [
+        "boat",
+        "deaf",
+        "ears",
+        "fall"
+      ],
+      "answer": "friends",
+      "item_key": "ee517825b5be98b18d6547c253913b9112ba6590"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “captain” belong to?",
+      "options": [
+        "19th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Early modern",
+      "item_key": "b06b660f24007d3c4fa00d6e881fdcf4fc4c8ee1"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “reduce” mean?",
+      "options": [
+        "chaise",
+        "cuisine",
+        "disculper",
+        "efficace"
+      ],
+      "answer": "réduire",
+      "item_key": "1f64c0f04a3496dfbfbd6caf5a048a9a5103c82f"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: keep in ____",
+      "options": [
+        "boat",
+        "deaf",
+        "ears",
+        "fall"
+      ],
+      "answer": "touch",
+      "item_key": "598aede1e2ce418da1be149c6edf82b67944ce44"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “colony” belong to?",
+      "options": [
+        "19th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "19th century",
+      "item_key": "a6c327805a4a0c4a77ecc5b78d72c9d125c1f715"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “efficient” mean?",
+      "options": [
+        "chaise",
+        "cuisine",
+        "disculper",
+        "efficace"
+      ],
+      "answer": "efficace",
+      "item_key": "9c6f7b1fad49012a89905b1b1c82b392095ce6dd"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: ____ the boat",
+      "options": [
+        "boat",
+        "deaf",
+        "ears",
+        "fall"
+      ],
+      "answer": "miss",
+      "item_key": "e64d0228817624c9b7e6199e8d7a9a31d1a27148"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “colonialism” belong to?",
+      "options": [
+        "19th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "19th century",
+      "item_key": "afb9d9d408755936927a09c7e58fc59ee6de4e91"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “undermine” mean?",
+      "options": [
+        "chaise",
+        "cuisine",
+        "disculper",
+        "efficace"
+      ],
+      "answer": "saper, miner",
+      "item_key": "7e12c3ab787b6733bd382cb1585930c46778984c"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: ____ on deaf ears",
+      "options": [
+        "boat",
+        "deaf",
+        "ears",
+        "fall"
+      ],
+      "answer": "fall",
+      "item_key": "50a8188bc548b0070abee013febabdeaaccd07af"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “chronology” belong to?",
+      "options": [
+        "19th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "9e044e374b3bdceb18ded6222e3e5c7bd30f16f7"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “exculpate” mean?",
+      "options": [
+        "chaise",
+        "cuisine",
+        "disculper",
+        "efficace"
+      ],
+      "answer": "disculper",
+      "item_key": "618ee0302adeed989252da900e51c393e4f72536"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: take the wind out of ____ sails",
+      "options": [
+        "boat",
+        "deaf",
+        "ears",
+        "fall"
+      ],
+      "answer": "someone's",
+      "item_key": "9e153b88dd7cc91f5e1c9081792bcbde6aa426a3"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “determinism” belong to?",
+      "options": [
+        "19th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "19th century",
+      "item_key": "85f920914f0ef5f5e98fc03f8a9ba72a85f5855e"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 6,
+    "total": 6,
+    "origins": {
+      "adjacent": 5,
+      "fresh": 1
+    },
+    "source_count": 6,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [
+      "General",
+      "Middle Ages"
+    ],
+    "history_themes": [
+      "Culture",
+      "Economy",
+      "Society"
+    ],
+    "search_path": "./data/en/search/2026-12-14.json"
+  }
+}

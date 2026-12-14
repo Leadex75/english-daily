@@ -1,0 +1,349 @@
+{
+  "A1": {
+    "date": "2026-12-14",
+    "level": "A1",
+    "word": {
+      "text": "caminar",
+      "level": "A1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/kamiˈnaɾ/",
+      "meaning": "moverse a pie",
+      "meaning_fr": "marcher",
+      "example": "Caminamos hasta la estación.",
+      "anki_answer": "caminar",
+      "tags": [
+        "movimiento"
+      ],
+      "key": "1cce6c9790fc89feff3218ee3f4a94cdc02543f8",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "un montón de",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "una gran cantidad de algo",
+      "meaning_fr": "beaucoup de",
+      "example": "Hay un montón de libros aquí.",
+      "anki_answer": "un montón de",
+      "tags": [
+        "cantidad"
+      ],
+      "key": "fa8060ae7ad129a497e0ae82916b7e5fbceb635e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "espada",
+      "aliases": [
+        "espada",
+        "espadas"
+      ],
+      "level": "A1",
+      "meaning": "un arma con hoja larga",
+      "meaning_fr": "épée",
+      "period": "Edad Media",
+      "theme": "Guerra",
+      "example": "La espada colgaba en la pared.",
+      "tags": [
+        "armas"
+      ],
+      "key": "a2cc2344bef900db755643dced347ebd9dabb123",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-14",
+    "level": "A2",
+    "word": {
+      "text": "pesado",
+      "level": "A2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/peˈsaðo/",
+      "meaning": "que pesa mucho",
+      "meaning_fr": "lourd",
+      "example": "Esta caja es demasiado pesada.",
+      "anki_answer": "pesado",
+      "tags": [
+        "peso"
+      ],
+      "key": "f95821e1707f3f5cc70290b4e9dcf3686e0f320e",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "interesarse por",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "querer saber sobre algo",
+      "meaning_fr": "s'intéresser à",
+      "example": "Me intereso por la historia.",
+      "anki_answer": "interesarse por",
+      "tags": [
+        "intereses"
+      ],
+      "key": "d86e0a625692c7f09db0571700f39cb1ffde17b2",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "alcalde",
+      "aliases": [
+        "alcalde",
+        "alcaldes"
+      ],
+      "level": "A2",
+      "meaning": "la autoridad principal de un municipio",
+      "meaning_fr": "maire",
+      "period": "Edad Media",
+      "theme": "Política",
+      "example": "El alcalde abrió el mercado.",
+      "tags": [
+        "política"
+      ],
+      "key": "4204ed4ec3e181f73f9b5beb0f55b52294ee822f",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-14",
+    "level": "B1",
+    "word": {
+      "text": "vecino",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/beˈθino/",
+      "meaning": "una persona que vive cerca",
+      "meaning_fr": "voisin",
+      "example": "Mi vecino tiene un jardín pequeño.",
+      "anki_answer": "vecino",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "74165018824fa684a17e7a297f1adf331318ca81",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "hacer frente a",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "afrontar una dificultad",
+      "meaning_fr": "faire face à",
+      "example": "Hicieron frente a la sequía.",
+      "anki_answer": "hacer frente a",
+      "tags": [
+        "problemas"
+      ],
+      "key": "ea86fd6ad303fef94325c8f096c4926d112ea094",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "colonia",
+      "aliases": [
+        "colonia",
+        "colonias"
+      ],
+      "level": "B1",
+      "meaning": "un territorio controlado por otro país",
+      "meaning_fr": "colonie",
+      "period": "Siglo XIX",
+      "theme": "Imperio",
+      "example": "La colonia exportaba azúcar.",
+      "tags": [
+        "imperio"
+      ],
+      "key": "8fa999f03c017151f01cf7b5f5fe5a793d0835c7",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-14",
+    "level": "B2",
+    "word": {
+      "text": "civilización",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/θiβiliθaˈθjon/",
+      "meaning": "una sociedad humana avanzada",
+      "meaning_fr": "civilisation",
+      "example": "La civilización dejó grandes monumentos.",
+      "anki_answer": "civilización",
+      "tags": [
+        "cultura"
+      ],
+      "key": "e3ce2f30d94360e63d3325589ab2790a1250b197",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "cerrar un acuerdo",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "finalizar un convenio",
+      "meaning_fr": "conclure un accord",
+      "example": "Cerraron un acuerdo comercial.",
+      "anki_answer": "cerrar un acuerdo",
+      "tags": [
+        "acuerdos"
+      ],
+      "key": "06675cc17ce02a88c50912c06e2e78d5c6e94b0c",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "civilización",
+      "aliases": [
+        "civilización",
+        "civilizaciones"
+      ],
+      "level": "B2",
+      "meaning": "una sociedad humana avanzada",
+      "meaning_fr": "civilisation",
+      "period": "Antigüedad",
+      "theme": "Cultura",
+      "example": "La civilización dejó grandes monumentos.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "5286c476c737af93cf9b017f1c116af98eda1482",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-14",
+    "level": "C1",
+    "word": {
+      "text": "vasallo",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/baˈsaʝo/",
+      "meaning": "un poseedor de tierras que debe servicio a un señor",
+      "meaning_fr": "vassal",
+      "example": "Cada vasallo debía servicio militar.",
+      "anki_answer": "vasallo",
+      "tags": [
+        "política"
+      ],
+      "key": "69b257262be083bfa7111aa9e0a29684e4b5cf04",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "contextualizar un documento",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "situar un texto en su contexto",
+      "meaning_fr": "contextualiser un document",
+      "example": "Contextualizaron el documento antes de citarlo.",
+      "anki_answer": "contextualizar un documento",
+      "tags": [
+        "historia"
+      ],
+      "key": "975de09ea116cd5a333b7e6df82175a60b13884d",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "diplomacia",
+      "aliases": [
+        "diplomacia"
+      ],
+      "level": "C1",
+      "meaning": "la gestión de relaciones entre Estados",
+      "meaning_fr": "diplomatie",
+      "period": "General",
+      "theme": "Política",
+      "example": "La diplomacia evitó un nuevo conflicto.",
+      "tags": [
+        "política"
+      ],
+      "key": "66c84be226754dbb82f024a8b94913fec89ad426",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-14",
+    "level": "C2",
+    "word": {
+      "text": "causalidad",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/kausaˈliðað/",
+      "meaning": "la relación entre una causa y su efecto",
+      "meaning_fr": "causalité",
+      "example": "Los historiadores debatieron la causalidad de la crisis.",
+      "anki_answer": "causalidad",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "5a3785b84713b98a75e990e5014ee69cf2962f40",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "reconstruir la trama",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "recrear la secuencia de hechos",
+      "meaning_fr": "reconstituer l'intrigue",
+      "example": "Reconstruyeron la trama diplomática.",
+      "anki_answer": "reconstruir la trama",
+      "tags": [
+        "historia"
+      ],
+      "key": "1c4a411f97b8123bb31aef1b7be8c2c52dd58ca0",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "diacronía",
+      "aliases": [
+        "diacronía",
+        "diacronia"
+      ],
+      "level": "C2",
+      "meaning": "el estudio de un fenómeno a lo largo del tiempo",
+      "meaning_fr": "diachronie",
+      "period": "General",
+      "theme": "Ciencia",
+      "example": "La diacronía mostró cambios en la lengua.",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "92299f8f11b810d361dc928f62bc61dacb40a942",
+      "kind": "history"
+    }
+  }
+}

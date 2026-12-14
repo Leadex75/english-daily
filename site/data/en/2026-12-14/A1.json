@@ -1,0 +1,718 @@
+{
+  "date": "2026-12-14",
+  "lang": "en",
+  "level": "A1",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 1286242969,
+        "title": "Project Gutenberg #1661",
+        "source": "Project Gutenberg",
+        "source_id": "gutenberg_text",
+        "category": "culture",
+        "url": "https://www.gutenberg.org/ebooks/1661",
+        "published_at": "2026-12-14T22:00:13",
+        "level": "A1",
+        "slot_level": "A1",
+        "source_level": "A2",
+        "word_count": 898,
+        "duration_sec": null,
+        "body_text": "matter, but had become a public one, since the ruined coronet was national property. I was determined that the law should have its way in everything. “‘At least,’ said he, ‘you will not have me arrested at once. It would be to your advantage as well as mine if I might leave the house for five minutes.’ “‘That you may get away, or perhaps that you may conceal what you have stolen,’ said I. And then, realising the dreadful position in which I was placed, I implored him to remember that not only my honour but that of one who was far greater than I was at stake; and that he threatened to raise a scandal which would convulse the nation. He might avert it all if he would but tell me what he had done with the three missing stones. “‘You may as well face the matter,’ said I; ‘you have been caught in the act, and no confession could make your guilt more heinous. If you but make such reparation as is in your power, by telling us where the beryls are, all shall be forgiven and forgotten.’ “‘Keep your forgiveness for those who ask for it,’ he answered, turning away from me with a sneer. I saw that he was too hardened for any words of mine to influence him. There was but one way for it. I called in the inspector and gave him into custody. A search was made at once not only of his person but of his room and of every portion of the house where he could possibly have concealed the gems; but no trace of them could be found, nor would the wretched boy open his mouth for all our persuasions and our threats. This morning he was removed to a cell, and I, after going through all the police formalities, have hurried round to you to implore you to use your skill in unravelling the matter. The police have openly confessed that they can at present make nothing of it. You may go to any expense which you think necessary. I have already offered a reward of £ 1000. My God, what shall I do! I have lost my honour, my gems, and my son in one night. Oh, what shall I do!” He put a hand on either side of his head and rocked himself to and fro, droning to himself like a child whose grief has got beyond words. Sherlock Holmes sat silent for some few minutes, with his brows knitted and his eyes fixed upon the fire. “Do you receive much company?” he asked. “None save my partner with his family and an occasional friend of Arthur’s. Sir George Burnwell has been several times lately. No one else, I think.” “Do you go out much in society?” “Arthur does. Mary and I stay at home. We neither of us care for it.” “That is unusual in a young girl.” “She is of a quiet nature. Besides, she is not so very young. She is four-and-twenty.” “This matter, from what you say, seems to have been a shock to her also.” “Terrible! She is even more affected than I.” “You have neither of you any doubt as to your son’s guilt?” “How can we have when I saw him with my own eyes with the coronet in his hands.” “I hardly consider that a conclusive proof. Was the remainder of the coronet at all injured?” “Yes, it was twisted.” “Do you not think, then, that he might have been trying to straighten it?” “God bless you! You are doing what you can for him and for me. But it is too heavy a task. What was he doing there at all? If his purpose were innocent, why did he not say so?” “Precisely. And if it were guilty, why did he not invent a lie? His silence appears to me to cut both ways. There are several singular points about the case. What did the police think of the noise which awoke you from your sleep?” “They considered that it might be caused by Arthur’s closing his bedroom door.” “A likely story! As if a man bent on felony would slam his door so as to wake a household. What did they say, then, of the disappearance of these gems?” “They are still sounding the planking and probing the furniture in the hope of finding them.” “Have they thought of looking outside the house?” “Yes, they have shown extraordinary energy. The whole garden has already been minutely examined.” “Now, my dear sir,” said Holmes, “is it not obvious to you now that this matter really strikes very much deeper than either you or the police were at first inclined to think? It appeared to you to be a simple case; to me it seems exceedingly complex. Consider what is involved by your theory. You suppose that your son came down from his bed, went, at great risk, to your dressing-room, opened your bureau, took out your coronet, broke off by main force a small portion of it, went off to some other place, concealed three gems out of the thirty-nine, with such skill that nobody can find them, and then returned with the other thirty-six into the room in which he exposed himself to the greatest danger of being discovered. I ask you now, is such a theory",
+        "audio_url": null,
+        "description": null,
+        "license": "public_domain",
+        "attribution": "Project Gutenberg",
+        "truncated": false,
+        "guid_hash": "152979aea8d07c098c03a3c45cf2bb7b9f428446",
+        "summary": "matter, but had become a public one, since the ruined coronet was national property. I was determined that the law should have its way in everything. “‘At least,’ said he, ‘you will not have me arrested at once. It would be to your advantage as well as mine if I might leave the house for five minutes.’ “‘That you may get away, or perhaps that you may conceal what you have stolen,’ said I. And then",
+        "origin": "adjacent",
+        "badges": [
+          "Reserve · Project Gutenberg",
+          "Closest level: A2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Project Gutenberg #1661 — Project Gutenberg",
+        "duration_formatted": "",
+        "source_url": "https://www.gutenberg.org/cache/epub/",
+        "reading_time_min": 5
+      },
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-14",
+    "level": "A1",
+    "word": {
+      "text": "chair",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/tʃeər/",
+      "meaning": "a seat for one person",
+      "meaning_fr": "chaise",
+      "example": "Please take a chair.",
+      "anki_answer": "chaise",
+      "tags": [
+        "home"
+      ],
+      "key": "4370339a3c1248b1f4475e97732ad4036f8acf39",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/t͡ʃɛə(ɹ)/",
+        "definitions": [
+          "An item of furniture used to sit on or in, comprising a seat, legs, back, and sometimes arm rests, for use by one person. Compare stool, couch, sofa, settee, loveseat and bench.",
+          "The seating position of a particular musician in an orchestra.",
+          "An iron block used on railways to support the rails and secure them to the sleepers, and similar devices.",
+          "One of two possible conformers of cyclohexane rings (the other being boat), shaped roughly like a chair."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/chair-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "An item of <a rel=\"mw:WikiLink\" href=\"/wiki/furniture\" title=\"furniture\">furniture</a> used to sit on or in, comprising a <a rel=\"mw:WikiLink\" href=\"/wiki/seat\" title=\"seat\">seat</a>, legs or wheels, back, and sometimes arm rests, for use by one person.",
+          "<span class=\"usage-label-sense\"></span> <span class=\"form-of-definition use-with-mention\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#clipping\" title=\"Appendix:Glossary\">Clipping</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/chairperson#English\" title=\"chairperson\">chairperson</a></i></span></span><link rel=\"mw:PageProp/Category\" href=\"./Category:English_clippings#CHAIR\">.",
+          "<span class=\"usage-label-sense\" about=\"#mwt62\" typeof=\"mw:Transclusion\"></span> The post or position of chairperson.",
+          "<span class=\"usage-label-sense\"></span> The seating position of a particular musician in an orchestra."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "no problem",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "it is not a problem",
+      "meaning_fr": "pas de problème",
+      "example": "Thanks! No problem.",
+      "anki_answer": "pas problème",
+      "tags": [
+        "polite"
+      ],
+      "key": "13b85a24fea480fc61eede4ab4e4c87f6d11c4f3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "Something <a rel=\"mw:WikiLink\" href=\"/wiki/easy\" title=\"easy\">easy</a>, not difficult, not posing <a rel=\"mw:WikiLink\" href=\"/wiki/problem\" title=\"problem\">problems</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/certainly\" title=\"certainly\">Certainly</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/sure\" title=\"sure\">sure</a> (<i>said when granting a request</i>).",
+          "No <a rel=\"mw:WikiLink\" href=\"/wiki/thanks\" title=\"thanks\">thanks</a> are <a rel=\"mw:WikiLink\" href=\"/wiki/necessary\" title=\"necessary\">necessary</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/you're_welcome\" title=\"you're welcome\">you're welcome</a>  (<i>said in response to an expression of gratitude</i>).",
+          "No <a rel=\"mw:WikiLink\" href=\"/wiki/apology\" title=\"apology\">apology</a> is <a rel=\"mw:WikiLink\" href=\"/wiki/necessary\" title=\"necessary\">necessary</a>; think nothing of it (<i>said in response to an expression of regret</i>)."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "horse",
+      "aliases": [
+        "horse",
+        "horses"
+      ],
+      "level": "A1",
+      "meaning": "a large animal used for riding and transport",
+      "meaning_fr": "cheval",
+      "period": "Middle Ages",
+      "theme": "War",
+      "example": "The knight rode a horse into battle.",
+      "tags": [
+        "animals"
+      ],
+      "key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "4370339a3c1248b1f4475e97732ad4036f8acf39",
+      "kind": "word",
+      "level": "A1",
+      "text": "chair",
+      "meaning": "a seat for one person",
+      "meaning_fr": "chaise",
+      "example": "Please take a chair.",
+      "phonetic": "/tʃeər/",
+      "anki_answer": "chaise",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "13b85a24fea480fc61eede4ab4e4c87f6d11c4f3",
+      "kind": "expression",
+      "level": "A1",
+      "text": "no problem",
+      "meaning": "it is not a problem",
+      "meaning_fr": "pas de problème",
+      "example": "Thanks! No problem.",
+      "phonetic": "",
+      "anki_answer": "pas problème",
+      "tags": [
+        "polite"
+      ]
+    },
+    {
+      "key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a",
+      "kind": "history",
+      "level": "A1",
+      "text": "horse",
+      "meaning": "a large animal used for riding and transport",
+      "meaning_fr": "cheval",
+      "example": "The knight rode a horse into battle.",
+      "phonetic": "",
+      "anki_answer": "cheval",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "key": "f45e94b23e0528c793b6259e689546b5785238bf",
+      "kind": "word",
+      "level": "A2",
+      "text": "kitchen",
+      "meaning": "the room where food is prepared",
+      "meaning_fr": "cuisine",
+      "example": "She is cooking in the kitchen.",
+      "phonetic": "/ˈkɪtʃɪn/",
+      "anki_answer": "cuisine",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "ee517825b5be98b18d6547c253913b9112ba6590",
+      "kind": "expression",
+      "level": "A2",
+      "text": "make friends",
+      "meaning": "become friends with people",
+      "meaning_fr": "se lier d'amitié",
+      "example": "He made friends at his new school.",
+      "phonetic": "",
+      "anki_answer": "amitié",
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "key": "b06b660f24007d3c4fa00d6e881fdcf4fc4c8ee1",
+      "kind": "history",
+      "level": "A2",
+      "text": "captain",
+      "meaning": "an officer who leads a group",
+      "meaning_fr": "capitaine",
+      "example": "The captain commanded the ship.",
+      "phonetic": "",
+      "anki_answer": "capitaine",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "1f64c0f04a3496dfbfbd6caf5a048a9a5103c82f",
+      "kind": "word",
+      "level": "B1",
+      "text": "reduce",
+      "meaning": "make something smaller",
+      "meaning_fr": "réduire",
+      "example": "We must reduce waste.",
+      "phonetic": "/rɪˈduːs/",
+      "anki_answer": "réduire",
+      "tags": [
+        "quantity"
+      ]
+    },
+    {
+      "key": "598aede1e2ce418da1be149c6edf82b67944ce44",
+      "kind": "expression",
+      "level": "B1",
+      "text": "keep in touch",
+      "meaning": "continue to communicate",
+      "meaning_fr": "garder le contact",
+      "example": "We keep in touch by email.",
+      "phonetic": "",
+      "anki_answer": "garder contact",
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "key": "a6c327805a4a0c4a77ecc5b78d72c9d125c1f715",
+      "kind": "history",
+      "level": "B1",
+      "text": "colony",
+      "meaning": "a land controlled by another country",
+      "meaning_fr": "colonie",
+      "example": "The colony became independent in 1960.",
+      "phonetic": "",
+      "anki_answer": "colonie",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "9c6f7b1fad49012a89905b1b1c82b392095ce6dd",
+      "kind": "word",
+      "level": "B2",
+      "text": "efficient",
+      "meaning": "working well without waste",
+      "meaning_fr": "efficace",
+      "example": "The new system is more efficient.",
+      "phonetic": "/ɪˈfɪʃnt/",
+      "anki_answer": "efficace",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "e64d0228817624c9b7e6199e8d7a9a31d1a27148",
+      "kind": "expression",
+      "level": "B2",
+      "text": "miss the boat",
+      "meaning": "lose an opportunity",
+      "meaning_fr": "rater le coche",
+      "example": "Book early or you will miss the boat.",
+      "phonetic": "",
+      "anki_answer": "rater occasion",
+      "tags": [
+        "opportunity"
+      ]
+    },
+    {
+      "key": "afb9d9d408755936927a09c7e58fc59ee6de4e91",
+      "kind": "history",
+      "level": "B2",
+      "text": "colonialism",
+      "meaning": "a system in which a powerful country controls other territories",
+      "meaning_fr": "colonialisme",
+      "example": "Colonialism transformed the African map.",
+      "phonetic": "",
+      "anki_answer": "colonialisme",
+      "tags": [
+        "empire"
+      ]
+    },
+    {
+      "key": "7e12c3ab787b6733bd382cb1585930c46778984c",
+      "kind": "word",
+      "level": "C1",
+      "text": "undermine",
+      "meaning": "weaken something gradually",
+      "meaning_fr": "saper, miner",
+      "example": "Corruption undermines trust.",
+      "phonetic": "/ˌʌndərˈmaɪn/",
+      "anki_answer": "saper",
+      "tags": [
+        "weakening"
+      ]
+    },
+    {
+      "key": "50a8188bc548b0070abee013febabdeaaccd07af",
+      "kind": "expression",
+      "level": "C1",
+      "text": "fall on deaf ears",
+      "meaning": "be ignored by listeners",
+      "meaning_fr": "tomber dans l'oreille d'un sourd",
+      "example": "His warnings fell on deaf ears.",
+      "phonetic": "",
+      "anki_answer": "oreille sourd",
+      "tags": [
+        "listening"
+      ]
+    },
+    {
+      "key": "9e044e374b3bdceb18ded6222e3e5c7bd30f16f7",
+      "kind": "history",
+      "level": "C1",
+      "text": "chronology",
+      "meaning": "the arrangement of events in time order",
+      "meaning_fr": "chronologie",
+      "example": "The chronology was based on inscriptions.",
+      "phonetic": "",
+      "anki_answer": "chronologie",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "618ee0302adeed989252da900e51c393e4f72536",
+      "kind": "word",
+      "level": "C2",
+      "text": "exculpate",
+      "meaning": "show that someone is not guilty",
+      "meaning_fr": "disculper",
+      "example": "The evidence exculpated the driver.",
+      "phonetic": "/ˈekskʌlpeɪt/",
+      "anki_answer": "disculper",
+      "tags": [
+        "justice"
+      ]
+    },
+    {
+      "key": "9e153b88dd7cc91f5e1c9081792bcbde6aa426a3",
+      "kind": "expression",
+      "level": "C2",
+      "text": "take the wind out of someone's sails",
+      "meaning": "suddenly destroy someone's confidence",
+      "meaning_fr": "couper l'élan de quelqu'un",
+      "example": "His criticism took the wind out of her sails.",
+      "phonetic": "",
+      "anki_answer": "couper élan",
+      "tags": [
+        "confidence"
+      ]
+    },
+    {
+      "key": "85f920914f0ef5f5e98fc03f8a9ba72a85f5855e",
+      "kind": "history",
+      "level": "C2",
+      "text": "determinism",
+      "meaning": "the belief that events are fixed by prior causes",
+      "meaning_fr": "déterminisme",
+      "example": "Economic determinism shaped his theory.",
+      "phonetic": "",
+      "anki_answer": "déterminisme",
+      "tags": [
+        "science"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “chair” mean?",
+      "options": [
+        "chaise",
+        "cuisine",
+        "disculper",
+        "efficace"
+      ],
+      "answer": "chaise",
+      "item_key": "4370339a3c1248b1f4475e97732ad4036f8acf39"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: no ____",
+      "options": [
+        "boat",
+        "deaf",
+        "ears",
+        "fall"
+      ],
+      "answer": "problem",
+      "item_key": "13b85a24fea480fc61eede4ab4e4c87f6d11c4f3"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “horse” belong to?",
+      "options": [
+        "19th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “kitchen” mean?",
+      "options": [
+        "chaise",
+        "cuisine",
+        "disculper",
+        "efficace"
+      ],
+      "answer": "cuisine",
+      "item_key": "f45e94b23e0528c793b6259e689546b5785238bf"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: make ____",
+      "options": [
+        "boat",
+        "deaf",
+        "ears",
+        "fall"
+      ],
+      "answer": "friends",
+      "item_key": "ee517825b5be98b18d6547c253913b9112ba6590"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “captain” belong to?",
+      "options": [
+        "19th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Early modern",
+      "item_key": "b06b660f24007d3c4fa00d6e881fdcf4fc4c8ee1"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “reduce” mean?",
+      "options": [
+        "chaise",
+        "cuisine",
+        "disculper",
+        "efficace"
+      ],
+      "answer": "réduire",
+      "item_key": "1f64c0f04a3496dfbfbd6caf5a048a9a5103c82f"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: keep in ____",
+      "options": [
+        "boat",
+        "deaf",
+        "ears",
+        "fall"
+      ],
+      "answer": "touch",
+      "item_key": "598aede1e2ce418da1be149c6edf82b67944ce44"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “colony” belong to?",
+      "options": [
+        "19th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "19th century",
+      "item_key": "a6c327805a4a0c4a77ecc5b78d72c9d125c1f715"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “efficient” mean?",
+      "options": [
+        "chaise",
+        "cuisine",
+        "disculper",
+        "efficace"
+      ],
+      "answer": "efficace",
+      "item_key": "9c6f7b1fad49012a89905b1b1c82b392095ce6dd"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: ____ the boat",
+      "options": [
+        "boat",
+        "deaf",
+        "ears",
+        "fall"
+      ],
+      "answer": "miss",
+      "item_key": "e64d0228817624c9b7e6199e8d7a9a31d1a27148"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “colonialism” belong to?",
+      "options": [
+        "19th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "19th century",
+      "item_key": "afb9d9d408755936927a09c7e58fc59ee6de4e91"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “undermine” mean?",
+      "options": [
+        "chaise",
+        "cuisine",
+        "disculper",
+        "efficace"
+      ],
+      "answer": "saper, miner",
+      "item_key": "7e12c3ab787b6733bd382cb1585930c46778984c"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: ____ on deaf ears",
+      "options": [
+        "boat",
+        "deaf",
+        "ears",
+        "fall"
+      ],
+      "answer": "fall",
+      "item_key": "50a8188bc548b0070abee013febabdeaaccd07af"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “chronology” belong to?",
+      "options": [
+        "19th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "9e044e374b3bdceb18ded6222e3e5c7bd30f16f7"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “exculpate” mean?",
+      "options": [
+        "chaise",
+        "cuisine",
+        "disculper",
+        "efficace"
+      ],
+      "answer": "disculper",
+      "item_key": "618ee0302adeed989252da900e51c393e4f72536"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: take the wind out of ____ sails",
+      "options": [
+        "boat",
+        "deaf",
+        "ears",
+        "fall"
+      ],
+      "answer": "someone's",
+      "item_key": "9e153b88dd7cc91f5e1c9081792bcbde6aa426a3"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “determinism” belong to?",
+      "options": [
+        "19th century",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "19th century",
+      "item_key": "85f920914f0ef5f5e98fc03f8a9ba72a85f5855e"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 1,
+    "total": 6,
+    "origins": {
+      "adjacent": 1
+    },
+    "source_count": 1,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-14.json"
+  }
+}

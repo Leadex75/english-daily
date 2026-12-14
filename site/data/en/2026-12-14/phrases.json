@@ -1,0 +1,471 @@
+{
+  "A1": {
+    "date": "2026-12-14",
+    "level": "A1",
+    "word": {
+      "text": "chair",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/tʃeər/",
+      "meaning": "a seat for one person",
+      "meaning_fr": "chaise",
+      "example": "Please take a chair.",
+      "anki_answer": "chaise",
+      "tags": [
+        "home"
+      ],
+      "key": "4370339a3c1248b1f4475e97732ad4036f8acf39",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/t͡ʃɛə(ɹ)/",
+        "definitions": [
+          "An item of furniture used to sit on or in, comprising a seat, legs, back, and sometimes arm rests, for use by one person. Compare stool, couch, sofa, settee, loveseat and bench.",
+          "The seating position of a particular musician in an orchestra.",
+          "An iron block used on railways to support the rails and secure them to the sleepers, and similar devices.",
+          "One of two possible conformers of cyclohexane rings (the other being boat), shaped roughly like a chair."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/chair-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "An item of <a rel=\"mw:WikiLink\" href=\"/wiki/furniture\" title=\"furniture\">furniture</a> used to sit on or in, comprising a <a rel=\"mw:WikiLink\" href=\"/wiki/seat\" title=\"seat\">seat</a>, legs or wheels, back, and sometimes arm rests, for use by one person.",
+          "<span class=\"usage-label-sense\"></span> <span class=\"form-of-definition use-with-mention\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#clipping\" title=\"Appendix:Glossary\">Clipping</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/chairperson#English\" title=\"chairperson\">chairperson</a></i></span></span><link rel=\"mw:PageProp/Category\" href=\"./Category:English_clippings#CHAIR\">.",
+          "<span class=\"usage-label-sense\" about=\"#mwt62\" typeof=\"mw:Transclusion\"></span> The post or position of chairperson.",
+          "<span class=\"usage-label-sense\"></span> The seating position of a particular musician in an orchestra."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "no problem",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "it is not a problem",
+      "meaning_fr": "pas de problème",
+      "example": "Thanks! No problem.",
+      "anki_answer": "pas problème",
+      "tags": [
+        "polite"
+      ],
+      "key": "13b85a24fea480fc61eede4ab4e4c87f6d11c4f3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "Something <a rel=\"mw:WikiLink\" href=\"/wiki/easy\" title=\"easy\">easy</a>, not difficult, not posing <a rel=\"mw:WikiLink\" href=\"/wiki/problem\" title=\"problem\">problems</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/certainly\" title=\"certainly\">Certainly</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/sure\" title=\"sure\">sure</a> (<i>said when granting a request</i>).",
+          "No <a rel=\"mw:WikiLink\" href=\"/wiki/thanks\" title=\"thanks\">thanks</a> are <a rel=\"mw:WikiLink\" href=\"/wiki/necessary\" title=\"necessary\">necessary</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/you're_welcome\" title=\"you're welcome\">you're welcome</a>  (<i>said in response to an expression of gratitude</i>).",
+          "No <a rel=\"mw:WikiLink\" href=\"/wiki/apology\" title=\"apology\">apology</a> is <a rel=\"mw:WikiLink\" href=\"/wiki/necessary\" title=\"necessary\">necessary</a>; think nothing of it (<i>said in response to an expression of regret</i>)."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "horse",
+      "aliases": [
+        "horse",
+        "horses"
+      ],
+      "level": "A1",
+      "meaning": "a large animal used for riding and transport",
+      "meaning_fr": "cheval",
+      "period": "Middle Ages",
+      "theme": "War",
+      "example": "The knight rode a horse into battle.",
+      "tags": [
+        "animals"
+      ],
+      "key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-14",
+    "level": "A2",
+    "word": {
+      "text": "kitchen",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈkɪtʃɪn/",
+      "meaning": "the room where food is prepared",
+      "meaning_fr": "cuisine",
+      "example": "She is cooking in the kitchen.",
+      "anki_answer": "cuisine",
+      "tags": [
+        "home"
+      ],
+      "key": "f45e94b23e0528c793b6259e689546b5785238bf",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈkɪt͡ʃən/",
+        "definitions": [
+          "A room or area for preparing food.",
+          "Cuisine.",
+          "The nape of a person's hairline, often referring to its uncombed or \"nappy\" look.",
+          "The percussion section of an orchestra."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/kitchen-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/room\" title=\"room\">room</a> or area for preparing food.",
+          "<span class=\"usage-label-sense\" about=\"#mwt36\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/cuisine\" title=\"cuisine\">Cuisine</a>; style of cooking.",
+          "<span class=\"usage-label-sense\" about=\"#mwt41\" typeof=\"mw:Transclusion\"></span> The <a rel=\"mw:WikiLink\" href=\"/wiki/nape\" title=\"nape\">nape</a> of a person's <a rel=\"mw:WikiLink\" href=\"/wiki/hairline\" title=\"hairline\">hairline</a>, often referring to its uncombed or \"nappy\" look.",
+          "<span class=\"usage-label-sense\" about=\"#mwt42\" typeof=\"mw:Transclusion\"></span> The <a rel=\"mw:WikiLink\" href=\"/wiki/percussion\" title=\"percussion\">percussion</a> section of an <a rel=\"mw:WikiLink\" href=\"/wiki/orchestra\" title=\"orchestra\">orchestra</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "make friends",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "become friends with people",
+      "meaning_fr": "se lier d'amitié",
+      "example": "He made friends at his new school.",
+      "anki_answer": "amitié",
+      "tags": [
+        "social"
+      ],
+      "key": "ee517825b5be98b18d6547c253913b9112ba6590",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt7\" typeof=\"mw:Transclusion\"></span> To form <a rel=\"mw:WikiLink\" href=\"/wiki/friendship\" title=\"friendship\">friendships</a> with others.",
+          "(<span class=\"form-of-definition use-with-mention\" about=\"#mwt9\" typeof=\"mw:Transclusion\">construed with <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/with#English\" title=\"with\">with</a></i></span></span>) To <a rel=\"mw:WikiLink\" href=\"/wiki/befriend\" title=\"befriend\">befriend</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "captain",
+      "aliases": [
+        "captain",
+        "captains"
+      ],
+      "level": "A2",
+      "meaning": "an officer who leads a group",
+      "meaning_fr": "capitaine",
+      "period": "Early modern",
+      "theme": "War",
+      "example": "The captain commanded the ship.",
+      "tags": [
+        "war"
+      ],
+      "key": "b06b660f24007d3c4fa00d6e881fdcf4fc4c8ee1",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-14",
+    "level": "B1",
+    "word": {
+      "text": "reduce",
+      "level": "B1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/rɪˈduːs/",
+      "meaning": "make something smaller",
+      "meaning_fr": "réduire",
+      "example": "We must reduce waste.",
+      "anki_answer": "réduire",
+      "tags": [
+        "quantity"
+      ],
+      "key": "1f64c0f04a3496dfbfbd6caf5a048a9a5103c82f",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ɹɪˈdjuːs/",
+        "definitions": [
+          "To bring down the size, quantity, quality, value or intensity of something; to diminish, to lower.",
+          "To lose weight.",
+          "To bring to an inferior rank; to degrade, to demote.",
+          "To humble; to conquer; to subdue; to capture."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/reduce-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> To bring down the size, quantity, quality, value or intensity of something; to <a rel=\"mw:WikiLink\" href=\"/wiki/diminish\" title=\"diminish\">diminish</a>, to <a rel=\"mw:WikiLink\" href=\"/wiki/lower\" title=\"lower\">lower</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt29\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/lose\" title=\"lose\">lose</a> weight.",
+          "<span class=\"usage-label-sense\" about=\"#mwt30\" typeof=\"mw:Transclusion\"></span> To bring to an inferior rank; to <a rel=\"mw:WikiLink\" href=\"/wiki/degrade\" title=\"degrade\">degrade</a>, to <a rel=\"mw:WikiLink\" href=\"/wiki/demote\" title=\"demote\">demote</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt38\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/humble\" title=\"humble\">humble</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/conquer\" title=\"conquer\">conquer</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/subdue\" title=\"subdue\">subdue</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/capture\" title=\"capture\">capture</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "keep in touch",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "continue to communicate",
+      "meaning_fr": "garder le contact",
+      "example": "We keep in touch by email.",
+      "anki_answer": "garder contact",
+      "tags": [
+        "social"
+      ],
+      "key": "598aede1e2ce418da1be149c6edf82b67944ce44",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> In <a rel=\"mw:WikiLink\" href=\"/wiki/contact\" title=\"contact\">contact</a>, or in <a rel=\"mw:WikiLink\" href=\"/wiki/communication\" title=\"communication\">communication</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> outside the playing area or touching the <a rel=\"mw:WikiLink\" href=\"/wiki/touchline\" title=\"touchline\">touchlines</a> of the playing area."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "colony",
+      "aliases": [
+        "colony",
+        "settlement"
+      ],
+      "level": "B1",
+      "meaning": "a land controlled by another country",
+      "meaning_fr": "colonie",
+      "period": "19th century",
+      "theme": "Empire",
+      "example": "The colony became independent in 1960.",
+      "tags": [
+        "politics"
+      ],
+      "key": "a6c327805a4a0c4a77ecc5b78d72c9d125c1f715",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-14",
+    "level": "B2",
+    "word": {
+      "text": "efficient",
+      "level": "B2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ɪˈfɪʃnt/",
+      "meaning": "working well without waste",
+      "meaning_fr": "efficace",
+      "example": "The new system is more efficient.",
+      "anki_answer": "efficace",
+      "tags": [
+        "work"
+      ],
+      "key": "9c6f7b1fad49012a89905b1b1c82b392095ce6dd",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/əˈfɪʃənt/",
+        "definitions": [
+          "A cause; something that causes an effect",
+          "Making good, thorough, or careful use of resources; not consuming extra. Especially, making good use of time or energy",
+          "Expressing the proportion of consumed energy that was successfully used in a process; the ratio of useful output to total input",
+          "Causing effects, producing results; bringing into being; initiating change (rare except in philosophical and legal expression efficient cause = causative factor or agent)"
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/efficient-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Making good, <a rel=\"mw:WikiLink\" href=\"/wiki/thorough\" title=\"thorough\">thorough</a>, or careful use of <a rel=\"mw:WikiLink\" href=\"/wiki/resources\" title=\"resources\">resources</a>; not <a rel=\"mw:WikiLink\" href=\"/wiki/consuming\" title=\"consuming\">consuming</a> extra. Especially, making good use of <a rel=\"mw:WikiLink\" href=\"/wiki/time\" title=\"time\">time</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/energy\" title=\"energy\">energy</a>.",
+          "Expressing the <a rel=\"mw:WikiLink\" href=\"/wiki/proportion\" title=\"proportion\">proportion</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/consumed\" title=\"consumed\">consumed</a> <a rel=\"mw:WikiLink\" href=\"/wiki/energy\" title=\"energy\">energy</a> that was successfully used in a process; the ratio of useful output to total input.",
+          "Causing effects, producing results; bringing into being; initiating <a rel=\"mw:WikiLink\" href=\"/wiki/change\" title=\"change\">change</a> (rare except in philosophical and legal expression <i><a rel=\"mw:WikiLink\" href=\"/wiki/efficient_cause\" title=\"efficient cause\">efficient cause</a></i> = <a rel=\"mw:WikiLink\" href=\"/wiki/causative\" title=\"causative\">causative</a> <a rel=\"mw:WikiLink\" href=\"/wiki/factor\" title=\"factor\">factor</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/agent\" title=\"agent\">agent</a>).",
+          "<span class=\"usage-label-sense\" about=\"#mwt23\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/effective\" title=\"effective\">effective</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/efficacious\" title=\"efficacious\">efficacious</a>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "miss the boat",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "lose an opportunity",
+      "meaning_fr": "rater le coche",
+      "example": "Book early or you will miss the boat.",
+      "anki_answer": "rater occasion",
+      "tags": [
+        "opportunity"
+      ],
+      "key": "e64d0228817624c9b7e6199e8d7a9a31d1a27148",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt2\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/fail\" title=\"fail\">fail</a> to take <a rel=\"mw:WikiLink\" href=\"/wiki/advantage\" title=\"advantage\">advantage</a> of an <a rel=\"mw:WikiLink\" href=\"/wiki/opportunity\" title=\"opportunity\">opportunity</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/overlook\" title=\"overlook\">overlook</a> or be too <a rel=\"mw:WikiLink\" href=\"/wiki/late\" title=\"late\">late</a> to pursue an <a rel=\"mw:WikiLink\" href=\"/wiki/option\" title=\"option\">option</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/course_of_action\" title=\"course of action\">course of action</a>."
+        ]
+      },
+      "audio": {
+        "title": "To miss the boat",
+        "url": "http://www.bbc.co.uk/programmes/p02rs1j9",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p02rs1jc.mp3"
+      }
+    },
+    "history": {
+      "text": "colonialism",
+      "aliases": [
+        "colonialism"
+      ],
+      "level": "B2",
+      "meaning": "a system in which a powerful country controls other territories",
+      "meaning_fr": "colonialisme",
+      "period": "19th century",
+      "theme": "Empire",
+      "example": "Colonialism transformed the African map.",
+      "tags": [
+        "empire"
+      ],
+      "key": "afb9d9d408755936927a09c7e58fc59ee6de4e91",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-14",
+    "level": "C1",
+    "word": {
+      "text": "undermine",
+      "level": "C1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ˌʌndərˈmaɪn/",
+      "meaning": "weaken something gradually",
+      "meaning_fr": "saper, miner",
+      "example": "Corruption undermines trust.",
+      "anki_answer": "saper",
+      "tags": [
+        "weakening"
+      ],
+      "key": "7e12c3ab787b6733bd382cb1585930c46778984c",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ʌndəˈmaɪn/",
+        "definitions": [
+          "To dig underneath (something), to make a passage for destructive or military purposes; to sap.",
+          "To weaken or work against; to hinder, sabotage.",
+          "To erode the base or foundation of something, e.g. by the action of water."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/undermine-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/dig\" title=\"dig\">dig</a> underneath (something), to make a passage for destructive or military purposes; to <a rel=\"mw:WikiLink\" href=\"/wiki/sap\" title=\"sap\">sap</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt9\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "<span class=\"usage-label-sense\"></span> To weaken or work against; to <a rel=\"mw:WikiLink\" href=\"/wiki/hinder\" title=\"hinder\">hinder</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/sabotage\" title=\"sabotage\">sabotage</a>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt15\" typeof=\"mw:Extension/templatestyles\">",
+          "To erode the base or foundation of something, e.g. by the action of water.",
+          "<span class=\"usage-label-sense\" about=\"#mwt24\" typeof=\"mw:Transclusion\"></span> To regard an object as the sum of the parts that compose it, in <a rel=\"mw:WikiLink/Interwiki\" href=\"https://en.wikipedia.org/wiki/object-oriented%20ontology\" title=\"w:object-oriented ontology\" about=\"#mwt25\" typeof=\"mw:Transclusion\" class=\"extiw\">object-oriented ontology</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "fall on deaf ears",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "be ignored by listeners",
+      "meaning_fr": "tomber dans l'oreille d'un sourd",
+      "example": "His warnings fell on deaf ears.",
+      "anki_answer": "oreille sourd",
+      "tags": [
+        "listening"
+      ],
+      "key": "50a8188bc548b0070abee013febabdeaaccd07af",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To be <a rel=\"mw:WikiLink\" href=\"/wiki/ignore\" title=\"ignore\">ignored</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "chronology",
+      "aliases": [
+        "chronology",
+        "chronologies"
+      ],
+      "level": "C1",
+      "meaning": "the arrangement of events in time order",
+      "meaning_fr": "chronologie",
+      "period": "General",
+      "theme": "Science",
+      "example": "The chronology was based on inscriptions.",
+      "tags": [
+        "time"
+      ],
+      "key": "9e044e374b3bdceb18ded6222e3e5c7bd30f16f7",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-14",
+    "level": "C2",
+    "word": {
+      "text": "exculpate",
+      "level": "C2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ˈekskʌlpeɪt/",
+      "meaning": "show that someone is not guilty",
+      "meaning_fr": "disculper",
+      "example": "The evidence exculpated the driver.",
+      "anki_answer": "disculper",
+      "tags": [
+        "justice"
+      ],
+      "key": "618ee0302adeed989252da900e51c393e4f72536",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈɛkskəlpeɪt/",
+        "definitions": [
+          "To clear of or to free from guilt; exonerate."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "To clear of or to free from <a rel=\"mw:WikiLink\" href=\"/wiki/guilt\" title=\"guilt\">guilt</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/exonerate\" title=\"exonerate\">exonerate</a>.",
+          "<span class=\"form-of-definition use-with-mention\" about=\"#mwt43\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#second_person\" title=\"Appendix:Glossary\">second-person</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#singular_number\" title=\"Appendix:Glossary\">singular</a> <i><span class=\"Latn\" lang=\"es\"><a rel=\"mw:WikiLink\" href=\"/wiki/voseo#Spanish\" title=\"voseo\">voseo</a></span></i> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#imperative_mood\" title=\"Appendix:Glossary\">imperative</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"es\"><a rel=\"mw:WikiLink\" href=\"/wiki/exculpar#Spanish\" title=\"exculpar\">exculpar</a></i></span> combined with <i class=\"Latn mention\" lang=\"es\"><a rel=\"mw:WikiLink\" href=\"/wiki/te#Spanish\" title=\"te\">te</a></i></span>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "take the wind out of someone's sails",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "suddenly destroy someone's confidence",
+      "meaning_fr": "couper l'élan de quelqu'un",
+      "example": "His criticism took the wind out of her sails.",
+      "anki_answer": "couper élan",
+      "tags": [
+        "confidence"
+      ],
+      "key": "9e153b88dd7cc91f5e1c9081792bcbde6aa426a3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/discourage\" title=\"discourage\">discourage</a> someone greatly; to cause someone to lose <a rel=\"mw:WikiLink\" href=\"/wiki/hope\" title=\"hope\">hope</a> or the <a rel=\"mw:WikiLink\" href=\"/wiki/will\" title=\"will\">will</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/continue\" title=\"continue\">continue</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/thwart\" title=\"thwart\">thwart</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/minimize\" title=\"minimize\">minimize</a> someone's ambitions."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "determinism",
+      "aliases": [
+        "determinism"
+      ],
+      "level": "C2",
+      "meaning": "the belief that events are fixed by prior causes",
+      "meaning_fr": "déterminisme",
+      "period": "19th century",
+      "theme": "Science",
+      "example": "Economic determinism shaped his theory.",
+      "tags": [
+        "science"
+      ],
+      "key": "85f920914f0ef5f5e98fc03f8a9ba72a85f5855e",
+      "kind": "history"
+    }
+  }
+}
