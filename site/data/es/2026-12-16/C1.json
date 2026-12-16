@@ -1,0 +1,746 @@
+{
+  "date": "2026-12-16",
+  "lang": "es",
+  "level": "C1",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 1892313915,
+        "title": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis de salud mental que está provocando el colapso económico de la isla",
+        "source": "BBC Mundo (texto)",
+        "source_id": "es_bbc_mundo_text",
+        "category": "news",
+        "url": "https://www.bbc.com/mundo/articles/c64gnjx5yw25o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T04:29:32",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 1491,
+        "duration_sec": null,
+        "body_text": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis de salud mental que está provocando el colapso económico de la isla Rebuscar entre la basura no era como Stanislao, de 78 años y revolucionario cubano de toda la vida, se había imaginado su jubilación.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "9e379339d83120d2eefe92077530b3c569e476ea",
+        "summary": "La política de \"máxima presión\" del gobierno de Trump sobre Cuba ha empeorado una crisis energética que ya era grave.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis de salud mental que está provocando el colapso económico de la isla — BBC Mundo (texto)",
+        "duration_formatted": "",
+        "source_url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+        "reading_time_min": 8
+      },
+      "audio": {
+        "id": 1892313927,
+        "title": "24 Horas - Informativo y Análisis información - 15/12/26",
+        "source": "RNE 24 horas",
+        "source_id": "es_rne_24_horas",
+        "category": "news",
+        "url": "https://www.rtve.es/play/audios/24-horas/informativo-analisis-informacion-15-12-26/17359485/",
+        "published_at": "2026-12-15T21:00:00",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "B2",
+        "word_count": 1,
+        "duration_sec": 5400,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_S24HOR/mp3/5/4/1797374093745.mp3?idasset=17359485&download-token=1797383273_0x0fe9851a0876842ec4b86f549ac7eefd0083422e",
+        "description": "null",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "3feb72e4e08b16acbd2d0fd792e01f63d8b16380",
+        "summary": "null",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "24 Horas - Informativo y Análisis información - 15/12/26 — RNE 24 horas",
+        "duration_formatted": "90:00",
+        "source_url": "https://www.rtve.es/api/programas/1871/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": null,
+      "audio": {
+        "id": 1892313950,
+        "title": "'Temporada de ballenas' de Tamara Silva Bernaschina",
+        "source": "RNE El ojo crítico",
+        "source_id": "es_rne_el_ojo_critico",
+        "category": "culture",
+        "url": "https://www.rtve.es/play/audios/el-ojo-critico/temporada-ballenas-tamara-silva-bernaschina/17354715/",
+        "published_at": "2026-12-15T10:49:30",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 71,
+        "duration_sec": 2787,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_SELOJO/mp3/3/2/1797331710823.mp3?idasset=17354715&download-token=1797383306_0x5b6a8dde098a7abdc1cc3d573122173341d78ea7",
+        "description": "Charlamos con la escritora uruguaya Tamara Silva Bernaschina autora de Temporada de ballenas , libro que en España publica la editorial Tránsito . Además, seguimos con más literatura en la sección de Laura Fernández quine indaga en Philip K. Dick y su ciencia ficción en ¿Sueñan los androides con ovejas eléctricas? Cerramos hablando de cine con Vicente Monroy que hoy viene acompñado de Natalia Marín directora del cortometraje Crónica del cansancio. Escuchar audio",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "4ae589ade66bb0f96673ba71d6d5dcc0aff4ec78",
+        "summary": "Charlamos con la escritora uruguaya Tamara Silva Bernaschina autora de Temporada de ballenas , libro que en España publica la editorial Tránsito . Además, seguimos con más literatura en la sección de Laura Fernández quine indaga en Philip K. Dick y su ciencia ficción en ¿Sueñan los androides con ovejas eléctricas? Cerramos hablando de cine con Vicente Monroy que hoy viene acompñado de Natalia Marín directora del cortometraje Crónica del cansancio. Escuchar audio",
+        "origin": "fresh",
+        "badges": [
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "'Temporada de ballenas' de Tamara Silva Bernaschina — RNE El ojo crítico",
+        "duration_formatted": "46:27",
+        "source_url": "https://www.rtve.es/api/programas/1957/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-16",
+    "level": "C1",
+    "word": {
+      "text": "igualitario",
+      "level": "C1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/iɣwaliˈtaɾjo/",
+      "meaning": "que defiende la igualdad de derechos",
+      "meaning_fr": "égalitaire",
+      "example": "El movimiento igualitario creció tras 1830.",
+      "anki_answer": "igualitario",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "6e8ed0c613cbec10a2d7e0586d2b91dbafda626d",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "matizar una afirmación",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "suavizar o precisar lo dicho",
+      "meaning_fr": "nuancer une affirmation",
+      "example": "Matizó su afirmación posteriormente.",
+      "anki_answer": "matizar una afirmación",
+      "tags": [
+        "precisión"
+      ],
+      "key": "0de124a4ce34371301ee16cb15dda35bb2b98372",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "suzeranía",
+      "aliases": [
+        "suzeranía",
+        "suzerania"
+      ],
+      "level": "C1",
+      "meaning": "la autoridad de un Estado sobre otro",
+      "meaning_fr": "suzeraineté",
+      "period": "Edad Media",
+      "theme": "Política",
+      "example": "El rey ejercía la suzeranía del ducado.",
+      "tags": [
+        "política"
+      ],
+      "key": "79628c4c3fec347d8b281dbd4d1634f3c1d5b5d3",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "92f92387208ff82845ce6d00ccb2f7df29b69254",
+      "kind": "word",
+      "level": "A1",
+      "text": "leer",
+      "meaning": "mirar y entender palabras escritas",
+      "meaning_fr": "lire",
+      "example": "Leen el cartel juntos.",
+      "phonetic": "/leˈeɾ/",
+      "anki_answer": "leer",
+      "tags": [
+        "educación"
+      ]
+    },
+    {
+      "key": "17d8476e1b304198e3dfc47301e71749ca39a448",
+      "kind": "expression",
+      "level": "A1",
+      "text": "nos vemos pronto",
+      "meaning": "adiós hasta dentro de poco",
+      "meaning_fr": "à bientôt",
+      "example": "Gracias por venir, nos vemos pronto.",
+      "phonetic": "",
+      "anki_answer": "nos vemos pronto",
+      "tags": [
+        "despedidas"
+      ]
+    },
+    {
+      "key": "a2cc2344bef900db755643dced347ebd9dabb123",
+      "kind": "history",
+      "level": "A1",
+      "text": "espada",
+      "meaning": "un arma con hoja larga",
+      "meaning_fr": "épée",
+      "example": "La espada colgaba en la pared.",
+      "phonetic": "",
+      "anki_answer": "épée",
+      "tags": [
+        "armas"
+      ]
+    },
+    {
+      "key": "c0e15d148f66bfa6a8aef64aaab3d8b0e97df17c",
+      "kind": "word",
+      "level": "A2",
+      "text": "recordar",
+      "meaning": "tener algo presente en la memoria",
+      "meaning_fr": "se souvenir",
+      "example": "Recuerdo bien el primer día.",
+      "phonetic": "/rekoɾˈdaɾ/",
+      "anki_answer": "recordar",
+      "tags": [
+        "memoria"
+      ]
+    },
+    {
+      "key": "1b6d150c390c2132e3fd77870fb379b8e8e17cf0",
+      "kind": "expression",
+      "level": "A2",
+      "text": "encender la luz",
+      "meaning": "poner en funcionamiento una luz",
+      "meaning_fr": "allumer la lumière",
+      "example": "Enciende la luz, está oscuro.",
+      "phonetic": "",
+      "anki_answer": "encender la luz",
+      "tags": [
+        "diario"
+      ]
+    },
+    {
+      "key": "9a3c824e1e03ce7cbe84fef5ced580f8c33df80c",
+      "kind": "history",
+      "level": "A2",
+      "text": "monasterio",
+      "meaning": "un lugar donde viven y trabajan los monjes",
+      "meaning_fr": "monastère",
+      "example": "Los monjes copiaban libros en el monasterio.",
+      "phonetic": "",
+      "anki_answer": "monastère",
+      "tags": [
+        "religión"
+      ]
+    },
+    {
+      "key": "c0b4299a2b4fe2c7a90c562e3e5cedbea159d750",
+      "kind": "word",
+      "level": "B1",
+      "text": "biblioteca",
+      "meaning": "un lugar con libros para leer o consultar",
+      "meaning_fr": "bibliothèque",
+      "example": "La biblioteca abre por la mañana.",
+      "phonetic": "/biblioˈteka/",
+      "anki_answer": "biblioteca",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "b085a51e06cadbf09c1bcfa8e5a7d7c84199374f",
+      "kind": "expression",
+      "level": "B1",
+      "text": "tomar una decisión",
+      "meaning": "decidir algo",
+      "meaning_fr": "prendre une décision",
+      "example": "Tomaron una decisión difícil.",
+      "phonetic": "",
+      "anki_answer": "tomar una decisión",
+      "tags": [
+        "decisiones"
+      ]
+    },
+    {
+      "key": "c26612c4589a68f5e974471d4e016641acb54fcd",
+      "kind": "history",
+      "level": "B1",
+      "text": "migración",
+      "meaning": "el movimiento de personas a otro lugar",
+      "meaning_fr": "migration",
+      "example": "La migración cambió las ciudades.",
+      "phonetic": "",
+      "anki_answer": "migration",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "c3e66e3278cf39cfe3a3a5b67f9869067c7d9d7c",
+      "kind": "word",
+      "level": "B2",
+      "text": "monarquía",
+      "meaning": "un sistema gobernado por un rey o una reina",
+      "meaning_fr": "monarchie",
+      "example": "La monarquía perdió poder en 1789.",
+      "phonetic": "/monaɾˈkia/",
+      "anki_answer": "monarquía",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "b3292a6aa03276037ad161f25119e1c9b2008938",
+      "kind": "expression",
+      "level": "B2",
+      "text": "dar lugar a",
+      "meaning": "producir o permitir algo",
+      "meaning_fr": "donner lieu à",
+      "example": "El error dio lugar a un debate.",
+      "phonetic": "",
+      "anki_answer": "dar lugar a",
+      "tags": [
+        "causa"
+      ]
+    },
+    {
+      "key": "eff3720a50d9acea7ce949ebc6f35ce11aa315fb",
+      "kind": "history",
+      "level": "B2",
+      "text": "insurrección",
+      "meaning": "un levantamiento contra la autoridad",
+      "meaning_fr": "insurrection",
+      "example": "La insurrección estalló en la capital.",
+      "phonetic": "",
+      "anki_answer": "insurrection",
+      "tags": [
+        "revolución"
+      ]
+    },
+    {
+      "key": "6e8ed0c613cbec10a2d7e0586d2b91dbafda626d",
+      "kind": "word",
+      "level": "C1",
+      "text": "igualitario",
+      "meaning": "que defiende la igualdad de derechos",
+      "meaning_fr": "égalitaire",
+      "example": "El movimiento igualitario creció tras 1830.",
+      "phonetic": "/iɣwaliˈtaɾjo/",
+      "anki_answer": "igualitario",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "0de124a4ce34371301ee16cb15dda35bb2b98372",
+      "kind": "expression",
+      "level": "C1",
+      "text": "matizar una afirmación",
+      "meaning": "suavizar o precisar lo dicho",
+      "meaning_fr": "nuancer une affirmation",
+      "example": "Matizó su afirmación posteriormente.",
+      "phonetic": "",
+      "anki_answer": "matizar una afirmación",
+      "tags": [
+        "precisión"
+      ]
+    },
+    {
+      "key": "79628c4c3fec347d8b281dbd4d1634f3c1d5b5d3",
+      "kind": "history",
+      "level": "C1",
+      "text": "suzeranía",
+      "meaning": "la autoridad de un Estado sobre otro",
+      "meaning_fr": "suzeraineté",
+      "example": "El rey ejercía la suzeranía del ducado.",
+      "phonetic": "",
+      "anki_answer": "suzeraineté",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "fbe49ce2fdf9307f135447c9d5dfe778ae5c3e66",
+      "kind": "word",
+      "level": "C2",
+      "text": "confederación",
+      "meaning": "una unión flexible de Estados o grupos",
+      "meaning_fr": "confédération",
+      "example": "La confederación se disolvió tras la guerra.",
+      "phonetic": "/konfeðeɾaˈθjon/",
+      "anki_answer": "confederación",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "b3b79c6c8232ee3acc996b31ac8becaf135cab6e",
+      "kind": "expression",
+      "level": "C2",
+      "text": "someter a escrutinio",
+      "meaning": "examinar algo con rigor",
+      "meaning_fr": "soumettre au scrutin",
+      "example": "Someteremos la fuente a escrutinio.",
+      "phonetic": "",
+      "anki_answer": "someter a escrutinio",
+      "tags": [
+        "análisis"
+      ]
+    },
+    {
+      "key": "ceafadc4d6ee350bcc76b99633d61b1f2a3066ec",
+      "kind": "history",
+      "level": "C2",
+      "text": "causalidad",
+      "meaning": "la relación entre una causa y su efecto",
+      "meaning_fr": "causalité",
+      "example": "Analizaron la causalidad de la crisis.",
+      "phonetic": "",
+      "anki_answer": "causalité",
+      "tags": [
+        "ciencia"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “leer”?",
+      "options": [
+        "bibliothèque",
+        "confédération",
+        "lire",
+        "monarchie"
+      ],
+      "answer": "lire",
+      "item_key": "92f92387208ff82845ce6d00ccb2f7df29b69254"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: nos vemos ____",
+      "options": [
+        "afirmación",
+        "dar",
+        "decisión",
+        "encender"
+      ],
+      "answer": "pronto",
+      "item_key": "17d8476e1b304198e3dfc47301e71749ca39a448"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “espada”?",
+      "options": [
+        "Edad Media",
+        "General"
+      ],
+      "answer": "Edad Media",
+      "item_key": "a2cc2344bef900db755643dced347ebd9dabb123"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “recordar”?",
+      "options": [
+        "bibliothèque",
+        "confédération",
+        "lire",
+        "monarchie"
+      ],
+      "answer": "se souvenir",
+      "item_key": "c0e15d148f66bfa6a8aef64aaab3d8b0e97df17c"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: ____ la luz",
+      "options": [
+        "afirmación",
+        "dar",
+        "decisión",
+        "encender"
+      ],
+      "answer": "encender",
+      "item_key": "1b6d150c390c2132e3fd77870fb379b8e8e17cf0"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “monasterio”?",
+      "options": [
+        "Edad Media",
+        "General"
+      ],
+      "answer": "Edad Media",
+      "item_key": "9a3c824e1e03ce7cbe84fef5ced580f8c33df80c"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “biblioteca”?",
+      "options": [
+        "bibliothèque",
+        "confédération",
+        "lire",
+        "monarchie"
+      ],
+      "answer": "bibliothèque",
+      "item_key": "c0b4299a2b4fe2c7a90c562e3e5cedbea159d750"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: tomar una ____",
+      "options": [
+        "afirmación",
+        "dar",
+        "decisión",
+        "encender"
+      ],
+      "answer": "decisión",
+      "item_key": "b085a51e06cadbf09c1bcfa8e5a7d7c84199374f"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “migración”?",
+      "options": [
+        "Edad Media",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "c26612c4589a68f5e974471d4e016641acb54fcd"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “monarquía”?",
+      "options": [
+        "bibliothèque",
+        "confédération",
+        "lire",
+        "monarchie"
+      ],
+      "answer": "monarchie",
+      "item_key": "c3e66e3278cf39cfe3a3a5b67f9869067c7d9d7c"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: dar ____ a",
+      "options": [
+        "afirmación",
+        "dar",
+        "decisión",
+        "encender"
+      ],
+      "answer": "lugar",
+      "item_key": "b3292a6aa03276037ad161f25119e1c9b2008938"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “insurrección”?",
+      "options": [
+        "Edad Media",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "eff3720a50d9acea7ce949ebc6f35ce11aa315fb"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “igualitario”?",
+      "options": [
+        "bibliothèque",
+        "confédération",
+        "lire",
+        "monarchie"
+      ],
+      "answer": "égalitaire",
+      "item_key": "6e8ed0c613cbec10a2d7e0586d2b91dbafda626d"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: matizar una ____",
+      "options": [
+        "afirmación",
+        "dar",
+        "decisión",
+        "encender"
+      ],
+      "answer": "afirmación",
+      "item_key": "0de124a4ce34371301ee16cb15dda35bb2b98372"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “suzeranía”?",
+      "options": [
+        "Edad Media",
+        "General"
+      ],
+      "answer": "Edad Media",
+      "item_key": "79628c4c3fec347d8b281dbd4d1634f3c1d5b5d3"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “confederación”?",
+      "options": [
+        "bibliothèque",
+        "confédération",
+        "lire",
+        "monarchie"
+      ],
+      "answer": "confédération",
+      "item_key": "fbe49ce2fdf9307f135447c9d5dfe778ae5c3e66"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: someter a ____",
+      "options": [
+        "afirmación",
+        "dar",
+        "decisión",
+        "encender"
+      ],
+      "answer": "escrutinio",
+      "item_key": "b3b79c6c8232ee3acc996b31ac8becaf135cab6e"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “causalidad”?",
+      "options": [
+        "Edad Media",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "ceafadc4d6ee350bcc76b99633d61b1f2a3066ec"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 3,
+    "total": 6,
+    "origins": {
+      "fresh": 2,
+      "adjacent": 1
+    },
+    "source_count": 3,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-16.json"
+  }
+}

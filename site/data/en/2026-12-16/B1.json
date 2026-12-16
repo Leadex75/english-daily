@@ -1,0 +1,969 @@
+{
+  "date": "2026-12-16",
+  "lang": "en",
+  "level": "B1",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 24,
+        "title": "Oklahoma town reels after police force quits following violent traffic stop",
+        "source": "BBC News - World",
+        "source_id": "bbc_news_world",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T11:00:17",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 917,
+        "duration_sec": null,
+        "body_text": "A Christmas market, parade and \"jingle run\" have all been cancelled in a small Oklahoma town after the police force resigned last week following outrage over the violent arrest of a 70-year-old driver.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "52a3b7974e9e59fb14142619bce2096b051fd3fb",
+        "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Oklahoma town reels after police force quits following violent traffic stop — BBC News - World",
+        "duration_formatted": "",
+        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "reading_time_min": 5
+      },
+      "audio": {
+        "id": 3,
+        "title": "7pm ET, December 15 | The latest headlines from NPR",
+        "source": "NPR News Now",
+        "source_id": "npr_news_now",
+        "category": "news",
+        "url": "",
+        "published_at": "2026-12-16T00:09:43",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 23,
+        "duration_sec": 280,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/2ac94f84-4b7f-4386-b776-296b453919a6/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_124a3e5373dc189c3c523adaafa61000_5358687.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=2ac94f84-4b7f-4386-b776-296b453919a6&feed=O9WlY7a5&t=podcast&e=nx-s1-20261215-1900-long&p=500005&d=280&size=4586729&hash_redirect=1&x-total-bytes=5358687&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_349__8a943f3f5464169be0123684b041df56bc1593b2",
+        "description": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "a414c572a6e552bd118ccf59d79614589916ad72",
+        "summary": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "7pm ET, December 15 | The latest headlines from NPR — NPR News Now",
+        "duration_formatted": "4:40",
+        "source_url": "https://feeds.npr.org/500005/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": {
+        "id": 50,
+        "title": "Starwatch: Early risers are in for a treat as Venus brightens the pre-dawn",
+        "source": "The Guardian - Science",
+        "source_id": "guardian_science",
+        "category": "culture",
+        "url": "https://www.theguardian.com/science/2026/dec/14/starwatch-early-risers-treat-venus-brightens-pre-dawn",
+        "published_at": "2026-12-14T06:00:25",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B1",
+        "word_count": 206,
+        "duration_sec": null,
+        "body_text": "Up before sunrise this week? Then you are in for a treat. The brilliant light of Venus will be visible even from the middle of a town. The chart shows the view looking south-east from London at 6am GMT on 15 December, but the view will be largely unchanged all week.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "e0eae802bb5f281e7fb9f68ebb44d66a0c865df4",
+        "summary": "The brilliance of the ‘morning star’ means it will soon be visible even from the middle of a town Up before sunrise this week? Then you are in for a treat. The brilliant light of Venus will be visible even from the middle of a town. The chart shows the view looking south-east from London at 6am GMT on 15 December, but the view will be largely unchanged all week. About an hour before sunrise, Venus will be well clear of the horizon. This week offers a shining example of why the planet is often called the morning star, and then the evening star when the planet is on the other side of its orbit and so appears after sunset.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Starwatch: Early risers are in for a treat as Venus brightens the pre-dawn — The Guardian - Science",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/science/rss",
+        "reading_time_min": 2
+      },
+      "audio": {
+        "id": 14,
+        "title": "They tried psychedelics. The complications lingered",
+        "source": "NPR Short Wave",
+        "source_id": "npr_short_wave",
+        "category": "culture",
+        "url": "https://www.npr.org/2026/12/15/nx-s1-6078605/health-medicine-depression-psychedelics-bloating",
+        "published_at": "2026-12-15T08:00:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 91,
+        "duration_sec": 609,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/92276ac1-996a-4911-bf60-12e4af53cfeb/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_bb202edc1351ce53cffd6c296025f8d5_12558449.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=92276ac1-996a-4911-bf60-12e4af53cfeb&feed=F0qJcgXZ&t=podcast&e=nx-s1-6078605&p=510351&d=609&size=9749777&hash_redirect=1&x-total-bytes=12558449&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_349__dd64a0b3715ccec3cd5d2d9808c1a6cf5ce6db4c",
+        "description": "Some people are looking outside traditional medicine for treatment options. Psychedelics, for example, have been touted for their potential to help people with depression or PTSD. But as NPR's Will Stone reports, some experts worry there's not enough attention to how people fare in the aftermath of that treatment. Then, we take a journey to the gut to hear about the science behind bloating – and whether supplements and probiotics can help stop our holiday tummy troubles. Interested in more health and wellness science? Email us your question at shortwave@npr.org .",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "0bcdbec8ac05c397c8fc026f9a519f703e42d561",
+        "summary": "Some people are looking outside traditional medicine for treatment options. Psychedelics, for example, have been touted for their potential to help people with depression or PTSD. But as NPR's Will Stone reports, some experts worry there's not enough attention to how people fare in the aftermath of that treatment. Then, we take a journey to the gut to hear about the science behind bloating – and whether supplements and probiotics can help stop our holiday tummy troubles. Interested in more health and wellness science? Email us your question at shortwave@npr.org .",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "They tried psychedelics. The complications lingered — NPR Short Wave",
+        "duration_formatted": "10:09",
+        "source_url": "https://feeds.npr.org/510351/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": {
+        "id": 62,
+        "title": "On this day: 16 December",
+        "source": "Wikipedia On this day",
+        "source_id": "wikipedia_onthisday",
+        "category": "history",
+        "url": "https://en.wikipedia.org/wiki/December_16",
+        "published_at": "2026-12-16T00:00:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 103,
+        "duration_sec": null,
+        "body_text": "2024 — The Abundant Life Christian School shooting in Madison, Wisconsin, United States, takes place, resulting in the death of three people.\n\n2022 — A landslide occurs at a camp at an organic farm near the town of Batang Kali in Selangor, Malaysia, trapping 92 people and killing 31.\n\n2014 — Tehrik-i-Taliban Pakistan militants attack an Army Public School in Peshawar, Pakistan, killing 150 people, 132 of them schoolchildren.\n\n2013 — A bus falls from an elevated highway in Manila, capital of the Philippines, killing at least 18 people with 20 injured.\n\n2011 — The Zhanaozen massacre occurs when violent protests by oil workers take place in Zhanaozen, Kazakhstan, resulting in security forces killing at least 14 and injuring 100 more.",
+        "audio_url": null,
+        "description": null,
+        "license": "cc_by_sa",
+        "attribution": "Wikipedia, CC BY-SA 4.0",
+        "truncated": false,
+        "guid_hash": "f0801f174736f91d4ef7b157f62ca0560500497a",
+        "summary": "2024 — The Abundant Life Christian School shooting in Madison, Wisconsin, United States, takes place, resulting in the death of three people.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [
+          "General"
+        ],
+        "themes": [
+          "Society",
+          "War"
+        ],
+        "history_terms": [
+          {
+            "text": "city",
+            "aliases": [
+              "city",
+              "town"
+            ],
+            "level": "A1",
+            "meaning": "a large place where people live and work",
+            "meaning_fr": "ville",
+            "period": "General",
+            "theme": "Society",
+            "example": "Rome is an ancient city.",
+            "tags": [
+              "places"
+            ]
+          },
+          {
+            "text": "invasion",
+            "aliases": [
+              "invasion",
+              "attack"
+            ],
+            "level": "B1",
+            "meaning": "an attack by an army entering another land",
+            "meaning_fr": "invasion",
+            "period": "General",
+            "theme": "War",
+            "example": "The invasion began in spring.",
+            "tags": [
+              "conflict"
+            ]
+          }
+        ],
+        "alt_text": "On this day: 16 December — Wikipedia On this day",
+        "duration_formatted": "",
+        "source_url": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/events/MM/DD",
+        "reading_time_min": 1
+      },
+      "audio": {
+        "id": 58,
+        "title": "Signs of the times: a brief history of deafness",
+        "source": "HistoryExtra podcast",
+        "source_id": "historyextra",
+        "category": "history",
+        "url": "",
+        "published_at": "2026-12-16T00:00:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 227,
+        "duration_sec": 2180,
+        "body_text": null,
+        "audio_url": "https://dcs-cached.megaphone.fm/NSR5591173415.mp3?key=14fd5dbc1d5cec77dc0fb5d1f36cf3b0&request_event_id=f1891fcb-d305-4b98-a2d9-a74c7fe8ed4c&session_id=f1891fcb-d305-4b98-a2d9-a74c7fe8ed4c&timetoken=1797389808_26E2D0C3BD7BCD49793601D92ED8C685",
+        "description": "Deaf people in England have often been written out of history – or portrayed as excluded from society. But, according to historian Rosamund Oates, the evidence tells a different story. Speaking to Emily Briffett, she reveals how people who were deaf or hard of hearing in previous centuries were able to marry, worship, work, inherit money and take part in legal life. ----- GO BEYOND THE PODCAST Curious to find out more about some of the pre-lingually deaf artists Rosamund mentioned in this episode? Check out this article, in which she explores how they learned how to express themselves, and communicate, through their art: https://bit.ly/3Uv62xZ ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "eb8306f81ad2db84e81a5e8516bdde76540d8ae0",
+        "summary": "Deaf people in England have often been written out of history – or portrayed as excluded from society. But, according to historian Rosamund Oates, the evidence tells a different story. Speaking to Emily Briffett, she reveals how people who were deaf or hard of hearing in previous centuries were able to marry, worship, work, inherit money and take part in legal life. ----- GO BEYOND THE PODCAST Curious to find out more about some of the pre-lingually deaf artists Rosamund mentioned in this episode? Check out this article, in which she explores how they learned how to express themselves, and communicate, through their art: https://bit.ly/3Uv62xZ ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [
+          "General"
+        ],
+        "themes": [
+          "Culture",
+          "Society"
+        ],
+        "history_terms": [
+          {
+            "text": "story",
+            "aliases": [
+              "story",
+              "tales"
+            ],
+            "level": "A1",
+            "meaning": "an account of past events",
+            "meaning_fr": "histoire, récit",
+            "period": "General",
+            "theme": "Culture",
+            "example": "She told us a story about the past.",
+            "tags": [
+              "culture"
+            ]
+          },
+          {
+            "text": "century",
+            "aliases": [
+              "century",
+              "centuries"
+            ],
+            "level": "A2",
+            "meaning": "a period of one hundred years",
+            "meaning_fr": "siècle",
+            "period": "General",
+            "theme": "Society",
+            "example": "This bridge is from the nineteenth century.",
+            "tags": [
+              "time"
+            ]
+          },
+          {
+            "text": "home",
+            "aliases": [
+              "home",
+              "homes"
+            ],
+            "level": "A1",
+            "meaning": "the place where a person lives",
+            "meaning_fr": "foyer",
+            "period": "General",
+            "theme": "Society",
+            "example": "Families returned home after the war.",
+            "tags": [
+              "daily"
+            ]
+          }
+        ],
+        "alt_text": "Signs of the times: a brief history of deafness — HistoryExtra podcast",
+        "duration_formatted": "36:20",
+        "source_url": "https://feeds.megaphone.fm/GLT5697813216",
+        "reading_time_min": 0
+      }
+    }
+  },
+  "phrase": {
+    "date": "2026-12-16",
+    "level": "B1",
+    "word": {
+      "text": "ancient",
+      "level": "B1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈeɪnʃənt/",
+      "meaning": "from a very long time ago",
+      "meaning_fr": "ancien",
+      "example": "The museum has ancient coins.",
+      "anki_answer": "ancien",
+      "tags": [
+        "history"
+      ],
+      "key": "20e8cb1cf79d40d94932d1ea6e96a18921137075",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈeɪn.ʃənt/",
+        "definitions": [
+          "A person who is very old.",
+          "A person who lived in ancient times.",
+          "One of the senior members of the Inns of Court or of Chancery.",
+          "A senior; an elder; a predecessor."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/ancient-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Having <a rel=\"mw:WikiLink\" href=\"/wiki/last#Verb\" title=\"last\">lasted</a> from a <a rel=\"mw:WikiLink\" href=\"/wiki/remote#Adjective\" title=\"remote\">remote</a> <a rel=\"mw:WikiLink\" href=\"/wiki/period\" title=\"period\">period</a>; having been of <a rel=\"mw:WikiLink\" href=\"/wiki/long\" title=\"long\">long</a> <a rel=\"mw:WikiLink\" href=\"/wiki/duration\" title=\"duration\">duration</a>; of <a rel=\"mw:WikiLink\" href=\"/wiki/great#Adjective\" title=\"great\">great</a> <a rel=\"mw:WikiLink\" href=\"/wiki/age#Noun\" title=\"age\">age</a>, very <a rel=\"mw:WikiLink\" href=\"/wiki/old\" title=\"old\">old</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/existent\" title=\"existent\">Existent</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/occur\" title=\"occur\">occurring</a> in <a rel=\"mw:WikiLink\" href=\"/wiki/time#Noun\" title=\"time\">time</a> long past, usually in remote ages; belonging to or associated with <a rel=\"mw:WikiLink\" href=\"/wiki/antiquity\" title=\"antiquity\">antiquity</a>; old, as opposed to <a rel=\"mw:WikiLink\" href=\"/wiki/modern\" title=\"modern\">modern</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt35\" typeof=\"mw:Transclusion\"></span> Relating to <a rel=\"mw:WikiLink\" href=\"/wiki/antiquity\" title=\"antiquity\">antiquity</a> as a primarily <a rel=\"mw:WikiLink\" href=\"/wiki/European#Adjective\" title=\"European\">European</a> <a rel=\"mw:WikiLink\" href=\"/wiki/historical\" title=\"historical\">historical</a> <a rel=\"mw:WikiLink\" href=\"/wiki/period\" title=\"period\">period</a>; the time before the <a rel=\"mw:WikiLink\" href=\"/wiki/Middle_Ages\" title=\"Middle Ages\">Middle Ages</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt36\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/experienced#Adjective\" title=\"experienced\">Experienced</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/versed#Adjective\" title=\"versed\">versed</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "lose track of time",
+      "level": "B1",
+      "type": "idiom",
+      "meaning": "not notice time passing",
+      "meaning_fr": "perdre la notion du temps",
+      "example": "I lost track of time while reading.",
+      "anki_answer": "perdre temps",
+      "tags": [
+        "time"
+      ],
+      "key": "952fd8a6fda8c2bad5c9c6961d24d3ae5e318c83",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "peasant",
+      "aliases": [
+        "peasant",
+        "peasants"
+      ],
+      "level": "B1",
+      "meaning": "a farmer who works the land",
+      "meaning_fr": "paysan",
+      "period": "Middle Ages",
+      "theme": "Society",
+      "example": "The peasant owed rent to the lord.",
+      "tags": [
+        "society"
+      ],
+      "key": "e79b9d7dd17887ccf1212961299fdc832c8188c2",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "2e671eb573a066f23b37dbfff2806cf430f2a76d",
+      "kind": "word",
+      "level": "A1",
+      "text": "open",
+      "meaning": "move something so it is not closed",
+      "meaning_fr": "ouvrir",
+      "example": "Open the window, please.",
+      "phonetic": "/ˈoʊpən/",
+      "anki_answer": "ouvrir",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "8fccbf03287050358d8b15bfe5d7a5def315072f",
+      "kind": "expression",
+      "level": "A1",
+      "text": "go to bed",
+      "meaning": "go to sleep at night",
+      "meaning_fr": "aller au lit",
+      "example": "I go to bed before ten.",
+      "phonetic": "",
+      "anki_answer": "lit, dormir",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a",
+      "kind": "history",
+      "level": "A1",
+      "text": "horse",
+      "meaning": "a large animal used for riding and transport",
+      "meaning_fr": "cheval",
+      "example": "The knight rode a horse into battle.",
+      "phonetic": "",
+      "anki_answer": "cheval",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "key": "a014430d21e79b307572019b578a2ada596e7e48",
+      "kind": "word",
+      "level": "A2",
+      "text": "problem",
+      "meaning": "a difficulty that needs attention",
+      "meaning_fr": "problème",
+      "example": "We can solve this problem.",
+      "phonetic": "/ˈprɑːbləm/",
+      "anki_answer": "problème",
+      "tags": [
+        "problems"
+      ]
+    },
+    {
+      "key": "4e0589018f1c0494125e1bfe0d9e6d6454365c95",
+      "kind": "expression",
+      "level": "A2",
+      "text": "be afraid of",
+      "meaning": "feel fear about something",
+      "meaning_fr": "avoir peur de",
+      "example": "He is afraid of dogs.",
+      "phonetic": "",
+      "anki_answer": "avoir peur",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "key": "ad0c302b08e8e6057dfd2f148d5e6f98bbd72718",
+      "kind": "history",
+      "level": "A2",
+      "text": "museum",
+      "meaning": "a place where historical objects are shown",
+      "meaning_fr": "musée",
+      "example": "The museum opens at ten.",
+      "phonetic": "",
+      "anki_answer": "musée",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "20e8cb1cf79d40d94932d1ea6e96a18921137075",
+      "kind": "word",
+      "level": "B1",
+      "text": "ancient",
+      "meaning": "from a very long time ago",
+      "meaning_fr": "ancien",
+      "example": "The museum has ancient coins.",
+      "phonetic": "/ˈeɪnʃənt/",
+      "anki_answer": "ancien",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "key": "952fd8a6fda8c2bad5c9c6961d24d3ae5e318c83",
+      "kind": "expression",
+      "level": "B1",
+      "text": "lose track of time",
+      "meaning": "not notice time passing",
+      "meaning_fr": "perdre la notion du temps",
+      "example": "I lost track of time while reading.",
+      "phonetic": "",
+      "anki_answer": "perdre temps",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "e79b9d7dd17887ccf1212961299fdc832c8188c2",
+      "kind": "history",
+      "level": "B1",
+      "text": "peasant",
+      "meaning": "a farmer who works the land",
+      "meaning_fr": "paysan",
+      "example": "The peasant owed rent to the lord.",
+      "phonetic": "",
+      "anki_answer": "paysan",
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "key": "0e521207bc12d30ded619e92fa9d16715d40c9f2",
+      "kind": "word",
+      "level": "B2",
+      "text": "significant",
+      "meaning": "large or important enough to notice",
+      "meaning_fr": "significatif",
+      "example": "The difference is significant.",
+      "phonetic": "/sɪɡˈnɪfɪkənt/",
+      "anki_answer": "significatif",
+      "tags": [
+        "importance"
+      ]
+    },
+    {
+      "key": "e9b545cab309e980a716a9142f80c6432ab4805e",
+      "kind": "expression",
+      "level": "B2",
+      "text": "play it safe",
+      "meaning": "avoid risk",
+      "meaning_fr": "ne pas prendre de risque",
+      "example": "Let us play it safe and book a hotel.",
+      "phonetic": "",
+      "anki_answer": "éviter risque",
+      "tags": [
+        "risk"
+      ]
+    },
+    {
+      "key": "bfd72b7ff0022b35e0df86d566ed3ceca9d834c1",
+      "kind": "history",
+      "level": "B2",
+      "text": "industrialization",
+      "meaning": "the change from farming and crafts to factory production",
+      "meaning_fr": "industrialisation",
+      "example": "Industrialization transformed cities.",
+      "phonetic": "",
+      "anki_answer": "industrialisation",
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "key": "20d43eff7db9a5430c4248683909836068a55ff2",
+      "kind": "word",
+      "level": "C1",
+      "text": "inevitable",
+      "meaning": "certain to happen",
+      "meaning_fr": "inévitable",
+      "example": "Some mistakes are inevitable.",
+      "phonetic": "/ɪnˈevɪtəbl/",
+      "anki_answer": "inévitable",
+      "tags": [
+        "certainty"
+      ]
+    },
+    {
+      "key": "0e9b1f070eb5450e640ca1e8799b1a8590d2a11c",
+      "kind": "expression",
+      "level": "C1",
+      "text": "not mince words",
+      "meaning": "speak bluntly",
+      "meaning_fr": "ne pas mâcher ses mots",
+      "example": "The critic did not mince words.",
+      "phonetic": "",
+      "anki_answer": "mâcher mots",
+      "tags": [
+        "speech"
+      ]
+    },
+    {
+      "key": "48899a8fd967dbf564fcaeab67e0c895b2c0738d",
+      "kind": "history",
+      "level": "C1",
+      "text": "suzerainty",
+      "meaning": "the authority of a state over another",
+      "meaning_fr": "suzeraineté",
+      "example": "The kingdom claimed suzerainty over the duchy.",
+      "phonetic": "",
+      "anki_answer": "suzeraineté",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "93a72bb0bf177d75e2f7875f462c587bb8430baa",
+      "kind": "word",
+      "level": "C2",
+      "text": "hegemony",
+      "meaning": "leadership or dominance by one group",
+      "meaning_fr": "hégémonie",
+      "example": "The empire maintained its hegemony for centuries.",
+      "phonetic": "/hɪˈɡeməni/",
+      "anki_answer": "hégémonie",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "8da56322f570a94e5ad4b9c2767dccb9adb612b0",
+      "kind": "expression",
+      "level": "C2",
+      "text": "put paid to",
+      "meaning": "end or destroy something",
+      "meaning_fr": "mettre fin à",
+      "example": "The rain put paid to our plans.",
+      "phonetic": "",
+      "anki_answer": "mettre fin",
+      "tags": [
+        "ending"
+      ]
+    },
+    {
+      "key": "b9f7cae94914ac0ab7d1bd951898ec3a6c38c554",
+      "kind": "history",
+      "level": "C2",
+      "text": "causality",
+      "meaning": "the relationship between a cause and its effect",
+      "meaning_fr": "causalité",
+      "example": "Historians debated the causality of the crash.",
+      "phonetic": "",
+      "anki_answer": "causalité",
+      "tags": [
+        "science"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “open” mean?",
+      "options": [
+        "ancien",
+        "hégémonie",
+        "inévitable",
+        "ouvrir"
+      ],
+      "answer": "ouvrir",
+      "item_key": "2e671eb573a066f23b37dbfff2806cf430f2a76d"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: go to ____",
+      "options": [
+        "afraid",
+        "bed",
+        "lose",
+        "mince"
+      ],
+      "answer": "bed",
+      "item_key": "8fccbf03287050358d8b15bfe5d7a5def315072f"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “horse” belong to?",
+      "options": [
+        "19th century",
+        "Contemporary",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “problem” mean?",
+      "options": [
+        "ancien",
+        "hégémonie",
+        "inévitable",
+        "ouvrir"
+      ],
+      "answer": "problème",
+      "item_key": "a014430d21e79b307572019b578a2ada596e7e48"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: be ____ of",
+      "options": [
+        "afraid",
+        "bed",
+        "lose",
+        "mince"
+      ],
+      "answer": "afraid",
+      "item_key": "4e0589018f1c0494125e1bfe0d9e6d6454365c95"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “museum” belong to?",
+      "options": [
+        "19th century",
+        "Contemporary",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Contemporary",
+      "item_key": "ad0c302b08e8e6057dfd2f148d5e6f98bbd72718"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “ancient” mean?",
+      "options": [
+        "ancien",
+        "hégémonie",
+        "inévitable",
+        "ouvrir"
+      ],
+      "answer": "ancien",
+      "item_key": "20e8cb1cf79d40d94932d1ea6e96a18921137075"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: lose ____ of time",
+      "options": [
+        "afraid",
+        "bed",
+        "lose",
+        "mince"
+      ],
+      "answer": "track",
+      "item_key": "952fd8a6fda8c2bad5c9c6961d24d3ae5e318c83"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “peasant” belong to?",
+      "options": [
+        "19th century",
+        "Contemporary",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "e79b9d7dd17887ccf1212961299fdc832c8188c2"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “significant” mean?",
+      "options": [
+        "ancien",
+        "hégémonie",
+        "inévitable",
+        "ouvrir"
+      ],
+      "answer": "significatif",
+      "item_key": "0e521207bc12d30ded619e92fa9d16715d40c9f2"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: play it ____",
+      "options": [
+        "afraid",
+        "bed",
+        "lose",
+        "mince"
+      ],
+      "answer": "safe",
+      "item_key": "e9b545cab309e980a716a9142f80c6432ab4805e"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “industrialization” belong to?",
+      "options": [
+        "19th century",
+        "Contemporary",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "19th century",
+      "item_key": "bfd72b7ff0022b35e0df86d566ed3ceca9d834c1"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “inevitable” mean?",
+      "options": [
+        "ancien",
+        "hégémonie",
+        "inévitable",
+        "ouvrir"
+      ],
+      "answer": "inévitable",
+      "item_key": "20d43eff7db9a5430c4248683909836068a55ff2"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: not mince ____",
+      "options": [
+        "afraid",
+        "bed",
+        "lose",
+        "mince"
+      ],
+      "answer": "words",
+      "item_key": "0e9b1f070eb5450e640ca1e8799b1a8590d2a11c"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “suzerainty” belong to?",
+      "options": [
+        "19th century",
+        "Contemporary",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "48899a8fd967dbf564fcaeab67e0c895b2c0738d"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “hegemony” mean?",
+      "options": [
+        "ancien",
+        "hégémonie",
+        "inévitable",
+        "ouvrir"
+      ],
+      "answer": "hégémonie",
+      "item_key": "93a72bb0bf177d75e2f7875f462c587bb8430baa"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: put ____ to",
+      "options": [
+        "afraid",
+        "bed",
+        "lose",
+        "mince"
+      ],
+      "answer": "paid",
+      "item_key": "8da56322f570a94e5ad4b9c2767dccb9adb612b0"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “causality” belong to?",
+      "options": [
+        "19th century",
+        "Contemporary",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "b9f7cae94914ac0ab7d1bd951898ec3a6c38c554"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 6,
+    "total": 6,
+    "origins": {
+      "adjacent": 5,
+      "fresh": 1
+    },
+    "source_count": 6,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [
+      "General"
+    ],
+    "history_themes": [
+      "Culture",
+      "Society",
+      "War"
+    ],
+    "search_path": "./data/en/search/2026-12-16.json"
+  }
+}

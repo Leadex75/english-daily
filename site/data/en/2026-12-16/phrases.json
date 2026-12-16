@@ -1,0 +1,455 @@
+{
+  "A1": {
+    "date": "2026-12-16",
+    "level": "A1",
+    "word": {
+      "text": "open",
+      "level": "A1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ˈoʊpən/",
+      "meaning": "move something so it is not closed",
+      "meaning_fr": "ouvrir",
+      "example": "Open the window, please.",
+      "anki_answer": "ouvrir",
+      "tags": [
+        "daily"
+      ],
+      "key": "2e671eb573a066f23b37dbfff2806cf430f2a76d",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈəʊ.pən/",
+        "definitions": [
+          "Not closed",
+          "Not physically drawn together, closed, folded or contracted; extended",
+          "Actively conducting or prepared to conduct business.",
+          "Receptive."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/open-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt59\" typeof=\"mw:Transclusion\"></span> Physically <a rel=\"mw:WikiLink\" href=\"/wiki/unobstructed\" title=\"unobstructed\">unobstructed</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/uncovered\" title=\"uncovered\">uncovered</a>, etc.\n<ol><li>Able to have something <a rel=\"mw:WikiLink\" href=\"/wiki/pass\" title=\"pass\">pass</a> through or along it.",
+          "Able to have something <a rel=\"mw:WikiLink\" href=\"/wiki/pass\" title=\"pass\">pass</a> through or along it.",
+          "Not <a rel=\"mw:WikiLink\" href=\"/wiki/covered\" title=\"covered\">covered</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/sealed\" title=\"sealed\">sealed</a>, etc.; having an <a rel=\"mw:WikiLink\" href=\"/wiki/opening\" title=\"opening\">opening</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/aperture\" title=\"aperture\">aperture</a> showing what is <a rel=\"mw:WikiLink\" href=\"/wiki/inside\" title=\"inside\">inside</a>.",
+          "Not physically <a rel=\"mw:WikiLink\" href=\"/wiki/drawn\" title=\"drawn\">drawn</a> <a rel=\"mw:WikiLink\" href=\"/wiki/together\" title=\"together\">together</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/folded\" title=\"folded\">folded</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/contracted\" title=\"contracted\">contracted</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "go to bed",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "go to sleep at night",
+      "meaning_fr": "aller au lit",
+      "example": "I go to bed before ten.",
+      "anki_answer": "lit, dormir",
+      "tags": [
+        "daily"
+      ],
+      "key": "8fccbf03287050358d8b15bfe5d7a5def315072f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/lie_down\" title=\"lie down\">lie down</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/sleep\" title=\"sleep\">sleep</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/put\" title=\"put\">put</a> oneself in one's <a rel=\"mw:WikiLink\" href=\"/wiki/bed\" title=\"bed\">bed</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/have_sex\" title=\"have sex\">have sex</a>; to go to have sex.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> Of a <a rel=\"mw:WikiLink\" href=\"/wiki/newspaper\" title=\"newspaper\">newspaper</a>: to finish being <a rel=\"mw:WikiLink\" href=\"/wiki/prepare\" title=\"prepare\">prepared</a> for <a rel=\"mw:WikiLink\" href=\"/wiki/printing\" title=\"printing\">printing</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "horse",
+      "aliases": [
+        "horse",
+        "horses"
+      ],
+      "level": "A1",
+      "meaning": "a large animal used for riding and transport",
+      "meaning_fr": "cheval",
+      "period": "Middle Ages",
+      "theme": "War",
+      "example": "The knight rode a horse into battle.",
+      "tags": [
+        "animals"
+      ],
+      "key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-16",
+    "level": "A2",
+    "word": {
+      "text": "problem",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈprɑːbləm/",
+      "meaning": "a difficulty that needs attention",
+      "meaning_fr": "problème",
+      "example": "We can solve this problem.",
+      "anki_answer": "problème",
+      "tags": [
+        "problems"
+      ],
+      "key": "a014430d21e79b307572019b578a2ada596e7e48",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈpɹɒbləm/",
+        "definitions": [
+          "A difficulty that has to be resolved or dealt with.",
+          "A question to be answered, schoolwork exercise.",
+          "A puzzling circumstance.",
+          "Objection."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/problem-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/difficulty\" title=\"difficulty\">difficulty</a> that has to be resolved or dealt with.",
+          "An <a rel=\"mw:WikiLink\" href=\"/wiki/addiction\" title=\"addiction\">addiction</a>, other substance use disorder, or comparable psychological challenge.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/question\" title=\"question\">question</a> to be answered, <a rel=\"mw:WikiLink\" href=\"/wiki/schoolwork\" title=\"schoolwork\">schoolwork</a> <a rel=\"mw:WikiLink\" href=\"/wiki/exercise\" title=\"exercise\">exercise</a>.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/puzzle\" title=\"puzzle\">puzzling</a> <a rel=\"mw:WikiLink\" href=\"/wiki/circumstance\" title=\"circumstance\">circumstance</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be afraid of",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "feel fear about something",
+      "meaning_fr": "avoir peur de",
+      "example": "He is afraid of dogs.",
+      "anki_answer": "avoir peur",
+      "tags": [
+        "feelings"
+      ],
+      "key": "4e0589018f1c0494125e1bfe0d9e6d6454365c95",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "museum",
+      "aliases": [
+        "museum",
+        "gallery"
+      ],
+      "level": "A2",
+      "meaning": "a place where historical objects are shown",
+      "meaning_fr": "musée",
+      "period": "Contemporary",
+      "theme": "Culture",
+      "example": "The museum opens at ten.",
+      "tags": [
+        "places"
+      ],
+      "key": "ad0c302b08e8e6057dfd2f148d5e6f98bbd72718",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-16",
+    "level": "B1",
+    "word": {
+      "text": "ancient",
+      "level": "B1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈeɪnʃənt/",
+      "meaning": "from a very long time ago",
+      "meaning_fr": "ancien",
+      "example": "The museum has ancient coins.",
+      "anki_answer": "ancien",
+      "tags": [
+        "history"
+      ],
+      "key": "20e8cb1cf79d40d94932d1ea6e96a18921137075",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈeɪn.ʃənt/",
+        "definitions": [
+          "A person who is very old.",
+          "A person who lived in ancient times.",
+          "One of the senior members of the Inns of Court or of Chancery.",
+          "A senior; an elder; a predecessor."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/ancient-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Having <a rel=\"mw:WikiLink\" href=\"/wiki/last#Verb\" title=\"last\">lasted</a> from a <a rel=\"mw:WikiLink\" href=\"/wiki/remote#Adjective\" title=\"remote\">remote</a> <a rel=\"mw:WikiLink\" href=\"/wiki/period\" title=\"period\">period</a>; having been of <a rel=\"mw:WikiLink\" href=\"/wiki/long\" title=\"long\">long</a> <a rel=\"mw:WikiLink\" href=\"/wiki/duration\" title=\"duration\">duration</a>; of <a rel=\"mw:WikiLink\" href=\"/wiki/great#Adjective\" title=\"great\">great</a> <a rel=\"mw:WikiLink\" href=\"/wiki/age#Noun\" title=\"age\">age</a>, very <a rel=\"mw:WikiLink\" href=\"/wiki/old\" title=\"old\">old</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/existent\" title=\"existent\">Existent</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/occur\" title=\"occur\">occurring</a> in <a rel=\"mw:WikiLink\" href=\"/wiki/time#Noun\" title=\"time\">time</a> long past, usually in remote ages; belonging to or associated with <a rel=\"mw:WikiLink\" href=\"/wiki/antiquity\" title=\"antiquity\">antiquity</a>; old, as opposed to <a rel=\"mw:WikiLink\" href=\"/wiki/modern\" title=\"modern\">modern</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt35\" typeof=\"mw:Transclusion\"></span> Relating to <a rel=\"mw:WikiLink\" href=\"/wiki/antiquity\" title=\"antiquity\">antiquity</a> as a primarily <a rel=\"mw:WikiLink\" href=\"/wiki/European#Adjective\" title=\"European\">European</a> <a rel=\"mw:WikiLink\" href=\"/wiki/historical\" title=\"historical\">historical</a> <a rel=\"mw:WikiLink\" href=\"/wiki/period\" title=\"period\">period</a>; the time before the <a rel=\"mw:WikiLink\" href=\"/wiki/Middle_Ages\" title=\"Middle Ages\">Middle Ages</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt36\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/experienced#Adjective\" title=\"experienced\">Experienced</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/versed#Adjective\" title=\"versed\">versed</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "lose track of time",
+      "level": "B1",
+      "type": "idiom",
+      "meaning": "not notice time passing",
+      "meaning_fr": "perdre la notion du temps",
+      "example": "I lost track of time while reading.",
+      "anki_answer": "perdre temps",
+      "tags": [
+        "time"
+      ],
+      "key": "952fd8a6fda8c2bad5c9c6961d24d3ae5e318c83",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "peasant",
+      "aliases": [
+        "peasant",
+        "peasants"
+      ],
+      "level": "B1",
+      "meaning": "a farmer who works the land",
+      "meaning_fr": "paysan",
+      "period": "Middle Ages",
+      "theme": "Society",
+      "example": "The peasant owed rent to the lord.",
+      "tags": [
+        "society"
+      ],
+      "key": "e79b9d7dd17887ccf1212961299fdc832c8188c2",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-16",
+    "level": "B2",
+    "word": {
+      "text": "significant",
+      "level": "B2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/sɪɡˈnɪfɪkənt/",
+      "meaning": "large or important enough to notice",
+      "meaning_fr": "significatif",
+      "example": "The difference is significant.",
+      "anki_answer": "significatif",
+      "tags": [
+        "importance"
+      ],
+      "key": "0e521207bc12d30ded619e92fa9d16715d40c9f2",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/sɪɡˈnɪ.fɪ.kənt/",
+        "definitions": [
+          "That which has significance; a sign; a token; a symbol.",
+          "Signifying something; carrying meaning.",
+          "Having a covert or hidden meaning.",
+          "Having a noticeable or major effect; notable."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/significant-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/signify\" title=\"signify\">Signifying</a> something; carrying <a rel=\"mw:WikiLink\" href=\"/wiki/meaning\" title=\"meaning\">meaning</a>.",
+          "Having a <a rel=\"mw:WikiLink\" href=\"/wiki/noticeable\" title=\"noticeable\">noticeable</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/major\" title=\"major\">major</a> effect.",
+          "Reasonably <a rel=\"mw:WikiLink\" href=\"/wiki/large\" title=\"large\">large</a> in number or amount.",
+          "Having a <a rel=\"mw:WikiLink\" href=\"/wiki/covert\" title=\"covert\">covert</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/hidden\" title=\"hidden\">hidden</a> meaning."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "play it safe",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "avoid risk",
+      "meaning_fr": "ne pas prendre de risque",
+      "example": "Let us play it safe and book a hotel.",
+      "anki_answer": "éviter risque",
+      "tags": [
+        "risk"
+      ],
+      "key": "e9b545cab309e980a716a9142f80c6432ab4805e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "To take a <a rel=\"mw:WikiLink\" href=\"/wiki/cautious\" title=\"cautious\">cautious</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/risk-free\" title=\"risk-free\">risk-free</a> approach."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "industrialization",
+      "aliases": [
+        "industrialization",
+        "industrialisation"
+      ],
+      "level": "B2",
+      "meaning": "the change from farming and crafts to factory production",
+      "meaning_fr": "industrialisation",
+      "period": "19th century",
+      "theme": "Economy",
+      "example": "Industrialization transformed cities.",
+      "tags": [
+        "economy"
+      ],
+      "key": "bfd72b7ff0022b35e0df86d566ed3ceca9d834c1",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-16",
+    "level": "C1",
+    "word": {
+      "text": "inevitable",
+      "level": "C1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ɪnˈevɪtəbl/",
+      "meaning": "certain to happen",
+      "meaning_fr": "inévitable",
+      "example": "Some mistakes are inevitable.",
+      "anki_answer": "inévitable",
+      "tags": [
+        "certainty"
+      ],
+      "key": "20d43eff7db9a5430c4248683909836068a55ff2",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ɪnˈɛvɪtəbəl/",
+        "definitions": [
+          "Something that is predictable, necessary, or cannot be avoided.",
+          "Impossible to avoid or prevent.",
+          "Predictable, or always happening."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/inevitable-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt17\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/impossible#English\" title=\"impossible\">Impossible</a></span> to <a rel=\"mw:WikiLink\" href=\"/wiki/avoid\" title=\"avoid\">avoid</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/prevent\" title=\"prevent\">prevent</a>.",
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt21\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/predictable#English\" title=\"predictable\">Predictable</a></span> or <a rel=\"mw:WikiLink\" href=\"/wiki/always\" title=\"always\">always</a> <a rel=\"mw:WikiLink\" href=\"/wiki/happening\" title=\"happening\">happening</a>.",
+          "Something that is <a rel=\"mw:WikiLink\" href=\"/wiki/predictable\" title=\"predictable\">predictable</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/necessary\" title=\"necessary\">necessary</a>, or cannot be avoided.",
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt163\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/inevitable#English\" class=\"mw-selflink-fragment\">inevitable</a></span>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "not mince words",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "speak bluntly",
+      "meaning_fr": "ne pas mâcher ses mots",
+      "example": "The critic did not mince words.",
+      "anki_answer": "mâcher mots",
+      "tags": [
+        "speech"
+      ],
+      "key": "0e9b1f070eb5450e640ca1e8799b1a8590d2a11c",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "suzerainty",
+      "aliases": [
+        "suzerainty"
+      ],
+      "level": "C1",
+      "meaning": "the authority of a state over another",
+      "meaning_fr": "suzeraineté",
+      "period": "Middle Ages",
+      "theme": "Politics",
+      "example": "The kingdom claimed suzerainty over the duchy.",
+      "tags": [
+        "politics"
+      ],
+      "key": "48899a8fd967dbf564fcaeab67e0c895b2c0738d",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-16",
+    "level": "C2",
+    "word": {
+      "text": "hegemony",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/hɪˈɡeməni/",
+      "meaning": "leadership or dominance by one group",
+      "meaning_fr": "hégémonie",
+      "example": "The empire maintained its hegemony for centuries.",
+      "anki_answer": "hégémonie",
+      "tags": [
+        "politics"
+      ],
+      "key": "93a72bb0bf177d75e2f7875f462c587bb8430baa",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/hɪˈdʒɛm.ə.ni/",
+        "definitions": [
+          "Domination, influence, or authority over another, especially by one political group over a society or by one nation over others.",
+          "Dominance of one social group over another, such that the ruling group or hegemon acquires some degree of consent from the subordinate, as opposed to dominance purely by force."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/hegemony-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> Domination, influence, or authority over another, especially by one political group over a society or by one nation over others.",
+          "Dominance of one social group over another, such that the ruling group or <a rel=\"mw:WikiLink\" href=\"/wiki/hegemon\" title=\"hegemon\">hegemon</a> acquires some degree of consent from the subordinate, as opposed to dominance purely by force."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "put paid to",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "end or destroy something",
+      "meaning_fr": "mettre fin à",
+      "example": "The rain put paid to our plans.",
+      "anki_answer": "mettre fin",
+      "tags": [
+        "ending"
+      ],
+      "key": "8da56322f570a94e5ad4b9c2767dccb9adb612b0",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To mark a bill or a debt record as \"paid\".",
+          "<span class=\"usage-label-sense\" about=\"#mwt6\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/put_an_end_to\" title=\"put an end to\">put an end to</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt7\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "<span class=\"usage-label-sense\" about=\"#mwt13\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/terminate\" title=\"terminate\">terminate</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/cancel\" title=\"cancel\">cancel</a> (plans or expectations); to <a rel=\"mw:WikiLink\" href=\"/wiki/preclude\" title=\"preclude\">preclude</a> (possibilities); to <a rel=\"mw:WikiLink\" href=\"/wiki/stop\" title=\"stop\">stop</a> (something) <a rel=\"mw:WikiLink\" href=\"/wiki/once_and_for_all\" title=\"once and for all\">once and for all</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "causality",
+      "aliases": [
+        "causality"
+      ],
+      "level": "C2",
+      "meaning": "the relationship between a cause and its effect",
+      "meaning_fr": "causalité",
+      "period": "General",
+      "theme": "Science",
+      "example": "Historians debated the causality of the crash.",
+      "tags": [
+        "science"
+      ],
+      "key": "b9f7cae94914ac0ab7d1bd951898ec3a6c38c554",
+      "kind": "history"
+    }
+  }
+}

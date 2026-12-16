@@ -1,0 +1,715 @@
+{
+  "date": "2026-12-16",
+  "lang": "es",
+  "level": "A2",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": {
+        "id": 1892313919,
+        "title": "1815. Oficios en vías de extinción",
+        "source": "Charlas Hispanas",
+        "source_id": "es_charlas_hispanas",
+        "category": "news",
+        "url": "https://charlashispanas.com/1815-oficios-en-vias-de-extincion/?utm_source=rss&utm_medium=rss&utm_campaign=1815-oficios-en-vias-de-extincion",
+        "published_at": "2026-12-15T10:09:00",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 19,
+        "duration_sec": 689,
+        "body_text": null,
+        "audio_url": "https://content.blubrry.com/charlashispanas/Episodio_1815-Oficios_en_vi_as_de_extincio_n.mp3",
+        "description": "El día de hoy charlaremos sobre trabajos que solíamos ver hace tiempo y que poco a poco están desapareciendo.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "137600641199985a348ff93e7639579ea652c418",
+        "summary": "El día de hoy charlaremos sobre trabajos que solíamos ver hace tiempo y que poco a poco están desapareciendo.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "1815. Oficios en vías de extinción — Charlas Hispanas",
+        "duration_formatted": "11:29",
+        "source_url": "https://charlashispanas.com/feed/podcast/",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": null,
+      "audio": {
+        "id": 1892313924,
+        "title": "Subjuntivo en una conversación real - Ep434b",
+        "source": "How to Spanish",
+        "source_id": "es_how_to_spanish",
+        "category": "culture",
+        "url": "https://podcasters.spotify.com/pod/show/david-gugolastico/episodes/Subjuntivo-en-una-conversacin-real---Ep434b-e3u6d2s",
+        "published_at": "2026-12-15T15:47:40",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 226,
+        "duration_sec": 1235,
+        "body_text": null,
+        "audio_url": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-11-15/73a543bf-7b7d-baa1-2799-604c78c7f15e.mp3",
+        "description": "Ya sabes las reglas del subjuntivo, pero a la hora de hablar se te olvida todo. Este episodio es para eso. No te explicamos cómo se conjuga, solo tenemos una conversación completa usando subjuntivo, con preguntas sobre el año que pasó y el año que viene. Escucharás cómo contestamos preguntas con \"si pudieras\", \"ojalá hubieras\", \"qué esperabas que pasara\", \"antes de que se acabe el año\" y \"qué te da miedo que pase\". Cada una activa un tipo distinto de subjuntivo, y nosotros contestamos con la misma estructura para que puedas copiarla. Escúchalo, pausa después de cada pregunta y contéstala tú también en voz alta. Es el regalito de fin de año que tenía que llegar. Gracias por estar aquí este año. Join 🌮La Taquería 🌮 ⁠https://community.howtospanishpodcast.com⁠ the community we built for Spanish learners. Practice speaking almost every day of the week, meet like-minded people and make Spanish truly part of your life! + the transcript and vocab guide for each episode are there too! 😎 We have an app (personalized Spanish plans + access to all our courses) ⁠ https://studio.com/howtospanishpodcast⁠ 🔸ABOUT US🔸 Our purpose is to SERVE others by teaching them REAL-LIFE and clean SPANISH that they can actually use. As Christians, we try to honor God in everything we do and say and in the way we treat others. Welcome to our community!",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "2b3550ed0db7e6501d14306a7e3564e93d6dbcc9",
+        "summary": "Ya sabes las reglas del subjuntivo, pero a la hora de hablar se te olvida todo. Este episodio es para eso. No te explicamos cómo se conjuga, solo tenemos una conversación completa usando subjuntivo, con preguntas sobre el año que pasó y el año que viene. Escucharás cómo contestamos preguntas con \"si pudieras\", \"ojalá hubieras\", \"qué esperabas que pasara\", \"antes de que se acabe el año\" y \"qué te da miedo que pase\". Cada una activa un tipo distinto de subjuntivo, y nosotros contestamos con la misma estructura para que puedas copiarla. Escúchalo, pausa después de cada pregunta y contéstala tú también en voz alta. Es el regalito de fin de año que tenía que llegar. Gracias por estar aquí este año. Join 🌮La Taquería 🌮 ⁠https://community.howtospanishpodcast.com⁠ the community we built for Spanish learners. Practice speaking almost every day of the week, meet like-minded people and make Spanish truly part of your life! + the transcript and vocab guide for each episode are there too! 😎 We have an app (personalized Spanish plans + access to all our courses) ⁠ https://studio.com/howtospanishpodcast⁠ 🔸ABOUT US🔸 Our purpose is to SERVE others by teaching them REAL-LIFE and clean SPANISH that they can actually use. As Christians, we try to honor God in everything we do and say and in the way we treat others. Welcome to our community!",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Subjuntivo en una conversación real - Ep434b — How to Spanish",
+        "duration_formatted": "20:35",
+        "source_url": "https://anchor.fm/s/10594f934/podcast/rss",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-16",
+    "level": "A2",
+    "word": {
+      "text": "recordar",
+      "level": "A2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/rekoɾˈdaɾ/",
+      "meaning": "tener algo presente en la memoria",
+      "meaning_fr": "se souvenir",
+      "example": "Recuerdo bien el primer día.",
+      "anki_answer": "recordar",
+      "tags": [
+        "memoria"
+      ],
+      "key": "c0e15d148f66bfa6a8aef64aaab3d8b0e97df17c",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "encender la luz",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "poner en funcionamiento una luz",
+      "meaning_fr": "allumer la lumière",
+      "example": "Enciende la luz, está oscuro.",
+      "anki_answer": "encender la luz",
+      "tags": [
+        "diario"
+      ],
+      "key": "1b6d150c390c2132e3fd77870fb379b8e8e17cf0",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "monasterio",
+      "aliases": [
+        "monasterio",
+        "monasterios"
+      ],
+      "level": "A2",
+      "meaning": "un lugar donde viven y trabajan los monjes",
+      "meaning_fr": "monastère",
+      "period": "Edad Media",
+      "theme": "Religión",
+      "example": "Los monjes copiaban libros en el monasterio.",
+      "tags": [
+        "religión"
+      ],
+      "key": "9a3c824e1e03ce7cbe84fef5ced580f8c33df80c",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "92f92387208ff82845ce6d00ccb2f7df29b69254",
+      "kind": "word",
+      "level": "A1",
+      "text": "leer",
+      "meaning": "mirar y entender palabras escritas",
+      "meaning_fr": "lire",
+      "example": "Leen el cartel juntos.",
+      "phonetic": "/leˈeɾ/",
+      "anki_answer": "leer",
+      "tags": [
+        "educación"
+      ]
+    },
+    {
+      "key": "17d8476e1b304198e3dfc47301e71749ca39a448",
+      "kind": "expression",
+      "level": "A1",
+      "text": "nos vemos pronto",
+      "meaning": "adiós hasta dentro de poco",
+      "meaning_fr": "à bientôt",
+      "example": "Gracias por venir, nos vemos pronto.",
+      "phonetic": "",
+      "anki_answer": "nos vemos pronto",
+      "tags": [
+        "despedidas"
+      ]
+    },
+    {
+      "key": "a2cc2344bef900db755643dced347ebd9dabb123",
+      "kind": "history",
+      "level": "A1",
+      "text": "espada",
+      "meaning": "un arma con hoja larga",
+      "meaning_fr": "épée",
+      "example": "La espada colgaba en la pared.",
+      "phonetic": "",
+      "anki_answer": "épée",
+      "tags": [
+        "armas"
+      ]
+    },
+    {
+      "key": "c0e15d148f66bfa6a8aef64aaab3d8b0e97df17c",
+      "kind": "word",
+      "level": "A2",
+      "text": "recordar",
+      "meaning": "tener algo presente en la memoria",
+      "meaning_fr": "se souvenir",
+      "example": "Recuerdo bien el primer día.",
+      "phonetic": "/rekoɾˈdaɾ/",
+      "anki_answer": "recordar",
+      "tags": [
+        "memoria"
+      ]
+    },
+    {
+      "key": "1b6d150c390c2132e3fd77870fb379b8e8e17cf0",
+      "kind": "expression",
+      "level": "A2",
+      "text": "encender la luz",
+      "meaning": "poner en funcionamiento una luz",
+      "meaning_fr": "allumer la lumière",
+      "example": "Enciende la luz, está oscuro.",
+      "phonetic": "",
+      "anki_answer": "encender la luz",
+      "tags": [
+        "diario"
+      ]
+    },
+    {
+      "key": "9a3c824e1e03ce7cbe84fef5ced580f8c33df80c",
+      "kind": "history",
+      "level": "A2",
+      "text": "monasterio",
+      "meaning": "un lugar donde viven y trabajan los monjes",
+      "meaning_fr": "monastère",
+      "example": "Los monjes copiaban libros en el monasterio.",
+      "phonetic": "",
+      "anki_answer": "monastère",
+      "tags": [
+        "religión"
+      ]
+    },
+    {
+      "key": "c0b4299a2b4fe2c7a90c562e3e5cedbea159d750",
+      "kind": "word",
+      "level": "B1",
+      "text": "biblioteca",
+      "meaning": "un lugar con libros para leer o consultar",
+      "meaning_fr": "bibliothèque",
+      "example": "La biblioteca abre por la mañana.",
+      "phonetic": "/biblioˈteka/",
+      "anki_answer": "biblioteca",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "b085a51e06cadbf09c1bcfa8e5a7d7c84199374f",
+      "kind": "expression",
+      "level": "B1",
+      "text": "tomar una decisión",
+      "meaning": "decidir algo",
+      "meaning_fr": "prendre une décision",
+      "example": "Tomaron una decisión difícil.",
+      "phonetic": "",
+      "anki_answer": "tomar una decisión",
+      "tags": [
+        "decisiones"
+      ]
+    },
+    {
+      "key": "c26612c4589a68f5e974471d4e016641acb54fcd",
+      "kind": "history",
+      "level": "B1",
+      "text": "migración",
+      "meaning": "el movimiento de personas a otro lugar",
+      "meaning_fr": "migration",
+      "example": "La migración cambió las ciudades.",
+      "phonetic": "",
+      "anki_answer": "migration",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "c3e66e3278cf39cfe3a3a5b67f9869067c7d9d7c",
+      "kind": "word",
+      "level": "B2",
+      "text": "monarquía",
+      "meaning": "un sistema gobernado por un rey o una reina",
+      "meaning_fr": "monarchie",
+      "example": "La monarquía perdió poder en 1789.",
+      "phonetic": "/monaɾˈkia/",
+      "anki_answer": "monarquía",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "b3292a6aa03276037ad161f25119e1c9b2008938",
+      "kind": "expression",
+      "level": "B2",
+      "text": "dar lugar a",
+      "meaning": "producir o permitir algo",
+      "meaning_fr": "donner lieu à",
+      "example": "El error dio lugar a un debate.",
+      "phonetic": "",
+      "anki_answer": "dar lugar a",
+      "tags": [
+        "causa"
+      ]
+    },
+    {
+      "key": "eff3720a50d9acea7ce949ebc6f35ce11aa315fb",
+      "kind": "history",
+      "level": "B2",
+      "text": "insurrección",
+      "meaning": "un levantamiento contra la autoridad",
+      "meaning_fr": "insurrection",
+      "example": "La insurrección estalló en la capital.",
+      "phonetic": "",
+      "anki_answer": "insurrection",
+      "tags": [
+        "revolución"
+      ]
+    },
+    {
+      "key": "6e8ed0c613cbec10a2d7e0586d2b91dbafda626d",
+      "kind": "word",
+      "level": "C1",
+      "text": "igualitario",
+      "meaning": "que defiende la igualdad de derechos",
+      "meaning_fr": "égalitaire",
+      "example": "El movimiento igualitario creció tras 1830.",
+      "phonetic": "/iɣwaliˈtaɾjo/",
+      "anki_answer": "igualitario",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "0de124a4ce34371301ee16cb15dda35bb2b98372",
+      "kind": "expression",
+      "level": "C1",
+      "text": "matizar una afirmación",
+      "meaning": "suavizar o precisar lo dicho",
+      "meaning_fr": "nuancer une affirmation",
+      "example": "Matizó su afirmación posteriormente.",
+      "phonetic": "",
+      "anki_answer": "matizar una afirmación",
+      "tags": [
+        "precisión"
+      ]
+    },
+    {
+      "key": "79628c4c3fec347d8b281dbd4d1634f3c1d5b5d3",
+      "kind": "history",
+      "level": "C1",
+      "text": "suzeranía",
+      "meaning": "la autoridad de un Estado sobre otro",
+      "meaning_fr": "suzeraineté",
+      "example": "El rey ejercía la suzeranía del ducado.",
+      "phonetic": "",
+      "anki_answer": "suzeraineté",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "fbe49ce2fdf9307f135447c9d5dfe778ae5c3e66",
+      "kind": "word",
+      "level": "C2",
+      "text": "confederación",
+      "meaning": "una unión flexible de Estados o grupos",
+      "meaning_fr": "confédération",
+      "example": "La confederación se disolvió tras la guerra.",
+      "phonetic": "/konfeðeɾaˈθjon/",
+      "anki_answer": "confederación",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "b3b79c6c8232ee3acc996b31ac8becaf135cab6e",
+      "kind": "expression",
+      "level": "C2",
+      "text": "someter a escrutinio",
+      "meaning": "examinar algo con rigor",
+      "meaning_fr": "soumettre au scrutin",
+      "example": "Someteremos la fuente a escrutinio.",
+      "phonetic": "",
+      "anki_answer": "someter a escrutinio",
+      "tags": [
+        "análisis"
+      ]
+    },
+    {
+      "key": "ceafadc4d6ee350bcc76b99633d61b1f2a3066ec",
+      "kind": "history",
+      "level": "C2",
+      "text": "causalidad",
+      "meaning": "la relación entre una causa y su efecto",
+      "meaning_fr": "causalité",
+      "example": "Analizaron la causalidad de la crisis.",
+      "phonetic": "",
+      "anki_answer": "causalité",
+      "tags": [
+        "ciencia"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “leer”?",
+      "options": [
+        "bibliothèque",
+        "confédération",
+        "lire",
+        "monarchie"
+      ],
+      "answer": "lire",
+      "item_key": "92f92387208ff82845ce6d00ccb2f7df29b69254"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: nos vemos ____",
+      "options": [
+        "afirmación",
+        "dar",
+        "decisión",
+        "encender"
+      ],
+      "answer": "pronto",
+      "item_key": "17d8476e1b304198e3dfc47301e71749ca39a448"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “espada”?",
+      "options": [
+        "Edad Media",
+        "General"
+      ],
+      "answer": "Edad Media",
+      "item_key": "a2cc2344bef900db755643dced347ebd9dabb123"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “recordar”?",
+      "options": [
+        "bibliothèque",
+        "confédération",
+        "lire",
+        "monarchie"
+      ],
+      "answer": "se souvenir",
+      "item_key": "c0e15d148f66bfa6a8aef64aaab3d8b0e97df17c"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: ____ la luz",
+      "options": [
+        "afirmación",
+        "dar",
+        "decisión",
+        "encender"
+      ],
+      "answer": "encender",
+      "item_key": "1b6d150c390c2132e3fd77870fb379b8e8e17cf0"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “monasterio”?",
+      "options": [
+        "Edad Media",
+        "General"
+      ],
+      "answer": "Edad Media",
+      "item_key": "9a3c824e1e03ce7cbe84fef5ced580f8c33df80c"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “biblioteca”?",
+      "options": [
+        "bibliothèque",
+        "confédération",
+        "lire",
+        "monarchie"
+      ],
+      "answer": "bibliothèque",
+      "item_key": "c0b4299a2b4fe2c7a90c562e3e5cedbea159d750"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: tomar una ____",
+      "options": [
+        "afirmación",
+        "dar",
+        "decisión",
+        "encender"
+      ],
+      "answer": "decisión",
+      "item_key": "b085a51e06cadbf09c1bcfa8e5a7d7c84199374f"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “migración”?",
+      "options": [
+        "Edad Media",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "c26612c4589a68f5e974471d4e016641acb54fcd"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “monarquía”?",
+      "options": [
+        "bibliothèque",
+        "confédération",
+        "lire",
+        "monarchie"
+      ],
+      "answer": "monarchie",
+      "item_key": "c3e66e3278cf39cfe3a3a5b67f9869067c7d9d7c"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: dar ____ a",
+      "options": [
+        "afirmación",
+        "dar",
+        "decisión",
+        "encender"
+      ],
+      "answer": "lugar",
+      "item_key": "b3292a6aa03276037ad161f25119e1c9b2008938"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “insurrección”?",
+      "options": [
+        "Edad Media",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "eff3720a50d9acea7ce949ebc6f35ce11aa315fb"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “igualitario”?",
+      "options": [
+        "bibliothèque",
+        "confédération",
+        "lire",
+        "monarchie"
+      ],
+      "answer": "égalitaire",
+      "item_key": "6e8ed0c613cbec10a2d7e0586d2b91dbafda626d"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: matizar una ____",
+      "options": [
+        "afirmación",
+        "dar",
+        "decisión",
+        "encender"
+      ],
+      "answer": "afirmación",
+      "item_key": "0de124a4ce34371301ee16cb15dda35bb2b98372"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “suzeranía”?",
+      "options": [
+        "Edad Media",
+        "General"
+      ],
+      "answer": "Edad Media",
+      "item_key": "79628c4c3fec347d8b281dbd4d1634f3c1d5b5d3"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “confederación”?",
+      "options": [
+        "bibliothèque",
+        "confédération",
+        "lire",
+        "monarchie"
+      ],
+      "answer": "confédération",
+      "item_key": "fbe49ce2fdf9307f135447c9d5dfe778ae5c3e66"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: someter a ____",
+      "options": [
+        "afirmación",
+        "dar",
+        "decisión",
+        "encender"
+      ],
+      "answer": "escrutinio",
+      "item_key": "b3b79c6c8232ee3acc996b31ac8becaf135cab6e"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “causalidad”?",
+      "options": [
+        "Edad Media",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "ceafadc4d6ee350bcc76b99633d61b1f2a3066ec"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "adjacent": 2
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-16.json"
+  }
+}

@@ -1,0 +1,349 @@
+{
+  "A1": {
+    "date": "2026-12-16",
+    "level": "A1",
+    "word": {
+      "text": "leer",
+      "level": "A1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/leˈeɾ/",
+      "meaning": "mirar y entender palabras escritas",
+      "meaning_fr": "lire",
+      "example": "Leen el cartel juntos.",
+      "anki_answer": "leer",
+      "tags": [
+        "educación"
+      ],
+      "key": "92f92387208ff82845ce6d00ccb2f7df29b69254",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "nos vemos pronto",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "adiós hasta dentro de poco",
+      "meaning_fr": "à bientôt",
+      "example": "Gracias por venir, nos vemos pronto.",
+      "anki_answer": "nos vemos pronto",
+      "tags": [
+        "despedidas"
+      ],
+      "key": "17d8476e1b304198e3dfc47301e71749ca39a448",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "espada",
+      "aliases": [
+        "espada",
+        "espadas"
+      ],
+      "level": "A1",
+      "meaning": "un arma con hoja larga",
+      "meaning_fr": "épée",
+      "period": "Edad Media",
+      "theme": "Guerra",
+      "example": "La espada colgaba en la pared.",
+      "tags": [
+        "armas"
+      ],
+      "key": "a2cc2344bef900db755643dced347ebd9dabb123",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-16",
+    "level": "A2",
+    "word": {
+      "text": "recordar",
+      "level": "A2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/rekoɾˈdaɾ/",
+      "meaning": "tener algo presente en la memoria",
+      "meaning_fr": "se souvenir",
+      "example": "Recuerdo bien el primer día.",
+      "anki_answer": "recordar",
+      "tags": [
+        "memoria"
+      ],
+      "key": "c0e15d148f66bfa6a8aef64aaab3d8b0e97df17c",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "encender la luz",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "poner en funcionamiento una luz",
+      "meaning_fr": "allumer la lumière",
+      "example": "Enciende la luz, está oscuro.",
+      "anki_answer": "encender la luz",
+      "tags": [
+        "diario"
+      ],
+      "key": "1b6d150c390c2132e3fd77870fb379b8e8e17cf0",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "monasterio",
+      "aliases": [
+        "monasterio",
+        "monasterios"
+      ],
+      "level": "A2",
+      "meaning": "un lugar donde viven y trabajan los monjes",
+      "meaning_fr": "monastère",
+      "period": "Edad Media",
+      "theme": "Religión",
+      "example": "Los monjes copiaban libros en el monasterio.",
+      "tags": [
+        "religión"
+      ],
+      "key": "9a3c824e1e03ce7cbe84fef5ced580f8c33df80c",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-16",
+    "level": "B1",
+    "word": {
+      "text": "biblioteca",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/biblioˈteka/",
+      "meaning": "un lugar con libros para leer o consultar",
+      "meaning_fr": "bibliothèque",
+      "example": "La biblioteca abre por la mañana.",
+      "anki_answer": "biblioteca",
+      "tags": [
+        "cultura"
+      ],
+      "key": "c0b4299a2b4fe2c7a90c562e3e5cedbea159d750",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "tomar una decisión",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "decidir algo",
+      "meaning_fr": "prendre une décision",
+      "example": "Tomaron una decisión difícil.",
+      "anki_answer": "tomar una decisión",
+      "tags": [
+        "decisiones"
+      ],
+      "key": "b085a51e06cadbf09c1bcfa8e5a7d7c84199374f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "migración",
+      "aliases": [
+        "migración",
+        "migraciones"
+      ],
+      "level": "B1",
+      "meaning": "el movimiento de personas a otro lugar",
+      "meaning_fr": "migration",
+      "period": "General",
+      "theme": "Sociedad",
+      "example": "La migración cambió las ciudades.",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "c26612c4589a68f5e974471d4e016641acb54fcd",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-16",
+    "level": "B2",
+    "word": {
+      "text": "monarquía",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/monaɾˈkia/",
+      "meaning": "un sistema gobernado por un rey o una reina",
+      "meaning_fr": "monarchie",
+      "example": "La monarquía perdió poder en 1789.",
+      "anki_answer": "monarquía",
+      "tags": [
+        "política"
+      ],
+      "key": "c3e66e3278cf39cfe3a3a5b67f9869067c7d9d7c",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "dar lugar a",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "producir o permitir algo",
+      "meaning_fr": "donner lieu à",
+      "example": "El error dio lugar a un debate.",
+      "anki_answer": "dar lugar a",
+      "tags": [
+        "causa"
+      ],
+      "key": "b3292a6aa03276037ad161f25119e1c9b2008938",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "insurrección",
+      "aliases": [
+        "insurrección",
+        "insurrecciones"
+      ],
+      "level": "B2",
+      "meaning": "un levantamiento contra la autoridad",
+      "meaning_fr": "insurrection",
+      "period": "General",
+      "theme": "Revolución",
+      "example": "La insurrección estalló en la capital.",
+      "tags": [
+        "revolución"
+      ],
+      "key": "eff3720a50d9acea7ce949ebc6f35ce11aa315fb",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-16",
+    "level": "C1",
+    "word": {
+      "text": "igualitario",
+      "level": "C1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/iɣwaliˈtaɾjo/",
+      "meaning": "que defiende la igualdad de derechos",
+      "meaning_fr": "égalitaire",
+      "example": "El movimiento igualitario creció tras 1830.",
+      "anki_answer": "igualitario",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "6e8ed0c613cbec10a2d7e0586d2b91dbafda626d",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "matizar una afirmación",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "suavizar o precisar lo dicho",
+      "meaning_fr": "nuancer une affirmation",
+      "example": "Matizó su afirmación posteriormente.",
+      "anki_answer": "matizar una afirmación",
+      "tags": [
+        "precisión"
+      ],
+      "key": "0de124a4ce34371301ee16cb15dda35bb2b98372",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "suzeranía",
+      "aliases": [
+        "suzeranía",
+        "suzerania"
+      ],
+      "level": "C1",
+      "meaning": "la autoridad de un Estado sobre otro",
+      "meaning_fr": "suzeraineté",
+      "period": "Edad Media",
+      "theme": "Política",
+      "example": "El rey ejercía la suzeranía del ducado.",
+      "tags": [
+        "política"
+      ],
+      "key": "79628c4c3fec347d8b281dbd4d1634f3c1d5b5d3",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-16",
+    "level": "C2",
+    "word": {
+      "text": "confederación",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/konfeðeɾaˈθjon/",
+      "meaning": "una unión flexible de Estados o grupos",
+      "meaning_fr": "confédération",
+      "example": "La confederación se disolvió tras la guerra.",
+      "anki_answer": "confederación",
+      "tags": [
+        "política"
+      ],
+      "key": "fbe49ce2fdf9307f135447c9d5dfe778ae5c3e66",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "someter a escrutinio",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "examinar algo con rigor",
+      "meaning_fr": "soumettre au scrutin",
+      "example": "Someteremos la fuente a escrutinio.",
+      "anki_answer": "someter a escrutinio",
+      "tags": [
+        "análisis"
+      ],
+      "key": "b3b79c6c8232ee3acc996b31ac8becaf135cab6e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "causalidad",
+      "aliases": [
+        "causalidad"
+      ],
+      "level": "C2",
+      "meaning": "la relación entre una causa y su efecto",
+      "meaning_fr": "causalité",
+      "period": "General",
+      "theme": "Ciencia",
+      "example": "Analizaron la causalidad de la crisis.",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "ceafadc4d6ee350bcc76b99633d61b1f2a3066ec",
+      "kind": "history"
+    }
+  }
+}
