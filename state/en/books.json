@@ -2209,5 +2209,16 @@
     "url_rss": "https://librivox.org/rss/496",
     "fetched_at": "2026-12-13T19:45:41",
     "level_method": "computed"
+  },
+  "510": {
+    "title": "Tale of Two Cities",
+    "author": "",
+    "gutenberg_id": "98",
+    "genre": "Historical Fiction",
+    "level": "B1",
+    "score": 0.3718,
+    "url_rss": "https://librivox.org/rss/510",
+    "fetched_at": "2026-12-16T15:49:18",
+    "level_method": "computed"
   }
 }

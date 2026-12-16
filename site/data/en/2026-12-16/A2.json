@@ -4,39 +4,73 @@
   "level": "A2",
   "slots": {
     "news": {
-      "text": null,
+      "text": {
+        "id": 22,
+        "title": "G20 exposes rifts between Trump and allies on Russia",
+        "source": "BBC News - World",
+        "source_id": "bbc_news_world",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T01:44:27",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 84,
+        "duration_sec": null,
+        "body_text": "G20 exposes rifts between Trump and allies on Russia The Russia-Ukraine war dominated G20 talks as President Donald Trump invited Vladimir Putin to participate in the summit. Trump later said \"it takes two to tango\" to end the conflict, while the UK Prime Minister Andy Burnham said it's \"very clear that there is only one aggressor\" in the war.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "d0446ab27797dfc40d6ee3edbcf17bc0444ea725",
+        "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "G20 exposes rifts between Trump and allies on Russia — BBC News - World",
+        "duration_formatted": "",
+        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "reading_time_min": 1
+      },
       "audio": null
     },
     "culture": {
       "text": {
-        "id": 1578981144,
-        "title": "Project Gutenberg #12",
+        "id": 1079730003,
+        "title": "Project Gutenberg #3152",
         "source": "Project Gutenberg",
         "source_id": "gutenberg_text",
         "category": "culture",
-        "url": "https://www.gutenberg.org/ebooks/12",
-        "published_at": "2026-12-16T00:57:22",
+        "url": "https://www.gutenberg.org/ebooks/3152",
+        "published_at": "2026-12-16T15:49:16",
         "level": "A2",
         "slot_level": "A2",
-        "source_level": "A2",
-        "word_count": 916,
+        "source_level": "B1",
+        "word_count": 900,
         "duration_sec": null,
-        "body_text": "last line is much too long for the poetry,” she added, almost out loud, forgetting that Humpty Dumpty would hear her. “Don’t stand there chattering to yourself like that,” Humpty Dumpty said, looking at her for the first time, “but tell me your name and your business.” “My _name_ is Alice, but—” “It’s a stupid enough name!” Humpty Dumpty interrupted impatiently. “What does it mean?” “_Must_ a name mean something?” Alice asked doubtfully. “Of course it must,” Humpty Dumpty said with a short laugh: “_my_ name means the shape I am—and a good handsome shape it is, too. With a name like yours, you might be any shape, almost.” “Why do you sit out here all alone?” said Alice, not wishing to begin an argument. “Why, because there’s nobody with me!” cried Humpty Dumpty. “Did you think I didn’t know the answer to _that_? Ask another.” “Don’t you think you’d be safer down on the ground?” Alice went on, not with any idea of making another riddle, but simply in her good-natured anxiety for the queer creature. “That wall is so _very_ narrow!” “What tremendously easy riddles you ask!” Humpty Dumpty growled out. “Of course I don’t think so! Why, if ever I _did_ fall off—which there’s no chance of—but _if_ I did—” Here he pursed his lips and looked so solemn and grand that Alice could hardly help laughing. “_If_ I did fall,” he went on, “_The King has promised me—with his very own mouth_—to—to—” “To send all his horses and all his men,” Alice interrupted, rather unwisely. “Now I declare that’s too bad!” Humpty Dumpty cried, breaking into a sudden passion. “You’ve been listening at doors—and behind trees—and down chimneys—or you couldn’t have known it!” “I haven’t, indeed!” Alice said very gently. “It’s in a book.” “Ah, well! They may write such things in a _book_,” Humpty Dumpty said in a calmer tone. “That’s what you call a History of England, that is. Now, take a good look at me! I’m one that has spoken to a King, _I_ am: mayhap you’ll never see such another: and to show you I’m not proud, you may shake hands with me!” And he grinned almost from ear to ear, as he leant forwards (and as nearly as possible fell off the wall in doing so) and offered Alice his hand. She watched him a little anxiously as she took it. “If he smiled much more, the ends of his mouth might meet behind,” she thought: “and then I don’t know what would happen to his head! I’m afraid it would come off!” “Yes, all his horses and all his men,” Humpty Dumpty went on. “They’d pick me up again in a minute, _they_ would! However, this conversation is going on a little too fast: let’s go back to the last remark but one.” “I’m afraid I can’t quite remember it,” Alice said very politely. “In that case we start fresh,” said Humpty Dumpty, “and it’s my turn to choose a subject—” (“He talks about it just as if it was a game!” thought Alice.) “So here’s a question for you. How old did you say you were?” Alice made a short calculation, and said “Seven years and six months.” “Wrong!” Humpty Dumpty exclaimed triumphantly. “You never said a word like it!” “I though you meant ‘How old _are_ you?’” Alice explained. “If I’d meant that, I’d have said it,” said Humpty Dumpty. Alice didn’t want to begin another argument, so she said nothing. “Seven years and six months!” Humpty Dumpty repeated thoughtfully. “An uncomfortable sort of age. Now if you’d asked _my_ advice, I’d have said ‘Leave off at seven’—but it’s too late now.” “I never ask advice about growing,” Alice said indignantly. “Too proud?” the other inquired. Alice felt even more indignant at this suggestion. “I mean,” she said, “that one can’t help growing older.” “_One_ can’t, perhaps,” said Humpty Dumpty, “but _two_ can. With proper assistance, you might have left off at seven.” “What a beautiful belt you’ve got on!” Alice suddenly remarked. (They had had quite enough of the subject of age, she thought: and if they really were to take turns in choosing subjects, it was her turn now.) “At least,” she corrected herself on second thoughts, “a beautiful cravat, I should have said—no, a belt, I mean—I beg your pardon!” she added in dismay, for Humpty Dumpty looked thoroughly offended, and she began to wish she hadn’t chosen that subject. “If I only knew,” she thought to herself, “which was neck and which was waist!” Evidently Humpty Dumpty was very angry, though he said nothing for a minute or two. When he _did_ speak again, it was in a deep growl. “It is a—_most—provoking_—thing,” he said at last, “when a person doesn’t know a cravat from a belt!” “I know it’s very ignorant of me,” Alice said, in so humble a tone that Humpty Dumpty relented. “It’s a cravat, child, and a beautiful one, as you say. It’s a present from the White King and Queen. There now!” “Is it really?” said Alice, quite pleased to find that she _had_ chosen a good subject, after all. “They gave it me,” Humpty Dumpty continued thoughtfully, as he crossed one knee over the other and clasped his hands round it, “they gave it me—for an un-birthday present.” “I beg your pardon?” Alice said with a puzzled air.",
+        "body_text": "at the castle had just left, and perhaps he might have a chance of getting the place. The young man lost no time, but walked up to the castle and asked if they were in want of a gardener; and how happy he was when they agreed to take him! Now he passed most of his day in gossiping with the servants about the wealth of their masters and the wonderful things in the house. He made friends with one of the maids, who told him the history of the snuffbox, and he coaxed her to let him see it. One evening she managed to get hold of it, and the young man watched carefully where she hid it away in a secret place in the bedchamber of her mistress. The following night, when everyone was fast asleep, he crept in and took the snuffbox. Think of his joy as he opened the lid! When it asked him, as of yore, “What do you want?” he replied: “What do I want? What do I want? Why, I want to go with my palace to the old place, and for the king and the queen and all their servants to be drowned in the Red Sea.” He had hardly finished speaking when he found himself back again with his wife, while all the other inhabitants of the palace were lying at the bottom of the Red Sea. THE GOLDEN BLACKBIRD By Paul Sébillot Once upon a time there was a great lord who had three sons. He fell very ill, sent for doctors of every kind, even bonesetters, but they none of them could find out what was the matter with him or even give him any relief. At last there came a foreign doctor, who declared that the golden blackbird alone could cure the sick man. So the old lord dispatched his eldest son to look for the wonderful bird, and promised him great riches if he managed to find it and bring it back. The young man began his journey and soon arrived at a place where four roads met. He did not know which to choose, and tossed his cap in the air, determining that the direction of its fall should decide him. After traveling for two or three days he grew tired of walking without knowing where or for how long, and he stopped at an inn which was filled with merrymakers and ordered something to eat and drink. “My faith,” said he, “it is sheer folly to waste more time hunting for this bird. My father is old, and if he dies I shall inherit his goods.” The old man, after waiting patiently for some time, sent his second son to seek the golden blackbird. The youth took the same direction as his brother, and when he came to the crossroads he too tossed up which road he should take. The cap fell in the same place as before, and he walked on till he came to the spot where his brother had halted. The latter, who was leaning out of the window of the inn, called to him to stay where he was and amuse himself. “You are right,” replied the youth. “Who knows if I should ever find the golden blackbird, even if I sought the whole world through for it? At the worst, if the old man dies we shall have his property.” He entered the inn and the two brothers made merry and feasted, till very soon their money was all spent. They even owed something to their landlord, who kept them as hostages till they could pay their debts. The youngest son set forth in his turn, and he arrived at the place where his brothers where still prisoners. They called to him to stop and did all they could to prevent his going further. “No,” he replied, “my father trusted me, and I will go all over the world till I find the golden blackbird.” “Bah,” said his brothers, “you will never succeed any better than we did. Let him die if he wants to. We will divide the property.” As he went his way he met a little hare, who stopped to looked at him and asked: “Where are you going, my friend?” “I really don’t quite know,” answered he. “My father is ill, and he cannot be cured unless I bring him back the golden blackbird. It is a long time since I set out, but no one can tell me where to find it.” “Ah,” said the hare, “you have a long way to go yet. You will have to walk at least seven hundred miles before you get to it.” “And how am I to travel such a distance?” “Mount on my back,” said the little hare, “and I will conduct you.” The young man obeyed. At each bound the little hare went seven miles, and it was not long before they reached a castle that was as large and beautiful as a castle could be. “The golden blackbird is in a little cabin near by,” said the little hare, “and you will easily find it. It lives in a little cage, with another cage beside it made all of gold. But whatever you do, be sure not to put it in the beautiful cage, or everybody in the castle will know that you have stolen",
         "audio_url": null,
         "description": null,
         "license": "public_domain",
         "attribution": "Project Gutenberg",
         "truncated": false,
-        "guid_hash": "937c9993fb904f2c9250782d64d1160fa5c4cda2",
-        "summary": "last line is much too long for the poetry,” she added, almost out loud, forgetting that Humpty Dumpty would hear her. “Don’t stand there chattering to yourself like that,” Humpty Dumpty said, looking at her for the first time, “but tell me your name and your business.” “My _name_ is Alice, but—” “It’s a stupid enough name!” Humpty Dumpty interrupted impatiently. “What does it mean?” “_Must_ a name",
-        "origin": "reserve",
+        "guid_hash": "8794275b3c096041fedbf415f735d5ae58a9bee3",
+        "summary": "at the castle had just left, and perhaps he might have a chance of getting the place. The young man lost no time, but walked up to the castle and asked if they were in want of a gardener; and how happy he was when they agreed to take him! Now he passed most of his day in gossiping with the servants about the wealth of their masters and the wonderful things in the house. He made friends with one of",
+        "origin": "adjacent",
         "badges": [
-          "Reserve · Project Gutenberg"
+          "Reserve · Project Gutenberg",
+          "Closest level: B1"
         ],
         "periods": [],
         "themes": [],
         "history_terms": [],
-        "alt_text": "Project Gutenberg #12 — Project Gutenberg",
+        "alt_text": "Project Gutenberg #3152 — Project Gutenberg",
         "duration_formatted": "",
         "source_url": "https://www.gutenberg.org/cache/epub/",
         "reading_time_min": 5
@@ -45,7 +79,95 @@
     },
     "history": {
       "text": null,
-      "audio": null
+      "audio": {
+        "id": 1709366925,
+        "title": "Tale of Two Cities - I.III: The Night Shadows",
+        "source": "LibriVox (history & biography)",
+        "source_id": "librivox_history",
+        "category": "history",
+        "url": "https://librivox.org/a-tale-of-two-cities-by-charles-dickens/",
+        "published_at": "2026-12-16T15:49:18",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 77,
+        "duration_sec": 727,
+        "body_text": null,
+        "audio_url": "https://www.archive.org/download/tale_two_cities_librivox/tale_of_two_cities_03_dickens_64kb.mp3",
+        "description": "Tale of Two Cities by . A Tale of Two Cities (1859) is a historical novel by Charles Dickens; it is moreover a moral novel strongly concerned with themes of guilt, shame, redemption and patriotism. The plot centers on the years leading up to French Revolution and culminates in the Jacobin Reign of Terror. It tells the story of two men, Charles Darnay and Sydney Carton, who look very alike but are ",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
+        "truncated": false,
+        "guid_hash": "3f5916a1e15953db3ca3b9f86eccdba1253ec108",
+        "summary": "Tale of Two Cities by . A Tale of Two Cities (1859) is a historical novel by Charles Dickens; it is moreover a moral novel strongly concerned with themes of guilt, shame, redemption and patriotism. The plot centers on the years leading up to French Revolution and culminates in the Jacobin Reign of Terror. It tells the story of two men, Charles Darnay and Sydney Carton, who look very alike but are ",
+        "origin": "adjacent",
+        "badges": [
+          "Reserve · LibriVox (history & biography)",
+          "Closest level: B1"
+        ],
+        "periods": [
+          "General"
+        ],
+        "themes": [
+          "Culture",
+          "Revolution",
+          "Society"
+        ],
+        "history_terms": [
+          {
+            "text": "story",
+            "aliases": [
+              "story",
+              "tales"
+            ],
+            "level": "A1",
+            "meaning": "an account of past events",
+            "meaning_fr": "histoire, récit",
+            "period": "General",
+            "theme": "Culture",
+            "example": "She told us a story about the past.",
+            "tags": [
+              "culture"
+            ]
+          },
+          {
+            "text": "revolution",
+            "aliases": [
+              "revolution",
+              "revolt"
+            ],
+            "level": "A2",
+            "meaning": "a major change in government or society",
+            "meaning_fr": "révolution",
+            "period": "General",
+            "theme": "Revolution",
+            "example": "The revolution changed the country.",
+            "tags": [
+              "politics"
+            ]
+          },
+          {
+            "text": "year",
+            "aliases": [
+              "year",
+              "years"
+            ],
+            "level": "A1",
+            "meaning": "a period of twelve months",
+            "meaning_fr": "année",
+            "period": "General",
+            "theme": "Society",
+            "example": "The treaty lasted only one year.",
+            "tags": [
+              "time"
+            ]
+          }
+        ],
+        "alt_text": "Tale of Two Cities - I.III: The Night Shadows — LibriVox (history & biography)",
+        "duration_formatted": "12:07",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
+        "reading_time_min": 0
+      }
     }
   },
   "phrase": {
@@ -87,17 +209,17 @@
       "audio": null
     },
     "expression": {
-      "expression": "be afraid of",
+      "expression": "go for a walk",
       "level": "A2",
       "type": "collocation",
-      "meaning": "feel fear about something",
-      "meaning_fr": "avoir peur de",
-      "example": "He is afraid of dogs.",
-      "anki_answer": "avoir peur",
+      "meaning": "walk for pleasure",
+      "meaning_fr": "aller se promener",
+      "example": "Let's go for a walk in the park.",
+      "anki_answer": "promener",
       "tags": [
-        "feelings"
+        "sport"
       ],
-      "key": "4e0589018f1c0494125e1bfe0d9e6d6454365c95",
+      "key": "4fd9232d86b1de9fe42a39f907b5c09723e82bc9",
       "kind": "expression",
       "dictionary": {},
       "wiktionary": {},
@@ -138,17 +260,17 @@
       ]
     },
     {
-      "key": "8fccbf03287050358d8b15bfe5d7a5def315072f",
+      "key": "4b8ecc8dfedae1181b483b2dc1f87f377393c26d",
       "kind": "expression",
       "level": "A1",
-      "text": "go to bed",
-      "meaning": "go to sleep at night",
-      "meaning_fr": "aller au lit",
-      "example": "I go to bed before ten.",
+      "text": "see you soon",
+      "meaning": "goodbye until a short time later",
+      "meaning_fr": "à bientôt",
+      "example": " Thanks for coming, see you soon.",
       "phonetic": "",
-      "anki_answer": "lit, dormir",
+      "anki_answer": "à bientôt",
       "tags": [
-        "daily"
+        "greeting"
       ]
     },
     {
@@ -180,17 +302,17 @@
       ]
     },
     {
-      "key": "4e0589018f1c0494125e1bfe0d9e6d6454365c95",
+      "key": "4fd9232d86b1de9fe42a39f907b5c09723e82bc9",
       "kind": "expression",
       "level": "A2",
-      "text": "be afraid of",
-      "meaning": "feel fear about something",
-      "meaning_fr": "avoir peur de",
-      "example": "He is afraid of dogs.",
+      "text": "go for a walk",
+      "meaning": "walk for pleasure",
+      "meaning_fr": "aller se promener",
+      "example": "Let's go for a walk in the park.",
       "phonetic": "",
-      "anki_answer": "avoir peur",
+      "anki_answer": "promener",
       "tags": [
-        "feelings"
+        "sport"
       ]
     },
     {
@@ -222,15 +344,15 @@
       ]
     },
     {
-      "key": "952fd8a6fda8c2bad5c9c6961d24d3ae5e318c83",
+      "key": "77d8064d730b59182a2850d120b80ae31f9e9477",
       "kind": "expression",
       "level": "B1",
-      "text": "lose track of time",
-      "meaning": "not notice time passing",
-      "meaning_fr": "perdre la notion du temps",
-      "example": "I lost track of time while reading.",
+      "text": "in the long run",
+      "meaning": "over a long period in the future",
+      "meaning_fr": "à long terme",
+      "example": "It will save money in the long run.",
       "phonetic": "",
-      "anki_answer": "perdre temps",
+      "anki_answer": "long terme",
       "tags": [
         "time"
       ]
@@ -264,17 +386,17 @@
       ]
     },
     {
-      "key": "e9b545cab309e980a716a9142f80c6432ab4805e",
+      "key": "c14ac06a0cee1dc7bd0974c75d9af022c7347135",
       "kind": "expression",
       "level": "B2",
-      "text": "play it safe",
-      "meaning": "avoid risk",
-      "meaning_fr": "ne pas prendre de risque",
-      "example": "Let us play it safe and book a hotel.",
+      "text": "pull someone's leg",
+      "meaning": "tease someone playfully",
+      "meaning_fr": "faire une farce, taquiner",
+      "example": "I am only pulling your leg.",
       "phonetic": "",
-      "anki_answer": "éviter risque",
+      "anki_answer": "taquiner",
       "tags": [
-        "risk"
+        "humour"
       ]
     },
     {
@@ -306,17 +428,17 @@
       ]
     },
     {
-      "key": "0e9b1f070eb5450e640ca1e8799b1a8590d2a11c",
+      "key": "afe64d485f917a12ead80afa00a113972372ad25",
       "kind": "expression",
       "level": "C1",
-      "text": "not mince words",
-      "meaning": "speak bluntly",
-      "meaning_fr": "ne pas mâcher ses mots",
-      "example": "The critic did not mince words.",
+      "text": "let sleeping dogs lie",
+      "meaning": "avoid disturbing an old problem",
+      "meaning_fr": "ne pas réveiller le chat qui dort",
+      "example": "Better let sleeping dogs lie.",
       "phonetic": "",
-      "anki_answer": "mâcher mots",
+      "anki_answer": "ne pas réveiller",
       "tags": [
-        "speech"
+        "conflict"
       ]
     },
     {
@@ -348,17 +470,17 @@
       ]
     },
     {
-      "key": "8da56322f570a94e5ad4b9c2767dccb9adb612b0",
+      "key": "b4799c70fa9002509fc3dbb6b3965dbb799c203b",
       "kind": "expression",
       "level": "C2",
-      "text": "put paid to",
-      "meaning": "end or destroy something",
-      "meaning_fr": "mettre fin à",
-      "example": "The rain put paid to our plans.",
+      "text": "a Hobson's choice",
+      "meaning": "a choice between things that are equally unacceptable",
+      "meaning_fr": "un choix qui n'en est pas un",
+      "example": "With no trains left, taking a taxi was a Hobson's choice.",
       "phonetic": "",
-      "anki_answer": "mettre fin",
+      "anki_answer": "pas de choix",
       "tags": [
-        "ending"
+        "choices"
       ]
     },
     {
@@ -397,15 +519,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "A1",
-      "prompt": "Complete the expression: go to ____",
+      "prompt": "Complete the expression: see you ____",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "bed",
-      "item_key": "8fccbf03287050358d8b15bfe5d7a5def315072f"
+      "answer": "soon",
+      "item_key": "4b8ecc8dfedae1181b483b2dc1f87f377393c26d"
     },
     {
       "id": "A1-history",
@@ -442,15 +564,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "A2",
-      "prompt": "Complete the expression: be ____ of",
+      "prompt": "Complete the expression: go for a ____",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "afraid",
-      "item_key": "4e0589018f1c0494125e1bfe0d9e6d6454365c95"
+      "answer": "walk",
+      "item_key": "4fd9232d86b1de9fe42a39f907b5c09723e82bc9"
     },
     {
       "id": "A2-history",
@@ -487,15 +609,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "B1",
-      "prompt": "Complete the expression: lose ____ of time",
+      "prompt": "Complete the expression: in the ____ run",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "track",
-      "item_key": "952fd8a6fda8c2bad5c9c6961d24d3ae5e318c83"
+      "answer": "long",
+      "item_key": "77d8064d730b59182a2850d120b80ae31f9e9477"
     },
     {
       "id": "B1-history",
@@ -532,15 +654,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "B2",
-      "prompt": "Complete the expression: play it ____",
+      "prompt": "Complete the expression: pull ____ leg",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "safe",
-      "item_key": "e9b545cab309e980a716a9142f80c6432ab4805e"
+      "answer": "someone's",
+      "item_key": "c14ac06a0cee1dc7bd0974c75d9af022c7347135"
     },
     {
       "id": "B2-history",
@@ -577,15 +699,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "C1",
-      "prompt": "Complete the expression: not mince ____",
+      "prompt": "Complete the expression: let ____ dogs lie",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "words",
-      "item_key": "0e9b1f070eb5450e640ca1e8799b1a8590d2a11c"
+      "answer": "sleeping",
+      "item_key": "afe64d485f917a12ead80afa00a113972372ad25"
     },
     {
       "id": "C1-history",
@@ -622,15 +744,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "C2",
-      "prompt": "Complete the expression: put ____ to",
+      "prompt": "Complete the expression: a ____ choice",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "paid",
-      "item_key": "8da56322f570a94e5ad4b9c2767dccb9adb612b0"
+      "answer": "Hobson's",
+      "item_key": "b4799c70fa9002509fc3dbb6b3965dbb799c203b"
     },
     {
       "id": "C2-history",
@@ -694,17 +816,23 @@
   ],
   "meta": {
     "contract_version": 2,
-    "filled": 1,
+    "filled": 3,
     "total": 6,
     "origins": {
-      "reserve": 1
+      "adjacent": 3
     },
-    "source_count": 1,
+    "source_count": 3,
     "phrase_count": 6,
     "glossary_count": 18,
     "exercise_count": 18,
-    "history_periods": [],
-    "history_themes": [],
+    "history_periods": [
+      "General"
+    ],
+    "history_themes": [
+      "Culture",
+      "Revolution",
+      "Society"
+    ],
     "search_path": "./data/en/search/2026-12-16.json"
   }
 }

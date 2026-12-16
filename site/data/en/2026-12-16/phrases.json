@@ -38,24 +38,22 @@
       "audio": null
     },
     "expression": {
-      "expression": "go to bed",
+      "expression": "see you soon",
       "level": "A1",
-      "type": "collocation",
-      "meaning": "go to sleep at night",
-      "meaning_fr": "aller au lit",
-      "example": "I go to bed before ten.",
-      "anki_answer": "lit, dormir",
+      "type": "everyday phrase",
+      "meaning": "goodbye until a short time later",
+      "meaning_fr": "à bientôt",
+      "example": " Thanks for coming, see you soon.",
+      "anki_answer": "à bientôt",
       "tags": [
-        "daily"
+        "greeting"
       ],
-      "key": "8fccbf03287050358d8b15bfe5d7a5def315072f",
+      "key": "4b8ecc8dfedae1181b483b2dc1f87f377393c26d",
       "kind": "expression",
       "dictionary": {},
       "wiktionary": {
         "definitions": [
-          "To <a rel=\"mw:WikiLink\" href=\"/wiki/lie_down\" title=\"lie down\">lie down</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/sleep\" title=\"sleep\">sleep</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/put\" title=\"put\">put</a> oneself in one's <a rel=\"mw:WikiLink\" href=\"/wiki/bed\" title=\"bed\">bed</a>.",
-          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/have_sex\" title=\"have sex\">have sex</a>; to go to have sex.",
-          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> Of a <a rel=\"mw:WikiLink\" href=\"/wiki/newspaper\" title=\"newspaper\">newspaper</a>: to finish being <a rel=\"mw:WikiLink\" href=\"/wiki/prepare\" title=\"prepare\">prepared</a> for <a rel=\"mw:WikiLink\" href=\"/wiki/printing\" title=\"printing\">printing</a>."
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/goodbye\" title=\"goodbye\">Goodbye</a>; something said at a <a rel=\"mw:WikiLink\" href=\"/wiki/farewell\" title=\"farewell\">farewell</a>, not necessarily literally meaning that the speaker will see the hearer(s) again."
         ]
       },
       "audio": null
@@ -118,17 +116,17 @@
       "audio": null
     },
     "expression": {
-      "expression": "be afraid of",
+      "expression": "go for a walk",
       "level": "A2",
       "type": "collocation",
-      "meaning": "feel fear about something",
-      "meaning_fr": "avoir peur de",
-      "example": "He is afraid of dogs.",
-      "anki_answer": "avoir peur",
+      "meaning": "walk for pleasure",
+      "meaning_fr": "aller se promener",
+      "example": "Let's go for a walk in the park.",
+      "anki_answer": "promener",
       "tags": [
-        "feelings"
+        "sport"
       ],
-      "key": "4e0589018f1c0494125e1bfe0d9e6d6454365c95",
+      "key": "4fd9232d86b1de9fe42a39f907b5c09723e82bc9",
       "kind": "expression",
       "dictionary": {},
       "wiktionary": {},
@@ -192,20 +190,24 @@
       "audio": null
     },
     "expression": {
-      "expression": "lose track of time",
+      "expression": "in the long run",
       "level": "B1",
       "type": "idiom",
-      "meaning": "not notice time passing",
-      "meaning_fr": "perdre la notion du temps",
-      "example": "I lost track of time while reading.",
-      "anki_answer": "perdre temps",
+      "meaning": "over a long period in the future",
+      "meaning_fr": "à long terme",
+      "example": "It will save money in the long run.",
+      "anki_answer": "long terme",
       "tags": [
         "time"
       ],
-      "key": "952fd8a6fda8c2bad5c9c6961d24d3ae5e318c83",
+      "key": "77d8064d730b59182a2850d120b80ae31f9e9477",
       "kind": "expression",
       "dictionary": {},
-      "wiktionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> After a very long time; <a rel=\"mw:WikiLink\" href=\"/wiki/eventually\" title=\"eventually\">eventually</a>; over a long period of time; more generally."
+        ]
+      },
       "audio": null
     },
     "history": {
@@ -266,22 +268,23 @@
       "audio": null
     },
     "expression": {
-      "expression": "play it safe",
+      "expression": "pull someone's leg",
       "level": "B2",
       "type": "idiom",
-      "meaning": "avoid risk",
-      "meaning_fr": "ne pas prendre de risque",
-      "example": "Let us play it safe and book a hotel.",
-      "anki_answer": "éviter risque",
+      "meaning": "tease someone playfully",
+      "meaning_fr": "faire une farce, taquiner",
+      "example": "I am only pulling your leg.",
+      "anki_answer": "taquiner",
       "tags": [
-        "risk"
+        "humour"
       ],
-      "key": "e9b545cab309e980a716a9142f80c6432ab4805e",
+      "key": "c14ac06a0cee1dc7bd0974c75d9af022c7347135",
       "kind": "expression",
       "dictionary": {},
       "wiktionary": {
         "definitions": [
-          "To take a <a rel=\"mw:WikiLink\" href=\"/wiki/cautious\" title=\"cautious\">cautious</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/risk-free\" title=\"risk-free\">risk-free</a> approach."
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/tease\" title=\"tease\">tease</a> someone; to lead someone on; to <a rel=\"mw:WikiLink\" href=\"/wiki/goad\" title=\"goad\">goad</a> someone into overreacting.",
+          "<span class=\"usage-label-sense\" about=\"#mwt8\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/extract\" title=\"extract\">extract</a> <a rel=\"mw:WikiLink\" href=\"/wiki/money\" title=\"money\">money</a> from someone (by taking out a <a rel=\"mw:WikiLink\" href=\"/wiki/loan\" title=\"loan\">loan</a> or by <a rel=\"mw:WikiLink\" href=\"/wiki/swindling\" title=\"swindling\">swindling</a>). <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt9\">.mw-parser-output .defdate{font-size:smaller}</style>"
         ]
       },
       "audio": null
@@ -343,21 +346,29 @@
       "audio": null
     },
     "expression": {
-      "expression": "not mince words",
+      "expression": "let sleeping dogs lie",
       "level": "C1",
       "type": "idiom",
-      "meaning": "speak bluntly",
-      "meaning_fr": "ne pas mâcher ses mots",
-      "example": "The critic did not mince words.",
-      "anki_answer": "mâcher mots",
+      "meaning": "avoid disturbing an old problem",
+      "meaning_fr": "ne pas réveiller le chat qui dort",
+      "example": "Better let sleeping dogs lie.",
+      "anki_answer": "ne pas réveiller",
       "tags": [
-        "speech"
+        "conflict"
       ],
-      "key": "0e9b1f070eb5450e640ca1e8799b1a8590d2a11c",
+      "key": "afe64d485f917a12ead80afa00a113972372ad25",
       "kind": "expression",
       "dictionary": {},
-      "wiktionary": {},
-      "audio": null
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To leave things as they are; especially, to avoid <a rel=\"mw:WikiLink\" href=\"/wiki/restarting\" title=\"restarting\">restarting</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/rekindling\" title=\"rekindling\">rekindling</a> an old <a rel=\"mw:WikiLink\" href=\"/wiki/argument\" title=\"argument\">argument</a>; to leave <a rel=\"mw:WikiLink\" href=\"/wiki/disagreements\" title=\"disagreements\">disagreements</a> in the past."
+        ]
+      },
+      "audio": {
+        "title": "Let sleeping dogs lie",
+        "url": "http://www.bbc.co.uk/programmes/p067vw07",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p067vvsk.mp3"
+      }
     },
     "history": {
       "text": "suzerainty",
@@ -412,26 +423,20 @@
       "audio": null
     },
     "expression": {
-      "expression": "put paid to",
+      "expression": "a Hobson's choice",
       "level": "C2",
       "type": "idiom",
-      "meaning": "end or destroy something",
-      "meaning_fr": "mettre fin à",
-      "example": "The rain put paid to our plans.",
-      "anki_answer": "mettre fin",
+      "meaning": "a choice between things that are equally unacceptable",
+      "meaning_fr": "un choix qui n'en est pas un",
+      "example": "With no trains left, taking a taxi was a Hobson's choice.",
+      "anki_answer": "pas de choix",
       "tags": [
-        "ending"
+        "choices"
       ],
-      "key": "8da56322f570a94e5ad4b9c2767dccb9adb612b0",
+      "key": "b4799c70fa9002509fc3dbb6b3965dbb799c203b",
       "kind": "expression",
       "dictionary": {},
-      "wiktionary": {
-        "definitions": [
-          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To mark a bill or a debt record as \"paid\".",
-          "<span class=\"usage-label-sense\" about=\"#mwt6\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/put_an_end_to\" title=\"put an end to\">put an end to</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt7\">.mw-parser-output .defdate{font-size:smaller}</style>",
-          "<span class=\"usage-label-sense\" about=\"#mwt13\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/terminate\" title=\"terminate\">terminate</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/cancel\" title=\"cancel\">cancel</a> (plans or expectations); to <a rel=\"mw:WikiLink\" href=\"/wiki/preclude\" title=\"preclude\">preclude</a> (possibilities); to <a rel=\"mw:WikiLink\" href=\"/wiki/stop\" title=\"stop\">stop</a> (something) <a rel=\"mw:WikiLink\" href=\"/wiki/once_and_for_all\" title=\"once and for all\">once and for all</a>."
-        ]
-      },
+      "wiktionary": {},
       "audio": null
     },
     "history": {

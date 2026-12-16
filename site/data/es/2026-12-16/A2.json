@@ -5,76 +5,11 @@
   "slots": {
     "news": {
       "text": null,
-      "audio": {
-        "id": 1892313919,
-        "title": "1815. Oficios en vías de extinción",
-        "source": "Charlas Hispanas",
-        "source_id": "es_charlas_hispanas",
-        "category": "news",
-        "url": "https://charlashispanas.com/1815-oficios-en-vias-de-extincion/?utm_source=rss&utm_medium=rss&utm_campaign=1815-oficios-en-vias-de-extincion",
-        "published_at": "2026-12-15T10:09:00",
-        "level": "A2",
-        "slot_level": "A2",
-        "source_level": "B1",
-        "word_count": 19,
-        "duration_sec": 689,
-        "body_text": null,
-        "audio_url": "https://content.blubrry.com/charlashispanas/Episodio_1815-Oficios_en_vi_as_de_extincio_n.mp3",
-        "description": "El día de hoy charlaremos sobre trabajos que solíamos ver hace tiempo y que poco a poco están desapareciendo.",
-        "license": "proprietary",
-        "attribution": null,
-        "truncated": false,
-        "guid_hash": "137600641199985a348ff93e7639579ea652c418",
-        "summary": "El día de hoy charlaremos sobre trabajos que solíamos ver hace tiempo y que poco a poco están desapareciendo.",
-        "origin": "adjacent",
-        "badges": [
-          "Closest level: B1"
-        ],
-        "periods": [],
-        "themes": [],
-        "history_terms": [],
-        "alt_text": "1815. Oficios en vías de extinción — Charlas Hispanas",
-        "duration_formatted": "11:29",
-        "source_url": "https://charlashispanas.com/feed/podcast/",
-        "reading_time_min": 0
-      }
+      "audio": null
     },
     "culture": {
       "text": null,
-      "audio": {
-        "id": 1892313924,
-        "title": "Subjuntivo en una conversación real - Ep434b",
-        "source": "How to Spanish",
-        "source_id": "es_how_to_spanish",
-        "category": "culture",
-        "url": "https://podcasters.spotify.com/pod/show/david-gugolastico/episodes/Subjuntivo-en-una-conversacin-real---Ep434b-e3u6d2s",
-        "published_at": "2026-12-15T15:47:40",
-        "level": "A2",
-        "slot_level": "A2",
-        "source_level": "B1",
-        "word_count": 226,
-        "duration_sec": 1235,
-        "body_text": null,
-        "audio_url": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-11-15/73a543bf-7b7d-baa1-2799-604c78c7f15e.mp3",
-        "description": "Ya sabes las reglas del subjuntivo, pero a la hora de hablar se te olvida todo. Este episodio es para eso. No te explicamos cómo se conjuga, solo tenemos una conversación completa usando subjuntivo, con preguntas sobre el año que pasó y el año que viene. Escucharás cómo contestamos preguntas con \"si pudieras\", \"ojalá hubieras\", \"qué esperabas que pasara\", \"antes de que se acabe el año\" y \"qué te da miedo que pase\". Cada una activa un tipo distinto de subjuntivo, y nosotros contestamos con la misma estructura para que puedas copiarla. Escúchalo, pausa después de cada pregunta y contéstala tú también en voz alta. Es el regalito de fin de año que tenía que llegar. Gracias por estar aquí este año. Join 🌮La Taquería 🌮 ⁠https://community.howtospanishpodcast.com⁠ the community we built for Spanish learners. Practice speaking almost every day of the week, meet like-minded people and make Spanish truly part of your life! + the transcript and vocab guide for each episode are there too! 😎 We have an app (personalized Spanish plans + access to all our courses) ⁠ https://studio.com/howtospanishpodcast⁠ 🔸ABOUT US🔸 Our purpose is to SERVE others by teaching them REAL-LIFE and clean SPANISH that they can actually use. As Christians, we try to honor God in everything we do and say and in the way we treat others. Welcome to our community!",
-        "license": "proprietary",
-        "attribution": null,
-        "truncated": false,
-        "guid_hash": "2b3550ed0db7e6501d14306a7e3564e93d6dbcc9",
-        "summary": "Ya sabes las reglas del subjuntivo, pero a la hora de hablar se te olvida todo. Este episodio es para eso. No te explicamos cómo se conjuga, solo tenemos una conversación completa usando subjuntivo, con preguntas sobre el año que pasó y el año que viene. Escucharás cómo contestamos preguntas con \"si pudieras\", \"ojalá hubieras\", \"qué esperabas que pasara\", \"antes de que se acabe el año\" y \"qué te da miedo que pase\". Cada una activa un tipo distinto de subjuntivo, y nosotros contestamos con la misma estructura para que puedas copiarla. Escúchalo, pausa después de cada pregunta y contéstala tú también en voz alta. Es el regalito de fin de año que tenía que llegar. Gracias por estar aquí este año. Join 🌮La Taquería 🌮 ⁠https://community.howtospanishpodcast.com⁠ the community we built for Spanish learners. Practice speaking almost every day of the week, meet like-minded people and make Spanish truly part of your life! + the transcript and vocab guide for each episode are there too! 😎 We have an app (personalized Spanish plans + access to all our courses) ⁠ https://studio.com/howtospanishpodcast⁠ 🔸ABOUT US🔸 Our purpose is to SERVE others by teaching them REAL-LIFE and clean SPANISH that they can actually use. As Christians, we try to honor God in everything we do and say and in the way we treat others. Welcome to our community!",
-        "origin": "adjacent",
-        "badges": [
-          "Closest level: B1",
-          "Outside preferred window"
-        ],
-        "periods": [],
-        "themes": [],
-        "history_terms": [],
-        "alt_text": "Subjuntivo en una conversación real - Ep434b — How to Spanish",
-        "duration_formatted": "20:35",
-        "source_url": "https://anchor.fm/s/10594f934/podcast/rss",
-        "reading_time_min": 0
-      }
+      "audio": null
     },
     "history": {
       "text": null,
@@ -699,12 +634,10 @@
   ],
   "meta": {
     "contract_version": 2,
-    "filled": 2,
+    "filled": 0,
     "total": 6,
-    "origins": {
-      "adjacent": 2
-    },
-    "source_count": 2,
+    "origins": {},
+    "source_count": 0,
     "phrase_count": 6,
     "glossary_count": 18,
     "exercise_count": 18,

@@ -5,77 +5,77 @@
   "slots": {
     "news": {
       "text": {
-        "id": 33,
-        "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
+        "id": 36,
+        "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
         "source": "The Guardian - World news",
         "source_id": "guardian_world",
         "category": "news",
-        "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
-        "published_at": "2026-12-15T17:31:49",
+        "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+        "published_at": "2026-12-16T11:01:36",
         "level": "C2",
         "slot_level": "C2",
         "source_level": "C2",
-        "word_count": 398,
+        "word_count": 680,
         "duration_sec": null,
-        "body_text": "The Eskimo curlew has been declared globally extinct by authorities in Canada, the first such confirmation of an extinction of a Canadian bird in more than a century.",
+        "body_text": "The galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found.",
         "audio_url": null,
         "description": null,
         "license": "proprietary",
         "attribution": null,
         "truncated": true,
-        "guid_hash": "61fa840b711503e9f1f1c769611349f70a14b551",
-        "summary": "Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct The Eskimo curlew has been declared globally extinct by authorities in Canada, the first such confirmation of an extinction of a Canadian bird in more than a century. The species, which was once numbered in the hundreds of thousands and found across western Canada and Alaska, was last reliably seen in 1963 when the last known individual bird was mistakenly shot at an overwintering site in Barbados.",
+        "guid_hash": "d1c4caf9b412c217c80378704e0461d1f58a4b9c",
+        "summary": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a year The galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found. The surging growth of datacenters to service the artificial intelligence industry will require as much as 191 gigawatts of new electricity generation, according to a count of planned projects by the Environmental Integrity Project (EIP).",
         "origin": "fresh",
         "badges": [],
         "periods": [],
         "themes": [],
         "history_terms": [],
-        "alt_text": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years — The Guardian - World news",
+        "alt_text": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds — The Guardian - World news",
         "duration_formatted": "",
         "source_url": "https://www.theguardian.com/world/rss",
-        "reading_time_min": 2
+        "reading_time_min": 4
       },
       "audio": null
     },
     "culture": {
       "text": {
-        "id": 42,
-        "title": "Bah humbug! Why are there no great Christmas films any more?",
+        "id": 43,
+        "title": "Best movies of 2026 in the US: No 3 – The Invite",
         "source": "The Guardian - Culture",
         "source_id": "guardian_culture",
         "category": "culture",
-        "url": "https://www.theguardian.com/film/2026/dec/15/no-great-christmas-movies",
-        "published_at": "2026-12-15T10:00:19",
+        "url": "https://www.theguardian.com/film/2026/dec/16/best-movies-of-2026-in-the-us-no-3-the-invite",
+        "published_at": "2026-12-16T12:00:38",
         "level": "C2",
         "slot_level": "C2",
         "source_level": "C2",
-        "word_count": 1109,
+        "word_count": 729,
         "duration_sec": null,
-        "body_text": "A quick scroll through the charts provided by the major streaming services reveals exactly what you’d expect in the month of December: Christmas movies everywhere. What’s most striking, though, is the relatively narrow release window that dominates these charts.",
+        "body_text": "It’s been a year of splashy Imax spectacle (the super-sized format has broken box office records) but it’s also been one of notable, mostly one-location chamber pieces.",
         "audio_url": null,
         "description": null,
         "license": "proprietary",
         "attribution": null,
         "truncated": true,
-        "guid_hash": "a487a672e4c2185a0c16793947d4aa27e3e8bb05",
-        "summary": "Streaming services are once again flooding viewers with festive movies but true rewatchable staples, like Elf and Home Alone, are hard to find A quick scroll through the charts provided by the major streaming services reveals exactly what you’d expect in the month of December: Christmas movies everywhere. What’s most striking, though, is the relatively narrow release window that dominates these charts. Some outlying classics reach back to the late 80s and early 90s (Home Alone; Christmas Vacation), and a few newer productions sneak in (like the recent Dwayne Johnson/Chris Evans caper Red One). But most of the perennials hail specifically from the mid-2000s – movies like The Polar Express, The Holiday, The Family Stone, the live-action version of How the Grinch Stole Christmas, Elf, Bad Santa and Love Actually. Those last three actually all came out within weeks of each other in 2003, probably the most impressive Christmas movie bumper crop since the subgenre’s 1940s heyday (which saw the release of mega-replayed titles like It’s a Wonderful Life and Miracle on 34th Street, as well as near-perfect Christmas romcoms like Christmas in Connecticut and The Shop Around the Corner). More contemporary Christmas output certainly isn’t hurting for volume; Hallmark has a sometimes-literal cottage industry dedicated to cranking out holiday-themed, movie-shaped objects and splashier Christmas movies have started to make it back into multiplexes after a pandemic-era absence. But the ubiquity of cheap straight-to-cable-or-streaming movies combined with the occasional presence of a swole-Santa movie like Red One or The Man with the Bag really drives home the question of why new Christmas classics are so few and far between these days.",
+        "guid_hash": "49b3ac9855fce500cb5123413be98905804eec79",
+        "summary": "Director Olivia Wilde joins Seth Rogen, Penélope Cruz and Edward Norton for an uncomfortably relatable, euphorically funny night of jabbing, flirting and arguing The best movies of 2026 in the US More on the best culture of 2026 It’s been a year of splashy Imax spectacle (the super-sized format has broken box office records) but it’s also been one of notable, mostly one-location chamber pieces. In either adapting plays or emulating their sense of intimacy, film-makers have long been plagued with accusations of their work being too “stagey” and, admittedly, some have felt lazy and airless enough to warrant it. But this year we enjoyed Ian McKellen and Michaela Coel sparring in Steven Soderbergh’s wonderful art world comedy The Christophers ; Allison Janney and Andrew Rannells tackling grief with rare texture in Miss You, Love You ; and Helen Mirren nearly tearing chunks off Alden Ehrenreich in the almost thriller A Talent for Murder . The greatest example, though, came right at the start of the year, premiering to one of the most electric reactions I’ve ever experienced at a festival – a buzz of audible approval that’s continued right through to the Oscar race. That’s not something actor turned director Olivia Wilde has recently been used to – the gorgeously made yet awfully stupid thriller Don’t Worry Darling quickly became a laughing stock not long after its Venice unveiling – but she went from toast of Sundance to queen of Hollywood with her follow-up, the sharply funny and exquisitely observed couples-night-gone-wrong comedy The Invite.",
         "origin": "fresh",
         "badges": [],
         "periods": [],
         "themes": [],
         "history_terms": [],
-        "alt_text": "Bah humbug! Why are there no great Christmas films any more? — The Guardian - Culture",
+        "alt_text": "Best movies of 2026 in the US: No 3 – The Invite — The Guardian - Culture",
         "duration_formatted": "",
         "source_url": "https://www.theguardian.com/culture/rss",
-        "reading_time_min": 6
+        "reading_time_min": 4
       },
       "audio": null
     },
     "history": {
       "text": null,
       "audio": {
-        "id": 1012784292,
-        "title": "History of England, from the Accession of James II - (Volume 1, Chapter 01) - Chapter I, Part 2",
+        "id": 1788213312,
+        "title": "History of England, from the Accession of James II - (Volume 1, Chapter 01) - Chapter I, Part 1",
         "source": "LibriVox (history & biography)",
         "source_id": "librivox_history",
         "category": "history",
@@ -85,14 +85,14 @@
         "slot_level": "C2",
         "source_level": "C1",
         "word_count": 137,
-        "duration_sec": 1656,
+        "duration_sec": 1598,
         "body_text": null,
-        "audio_url": "https://www.archive.org/download/history_of_england_v1_ch1_librivox/historyofengland01ch01_02_macaulay_64kb.mp3",
+        "audio_url": "https://www.archive.org/download/history_of_england_v1_ch1_librivox/historyofengland01ch01_01_macaulay_64kb.mp3",
         "description": "History of England, from the Accession of James II - (Volume 1, Chapter 01) by . This is chapter 1 of volume 1 of a series of books written by the Baron Macaulay in the 19th century. It starts with a brief resume of the history of England up until the Stuart kings and then starts to delve into a little more detail. Macaulay is primarily fascinated by ending of any claim to divine right of kings an",
         "license": "public_domain",
         "attribution": "LibriVox (public domain recording)",
         "truncated": false,
-        "guid_hash": "868cfd939ebfe7080bd24ae280b91866b16664c6",
+        "guid_hash": "b80c3a4ee7dbe6876c5ade16058ab1338b877cd6",
         "summary": "History of England, from the Accession of James II - (Volume 1, Chapter 01) by . This is chapter 1 of volume 1 of a series of books written by the Baron Macaulay in the 19th century. It starts with a brief resume of the history of England up until the Stuart kings and then starts to delve into a little more detail. Macaulay is primarily fascinated by ending of any claim to divine right of kings an",
         "origin": "adjacent",
         "badges": [
@@ -141,8 +141,8 @@
             ]
           }
         ],
-        "alt_text": "History of England, from the Accession of James II - (Volume 1, Chapter 01) - Chapter I, Part 2 — LibriVox (history & biography)",
-        "duration_formatted": "27:36",
+        "alt_text": "History of England, from the Accession of James II - (Volume 1, Chapter 01) - Chapter I, Part 1 — LibriVox (history & biography)",
+        "duration_formatted": "26:38",
         "source_url": "https://librivox.org/api/feed/audiobooks/",
         "reading_time_min": 0
       }
@@ -183,26 +183,20 @@
       "audio": null
     },
     "expression": {
-      "expression": "put paid to",
+      "expression": "a Hobson's choice",
       "level": "C2",
       "type": "idiom",
-      "meaning": "end or destroy something",
-      "meaning_fr": "mettre fin à",
-      "example": "The rain put paid to our plans.",
-      "anki_answer": "mettre fin",
+      "meaning": "a choice between things that are equally unacceptable",
+      "meaning_fr": "un choix qui n'en est pas un",
+      "example": "With no trains left, taking a taxi was a Hobson's choice.",
+      "anki_answer": "pas de choix",
       "tags": [
-        "ending"
+        "choices"
       ],
-      "key": "8da56322f570a94e5ad4b9c2767dccb9adb612b0",
+      "key": "b4799c70fa9002509fc3dbb6b3965dbb799c203b",
       "kind": "expression",
       "dictionary": {},
-      "wiktionary": {
-        "definitions": [
-          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To mark a bill or a debt record as \"paid\".",
-          "<span class=\"usage-label-sense\" about=\"#mwt6\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/put_an_end_to\" title=\"put an end to\">put an end to</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt7\">.mw-parser-output .defdate{font-size:smaller}</style>",
-          "<span class=\"usage-label-sense\" about=\"#mwt13\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/terminate\" title=\"terminate\">terminate</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/cancel\" title=\"cancel\">cancel</a> (plans or expectations); to <a rel=\"mw:WikiLink\" href=\"/wiki/preclude\" title=\"preclude\">preclude</a> (possibilities); to <a rel=\"mw:WikiLink\" href=\"/wiki/stop\" title=\"stop\">stop</a> (something) <a rel=\"mw:WikiLink\" href=\"/wiki/once_and_for_all\" title=\"once and for all\">once and for all</a>."
-        ]
-      },
+      "wiktionary": {},
       "audio": null
     },
     "history": {
@@ -239,17 +233,17 @@
       ]
     },
     {
-      "key": "8fccbf03287050358d8b15bfe5d7a5def315072f",
+      "key": "4b8ecc8dfedae1181b483b2dc1f87f377393c26d",
       "kind": "expression",
       "level": "A1",
-      "text": "go to bed",
-      "meaning": "go to sleep at night",
-      "meaning_fr": "aller au lit",
-      "example": "I go to bed before ten.",
+      "text": "see you soon",
+      "meaning": "goodbye until a short time later",
+      "meaning_fr": "à bientôt",
+      "example": " Thanks for coming, see you soon.",
       "phonetic": "",
-      "anki_answer": "lit, dormir",
+      "anki_answer": "à bientôt",
       "tags": [
-        "daily"
+        "greeting"
       ]
     },
     {
@@ -281,17 +275,17 @@
       ]
     },
     {
-      "key": "4e0589018f1c0494125e1bfe0d9e6d6454365c95",
+      "key": "4fd9232d86b1de9fe42a39f907b5c09723e82bc9",
       "kind": "expression",
       "level": "A2",
-      "text": "be afraid of",
-      "meaning": "feel fear about something",
-      "meaning_fr": "avoir peur de",
-      "example": "He is afraid of dogs.",
+      "text": "go for a walk",
+      "meaning": "walk for pleasure",
+      "meaning_fr": "aller se promener",
+      "example": "Let's go for a walk in the park.",
       "phonetic": "",
-      "anki_answer": "avoir peur",
+      "anki_answer": "promener",
       "tags": [
-        "feelings"
+        "sport"
       ]
     },
     {
@@ -323,15 +317,15 @@
       ]
     },
     {
-      "key": "952fd8a6fda8c2bad5c9c6961d24d3ae5e318c83",
+      "key": "77d8064d730b59182a2850d120b80ae31f9e9477",
       "kind": "expression",
       "level": "B1",
-      "text": "lose track of time",
-      "meaning": "not notice time passing",
-      "meaning_fr": "perdre la notion du temps",
-      "example": "I lost track of time while reading.",
+      "text": "in the long run",
+      "meaning": "over a long period in the future",
+      "meaning_fr": "à long terme",
+      "example": "It will save money in the long run.",
       "phonetic": "",
-      "anki_answer": "perdre temps",
+      "anki_answer": "long terme",
       "tags": [
         "time"
       ]
@@ -365,17 +359,17 @@
       ]
     },
     {
-      "key": "e9b545cab309e980a716a9142f80c6432ab4805e",
+      "key": "c14ac06a0cee1dc7bd0974c75d9af022c7347135",
       "kind": "expression",
       "level": "B2",
-      "text": "play it safe",
-      "meaning": "avoid risk",
-      "meaning_fr": "ne pas prendre de risque",
-      "example": "Let us play it safe and book a hotel.",
+      "text": "pull someone's leg",
+      "meaning": "tease someone playfully",
+      "meaning_fr": "faire une farce, taquiner",
+      "example": "I am only pulling your leg.",
       "phonetic": "",
-      "anki_answer": "éviter risque",
+      "anki_answer": "taquiner",
       "tags": [
-        "risk"
+        "humour"
       ]
     },
     {
@@ -407,17 +401,17 @@
       ]
     },
     {
-      "key": "0e9b1f070eb5450e640ca1e8799b1a8590d2a11c",
+      "key": "afe64d485f917a12ead80afa00a113972372ad25",
       "kind": "expression",
       "level": "C1",
-      "text": "not mince words",
-      "meaning": "speak bluntly",
-      "meaning_fr": "ne pas mâcher ses mots",
-      "example": "The critic did not mince words.",
+      "text": "let sleeping dogs lie",
+      "meaning": "avoid disturbing an old problem",
+      "meaning_fr": "ne pas réveiller le chat qui dort",
+      "example": "Better let sleeping dogs lie.",
       "phonetic": "",
-      "anki_answer": "mâcher mots",
+      "anki_answer": "ne pas réveiller",
       "tags": [
-        "speech"
+        "conflict"
       ]
     },
     {
@@ -449,17 +443,17 @@
       ]
     },
     {
-      "key": "8da56322f570a94e5ad4b9c2767dccb9adb612b0",
+      "key": "b4799c70fa9002509fc3dbb6b3965dbb799c203b",
       "kind": "expression",
       "level": "C2",
-      "text": "put paid to",
-      "meaning": "end or destroy something",
-      "meaning_fr": "mettre fin à",
-      "example": "The rain put paid to our plans.",
+      "text": "a Hobson's choice",
+      "meaning": "a choice between things that are equally unacceptable",
+      "meaning_fr": "un choix qui n'en est pas un",
+      "example": "With no trains left, taking a taxi was a Hobson's choice.",
       "phonetic": "",
-      "anki_answer": "mettre fin",
+      "anki_answer": "pas de choix",
       "tags": [
-        "ending"
+        "choices"
       ]
     },
     {
@@ -498,15 +492,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "A1",
-      "prompt": "Complete the expression: go to ____",
+      "prompt": "Complete the expression: see you ____",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "bed",
-      "item_key": "8fccbf03287050358d8b15bfe5d7a5def315072f"
+      "answer": "soon",
+      "item_key": "4b8ecc8dfedae1181b483b2dc1f87f377393c26d"
     },
     {
       "id": "A1-history",
@@ -543,15 +537,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "A2",
-      "prompt": "Complete the expression: be ____ of",
+      "prompt": "Complete the expression: go for a ____",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "afraid",
-      "item_key": "4e0589018f1c0494125e1bfe0d9e6d6454365c95"
+      "answer": "walk",
+      "item_key": "4fd9232d86b1de9fe42a39f907b5c09723e82bc9"
     },
     {
       "id": "A2-history",
@@ -588,15 +582,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "B1",
-      "prompt": "Complete the expression: lose ____ of time",
+      "prompt": "Complete the expression: in the ____ run",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "track",
-      "item_key": "952fd8a6fda8c2bad5c9c6961d24d3ae5e318c83"
+      "answer": "long",
+      "item_key": "77d8064d730b59182a2850d120b80ae31f9e9477"
     },
     {
       "id": "B1-history",
@@ -633,15 +627,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "B2",
-      "prompt": "Complete the expression: play it ____",
+      "prompt": "Complete the expression: pull ____ leg",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "safe",
-      "item_key": "e9b545cab309e980a716a9142f80c6432ab4805e"
+      "answer": "someone's",
+      "item_key": "c14ac06a0cee1dc7bd0974c75d9af022c7347135"
     },
     {
       "id": "B2-history",
@@ -678,15 +672,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "C1",
-      "prompt": "Complete the expression: not mince ____",
+      "prompt": "Complete the expression: let ____ dogs lie",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "words",
-      "item_key": "0e9b1f070eb5450e640ca1e8799b1a8590d2a11c"
+      "answer": "sleeping",
+      "item_key": "afe64d485f917a12ead80afa00a113972372ad25"
     },
     {
       "id": "C1-history",
@@ -723,15 +717,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "C2",
-      "prompt": "Complete the expression: put ____ to",
+      "prompt": "Complete the expression: a ____ choice",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "paid",
-      "item_key": "8da56322f570a94e5ad4b9c2767dccb9adb612b0"
+      "answer": "Hobson's",
+      "item_key": "b4799c70fa9002509fc3dbb6b3965dbb799c203b"
     },
     {
       "id": "C2-history",

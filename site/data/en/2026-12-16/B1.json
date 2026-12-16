@@ -5,58 +5,58 @@
   "slots": {
     "news": {
       "text": {
-        "id": 24,
-        "title": "Oklahoma town reels after police force quits following violent traffic stop",
-        "source": "BBC News - World",
-        "source_id": "bbc_news_world",
+        "id": 2,
+        "title": "A healthy diet can include some ultra-processed foods, research suggests",
+        "source": "BBC Learning English from the News (text)",
+        "source_id": "bbc_learning_english_from_the_news_text",
         "category": "news",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-15T11:00:17",
+        "url": "http://www.bbc.co.uk/programmes/p0ptk28m",
+        "published_at": "2026-12-16T12:42:00",
         "level": "B1",
         "slot_level": "B1",
-        "source_level": "B2",
-        "word_count": 917,
+        "source_level": "B1",
+        "word_count": 80,
         "duration_sec": null,
-        "body_text": "A Christmas market, parade and \"jingle run\" have all been cancelled in a small Oklahoma town after the police force resigned last week following outrage over the violent arrest of a 70-year-old driver.",
+        "body_text": "A healthy diet can include some ultra-processed foods, research suggests Scientists have been concerned about ultra-processed foods' risk to health, but new research suggests they're not all bad. Learn about this news story with Pippa and Georgie. Want to get more from this episode? Try practising with the free worksheet: https://www.bbc.co.uk/learningenglish/english/features/learning-english-from-the-news_2026/261216 Want something easier?",
         "audio_url": null,
         "description": null,
         "license": "proprietary",
         "attribution": null,
         "truncated": true,
-        "guid_hash": "52a3b7974e9e59fb14142619bce2096b051fd3fb",
-        "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
-        "origin": "adjacent",
+        "guid_hash": "d1ca7e5f100c697d528980936707c2431a075168",
+        "summary": "Scientists have been concerned about ultra-processed foods' risk to health, but new research suggests they're not all bad. Learn about this news story with Pippa and Georgie. Want to get more from this episode? Try practising with the free worksheet: https://www.bbc.co.uk/learningenglish/english/features/learning-english-from-the-news_2026/261216 Want something easier? Find medium level programmes here: https://www.bbc.co.uk/learningenglish/english/medium_course And, don't forget to",
+        "origin": "fresh",
         "badges": [
-          "Closest level: B2"
+          "Outside preferred window"
         ],
         "periods": [],
         "themes": [],
         "history_terms": [],
-        "alt_text": "Oklahoma town reels after police force quits following violent traffic stop — BBC News - World",
+        "alt_text": "A healthy diet can include some ultra-processed foods, research suggests — BBC Learning English from the News (text)",
         "duration_formatted": "",
-        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-        "reading_time_min": 5
+        "source_url": "https://podcasts.files.bbci.co.uk/p05hw4bq.rss",
+        "reading_time_min": 1
       },
       "audio": {
-        "id": 3,
-        "title": "7pm ET, December 15 | The latest headlines from NPR",
+        "id": 5,
+        "title": "9am ET, December 16 | The latest headlines from NPR",
         "source": "NPR News Now",
         "source_id": "npr_news_now",
         "category": "news",
         "url": "",
-        "published_at": "2026-12-16T00:09:43",
+        "published_at": "2026-12-16T14:09:31",
         "level": "B1",
         "slot_level": "B1",
         "source_level": "B2",
         "word_count": 23,
         "duration_sec": 280,
         "body_text": null,
-        "audio_url": "https://npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/2ac94f84-4b7f-4386-b776-296b453919a6/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_124a3e5373dc189c3c523adaafa61000_5358687.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=2ac94f84-4b7f-4386-b776-296b453919a6&feed=O9WlY7a5&t=podcast&e=nx-s1-20261215-1900-long&p=500005&d=280&size=4586729&hash_redirect=1&x-total-bytes=5358687&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_349__8a943f3f5464169be0123684b041df56bc1593b2",
+        "audio_url": "https://npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/90f4ef7c-32fd-42ef-8c13-bc1434cf12b6/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_cF9mX3NraXA9aSAg_061d51f7205df4f0b7238fc9bc6f6a9e_4587136.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=90f4ef7c-32fd-42ef-8c13-bc1434cf12b6&feed=O9WlY7a5&t=podcast&e=nx-s1-20261216-0900-long&p=500005&d=280&size=4586729&hash_redirect=1&x-total-bytes=4587136&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_349__0cedf69dea6fbc7689b213cd90780194b4017d4e",
         "description": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
         "license": "proprietary",
         "attribution": null,
         "truncated": false,
-        "guid_hash": "a414c572a6e552bd118ccf59d79614589916ad72",
+        "guid_hash": "03d881683d810bfc3f54c949d2844da9e649d429",
         "summary": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
         "origin": "adjacent",
         "badges": [
@@ -65,7 +65,7 @@
         "periods": [],
         "themes": [],
         "history_terms": [],
-        "alt_text": "7pm ET, December 15 | The latest headlines from NPR — NPR News Now",
+        "alt_text": "9am ET, December 16 | The latest headlines from NPR — NPR News Now",
         "duration_formatted": "4:40",
         "source_url": "https://feeds.npr.org/500005/podcast.xml",
         "reading_time_min": 0
@@ -74,56 +74,56 @@
     "culture": {
       "text": {
         "id": 50,
-        "title": "Starwatch: Early risers are in for a treat as Venus brightens the pre-dawn",
-        "source": "The Guardian - Science",
-        "source_id": "guardian_science",
+        "title": "‘I was like, “Oh my god, is this my Jude Law?”’: the women inspired to house swap by The Holiday",
+        "source": "The Guardian - Culture",
+        "source_id": "guardian_culture",
         "category": "culture",
-        "url": "https://www.theguardian.com/science/2026/dec/14/starwatch-early-risers-treat-venus-brightens-pre-dawn",
-        "published_at": "2026-12-14T06:00:25",
+        "url": "https://www.theguardian.com/film/2026/dec/15/real-women-house-swap-the-holiday-nancy-myers-jude-law-kate-winslet-cameron-diaz",
+        "published_at": "2026-12-15T07:00:15",
         "level": "B1",
         "slot_level": "B1",
         "source_level": "B1",
-        "word_count": 206,
+        "word_count": 1469,
         "duration_sec": null,
-        "body_text": "Up before sunrise this week? Then you are in for a treat. The brilliant light of Venus will be visible even from the middle of a town. The chart shows the view looking south-east from London at 6am GMT on 15 December, but the view will be largely unchanged all week.",
+        "body_text": "Twenty years ago, two lonely, dissatisfied women stumbled into a clunky, early 00s online chatroom and spontaneously agreed to trade homes for the Christmas holidays.",
         "audio_url": null,
         "description": null,
         "license": "proprietary",
         "attribution": null,
         "truncated": true,
-        "guid_hash": "e0eae802bb5f281e7fb9f68ebb44d66a0c865df4",
-        "summary": "The brilliance of the ‘morning star’ means it will soon be visible even from the middle of a town Up before sunrise this week? Then you are in for a treat. The brilliant light of Venus will be visible even from the middle of a town. The chart shows the view looking south-east from London at 6am GMT on 15 December, but the view will be largely unchanged all week. About an hour before sunrise, Venus will be well clear of the horizon. This week offers a shining example of why the planet is often called the morning star, and then the evening star when the planet is on the other side of its orbit and so appears after sunset.",
+        "guid_hash": "acbd0edce0e56e5785a7255cc05b4eb6a3874426",
+        "summary": "Nancy Meyers’ cosy seasonal romance is about new beginnings, the thrill of escape and the possibility of change. We speak to the real-life Kate Winslets and Cameron Diazs who threw caution to the wind Twenty years ago, two lonely, dissatisfied women stumbled into a clunky, early 00s online chatroom and spontaneously agreed to trade homes for the Christmas holidays. Nancy Meyers’ romance film The Holiday may look a little dated today, but the fantasy at its core – of escape, of throwing caution to the wind and spending time walking around in someone else’s shoes (and on someone else’s floorboards) – is still just as inspiring as it was two decades ago. After all, what Brit would say no to a few nights in a palatial gadget-ridden oasis like Amanda’s Los Angeles mansion? And what American wouldn’t want to spend a cosy Christmas in Iris’s crumbling, quaint Surrey cottage? Especially if a twinkly Jude Law were thrown in as part of the deal? In the 20 years since The Holiday first landed in cinemas, the home exchange industry has boomed. “The number of members tripled on the platform within a year of the film,” says Emmanuel Arnaud, co-founder and co-CEO of HomeExchange, the company featured in the film. “It really helped the company grow – to this day it helps the company grow.” There were only a few thousand homes on the website in 2006 when the film was released. Now there are more than 500,000. “Last year, 2.3 million people travelled thanks to us,” he says. A new generation of intrepid travellers have also been inspired by the film and begun using social media platforms such as TikTok to find their perfect home-swap match.",
         "origin": "fresh",
         "badges": [],
         "periods": [],
         "themes": [],
         "history_terms": [],
-        "alt_text": "Starwatch: Early risers are in for a treat as Venus brightens the pre-dawn — The Guardian - Science",
+        "alt_text": "‘I was like, “Oh my god, is this my Jude Law?”’: the women inspired to house swap by The Holiday — The Guardian - Culture",
         "duration_formatted": "",
-        "source_url": "https://www.theguardian.com/science/rss",
-        "reading_time_min": 2
+        "source_url": "https://www.theguardian.com/culture/rss",
+        "reading_time_min": 8
       },
       "audio": {
-        "id": 14,
-        "title": "They tried psychedelics. The complications lingered",
+        "id": 16,
+        "title": "2027 science to watch, plus 2026's biggest stories",
         "source": "NPR Short Wave",
         "source_id": "npr_short_wave",
         "category": "culture",
-        "url": "https://www.npr.org/2026/12/15/nx-s1-6078605/health-medicine-depression-psychedelics-bloating",
-        "published_at": "2026-12-15T08:00:00",
+        "url": "https://www.npr.org/2026/12/16/nx-s1-6069919/science-stories-2026-ai-el-nino-outbreak",
+        "published_at": "2026-12-16T08:00:00",
         "level": "B1",
         "slot_level": "B1",
         "source_level": "B2",
-        "word_count": 91,
-        "duration_sec": 609,
+        "word_count": 83,
+        "duration_sec": 887,
         "body_text": null,
-        "audio_url": "https://npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/92276ac1-996a-4911-bf60-12e4af53cfeb/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_bb202edc1351ce53cffd6c296025f8d5_12558449.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=92276ac1-996a-4911-bf60-12e4af53cfeb&feed=F0qJcgXZ&t=podcast&e=nx-s1-6078605&p=510351&d=609&size=9749777&hash_redirect=1&x-total-bytes=12558449&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_349__dd64a0b3715ccec3cd5d2d9808c1a6cf5ce6db4c",
-        "description": "Some people are looking outside traditional medicine for treatment options. Psychedelics, for example, have been touted for their potential to help people with depression or PTSD. But as NPR's Will Stone reports, some experts worry there's not enough attention to how people fare in the aftermath of that treatment. Then, we take a journey to the gut to hear about the science behind bloating – and whether supplements and probiotics can help stop our holiday tummy troubles. Interested in more health and wellness science? Email us your question at shortwave@npr.org .",
+        "audio_url": "https://npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/2e6a43a3-007e-4608-a13d-5253582e5a4f/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_cF9mX3NraXA9aSAg_cee057db14427edac498e2a04d8d7e2f_14262890.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=2e6a43a3-007e-4608-a13d-5253582e5a4f&feed=F0qJcgXZ&t=podcast&e=nx-s1-6069919&p=510351&d=887&size=14193520&hash_redirect=1&x-total-bytes=14262890&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_349__d4a3ba40cc8035648e57aafdcb71efec588d69e6",
+        "description": "What are NPR’s science reporters keeping an eye on for 2027? Host Regina G. Barber chats with a few of them about what’s on the horizon. Plus, they look back at the biggest stories of 2026: from AI and super El Niño to hantavirus and cyclosporiasis. And they’ll share some science you may have missed this year. For more, check out Pien Huang , Nate Rott and Geoff Brumfiel ’s stories. Interested in more science in the news? Email us your question at shortwave@npr.org .",
         "license": "proprietary",
         "attribution": null,
         "truncated": false,
-        "guid_hash": "0bcdbec8ac05c397c8fc026f9a519f703e42d561",
-        "summary": "Some people are looking outside traditional medicine for treatment options. Psychedelics, for example, have been touted for their potential to help people with depression or PTSD. But as NPR's Will Stone reports, some experts worry there's not enough attention to how people fare in the aftermath of that treatment. Then, we take a journey to the gut to hear about the science behind bloating – and whether supplements and probiotics can help stop our holiday tummy troubles. Interested in more health and wellness science? Email us your question at shortwave@npr.org .",
+        "guid_hash": "499f5032816f5fd772e92cce1dba3429ad4fe1ee",
+        "summary": "What are NPR’s science reporters keeping an eye on for 2027? Host Regina G. Barber chats with a few of them about what’s on the horizon. Plus, they look back at the biggest stories of 2026: from AI and super El Niño to hantavirus and cyclosporiasis. And they’ll share some science you may have missed this year. For more, check out Pien Huang , Nate Rott and Geoff Brumfiel ’s stories. Interested in more science in the news? Email us your question at shortwave@npr.org .",
         "origin": "adjacent",
         "badges": [
           "Closest level: B2"
@@ -131,116 +131,45 @@
         "periods": [],
         "themes": [],
         "history_terms": [],
-        "alt_text": "They tried psychedelics. The complications lingered — NPR Short Wave",
-        "duration_formatted": "10:09",
+        "alt_text": "2027 science to watch, plus 2026's biggest stories — NPR Short Wave",
+        "duration_formatted": "14:47",
         "source_url": "https://feeds.npr.org/510351/podcast.xml",
         "reading_time_min": 0
       }
     },
     "history": {
-      "text": {
-        "id": 62,
-        "title": "On this day: 16 December",
-        "source": "Wikipedia On this day",
-        "source_id": "wikipedia_onthisday",
-        "category": "history",
-        "url": "https://en.wikipedia.org/wiki/December_16",
-        "published_at": "2026-12-16T00:00:00",
-        "level": "B1",
-        "slot_level": "B1",
-        "source_level": "B2",
-        "word_count": 103,
-        "duration_sec": null,
-        "body_text": "2024 — The Abundant Life Christian School shooting in Madison, Wisconsin, United States, takes place, resulting in the death of three people.\n\n2022 — A landslide occurs at a camp at an organic farm near the town of Batang Kali in Selangor, Malaysia, trapping 92 people and killing 31.\n\n2014 — Tehrik-i-Taliban Pakistan militants attack an Army Public School in Peshawar, Pakistan, killing 150 people, 132 of them schoolchildren.\n\n2013 — A bus falls from an elevated highway in Manila, capital of the Philippines, killing at least 18 people with 20 injured.\n\n2011 — The Zhanaozen massacre occurs when violent protests by oil workers take place in Zhanaozen, Kazakhstan, resulting in security forces killing at least 14 and injuring 100 more.",
-        "audio_url": null,
-        "description": null,
-        "license": "cc_by_sa",
-        "attribution": "Wikipedia, CC BY-SA 4.0",
-        "truncated": false,
-        "guid_hash": "f0801f174736f91d4ef7b157f62ca0560500497a",
-        "summary": "2024 — The Abundant Life Christian School shooting in Madison, Wisconsin, United States, takes place, resulting in the death of three people.",
-        "origin": "adjacent",
-        "badges": [
-          "Closest level: B2",
-          "Outside preferred window"
-        ],
-        "periods": [
-          "General"
-        ],
-        "themes": [
-          "Society",
-          "War"
-        ],
-        "history_terms": [
-          {
-            "text": "city",
-            "aliases": [
-              "city",
-              "town"
-            ],
-            "level": "A1",
-            "meaning": "a large place where people live and work",
-            "meaning_fr": "ville",
-            "period": "General",
-            "theme": "Society",
-            "example": "Rome is an ancient city.",
-            "tags": [
-              "places"
-            ]
-          },
-          {
-            "text": "invasion",
-            "aliases": [
-              "invasion",
-              "attack"
-            ],
-            "level": "B1",
-            "meaning": "an attack by an army entering another land",
-            "meaning_fr": "invasion",
-            "period": "General",
-            "theme": "War",
-            "example": "The invasion began in spring.",
-            "tags": [
-              "conflict"
-            ]
-          }
-        ],
-        "alt_text": "On this day: 16 December — Wikipedia On this day",
-        "duration_formatted": "",
-        "source_url": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/events/MM/DD",
-        "reading_time_min": 1
-      },
+      "text": null,
       "audio": {
-        "id": 58,
-        "title": "Signs of the times: a brief history of deafness",
-        "source": "HistoryExtra podcast",
-        "source_id": "historyextra",
+        "id": 1042818215,
+        "title": "Tale of Two Cities - I.I: The Period",
+        "source": "LibriVox (history & biography)",
+        "source_id": "librivox_history",
         "category": "history",
-        "url": "",
-        "published_at": "2026-12-16T00:00:00",
+        "url": "https://librivox.org/a-tale-of-two-cities-by-charles-dickens/",
+        "published_at": "2026-12-16T15:49:18",
         "level": "B1",
         "slot_level": "B1",
-        "source_level": "B2",
-        "word_count": 227,
-        "duration_sec": 2180,
+        "source_level": "B1",
+        "word_count": 77,
+        "duration_sec": 409,
         "body_text": null,
-        "audio_url": "https://dcs-cached.megaphone.fm/NSR5591173415.mp3?key=14fd5dbc1d5cec77dc0fb5d1f36cf3b0&request_event_id=f1891fcb-d305-4b98-a2d9-a74c7fe8ed4c&session_id=f1891fcb-d305-4b98-a2d9-a74c7fe8ed4c&timetoken=1797389808_26E2D0C3BD7BCD49793601D92ED8C685",
-        "description": "Deaf people in England have often been written out of history – or portrayed as excluded from society. But, according to historian Rosamund Oates, the evidence tells a different story. Speaking to Emily Briffett, she reveals how people who were deaf or hard of hearing in previous centuries were able to marry, worship, work, inherit money and take part in legal life. ----- GO BEYOND THE PODCAST Curious to find out more about some of the pre-lingually deaf artists Rosamund mentioned in this episode? Check out this article, in which she explores how they learned how to express themselves, and communicate, through their art: https://bit.ly/3Uv62xZ ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-        "license": "proprietary",
-        "attribution": null,
+        "audio_url": "https://www.archive.org/download/tale_two_cities_librivox/tale_of_two_cities_01_dickens_64kb.mp3",
+        "description": "Tale of Two Cities by . A Tale of Two Cities (1859) is a historical novel by Charles Dickens; it is moreover a moral novel strongly concerned with themes of guilt, shame, redemption and patriotism. The plot centers on the years leading up to French Revolution and culminates in the Jacobin Reign of Terror. It tells the story of two men, Charles Darnay and Sydney Carton, who look very alike but are ",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
         "truncated": false,
-        "guid_hash": "eb8306f81ad2db84e81a5e8516bdde76540d8ae0",
-        "summary": "Deaf people in England have often been written out of history – or portrayed as excluded from society. But, according to historian Rosamund Oates, the evidence tells a different story. Speaking to Emily Briffett, she reveals how people who were deaf or hard of hearing in previous centuries were able to marry, worship, work, inherit money and take part in legal life. ----- GO BEYOND THE PODCAST Curious to find out more about some of the pre-lingually deaf artists Rosamund mentioned in this episode? Check out this article, in which she explores how they learned how to express themselves, and communicate, through their art: https://bit.ly/3Uv62xZ ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-        "origin": "adjacent",
+        "guid_hash": "60c7e6566f0ea10560d0450a67870c966933e6a6",
+        "summary": "Tale of Two Cities by . A Tale of Two Cities (1859) is a historical novel by Charles Dickens; it is moreover a moral novel strongly concerned with themes of guilt, shame, redemption and patriotism. The plot centers on the years leading up to French Revolution and culminates in the Jacobin Reign of Terror. It tells the story of two men, Charles Darnay and Sydney Carton, who look very alike but are ",
+        "origin": "reserve",
         "badges": [
-          "Closest level: B2",
-          "Outside preferred window"
+          "Reserve · LibriVox (history & biography)"
         ],
         "periods": [
           "General"
         ],
         "themes": [
           "Culture",
+          "Revolution",
           "Society"
         ],
         "history_terms": [
@@ -261,41 +190,41 @@
             ]
           },
           {
-            "text": "century",
+            "text": "revolution",
             "aliases": [
-              "century",
-              "centuries"
+              "revolution",
+              "revolt"
             ],
             "level": "A2",
-            "meaning": "a period of one hundred years",
-            "meaning_fr": "siècle",
+            "meaning": "a major change in government or society",
+            "meaning_fr": "révolution",
             "period": "General",
-            "theme": "Society",
-            "example": "This bridge is from the nineteenth century.",
+            "theme": "Revolution",
+            "example": "The revolution changed the country.",
             "tags": [
-              "time"
+              "politics"
             ]
           },
           {
-            "text": "home",
+            "text": "year",
             "aliases": [
-              "home",
-              "homes"
+              "year",
+              "years"
             ],
             "level": "A1",
-            "meaning": "the place where a person lives",
-            "meaning_fr": "foyer",
+            "meaning": "a period of twelve months",
+            "meaning_fr": "année",
             "period": "General",
             "theme": "Society",
-            "example": "Families returned home after the war.",
+            "example": "The treaty lasted only one year.",
             "tags": [
-              "daily"
+              "time"
             ]
           }
         ],
-        "alt_text": "Signs of the times: a brief history of deafness — HistoryExtra podcast",
-        "duration_formatted": "36:20",
-        "source_url": "https://feeds.megaphone.fm/GLT5697813216",
+        "alt_text": "Tale of Two Cities - I.I: The Period — LibriVox (history & biography)",
+        "duration_formatted": "6:49",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
         "reading_time_min": 0
       }
     }
@@ -339,20 +268,24 @@
       "audio": null
     },
     "expression": {
-      "expression": "lose track of time",
+      "expression": "in the long run",
       "level": "B1",
       "type": "idiom",
-      "meaning": "not notice time passing",
-      "meaning_fr": "perdre la notion du temps",
-      "example": "I lost track of time while reading.",
-      "anki_answer": "perdre temps",
+      "meaning": "over a long period in the future",
+      "meaning_fr": "à long terme",
+      "example": "It will save money in the long run.",
+      "anki_answer": "long terme",
       "tags": [
         "time"
       ],
-      "key": "952fd8a6fda8c2bad5c9c6961d24d3ae5e318c83",
+      "key": "77d8064d730b59182a2850d120b80ae31f9e9477",
       "kind": "expression",
       "dictionary": {},
-      "wiktionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> After a very long time; <a rel=\"mw:WikiLink\" href=\"/wiki/eventually\" title=\"eventually\">eventually</a>; over a long period of time; more generally."
+        ]
+      },
       "audio": null
     },
     "history": {
@@ -390,17 +323,17 @@
       ]
     },
     {
-      "key": "8fccbf03287050358d8b15bfe5d7a5def315072f",
+      "key": "4b8ecc8dfedae1181b483b2dc1f87f377393c26d",
       "kind": "expression",
       "level": "A1",
-      "text": "go to bed",
-      "meaning": "go to sleep at night",
-      "meaning_fr": "aller au lit",
-      "example": "I go to bed before ten.",
+      "text": "see you soon",
+      "meaning": "goodbye until a short time later",
+      "meaning_fr": "à bientôt",
+      "example": " Thanks for coming, see you soon.",
       "phonetic": "",
-      "anki_answer": "lit, dormir",
+      "anki_answer": "à bientôt",
       "tags": [
-        "daily"
+        "greeting"
       ]
     },
     {
@@ -432,17 +365,17 @@
       ]
     },
     {
-      "key": "4e0589018f1c0494125e1bfe0d9e6d6454365c95",
+      "key": "4fd9232d86b1de9fe42a39f907b5c09723e82bc9",
       "kind": "expression",
       "level": "A2",
-      "text": "be afraid of",
-      "meaning": "feel fear about something",
-      "meaning_fr": "avoir peur de",
-      "example": "He is afraid of dogs.",
+      "text": "go for a walk",
+      "meaning": "walk for pleasure",
+      "meaning_fr": "aller se promener",
+      "example": "Let's go for a walk in the park.",
       "phonetic": "",
-      "anki_answer": "avoir peur",
+      "anki_answer": "promener",
       "tags": [
-        "feelings"
+        "sport"
       ]
     },
     {
@@ -474,15 +407,15 @@
       ]
     },
     {
-      "key": "952fd8a6fda8c2bad5c9c6961d24d3ae5e318c83",
+      "key": "77d8064d730b59182a2850d120b80ae31f9e9477",
       "kind": "expression",
       "level": "B1",
-      "text": "lose track of time",
-      "meaning": "not notice time passing",
-      "meaning_fr": "perdre la notion du temps",
-      "example": "I lost track of time while reading.",
+      "text": "in the long run",
+      "meaning": "over a long period in the future",
+      "meaning_fr": "à long terme",
+      "example": "It will save money in the long run.",
       "phonetic": "",
-      "anki_answer": "perdre temps",
+      "anki_answer": "long terme",
       "tags": [
         "time"
       ]
@@ -516,17 +449,17 @@
       ]
     },
     {
-      "key": "e9b545cab309e980a716a9142f80c6432ab4805e",
+      "key": "c14ac06a0cee1dc7bd0974c75d9af022c7347135",
       "kind": "expression",
       "level": "B2",
-      "text": "play it safe",
-      "meaning": "avoid risk",
-      "meaning_fr": "ne pas prendre de risque",
-      "example": "Let us play it safe and book a hotel.",
+      "text": "pull someone's leg",
+      "meaning": "tease someone playfully",
+      "meaning_fr": "faire une farce, taquiner",
+      "example": "I am only pulling your leg.",
       "phonetic": "",
-      "anki_answer": "éviter risque",
+      "anki_answer": "taquiner",
       "tags": [
-        "risk"
+        "humour"
       ]
     },
     {
@@ -558,17 +491,17 @@
       ]
     },
     {
-      "key": "0e9b1f070eb5450e640ca1e8799b1a8590d2a11c",
+      "key": "afe64d485f917a12ead80afa00a113972372ad25",
       "kind": "expression",
       "level": "C1",
-      "text": "not mince words",
-      "meaning": "speak bluntly",
-      "meaning_fr": "ne pas mâcher ses mots",
-      "example": "The critic did not mince words.",
+      "text": "let sleeping dogs lie",
+      "meaning": "avoid disturbing an old problem",
+      "meaning_fr": "ne pas réveiller le chat qui dort",
+      "example": "Better let sleeping dogs lie.",
       "phonetic": "",
-      "anki_answer": "mâcher mots",
+      "anki_answer": "ne pas réveiller",
       "tags": [
-        "speech"
+        "conflict"
       ]
     },
     {
@@ -600,17 +533,17 @@
       ]
     },
     {
-      "key": "8da56322f570a94e5ad4b9c2767dccb9adb612b0",
+      "key": "b4799c70fa9002509fc3dbb6b3965dbb799c203b",
       "kind": "expression",
       "level": "C2",
-      "text": "put paid to",
-      "meaning": "end or destroy something",
-      "meaning_fr": "mettre fin à",
-      "example": "The rain put paid to our plans.",
+      "text": "a Hobson's choice",
+      "meaning": "a choice between things that are equally unacceptable",
+      "meaning_fr": "un choix qui n'en est pas un",
+      "example": "With no trains left, taking a taxi was a Hobson's choice.",
       "phonetic": "",
-      "anki_answer": "mettre fin",
+      "anki_answer": "pas de choix",
       "tags": [
-        "ending"
+        "choices"
       ]
     },
     {
@@ -649,15 +582,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "A1",
-      "prompt": "Complete the expression: go to ____",
+      "prompt": "Complete the expression: see you ____",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "bed",
-      "item_key": "8fccbf03287050358d8b15bfe5d7a5def315072f"
+      "answer": "soon",
+      "item_key": "4b8ecc8dfedae1181b483b2dc1f87f377393c26d"
     },
     {
       "id": "A1-history",
@@ -694,15 +627,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "A2",
-      "prompt": "Complete the expression: be ____ of",
+      "prompt": "Complete the expression: go for a ____",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "afraid",
-      "item_key": "4e0589018f1c0494125e1bfe0d9e6d6454365c95"
+      "answer": "walk",
+      "item_key": "4fd9232d86b1de9fe42a39f907b5c09723e82bc9"
     },
     {
       "id": "A2-history",
@@ -739,15 +672,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "B1",
-      "prompt": "Complete the expression: lose ____ of time",
+      "prompt": "Complete the expression: in the ____ run",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "track",
-      "item_key": "952fd8a6fda8c2bad5c9c6961d24d3ae5e318c83"
+      "answer": "long",
+      "item_key": "77d8064d730b59182a2850d120b80ae31f9e9477"
     },
     {
       "id": "B1-history",
@@ -784,15 +717,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "B2",
-      "prompt": "Complete the expression: play it ____",
+      "prompt": "Complete the expression: pull ____ leg",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "safe",
-      "item_key": "e9b545cab309e980a716a9142f80c6432ab4805e"
+      "answer": "someone's",
+      "item_key": "c14ac06a0cee1dc7bd0974c75d9af022c7347135"
     },
     {
       "id": "B2-history",
@@ -829,15 +762,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "C1",
-      "prompt": "Complete the expression: not mince ____",
+      "prompt": "Complete the expression: let ____ dogs lie",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "words",
-      "item_key": "0e9b1f070eb5450e640ca1e8799b1a8590d2a11c"
+      "answer": "sleeping",
+      "item_key": "afe64d485f917a12ead80afa00a113972372ad25"
     },
     {
       "id": "C1-history",
@@ -874,15 +807,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "C2",
-      "prompt": "Complete the expression: put ____ to",
+      "prompt": "Complete the expression: a ____ choice",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "paid",
-      "item_key": "8da56322f570a94e5ad4b9c2767dccb9adb612b0"
+      "answer": "Hobson's",
+      "item_key": "b4799c70fa9002509fc3dbb6b3965dbb799c203b"
     },
     {
       "id": "C2-history",
@@ -946,13 +879,14 @@
   ],
   "meta": {
     "contract_version": 2,
-    "filled": 6,
+    "filled": 5,
     "total": 6,
     "origins": {
-      "adjacent": 5,
-      "fresh": 1
+      "adjacent": 2,
+      "fresh": 2,
+      "reserve": 1
     },
-    "source_count": 6,
+    "source_count": 5,
     "phrase_count": 6,
     "glossary_count": 18,
     "exercise_count": 18,
@@ -961,8 +895,8 @@
     ],
     "history_themes": [
       "Culture",
-      "Society",
-      "War"
+      "Revolution",
+      "Society"
     ],
     "search_path": "./data/en/search/2026-12-16.json"
   }

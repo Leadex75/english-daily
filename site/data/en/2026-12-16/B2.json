@@ -5,63 +5,63 @@
   "slots": {
     "news": {
       "text": {
-        "id": 18,
-        "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+        "id": 21,
+        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
         "source": "BBC News - World",
         "source_id": "bbc_news_world",
         "category": "news",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-15T21:32:38",
+        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T10:02:36",
         "level": "B2",
         "slot_level": "B2",
         "source_level": "B2",
-        "word_count": 538,
+        "word_count": 1280,
         "duration_sec": null,
-        "body_text": "The first stage of a large prisoner-of-war swap between Russia and Ukraine has taken place in Belarus, Moscow and Kyiv have said. Five hundred people on each side were exchanged on Tuesday, with hundreds more due to be swapped on Wednesday, for an expected total of more than 3,000.",
+        "body_text": "Donald Trump has defended his relationship with Vladimir Putin as a positive, as he wrapped up the G20 summit marked by sharp divisions between Washington and its allies over the war in Ukraine.",
         "audio_url": null,
         "description": null,
         "license": "proprietary",
         "attribution": null,
         "truncated": true,
-        "guid_hash": "59caffa397874e7c4e35c0156db5d9e60c74bdd9",
-        "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+        "guid_hash": "6ec84f5e20809ece7833e6c168bc77ab30572893",
+        "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
         "origin": "fresh",
         "badges": [],
         "periods": [],
         "themes": [],
         "history_terms": [],
-        "alt_text": "Russia and Ukraine begin largest prisoner exchange of the war — BBC News - World",
+        "alt_text": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not — BBC News - World",
         "duration_formatted": "",
         "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-        "reading_time_min": 3
+        "reading_time_min": 7
       },
       "audio": {
         "id": 4,
-        "title": "6pm ET, December 15 | The latest headlines from NPR",
+        "title": "10am ET, December 16 | The latest headlines from NPR",
         "source": "NPR News Now",
         "source_id": "npr_news_now",
         "category": "news",
         "url": "",
-        "published_at": "2026-12-15T23:09:34",
+        "published_at": "2026-12-16T15:09:41",
         "level": "B2",
         "slot_level": "B2",
         "source_level": "B2",
         "word_count": 23,
         "duration_sec": 280,
         "body_text": null,
-        "audio_url": "https://npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/98293cd6-9b46-4933-abeb-6189b0e1e2f4/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_5b0a74a5eec085d4f9e8987e832990f8_5042293.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=98293cd6-9b46-4933-abeb-6189b0e1e2f4&feed=O9WlY7a5&t=podcast&e=nx-s1-20261215-1800-long&p=500005&d=280&size=4586728&hash_redirect=1&x-total-bytes=5042293&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_349__7040c05b58330f81820ac8208a35865e13c13c26",
+        "audio_url": "https://npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/04562e8c-a7b2-4ba0-9477-8188b3d4a967/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_cF9mX3NraXA9aSAg_68b4bcc3520bc7fb43f71ff66c79177e_4587136.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=04562e8c-a7b2-4ba0-9477-8188b3d4a967&feed=O9WlY7a5&t=podcast&e=nx-s1-20261216-1000-long&p=500005&d=280&size=4586729&hash_redirect=1&x-total-bytes=4587136&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_349__0d5de7839cc34ac2d9ca3eae4e4ad2e3bed85d4d",
         "description": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
         "license": "proprietary",
         "attribution": null,
         "truncated": false,
-        "guid_hash": "1e11ff30c8acdbf9d330e0cc6253f7ebc24e328a",
+        "guid_hash": "bf112e05e887295b3b613e40bc2619100728d376",
         "summary": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
         "origin": "fresh",
         "badges": [],
         "periods": [],
         "themes": [],
         "history_terms": [],
-        "alt_text": "6pm ET, December 15 | The latest headlines from NPR — NPR News Now",
+        "alt_text": "10am ET, December 16 | The latest headlines from NPR — NPR News Now",
         "duration_formatted": "4:40",
         "source_url": "https://feeds.npr.org/500005/podcast.xml",
         "reading_time_min": 0
@@ -69,57 +69,57 @@
     },
     "culture": {
       "text": {
-        "id": 40,
-        "title": "Seth Meyers on the Mar-a-Lago G20: ‘Perfect encapsulation of everything that’s wrong with Trumpism’",
-        "source": "The Guardian - Culture",
-        "source_id": "guardian_culture",
+        "id": 52,
+        "title": "‘A repository for knowledge’: rare Jurassic fossils from Dorset saved for UK",
+        "source": "The Guardian - Science",
+        "source_id": "guardian_science",
         "category": "culture",
-        "url": "https://www.theguardian.com/culture/2026/dec/15/seth-meyers-trump-g20-mar-a-lago",
-        "published_at": "2026-12-15T16:03:06",
+        "url": "https://www.theguardian.com/science/2026/dec/16/rare-jurassic-fossils--dorset-saved-for-uk",
+        "published_at": "2026-12-16T06:00:31",
         "level": "B2",
         "slot_level": "B2",
         "source_level": "B2",
-        "word_count": 699,
+        "word_count": 709,
         "duration_sec": null,
-        "body_text": "Late-night hosts mocked the optics of Donald Trump hosting the G20 summit at his own resorts in Florida. Seth Meyers Seth Meyers opened Monday’s Late Night with a jab at Donald Trump for receiving an “honorary FBI special agent” award last week, as presented by the much-maligned FBI director, Kash Patel.",
+        "body_text": "In a cramped museum storeroom in Lyme Regis, Paul Davis, a palaeontologist and geology curator, is sorting through boxes in search of an object that gives a glimpse into life millions of years ago. “Here it is!” he says. “Bingo!",
         "audio_url": null,
         "description": null,
         "license": "proprietary",
         "attribution": null,
         "truncated": true,
-        "guid_hash": "1dec378e82ad6fe48116b0b5b9c95b197f73d943",
-        "summary": "Late-night hosts discussed Trump hosting world leaders at his own resort in Florida and his ‘honorary FBI agent’ award Late-night hosts mocked the optics of Donald Trump hosting the G20 summit at his own resorts in Florida.",
+        "guid_hash": "9c5aa0534c5b375627efdf8f53f52562c3eb7c92",
+        "summary": "Exclusive: five museums secure collection of 81 specimens, some of which may have been discovered by pioneering fossil hunter Mary Anning In a cramped museum storeroom in Lyme Regis, Paul Davis, a palaeontologist and geology curator, is sorting through boxes in search of an object that gives a glimpse into life millions of years ago. “Here it is!” he says. “Bingo! It may not look like much to the untrained eye, but it tells an incredible story.” In the plastic box, resting on bubble wrap, are the fossilised remains of an ichthyosaur, a marine reptile that once hunted in the seas here. In its stomach, Davis points out the traces of a pterosaur.",
         "origin": "fresh",
         "badges": [],
         "periods": [],
         "themes": [],
         "history_terms": [],
-        "alt_text": "Seth Meyers on the Mar-a-Lago G20: ‘Perfect encapsulation of everything that’s wrong with Trumpism’ — The Guardian - Culture",
+        "alt_text": "‘A repository for knowledge’: rare Jurassic fossils from Dorset saved for UK — The Guardian - Science",
         "duration_formatted": "",
-        "source_url": "https://www.theguardian.com/culture/rss",
+        "source_url": "https://www.theguardian.com/science/rss",
         "reading_time_min": 4
       },
       "audio": {
-        "id": 1096176321,
-        "title": "Danse Russe - Version 1",
+        "id": 1205993200,
+        "title": "Noiseless Patient Spider - Version 3",
         "source": "LibriVox (culture)",
         "source_id": "librivox_culture",
         "category": "culture",
-        "url": "https://librivox.org/danse-russe-by-william-carlos-williams/",
-        "published_at": "2026-11-29T13:59:55",
+        "url": "https://librivox.org/a-noiseless-patient-spider-by-walt-whitman/",
+        "published_at": "2026-11-28T13:55:33",
         "level": "B2",
         "slot_level": "B2",
         "source_level": "B2",
-        "word_count": 93,
-        "duration_sec": 66,
+        "word_count": 26,
+        "duration_sec": 94,
         "body_text": null,
-        "audio_url": "https://www.archive.org/download/danse_russe_librivox/danse_russe_williams_apc_64kb.mp3",
-        "description": "Danse Russe by . Williams spent his life as a doctor practicing pediatric medicine in northern New Jersey, a few miles west of New York City. During the work day, between seeing patients, he often dashed off poems on the backs of blank prescription pads that he kept in his pocket. This particular poem was written in just such a spontaneous way, after seeing the Russian Ballet perform in Manhattan.",
+        "audio_url": "https://www.archive.org/download/patient_spider/patient_spider_whitman_gm_64kb.mp3",
+        "description": "Noiseless Patient Spider by . LibriVox volunteers bring you eight different readings of Walt Whitman’s A Noiseless Patient Spider, a weekly poetry project. (Summary by Annie Coleman)",
         "license": "public_domain",
         "attribution": "LibriVox (public domain recording)",
         "truncated": false,
-        "guid_hash": "f73754af37be03ae221033ef53ed4485c0560b4b",
-        "summary": "Danse Russe by . Williams spent his life as a doctor practicing pediatric medicine in northern New Jersey, a few miles west of New York City. During the work day, between seeing patients, he often dashed off poems on the backs of blank prescription pads that he kept in his pocket. This particular poem was written in just such a spontaneous way, after seeing the Russian Ballet perform in Manhattan.",
+        "guid_hash": "d2c2e667a7a3f08116feef174e609e908f96c842",
+        "summary": "Noiseless Patient Spider by . LibriVox volunteers bring you eight different readings of Walt Whitman’s A Noiseless Patient Spider, a weekly poetry project. (Summary by Annie Coleman)",
         "origin": "reserve",
         "badges": [
           "Reserve · LibriVox (culture)",
@@ -128,8 +128,8 @@
         "periods": [],
         "themes": [],
         "history_terms": [],
-        "alt_text": "Danse Russe - Version 1 — LibriVox (culture)",
-        "duration_formatted": "1:06",
+        "alt_text": "Noiseless Patient Spider - Version 3 — LibriVox (culture)",
+        "duration_formatted": "1:34",
         "source_url": "https://librivox.org/api/feed/audiobooks/",
         "reading_time_min": 0
       }
@@ -137,35 +137,37 @@
     "history": {
       "text": null,
       "audio": {
-        "id": 59,
-        "title": "Uncorking the history of wine",
-        "source": "HistoryExtra podcast",
-        "source_id": "historyextra",
+        "id": 1729649744,
+        "title": "Tale of Two Cities - I.II: The Mail",
+        "source": "LibriVox (history & biography)",
+        "source_id": "librivox_history",
         "category": "history",
-        "url": "",
-        "published_at": "2026-12-15T00:00:00",
+        "url": "https://librivox.org/a-tale-of-two-cities-by-charles-dickens/",
+        "published_at": "2026-12-16T15:49:18",
         "level": "B2",
         "slot_level": "B2",
-        "source_level": "B2",
-        "word_count": 251,
-        "duration_sec": 2397,
+        "source_level": "B1",
+        "word_count": 77,
+        "duration_sec": 893,
         "body_text": null,
-        "audio_url": "https://dcs-cached.megaphone.fm/NSR3737449696.mp3?key=3d4571bc2088cb6a927fd11908517ecd&request_event_id=ee935bef-7209-4fab-83ad-de7d7c4f6fad&session_id=ee935bef-7209-4fab-83ad-de7d7c4f6fad&timetoken=1797389808_26E2D0C3BD7BCD49793601D92ED8C685",
-        "description": "Have you ever taken a sip of a crisp sauvignon blanc on a Friday night and wondered: where did wine come from? In this episode, Kathleen Burk takes Charlotte Vosper on a whistle-stop historical wine tour – beginning with the origins of the drink in Georgia in 6000 BC, checking in on 10th-century Mongol drinking culture, and taking us right up to the role of Bordeaux wine in Chinese culture today. ----- GO BEYOND THE PODCAST If you enjoyed hearing about what people in the past drank, and want to find out more about what they ate, check out our podcast series on that very subject: History's Greatest Dishes. You can listen to the series ad-free on the HistoryExtra app, wherever you get your podcasts, or by clicking here: https://bit.ly/3Vwc81i ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-        "license": "proprietary",
-        "attribution": null,
+        "audio_url": "https://www.archive.org/download/tale_two_cities_librivox/tale_of_two_cities_02_dickens_64kb.mp3",
+        "description": "Tale of Two Cities by . A Tale of Two Cities (1859) is a historical novel by Charles Dickens; it is moreover a moral novel strongly concerned with themes of guilt, shame, redemption and patriotism. The plot centers on the years leading up to French Revolution and culminates in the Jacobin Reign of Terror. It tells the story of two men, Charles Darnay and Sydney Carton, who look very alike but are ",
+        "license": "public_domain",
+        "attribution": "LibriVox (public domain recording)",
         "truncated": false,
-        "guid_hash": "5c735dd44e6ee70ce950676d4583071ed97a0f46",
-        "summary": "Have you ever taken a sip of a crisp sauvignon blanc on a Friday night and wondered: where did wine come from? In this episode, Kathleen Burk takes Charlotte Vosper on a whistle-stop historical wine tour – beginning with the origins of the drink in Georgia in 6000 BC, checking in on 10th-century Mongol drinking culture, and taking us right up to the role of Bordeaux wine in Chinese culture today. ----- GO BEYOND THE PODCAST If you enjoyed hearing about what people in the past drank, and want to find out more about what they ate, check out our podcast series on that very subject: History's Greatest Dishes. You can listen to the series ad-free on the HistoryExtra app, wherever you get your podcasts, or by clicking here: https://bit.ly/3Vwc81i ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-        "origin": "fresh",
+        "guid_hash": "deffaf9bd2252be89838410bc60e3fc4f2fda96a",
+        "summary": "Tale of Two Cities by . A Tale of Two Cities (1859) is a historical novel by Charles Dickens; it is moreover a moral novel strongly concerned with themes of guilt, shame, redemption and patriotism. The plot centers on the years leading up to French Revolution and culminates in the Jacobin Reign of Terror. It tells the story of two men, Charles Darnay and Sydney Carton, who look very alike but are ",
+        "origin": "adjacent",
         "badges": [
-          "Outside preferred window"
+          "Reserve · LibriVox (history & biography)",
+          "Closest level: B1"
         ],
         "periods": [
           "General"
         ],
         "themes": [
           "Culture",
+          "Revolution",
           "Society"
         ],
         "history_terms": [
@@ -186,41 +188,41 @@
             ]
           },
           {
-            "text": "century",
+            "text": "revolution",
             "aliases": [
-              "century",
-              "centuries"
+              "revolution",
+              "revolt"
             ],
             "level": "A2",
-            "meaning": "a period of one hundred years",
-            "meaning_fr": "siècle",
+            "meaning": "a major change in government or society",
+            "meaning_fr": "révolution",
             "period": "General",
-            "theme": "Society",
-            "example": "This bridge is from the nineteenth century.",
+            "theme": "Revolution",
+            "example": "The revolution changed the country.",
             "tags": [
-              "time"
+              "politics"
             ]
           },
           {
-            "text": "home",
+            "text": "year",
             "aliases": [
-              "home",
-              "homes"
+              "year",
+              "years"
             ],
             "level": "A1",
-            "meaning": "the place where a person lives",
-            "meaning_fr": "foyer",
+            "meaning": "a period of twelve months",
+            "meaning_fr": "année",
             "period": "General",
             "theme": "Society",
-            "example": "Families returned home after the war.",
+            "example": "The treaty lasted only one year.",
             "tags": [
-              "daily"
+              "time"
             ]
           }
         ],
-        "alt_text": "Uncorking the history of wine — HistoryExtra podcast",
-        "duration_formatted": "39:57",
-        "source_url": "https://feeds.megaphone.fm/GLT5697813216",
+        "alt_text": "Tale of Two Cities - I.II: The Mail — LibriVox (history & biography)",
+        "duration_formatted": "14:53",
+        "source_url": "https://librivox.org/api/feed/audiobooks/",
         "reading_time_min": 0
       }
     }
@@ -264,22 +266,23 @@
       "audio": null
     },
     "expression": {
-      "expression": "play it safe",
+      "expression": "pull someone's leg",
       "level": "B2",
       "type": "idiom",
-      "meaning": "avoid risk",
-      "meaning_fr": "ne pas prendre de risque",
-      "example": "Let us play it safe and book a hotel.",
-      "anki_answer": "éviter risque",
+      "meaning": "tease someone playfully",
+      "meaning_fr": "faire une farce, taquiner",
+      "example": "I am only pulling your leg.",
+      "anki_answer": "taquiner",
       "tags": [
-        "risk"
+        "humour"
       ],
-      "key": "e9b545cab309e980a716a9142f80c6432ab4805e",
+      "key": "c14ac06a0cee1dc7bd0974c75d9af022c7347135",
       "kind": "expression",
       "dictionary": {},
       "wiktionary": {
         "definitions": [
-          "To take a <a rel=\"mw:WikiLink\" href=\"/wiki/cautious\" title=\"cautious\">cautious</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/risk-free\" title=\"risk-free\">risk-free</a> approach."
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/tease\" title=\"tease\">tease</a> someone; to lead someone on; to <a rel=\"mw:WikiLink\" href=\"/wiki/goad\" title=\"goad\">goad</a> someone into overreacting.",
+          "<span class=\"usage-label-sense\" about=\"#mwt8\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/extract\" title=\"extract\">extract</a> <a rel=\"mw:WikiLink\" href=\"/wiki/money\" title=\"money\">money</a> from someone (by taking out a <a rel=\"mw:WikiLink\" href=\"/wiki/loan\" title=\"loan\">loan</a> or by <a rel=\"mw:WikiLink\" href=\"/wiki/swindling\" title=\"swindling\">swindling</a>). <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt9\">.mw-parser-output .defdate{font-size:smaller}</style>"
         ]
       },
       "audio": null
@@ -319,17 +322,17 @@
       ]
     },
     {
-      "key": "8fccbf03287050358d8b15bfe5d7a5def315072f",
+      "key": "4b8ecc8dfedae1181b483b2dc1f87f377393c26d",
       "kind": "expression",
       "level": "A1",
-      "text": "go to bed",
-      "meaning": "go to sleep at night",
-      "meaning_fr": "aller au lit",
-      "example": "I go to bed before ten.",
+      "text": "see you soon",
+      "meaning": "goodbye until a short time later",
+      "meaning_fr": "à bientôt",
+      "example": " Thanks for coming, see you soon.",
       "phonetic": "",
-      "anki_answer": "lit, dormir",
+      "anki_answer": "à bientôt",
       "tags": [
-        "daily"
+        "greeting"
       ]
     },
     {
@@ -361,17 +364,17 @@
       ]
     },
     {
-      "key": "4e0589018f1c0494125e1bfe0d9e6d6454365c95",
+      "key": "4fd9232d86b1de9fe42a39f907b5c09723e82bc9",
       "kind": "expression",
       "level": "A2",
-      "text": "be afraid of",
-      "meaning": "feel fear about something",
-      "meaning_fr": "avoir peur de",
-      "example": "He is afraid of dogs.",
+      "text": "go for a walk",
+      "meaning": "walk for pleasure",
+      "meaning_fr": "aller se promener",
+      "example": "Let's go for a walk in the park.",
       "phonetic": "",
-      "anki_answer": "avoir peur",
+      "anki_answer": "promener",
       "tags": [
-        "feelings"
+        "sport"
       ]
     },
     {
@@ -403,15 +406,15 @@
       ]
     },
     {
-      "key": "952fd8a6fda8c2bad5c9c6961d24d3ae5e318c83",
+      "key": "77d8064d730b59182a2850d120b80ae31f9e9477",
       "kind": "expression",
       "level": "B1",
-      "text": "lose track of time",
-      "meaning": "not notice time passing",
-      "meaning_fr": "perdre la notion du temps",
-      "example": "I lost track of time while reading.",
+      "text": "in the long run",
+      "meaning": "over a long period in the future",
+      "meaning_fr": "à long terme",
+      "example": "It will save money in the long run.",
       "phonetic": "",
-      "anki_answer": "perdre temps",
+      "anki_answer": "long terme",
       "tags": [
         "time"
       ]
@@ -445,17 +448,17 @@
       ]
     },
     {
-      "key": "e9b545cab309e980a716a9142f80c6432ab4805e",
+      "key": "c14ac06a0cee1dc7bd0974c75d9af022c7347135",
       "kind": "expression",
       "level": "B2",
-      "text": "play it safe",
-      "meaning": "avoid risk",
-      "meaning_fr": "ne pas prendre de risque",
-      "example": "Let us play it safe and book a hotel.",
+      "text": "pull someone's leg",
+      "meaning": "tease someone playfully",
+      "meaning_fr": "faire une farce, taquiner",
+      "example": "I am only pulling your leg.",
       "phonetic": "",
-      "anki_answer": "éviter risque",
+      "anki_answer": "taquiner",
       "tags": [
-        "risk"
+        "humour"
       ]
     },
     {
@@ -487,17 +490,17 @@
       ]
     },
     {
-      "key": "0e9b1f070eb5450e640ca1e8799b1a8590d2a11c",
+      "key": "afe64d485f917a12ead80afa00a113972372ad25",
       "kind": "expression",
       "level": "C1",
-      "text": "not mince words",
-      "meaning": "speak bluntly",
-      "meaning_fr": "ne pas mâcher ses mots",
-      "example": "The critic did not mince words.",
+      "text": "let sleeping dogs lie",
+      "meaning": "avoid disturbing an old problem",
+      "meaning_fr": "ne pas réveiller le chat qui dort",
+      "example": "Better let sleeping dogs lie.",
       "phonetic": "",
-      "anki_answer": "mâcher mots",
+      "anki_answer": "ne pas réveiller",
       "tags": [
-        "speech"
+        "conflict"
       ]
     },
     {
@@ -529,17 +532,17 @@
       ]
     },
     {
-      "key": "8da56322f570a94e5ad4b9c2767dccb9adb612b0",
+      "key": "b4799c70fa9002509fc3dbb6b3965dbb799c203b",
       "kind": "expression",
       "level": "C2",
-      "text": "put paid to",
-      "meaning": "end or destroy something",
-      "meaning_fr": "mettre fin à",
-      "example": "The rain put paid to our plans.",
+      "text": "a Hobson's choice",
+      "meaning": "a choice between things that are equally unacceptable",
+      "meaning_fr": "un choix qui n'en est pas un",
+      "example": "With no trains left, taking a taxi was a Hobson's choice.",
       "phonetic": "",
-      "anki_answer": "mettre fin",
+      "anki_answer": "pas de choix",
       "tags": [
-        "ending"
+        "choices"
       ]
     },
     {
@@ -578,15 +581,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "A1",
-      "prompt": "Complete the expression: go to ____",
+      "prompt": "Complete the expression: see you ____",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "bed",
-      "item_key": "8fccbf03287050358d8b15bfe5d7a5def315072f"
+      "answer": "soon",
+      "item_key": "4b8ecc8dfedae1181b483b2dc1f87f377393c26d"
     },
     {
       "id": "A1-history",
@@ -623,15 +626,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "A2",
-      "prompt": "Complete the expression: be ____ of",
+      "prompt": "Complete the expression: go for a ____",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "afraid",
-      "item_key": "4e0589018f1c0494125e1bfe0d9e6d6454365c95"
+      "answer": "walk",
+      "item_key": "4fd9232d86b1de9fe42a39f907b5c09723e82bc9"
     },
     {
       "id": "A2-history",
@@ -668,15 +671,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "B1",
-      "prompt": "Complete the expression: lose ____ of time",
+      "prompt": "Complete the expression: in the ____ run",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "track",
-      "item_key": "952fd8a6fda8c2bad5c9c6961d24d3ae5e318c83"
+      "answer": "long",
+      "item_key": "77d8064d730b59182a2850d120b80ae31f9e9477"
     },
     {
       "id": "B1-history",
@@ -713,15 +716,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "B2",
-      "prompt": "Complete the expression: play it ____",
+      "prompt": "Complete the expression: pull ____ leg",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "safe",
-      "item_key": "e9b545cab309e980a716a9142f80c6432ab4805e"
+      "answer": "someone's",
+      "item_key": "c14ac06a0cee1dc7bd0974c75d9af022c7347135"
     },
     {
       "id": "B2-history",
@@ -758,15 +761,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "C1",
-      "prompt": "Complete the expression: not mince ____",
+      "prompt": "Complete the expression: let ____ dogs lie",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "words",
-      "item_key": "0e9b1f070eb5450e640ca1e8799b1a8590d2a11c"
+      "answer": "sleeping",
+      "item_key": "afe64d485f917a12ead80afa00a113972372ad25"
     },
     {
       "id": "C1-history",
@@ -803,15 +806,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "C2",
-      "prompt": "Complete the expression: put ____ to",
+      "prompt": "Complete the expression: a ____ choice",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "paid",
-      "item_key": "8da56322f570a94e5ad4b9c2767dccb9adb612b0"
+      "answer": "Hobson's",
+      "item_key": "b4799c70fa9002509fc3dbb6b3965dbb799c203b"
     },
     {
       "id": "C2-history",
@@ -879,7 +882,8 @@
     "total": 6,
     "origins": {
       "reserve": 1,
-      "fresh": 4
+      "fresh": 3,
+      "adjacent": 1
     },
     "source_count": 5,
     "phrase_count": 6,
@@ -890,6 +894,7 @@
     ],
     "history_themes": [
       "Culture",
+      "Revolution",
       "Society"
     ],
     "search_path": "./data/en/search/2026-12-16.json"

@@ -5,7 +5,7 @@
   "slots": {
     "news": {
       "text": {
-        "id": 1892313911,
+        "id": 1892313914,
         "title": "El cofundador de Anthropic asegura que comenzó la \"singularidad\", la etapa en la que los seres humanos ya no pueden seguir el ritmo de la IA",
         "source": "BBC Mundo (texto)",
         "source_id": "es_bbc_mundo_text",
@@ -23,7 +23,7 @@
         "license": "proprietary",
         "attribution": null,
         "truncated": true,
-        "guid_hash": "046cbe28c4bac84fb46971a81378db7d14aac9f9",
+        "guid_hash": "e3ece9d1e3a8f60e91ee568a320865cc893e05b2",
         "summary": "Los comentarios de Jack Clark fueron recibidos con escepticismo por otros expertos en inteligencia artificial.",
         "origin": "fresh",
         "badges": [],
@@ -40,8 +40,8 @@
     "culture": {
       "text": null,
       "audio": {
-        "id": 1892313949,
-        "title": "El Ojo Crítico - “La bola negra”: 20 nominaciones a los Goya y los secretos de su diseño sonoro",
+        "id": 1892313945,
+        "title": "El Ojo Crítico - 'La bola negra': 20 nominaciones a los Goya y los secretos de su diseño sonoro",
         "source": "RNE El ojo crítico",
         "source_id": "es_rne_el_ojo_critico",
         "category": "culture",
@@ -53,13 +53,13 @@
         "word_count": 376,
         "duration_sec": 2754,
         "body_text": null,
-        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_SELOJO/mp3/3/3/1797354148333.mp3?idasset=17359120&download-token=1797383305_0xe331262a8c00ba70fbe134fe460b53140a47581f",
-        "description": "Con 20 nominaciones a los Premios Goya 2027, “ La bola negra ”, de J avier Calvo y Javier Ambrossi , se convierte en la gran favorita de la 41.ª edición de los galardones de la Academia de Cine e iguala el récord de nominaciones que consiguió “El buen patrón”, de Fernando León de Aranoa, en 2022. La película de Los Javis conquista tanto las categorías artísticas como las técnicas. Ponemos el foco en una de ellas, la de mejor sonido, para descubrir cómo se ha construido el universo sonoro de la película. Conversamos con Alejandro López, Anna Harrington y Mayte Cabrera , responsables de su diseño sonoro, sobre el proceso creativo de un proyecto que atraviesa tres épocas diferentes. Las texturas sonoras, las voces, las grabaciones de archivo, las respiraciones, los sonidos fuera de campo y, especialmente, los silencios conforman el imaginario sonoro de una película en la que escuchar es tan importante como mirar. En la actualidad cultural, abordamos la decisión del Tribunal Constitucional de paralizar los requisitos ideológicos como criterio para conceder ayudas al cine en Castilla y León. Conocemos también las conclusiones del Informe sobre el Estado de la Cultura 2026 , elaborado por la Fundación Alternativas, marcado por la volatilidad política y los desafíos de la inteligencia artificial. Y nos acercamos a las actividades anunciadas por Andalucía para conmemorar el centenario de la Generación del 27 . Recibimos a la escritora Ana Rodríguez Fischer , autora de “ La oscura historia de mi madre ”, un libro que explora la compleja relación que creadores como Hölderlin, Baudelaire, Van Gogh, Rimbaud, Virginia Woolf, Marina Tsvietáieva, Irène Némirovsky y Marguerite Duras mantuvieron con sus madres. Un vínculo imborrable que marcó sus vidas y sus obras. Viajamos hasta Valencia para descubrir “Floración”, la exposición de la artista portuguesa Joana Vasconcelos en el IVAM. Tres grandes instalaciones con las que la artista homenajea la tradición valenciana, inspirándose en",
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_SELOJO/mp3/3/3/1797354148333.mp3?idasset=17359120&download-token=1797436840_0x3eaaf61b48e4c9c3a33ea3649753050d2d00aedf",
+        "description": "Con 20 nominaciones a los Premios Goya 2027, La bola negra , de J avier Calvo y Javier Ambrossi , se convierte en la gran favorita de la 41.ª edición de los galardones de la Academia de Cine e iguala el récord de nominaciones que consiguió El buen patrón , de Fernando León de Aranoa, en 2022. La película de Los Javis conquista tanto las categorías artísticas como las técnicas. Ponemos el foco en una de ellas, la de mejor sonido, para descubrir cómo se ha construido el universo sonoro de la película. Conversamos con Alejandro López, Anna Harrington y Mayte Cabrera , responsables de su diseño sonoro, sobre el proceso creativo de un proyecto que atraviesa tres épocas diferentes. Las texturas sonoras, las voces, las grabaciones de archivo, las respiraciones, los sonidos fuera de campo y, especialmente, los silencios conforman el imaginario sonoro de una película en la que escuchar es tan importante como mirar. En la actualidad cultural, abordamos la decisión del Tribunal Constitucional de paralizar los requisitos ideológicos como criterio para conceder ayudas al cine en Castilla y León. Conocemos también las conclusiones del Informe sobre el Estado de la Cultura 2026 , elaborado por la Fundación Alternativas, marcado por la volatilidad política y los desafíos de la inteligencia artificial. Y nos acercamos a las actividades anunciadas por Andalucía para conmemorar el centenario de la Generación del 27 . Recibimos a la escritora Ana Rodríguez Fischer , autora de La oscura historia de mi madre , un libro que explora la compleja relación que creadores como Hölderlin, Baudelaire, Van Gogh, Rimbaud, Virginia Woolf, Marina Tsvietáieva, Irène Némirovsky y Marguerite Duras mantuvieron con sus madres. Un vínculo imborrable que marcó sus vidas y sus obras. Viajamos hasta Valencia para descubrir Floración , la exposición de la artista portuguesa Joana Vasconcelos en el IVAM. Tres grandes instalaciones con las que la artista homenajea la tradición valenciana, inspirándose en la Virg",
         "license": "proprietary",
         "attribution": null,
         "truncated": false,
-        "guid_hash": "c5be6d9418dc46596eef592d0246c98b5419bf9f",
-        "summary": "Con 20 nominaciones a los Premios Goya 2027, “ La bola negra ”, de J avier Calvo y Javier Ambrossi , se convierte en la gran favorita de la 41.ª edición de los galardones de la Academia de Cine e iguala el récord de nominaciones que consiguió “El buen patrón”, de Fernando León de Aranoa, en 2022. La película de Los Javis conquista tanto las categorías artísticas como las técnicas. Ponemos el foco en una de ellas, la de mejor sonido, para descubrir cómo se ha construido el universo sonoro de la película. Conversamos con Alejandro López, Anna Harrington y Mayte Cabrera , responsables de su diseño sonoro, sobre el proceso creativo de un proyecto que atraviesa tres épocas diferentes. Las texturas sonoras, las voces, las grabaciones de archivo, las respiraciones, los sonidos fuera de campo y, especialmente, los silencios conforman el imaginario sonoro de una película en la que escuchar es tan importante como mirar. En la actualidad cultural, abordamos la decisión del Tribunal Constitucional de paralizar los requisitos ideológicos como criterio para conceder ayudas al cine en Castilla y León. Conocemos también las conclusiones del Informe sobre el Estado de la Cultura 2026 , elaborado por la Fundación Alternativas, marcado por la volatilidad política y los desafíos de la inteligencia artificial. Y nos acercamos a las actividades anunciadas por Andalucía para conmemorar el centenario de la Generación del 27 . Recibimos a la escritora Ana Rodríguez Fischer , autora de “ La oscura historia de mi madre ”, un libro que explora la compleja relación que creadores como Hölderlin, Baudelaire, Van Gogh, Rimbaud, Virginia Woolf, Marina Tsvietáieva, Irène Némirovsky y Marguerite Duras mantuvieron con sus madres. Un vínculo imborrable que marcó sus vidas y sus obras. Viajamos hasta Valencia para descubrir “Floración”, la exposición de la artista portuguesa Joana Vasconcelos en el IVAM. Tres grandes instalaciones con las que la artista homenajea la tradición valenciana, inspirándose en",
+        "guid_hash": "86e3fe67626100ac2ba7ccc271d2f7549ba0b468",
+        "summary": "Con 20 nominaciones a los Premios Goya 2027, La bola negra , de J avier Calvo y Javier Ambrossi , se convierte en la gran favorita de la 41.ª edición de los galardones de la Academia de Cine e iguala el récord de nominaciones que consiguió El buen patrón , de Fernando León de Aranoa, en 2022. La película de Los Javis conquista tanto las categorías artísticas como las técnicas. Ponemos el foco en una de ellas, la de mejor sonido, para descubrir cómo se ha construido el universo sonoro de la película. Conversamos con Alejandro López, Anna Harrington y Mayte Cabrera , responsables de su diseño sonoro, sobre el proceso creativo de un proyecto que atraviesa tres épocas diferentes. Las texturas sonoras, las voces, las grabaciones de archivo, las respiraciones, los sonidos fuera de campo y, especialmente, los silencios conforman el imaginario sonoro de una película en la que escuchar es tan importante como mirar. En la actualidad cultural, abordamos la decisión del Tribunal Constitucional de paralizar los requisitos ideológicos como criterio para conceder ayudas al cine en Castilla y León. Conocemos también las conclusiones del Informe sobre el Estado de la Cultura 2026 , elaborado por la Fundación Alternativas, marcado por la volatilidad política y los desafíos de la inteligencia artificial. Y nos acercamos a las actividades anunciadas por Andalucía para conmemorar el centenario de la Generación del 27 . Recibimos a la escritora Ana Rodríguez Fischer , autora de La oscura historia de mi madre , un libro que explora la compleja relación que creadores como Hölderlin, Baudelaire, Van Gogh, Rimbaud, Virginia Woolf, Marina Tsvietáieva, Irène Némirovsky y Marguerite Duras mantuvieron con sus madres. Un vínculo imborrable que marcó sus vidas y sus obras. Viajamos hasta Valencia para descubrir Floración , la exposición de la artista portuguesa Joana Vasconcelos en el IVAM. Tres grandes instalaciones con las que la artista homenajea la tradición valenciana, inspirándose en la Virg",
         "origin": "adjacent",
         "badges": [
           "Closest level: C1",
@@ -68,7 +68,7 @@
         "periods": [],
         "themes": [],
         "history_terms": [],
-        "alt_text": "El Ojo Crítico - “La bola negra”: 20 nominaciones a los Goya y los secretos de su diseño sonoro — RNE El ojo crítico",
+        "alt_text": "El Ojo Crítico - 'La bola negra': 20 nominaciones a los Goya y los secretos de su diseño sonoro — RNE El ojo crítico",
         "duration_formatted": "45:54",
         "source_url": "https://www.rtve.es/api/programas/1957/audios.rss",
         "reading_time_min": 0

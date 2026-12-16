@@ -5,141 +5,107 @@
   "slots": {
     "news": {
       "text": {
-        "id": 21,
-        "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+        "id": 23,
+        "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
         "source": "BBC News - World",
         "source_id": "bbc_news_world",
         "category": "news",
-        "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-15T17:02:38",
+        "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T15:24:44",
         "level": "C1",
         "slot_level": "C1",
         "source_level": "C1",
-        "word_count": 609,
+        "word_count": 188,
         "duration_sec": null,
-        "body_text": "The newly elected far-right leader of Saxony-Anhalt in eastern Germany has said he plans to immediately set up a \"co-ordination office for remigration\" to combat illegal immigration. Ulrich Siegmund listed a string of policies based on his Alternative for Germany (AfD)'s 100-day programme in his first speech as state premier.",
+        "body_text": "The US Supreme Court has agreed to hear US President Donald Trump's appeal of an $83m (£65m) defamation judgement won by writer E Jean Carroll. The court said on Wednesday it will consider the appeal, which was brought on Trump's behalf by the US justice department citing a law that protects federal employees from liability.",
         "audio_url": null,
         "description": null,
         "license": "proprietary",
         "attribution": null,
         "truncated": true,
-        "guid_hash": "c671a7a8ce364b1853911f8829b3e2b34de5d9e1",
-        "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+        "guid_hash": "0eade8eddd5ea9af5525bd621f7d2795af15230d",
+        "summary": "The US president was ordered in 2024 to pay $83.3m (£65.6m) to writer E Jean Carroll for defaming her.",
         "origin": "fresh",
         "badges": [],
         "periods": [],
         "themes": [],
         "history_terms": [],
-        "alt_text": "AfD premier plans office to organise 'remigration' from eastern German state — BBC News - World",
+        "alt_text": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case — BBC News - World",
         "duration_formatted": "",
         "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-        "reading_time_min": 4
+        "reading_time_min": 1
       },
       "audio": {
-        "id": 6,
-        "title": "Trump Xi Meeting At G20, Comey Prosecution Fails Again, SCOTUS Ten Commandments",
+        "id": 7,
+        "title": "Alex Pretti Murder Charges, G20 Summit Wraps, Ukraine And Russia Swap Prisoners",
         "source": "NPR Up First",
         "source_id": "npr_up_first",
         "category": "news",
-        "url": "https://www.npr.org/2026/12/15/nx-s1-6079599/trump-xi-meeting-at-g20-comey-prosecution-fails-again-scotus-ten-commandments",
-        "published_at": "2026-12-15T10:58:13",
+        "url": "https://www.npr.org/2026/12/16/nx-s1-6080846/alex-pretti-murder-charges-g20-summit-wraps-ukraine-and-russia-swap-prisoners",
+        "published_at": "2026-12-16T11:07:16",
         "level": "C1",
         "slot_level": "C1",
         "source_level": "C1",
-        "word_count": 94,
-        "duration_sec": 838,
+        "word_count": 93,
+        "duration_sec": 758,
         "body_text": null,
-        "audio_url": "https://npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/83bfd95b-b427-4171-aca2-1ecda38b6599/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_b91cc840df67ba57018675422e2321c8_15856565.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=83bfd95b-b427-4171-aca2-1ecda38b6599&feed=HMwRVgVt&t=podcast&e=nx-s1-6079599&p=510318&d=838&size=13420295&hash_redirect=1&x-total-bytes=15856565&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_349__32921d0168582244f861e43b973b0a07d82b2d5b",
-        "description": "Divisions over Russia’s war in Ukraine played out on the first day of the G20 summit in Miami, where President Trump is set to meet with Chinese President Xi Jinping today. A federal judge dismissed another criminal case against former FBI Director James Comey, marking the latest setback in the Trump Justice Department’s efforts to prosecute one of the president’s outspoken critics. The Supreme Court declined to hear challenges to laws requiring the Ten Commandments in public school classrooms in Texas and Louisiana, leaving the laws in place without weighing in on their constitutionality.",
+        "audio_url": "https://npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/5e5f4144-9e1c-47d9-a99e-d56ee28e7d40/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_cF9mX3NraXA9aSAg_4b5502c07996ca16b5991c99d48d5597_12201515.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=5e5f4144-9e1c-47d9-a99e-d56ee28e7d40&feed=HMwRVgVt&t=podcast&e=nx-s1-6080846&p=510318&d=758&size=12137160&hash_redirect=1&x-total-bytes=12201515&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_349__45a26f6c1a09aaf6672bbca3f6ce02d910577849",
+        "description": "Minnesota prosecutors have filed murder charges against a Border Patrol agent in the killing of Alex Pretti, setting up a potential legal battle with the federal government. The G20 summit in Miami ended without major breakthroughs as President Trump and Chinese President Xi Jinping discussed potential safeguards on artificial intelligence amid growing competition between the two countries. Ukraine and Russia have begun their largest prisoner exchange of the war under the supervision of President Trump’s envoys, but the swap and planned holiday ceasefires offer little indication of progress toward a lasting peace agreement.",
         "license": "proprietary",
         "attribution": null,
         "truncated": false,
-        "guid_hash": "608e4cde0d315fad335e7968c50908a11473a20f",
-        "summary": "Divisions over Russia’s war in Ukraine played out on the first day of the G20 summit in Miami, where President Trump is set to meet with Chinese President Xi Jinping today. A federal judge dismissed another criminal case against former FBI Director James Comey, marking the latest setback in the Trump Justice Department’s efforts to prosecute one of the president’s outspoken critics. The Supreme Court declined to hear challenges to laws requiring the Ten Commandments in public school classrooms in Texas and Louisiana, leaving the laws in place without weighing in on their constitutionality.",
+        "guid_hash": "7101bde441da0539b4142c031dd1f6ab1d475587",
+        "summary": "Minnesota prosecutors have filed murder charges against a Border Patrol agent in the killing of Alex Pretti, setting up a potential legal battle with the federal government. The G20 summit in Miami ended without major breakthroughs as President Trump and Chinese President Xi Jinping discussed potential safeguards on artificial intelligence amid growing competition between the two countries. Ukraine and Russia have begun their largest prisoner exchange of the war under the supervision of President Trump’s envoys, but the swap and planned holiday ceasefires offer little indication of progress toward a lasting peace agreement.",
         "origin": "fresh",
         "badges": [],
         "periods": [],
         "themes": [],
         "history_terms": [],
-        "alt_text": "Trump Xi Meeting At G20, Comey Prosecution Fails Again, SCOTUS Ten Commandments — NPR Up First",
-        "duration_formatted": "13:58",
+        "alt_text": "Alex Pretti Murder Charges, G20 Summit Wraps, Ukraine And Russia Swap Prisoners — NPR Up First",
+        "duration_formatted": "12:38",
         "source_url": "https://feeds.npr.org/510318/podcast.xml",
         "reading_time_min": 0
       }
     },
     "culture": {
       "text": {
-        "id": 39,
-        "title": "Johnny Depp to take part in Netflix docuseries: ‘Nothing was off limits’",
+        "id": 42,
+        "title": "The 50 best albums of 2026: No 3 – Fontaines DC: Dopamine Chamber",
         "source": "The Guardian - Culture",
         "source_id": "guardian_culture",
         "category": "culture",
-        "url": "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
-        "published_at": "2026-12-15T20:48:36",
+        "url": "https://www.theguardian.com/music/2026/dec/16/the-50-best-albums-of-2026-no-3-fontaines-dc-dopamine-chamber",
+        "published_at": "2026-12-16T14:00:42",
         "level": "C1",
         "slot_level": "C1",
         "source_level": "C1",
-        "word_count": 614,
+        "word_count": 616,
         "duration_sec": null,
-        "body_text": "Johnny Depp, formerly one of Hollywood’s most bankable stars, is getting the Netflix docuseries treatment. The streaming service will air a four-part series on the enigmatic and embattled actor next year, according to the Hollywood Reporter.",
+        "body_text": "‘Fuck them little spunkbubbles,” Liam Gallagher said of Fontaines DC in 2024. “I’ve seen better dressed roadies.” And then this year, when asked if they’d be an Oasis support act, he wrote: “There [sic] not good enough they don’t have any tunes.” This is actually a mark of respect: for Gallagher, if you’re worth slagging off, you’re worth something.",
         "audio_url": null,
         "description": null,
         "license": "proprietary",
         "attribution": null,
         "truncated": true,
-        "guid_hash": "3a8286b3b00c519e0afdd6309f6c455be419a6fe",
-        "summary": "The embattled actor will sit for a series to be directed by Allen Hughes with ‘unrestricted access’ Johnny Depp , formerly one of Hollywood’s most bankable stars, is getting the Netflix docuseries treatment. The streaming service will air a four-part series on the enigmatic and embattled actor next year, according to the Hollywood Reporter . Emmy-nominated documentarian Allen Hughes will helm the as-yet-untitled project, which will include sit-down interviews with Depp as well as access to his personal archive, including journals, sketches, art and music. Netflix will retain final cut over the series, the outlet reported, citing a knowledgable source.",
+        "guid_hash": "e8a67dc16d433f6ff769362191b80e5b0666c559",
+        "summary": "The latest five-star record in an incredible run expands the Irish band’s sound with synths and eerie atmospherics that flesh out their haunting dystopian world • Share your top five albums of the year​ on socials with our handy template • The 50 best albums of 2026 • More on the best culture of 2026 ‘Fuck them little spunkbubbles,” Liam Gallagher said of Fontaines DC in 2024. “I’ve seen better dressed roadies.” And then this year, when asked if they’d be an Oasis support act, he wrote: “There [sic] not good enough they don’t have any tunes.” This is actually a mark of respect: for Gallagher, if you’re worth slagging off, you’re worth something. But he might be genuinely rattled by the rise of Fontaines DC, who have a frontman with just as much verve but considerably better poetry, and a sound with just as much heft but considerably more invention. They also seem to want to be the biggest band in the world",
         "origin": "fresh",
         "badges": [],
         "periods": [],
         "themes": [],
         "history_terms": [],
-        "alt_text": "Johnny Depp to take part in Netflix docuseries: ‘Nothing was off limits’ — The Guardian - Culture",
+        "alt_text": "The 50 best albums of 2026: No 3 – Fontaines DC: Dopamine Chamber — The Guardian - Culture",
         "duration_formatted": "",
         "source_url": "https://www.theguardian.com/culture/rss",
         "reading_time_min": 4
       },
-      "audio": {
-        "id": 1007481856,
-        "title": "Noiseless Patient Spider - Version 1",
-        "source": "LibriVox (culture)",
-        "source_id": "librivox_culture",
-        "category": "culture",
-        "url": "https://librivox.org/a-noiseless-patient-spider-by-walt-whitman/",
-        "published_at": "2026-11-28T13:55:33",
-        "level": "C1",
-        "slot_level": "C1",
-        "source_level": "B2",
-        "word_count": 26,
-        "duration_sec": 95,
-        "body_text": null,
-        "audio_url": "https://www.archive.org/download/patient_spider/patient_spider_whitman_ac_64kb.mp3",
-        "description": "Noiseless Patient Spider by . LibriVox volunteers bring you eight different readings of Walt Whitman’s A Noiseless Patient Spider, a weekly poetry project. (Summary by Annie Coleman)",
-        "license": "public_domain",
-        "attribution": "LibriVox (public domain recording)",
-        "truncated": false,
-        "guid_hash": "b8db1eb5436804b02da906f5cce595b1e7b3f6e5",
-        "summary": "Noiseless Patient Spider by . LibriVox volunteers bring you eight different readings of Walt Whitman’s A Noiseless Patient Spider, a weekly poetry project. (Summary by Annie Coleman)",
-        "origin": "adjacent",
-        "badges": [
-          "Reserve · LibriVox (culture)",
-          "Closest level: B2",
-          "Outside preferred window"
-        ],
-        "periods": [],
-        "themes": [],
-        "history_terms": [],
-        "alt_text": "Noiseless Patient Spider - Version 1 — LibriVox (culture)",
-        "duration_formatted": "1:35",
-        "source_url": "https://librivox.org/api/feed/audiobooks/",
-        "reading_time_min": 0
-      }
+      "audio": null
     },
     "history": {
       "text": null,
       "audio": {
-        "id": 1588335078,
-        "title": "History of England, from the Accession of James II - (Volume 1, Chapter 02) - Chapter II, Part 3",
+        "id": 1246548391,
+        "title": "History of England, from the Accession of James II - (Volume 1, Chapter 02) - Chapter II, Part 2",
         "source": "LibriVox (history & biography)",
         "source_id": "librivox_history",
         "category": "history",
@@ -149,14 +115,14 @@
         "slot_level": "C1",
         "source_level": "C1",
         "word_count": 94,
-        "duration_sec": 1861,
+        "duration_sec": 1445,
         "body_text": null,
-        "audio_url": "https://www.archive.org/download/history_of_england_chapter_02_librivox/historyofengland01ch02_03_macaulay_64kb.mp3",
+        "audio_url": "https://www.archive.org/download/history_of_england_chapter_02_librivox/historyofengland01ch02_02_macaulay_64kb.mp3",
         "description": "History of England, from the Accession of James II - (Volume 1, Chapter 02) by . This is the second chapter of Thomas Babington Macaulay’s History of England from the Succession of James II. In this chapter we see the restoration of the House of Stuart. The mood of the people sours toward the Roundheads, Army and, of course the Puritans. An examination of the character of Charles II. We see Charle",
         "license": "public_domain",
         "attribution": "LibriVox (public domain recording)",
         "truncated": false,
-        "guid_hash": "722f54aaea55f4a0e9176fdc792d5f300215226a",
+        "guid_hash": "9c4bce61436ce5c5d717e0d65a2bcd18ce5dfb8c",
         "summary": "History of England, from the Accession of James II - (Volume 1, Chapter 02) by . This is the second chapter of Thomas Babington Macaulay’s History of England from the Succession of James II. In this chapter we see the restoration of the House of Stuart. The mood of the people sours toward the Roundheads, Army and, of course the Puritans. An examination of the character of Charles II. We see Charle",
         "origin": "reserve",
         "badges": [
@@ -166,8 +132,8 @@
         "periods": [],
         "themes": [],
         "history_terms": [],
-        "alt_text": "History of England, from the Accession of James II - (Volume 1, Chapter 02) - Chapter II, Part 3 — LibriVox (history & biography)",
-        "duration_formatted": "31:01",
+        "alt_text": "History of England, from the Accession of James II - (Volume 1, Chapter 02) - Chapter II, Part 2 — LibriVox (history & biography)",
+        "duration_formatted": "24:05",
         "source_url": "https://librivox.org/api/feed/audiobooks/",
         "reading_time_min": 0
       }
@@ -211,21 +177,29 @@
       "audio": null
     },
     "expression": {
-      "expression": "not mince words",
+      "expression": "let sleeping dogs lie",
       "level": "C1",
       "type": "idiom",
-      "meaning": "speak bluntly",
-      "meaning_fr": "ne pas mâcher ses mots",
-      "example": "The critic did not mince words.",
-      "anki_answer": "mâcher mots",
+      "meaning": "avoid disturbing an old problem",
+      "meaning_fr": "ne pas réveiller le chat qui dort",
+      "example": "Better let sleeping dogs lie.",
+      "anki_answer": "ne pas réveiller",
       "tags": [
-        "speech"
+        "conflict"
       ],
-      "key": "0e9b1f070eb5450e640ca1e8799b1a8590d2a11c",
+      "key": "afe64d485f917a12ead80afa00a113972372ad25",
       "kind": "expression",
       "dictionary": {},
-      "wiktionary": {},
-      "audio": null
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To leave things as they are; especially, to avoid <a rel=\"mw:WikiLink\" href=\"/wiki/restarting\" title=\"restarting\">restarting</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/rekindling\" title=\"rekindling\">rekindling</a> an old <a rel=\"mw:WikiLink\" href=\"/wiki/argument\" title=\"argument\">argument</a>; to leave <a rel=\"mw:WikiLink\" href=\"/wiki/disagreements\" title=\"disagreements\">disagreements</a> in the past."
+        ]
+      },
+      "audio": {
+        "title": "Let sleeping dogs lie",
+        "url": "http://www.bbc.co.uk/programmes/p067vw07",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p067vvsk.mp3"
+      }
     },
     "history": {
       "text": "suzerainty",
@@ -261,17 +235,17 @@
       ]
     },
     {
-      "key": "8fccbf03287050358d8b15bfe5d7a5def315072f",
+      "key": "4b8ecc8dfedae1181b483b2dc1f87f377393c26d",
       "kind": "expression",
       "level": "A1",
-      "text": "go to bed",
-      "meaning": "go to sleep at night",
-      "meaning_fr": "aller au lit",
-      "example": "I go to bed before ten.",
+      "text": "see you soon",
+      "meaning": "goodbye until a short time later",
+      "meaning_fr": "à bientôt",
+      "example": " Thanks for coming, see you soon.",
       "phonetic": "",
-      "anki_answer": "lit, dormir",
+      "anki_answer": "à bientôt",
       "tags": [
-        "daily"
+        "greeting"
       ]
     },
     {
@@ -303,17 +277,17 @@
       ]
     },
     {
-      "key": "4e0589018f1c0494125e1bfe0d9e6d6454365c95",
+      "key": "4fd9232d86b1de9fe42a39f907b5c09723e82bc9",
       "kind": "expression",
       "level": "A2",
-      "text": "be afraid of",
-      "meaning": "feel fear about something",
-      "meaning_fr": "avoir peur de",
-      "example": "He is afraid of dogs.",
+      "text": "go for a walk",
+      "meaning": "walk for pleasure",
+      "meaning_fr": "aller se promener",
+      "example": "Let's go for a walk in the park.",
       "phonetic": "",
-      "anki_answer": "avoir peur",
+      "anki_answer": "promener",
       "tags": [
-        "feelings"
+        "sport"
       ]
     },
     {
@@ -345,15 +319,15 @@
       ]
     },
     {
-      "key": "952fd8a6fda8c2bad5c9c6961d24d3ae5e318c83",
+      "key": "77d8064d730b59182a2850d120b80ae31f9e9477",
       "kind": "expression",
       "level": "B1",
-      "text": "lose track of time",
-      "meaning": "not notice time passing",
-      "meaning_fr": "perdre la notion du temps",
-      "example": "I lost track of time while reading.",
+      "text": "in the long run",
+      "meaning": "over a long period in the future",
+      "meaning_fr": "à long terme",
+      "example": "It will save money in the long run.",
       "phonetic": "",
-      "anki_answer": "perdre temps",
+      "anki_answer": "long terme",
       "tags": [
         "time"
       ]
@@ -387,17 +361,17 @@
       ]
     },
     {
-      "key": "e9b545cab309e980a716a9142f80c6432ab4805e",
+      "key": "c14ac06a0cee1dc7bd0974c75d9af022c7347135",
       "kind": "expression",
       "level": "B2",
-      "text": "play it safe",
-      "meaning": "avoid risk",
-      "meaning_fr": "ne pas prendre de risque",
-      "example": "Let us play it safe and book a hotel.",
+      "text": "pull someone's leg",
+      "meaning": "tease someone playfully",
+      "meaning_fr": "faire une farce, taquiner",
+      "example": "I am only pulling your leg.",
       "phonetic": "",
-      "anki_answer": "éviter risque",
+      "anki_answer": "taquiner",
       "tags": [
-        "risk"
+        "humour"
       ]
     },
     {
@@ -429,17 +403,17 @@
       ]
     },
     {
-      "key": "0e9b1f070eb5450e640ca1e8799b1a8590d2a11c",
+      "key": "afe64d485f917a12ead80afa00a113972372ad25",
       "kind": "expression",
       "level": "C1",
-      "text": "not mince words",
-      "meaning": "speak bluntly",
-      "meaning_fr": "ne pas mâcher ses mots",
-      "example": "The critic did not mince words.",
+      "text": "let sleeping dogs lie",
+      "meaning": "avoid disturbing an old problem",
+      "meaning_fr": "ne pas réveiller le chat qui dort",
+      "example": "Better let sleeping dogs lie.",
       "phonetic": "",
-      "anki_answer": "mâcher mots",
+      "anki_answer": "ne pas réveiller",
       "tags": [
-        "speech"
+        "conflict"
       ]
     },
     {
@@ -471,17 +445,17 @@
       ]
     },
     {
-      "key": "8da56322f570a94e5ad4b9c2767dccb9adb612b0",
+      "key": "b4799c70fa9002509fc3dbb6b3965dbb799c203b",
       "kind": "expression",
       "level": "C2",
-      "text": "put paid to",
-      "meaning": "end or destroy something",
-      "meaning_fr": "mettre fin à",
-      "example": "The rain put paid to our plans.",
+      "text": "a Hobson's choice",
+      "meaning": "a choice between things that are equally unacceptable",
+      "meaning_fr": "un choix qui n'en est pas un",
+      "example": "With no trains left, taking a taxi was a Hobson's choice.",
       "phonetic": "",
-      "anki_answer": "mettre fin",
+      "anki_answer": "pas de choix",
       "tags": [
-        "ending"
+        "choices"
       ]
     },
     {
@@ -520,15 +494,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "A1",
-      "prompt": "Complete the expression: go to ____",
+      "prompt": "Complete the expression: see you ____",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "bed",
-      "item_key": "8fccbf03287050358d8b15bfe5d7a5def315072f"
+      "answer": "soon",
+      "item_key": "4b8ecc8dfedae1181b483b2dc1f87f377393c26d"
     },
     {
       "id": "A1-history",
@@ -565,15 +539,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "A2",
-      "prompt": "Complete the expression: be ____ of",
+      "prompt": "Complete the expression: go for a ____",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "afraid",
-      "item_key": "4e0589018f1c0494125e1bfe0d9e6d6454365c95"
+      "answer": "walk",
+      "item_key": "4fd9232d86b1de9fe42a39f907b5c09723e82bc9"
     },
     {
       "id": "A2-history",
@@ -610,15 +584,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "B1",
-      "prompt": "Complete the expression: lose ____ of time",
+      "prompt": "Complete the expression: in the ____ run",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "track",
-      "item_key": "952fd8a6fda8c2bad5c9c6961d24d3ae5e318c83"
+      "answer": "long",
+      "item_key": "77d8064d730b59182a2850d120b80ae31f9e9477"
     },
     {
       "id": "B1-history",
@@ -655,15 +629,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "B2",
-      "prompt": "Complete the expression: play it ____",
+      "prompt": "Complete the expression: pull ____ leg",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "safe",
-      "item_key": "e9b545cab309e980a716a9142f80c6432ab4805e"
+      "answer": "someone's",
+      "item_key": "c14ac06a0cee1dc7bd0974c75d9af022c7347135"
     },
     {
       "id": "B2-history",
@@ -700,15 +674,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "C1",
-      "prompt": "Complete the expression: not mince ____",
+      "prompt": "Complete the expression: let ____ dogs lie",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "words",
-      "item_key": "0e9b1f070eb5450e640ca1e8799b1a8590d2a11c"
+      "answer": "sleeping",
+      "item_key": "afe64d485f917a12ead80afa00a113972372ad25"
     },
     {
       "id": "C1-history",
@@ -745,15 +719,15 @@
       "type": "cloze",
       "kind": "expression",
       "level": "C2",
-      "prompt": "Complete the expression: put ____ to",
+      "prompt": "Complete the expression: a ____ choice",
       "options": [
-        "afraid",
-        "bed",
-        "lose",
-        "mince"
+        "Hobson's",
+        "choice",
+        "dogs",
+        "leg"
       ],
-      "answer": "paid",
-      "item_key": "8da56322f570a94e5ad4b9c2767dccb9adb612b0"
+      "answer": "Hobson's",
+      "item_key": "b4799c70fa9002509fc3dbb6b3965dbb799c203b"
     },
     {
       "id": "C2-history",
@@ -817,14 +791,13 @@
   ],
   "meta": {
     "contract_version": 2,
-    "filled": 5,
+    "filled": 4,
     "total": 6,
     "origins": {
-      "adjacent": 1,
       "fresh": 3,
       "reserve": 1
     },
-    "source_count": 5,
+    "source_count": 4,
     "phrase_count": 6,
     "glossary_count": 18,
     "exercise_count": 18,
