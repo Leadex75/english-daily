@@ -1,0 +1,457 @@
+{
+  "A1": {
+    "date": "2026-12-17",
+    "level": "A1",
+    "word": {
+      "text": "teacher",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈtiːtʃər/",
+      "meaning": "a person whose job is to teach",
+      "meaning_fr": "professeur",
+      "example": "Our teacher is very kind.",
+      "anki_answer": "professeur",
+      "tags": [
+        "education"
+      ],
+      "key": "ae34bcee08e0dc85d0e1373cd6e5b8d23b4b844d",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈtiːt͡ʃə/",
+        "definitions": [
+          "A person who teaches, especially one employed in a school.",
+          "The index finger; the forefinger.",
+          "An indication; a lesson.",
+          "The second highest office in the Aaronic priesthood, held by priesthood holders of at least the age of 14."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/teacher-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A person who <a rel=\"mw:WikiLink\" href=\"/wiki/teach\" title=\"teach\">teaches</a>, especially one employed in a <a rel=\"mw:WikiLink\" href=\"/wiki/school\" title=\"school\">school</a>; a <a rel=\"mw:WikiLink\" href=\"/wiki/preceptor\" title=\"preceptor\">preceptor</a>.",
+          "The <a rel=\"mw:WikiLink\" href=\"/wiki/index_finger\" title=\"index finger\">index finger</a>; the <a rel=\"mw:WikiLink\" href=\"/wiki/forefinger\" title=\"forefinger\">forefinger</a>.",
+          "An <a rel=\"mw:WikiLink\" href=\"/wiki/indication\" title=\"indication\">indication</a>; a <a rel=\"mw:WikiLink\" href=\"/wiki/lesson\" title=\"lesson\">lesson</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt21\" typeof=\"mw:Transclusion\"></span> The second highest office in the <a rel=\"mw:WikiLink/Interwiki\" href=\"https://en.wikipedia.org/wiki/Aaronic%20priesthood\" title=\"w:Aaronic priesthood\" class=\"extiw\">Aaronic priesthood</a>, held by priesthood holders of at least the age of 14."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "a cup of tea",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "a drink made with tea",
+      "meaning_fr": "une tasse de thé",
+      "example": "Would you like a cup of tea?",
+      "anki_answer": "tasse, thé",
+      "tags": [
+        "food"
+      ],
+      "key": "7b39eaa3148f90cae4d7a202f962b4c02ad92d29",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "horse",
+      "aliases": [
+        "horse",
+        "horses"
+      ],
+      "level": "A1",
+      "meaning": "a large animal used for riding and transport",
+      "meaning_fr": "cheval",
+      "period": "Middle Ages",
+      "theme": "War",
+      "example": "The knight rode a horse into battle.",
+      "tags": [
+        "animals"
+      ],
+      "key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-17",
+    "level": "A2",
+    "word": {
+      "text": "borrow",
+      "level": "A2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ˈbɑːroʊ/",
+      "meaning": "take something and return it later",
+      "meaning_fr": "emprunter",
+      "example": "Can I borrow your pen?",
+      "anki_answer": "emprunter",
+      "tags": [
+        "possession"
+      ],
+      "key": "2a9a10fe1460ca7beff24d5a18962b5f7487a08a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈbɔɹoʊ/",
+        "definitions": [
+          "Deviation of the path of a rolling ball from a straight line; slope; slant.",
+          "A borrow pit.",
+          "In the Rust programming language, the situation where the ownership of a value is temporarily transferred to another region of code.",
+          "To receive (something) from somebody temporarily, expecting to return it."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/borrow-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/receive\" title=\"receive\">receive</a> (something) from somebody temporarily, expecting to <a rel=\"mw:WikiLink\" href=\"/wiki/return\" title=\"return\">return</a> it.",
+          "To receive money from a bank or other lender under the agreement that the lender will be paid back over time.",
+          "To adopt (an idea) as one's own.",
+          "<span class=\"usage-label-sense\"></span> To adopt a word from another language."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "turn on",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "start a device or light",
+      "meaning_fr": "allumer",
+      "example": "Please turn on the light.",
+      "anki_answer": "allumer",
+      "tags": [
+        "devices"
+      ],
+      "key": "de4f5d0a3ad80591311e1097232ef149e6cd84e9",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To set a <a rel=\"mw:WikiLink\" href=\"/wiki/flow\" title=\"flow\">flow</a> of fluid or gas <a rel=\"mw:WikiLink\" href=\"/wiki/run\" title=\"run\">running</a> by <a rel=\"mw:WikiLink\" href=\"/wiki/rotate\" title=\"rotate\">rotating</a> a <a rel=\"mw:WikiLink\" href=\"/wiki/tap\" title=\"tap\">tap</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/valve\" title=\"valve\">valve</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt6\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/power_up\" title=\"power up\">power up</a>, to put into <a rel=\"mw:WikiLink\" href=\"/wiki/operation\" title=\"operation\">operation</a>, to <a rel=\"mw:WikiLink\" href=\"/wiki/start\" title=\"start\">start</a>, to <a rel=\"mw:WikiLink\" href=\"/wiki/activate\" title=\"activate\">activate</a> (an appliance, light, mechanism, functionality etc.).",
+          "<span class=\"usage-label-sense\" about=\"#mwt16\" typeof=\"mw:Transclusion\"></span> To start operating; to <a rel=\"mw:WikiLink\" href=\"/wiki/power_up\" title=\"power up\">power up</a>, to become <a rel=\"mw:WikiLink\" href=\"/wiki/on\" title=\"on\">on</a>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt17\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "<span class=\"usage-label-sense\"></span> To <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/introduce#English\" title=\"introduce\">introduce</a></span> (someone to something), and especially to fill them with enthusiasm (about it); to <a rel=\"mw:WikiLink\" href=\"/wiki/intoxicate\" title=\"intoxicate\">intoxicate</a>, give <a rel=\"mw:WikiLink\" href=\"/wiki/pleasure\" title=\"pleasure\">pleasure</a> to ( + <b><a rel=\"mw:WikiLink\" href=\"/wiki/to\" title=\"to\">to</a></b> an object of interest or excitement). <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt24\" typeof=\"mw:Extension/templatestyles\">"
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "map",
+      "aliases": [
+        "map",
+        "maps"
+      ],
+      "level": "A2",
+      "meaning": "a drawing of an area of land",
+      "meaning_fr": "carte",
+      "period": "Early modern",
+      "theme": "Science",
+      "example": "The map showed the new colonies.",
+      "tags": [
+        "science"
+      ],
+      "key": "554b7747d7f9155dc3f90acfe4feef6db5103dd9",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-17",
+    "level": "B1",
+    "word": {
+      "text": "improve",
+      "level": "B1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ɪmˈpruːv/",
+      "meaning": "make something better",
+      "meaning_fr": "améliorer",
+      "example": "I want to improve my English.",
+      "anki_answer": "améliorer",
+      "tags": [
+        "change"
+      ],
+      "key": "8222a5fea834c37b7fd097058cb68ec961f6453f",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ɪmˈpɹuːv/",
+        "definitions": [
+          "To make (something) better; to increase the value or productivity (of something).",
+          "To become better.",
+          "To disprove or make void; to refute.",
+          "To disapprove of; to find fault with; to reprove; to censure."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/improve-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt13\" typeof=\"mw:Transclusion\"></span> To make (something) <a rel=\"mw:WikiLink\" href=\"/wiki/better\" title=\"better\">better</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/increase\" title=\"increase\">increase</a> the <a rel=\"mw:WikiLink\" href=\"/wiki/value\" title=\"value\">value</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/productivity\" title=\"productivity\">productivity</a> (of something).",
+          "<span class=\"usage-label-sense\" about=\"#mwt17\" typeof=\"mw:Transclusion\"></span> To add an attached <a rel=\"mw:WikiLink\" href=\"/wiki/structure\" title=\"structure\">structure</a> to.",
+          "<span class=\"usage-label-sense\" about=\"#mwt18\" typeof=\"mw:Transclusion\"></span> To become better.",
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> To use or employ to good purpose; to turn to profitable account."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be fed up with",
+      "level": "B1",
+      "type": "idiom",
+      "meaning": "be annoyed by something prolonged",
+      "meaning_fr": "en avoir assez de",
+      "example": "I am fed up with the traffic.",
+      "anki_answer": "en avoir assez",
+      "tags": [
+        "annoyance"
+      ],
+      "key": "c4426f4161c21d1fac5f9b02c351256e14d66fe6",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "migration",
+      "aliases": [
+        "migration",
+        "migrations"
+      ],
+      "level": "B1",
+      "meaning": "movement of people to another place",
+      "meaning_fr": "migration",
+      "period": "General",
+      "theme": "Society",
+      "example": "Migration changed the cities.",
+      "tags": [
+        "society"
+      ],
+      "key": "805b14216c9e92517697bc8453c108f325ffd5da",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-17",
+    "level": "B2",
+    "word": {
+      "text": "relevant",
+      "level": "B2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈreləvənt/",
+      "meaning": "closely connected to the subject",
+      "meaning_fr": "pertinent",
+      "example": "Please include relevant details.",
+      "anki_answer": "pertinent",
+      "tags": [
+        "communication"
+      ],
+      "key": "fd0270e2d64db44cab2c25a03a8757c15ff8f064",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈɹɛləvənt/",
+        "definitions": [
+          "Directly related, connected, or pertinent to a topic.",
+          "Not out of date; current."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/related#Adjective\" title=\"related\">Related</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/connected#Adjective\" title=\"connected\">connected</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/pertinent\" title=\"pertinent\">pertinent</a> to a <a rel=\"mw:WikiLink\" href=\"/wiki/topic\" title=\"topic\">topic</a>.\n<ol><li><span class=\"usage-label-sense\" about=\"#mwt16\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/directly\" title=\"directly\">Directly</a> related, connected, or pertinent, with <a rel=\"mw:WikiLink\" href=\"/wiki/important\" title=\"important\">important</a> <a rel=\"mw:WikiLink\" href=\"/wiki/ramification#Noun\" title=\"ramification\">ramifications</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/implication#Noun\" title=\"implication\">implications</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt16\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/directly\" title=\"directly\">Directly</a> related, connected, or pertinent, with <a rel=\"mw:WikiLink\" href=\"/wiki/important\" title=\"important\">important</a> <a rel=\"mw:WikiLink\" href=\"/wiki/ramification#Noun\" title=\"ramification\">ramifications</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/implication#Noun\" title=\"implication\">implications</a>.",
+          "Not <a rel=\"mw:WikiLink\" href=\"/wiki/out_of_date\" title=\"out of date\">out of date</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/current\" title=\"current\">current</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt21\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/famous\" title=\"famous\">Famous</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/popular\" title=\"popular\">popular</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/noteworthy\" title=\"noteworthy\">noteworthy</a> in a <a rel=\"mw:WikiLink\" href=\"/wiki/contemporary\" title=\"contemporary\">contemporary</a> <a rel=\"mw:WikiLink\" href=\"/wiki/context\" title=\"context\">context</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "take something with a grain of salt",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "not believe something completely",
+      "meaning_fr": "prendre avec des pincettes",
+      "example": "Take his stories with a grain of salt.",
+      "anki_answer": "pincettes",
+      "tags": [
+        "belief"
+      ],
+      "key": "f410860de6f118aa2447f0d2780d699b14b6e88e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt8\" typeof=\"mw:Transclusion\"></span> With a little <a rel=\"mw:WikiLink\" href=\"/wiki/common_sense\" title=\"common sense\">common sense</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/skepticism\" title=\"skepticism\">skepticism</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "uprising",
+      "aliases": [
+        "uprising",
+        "uprisings"
+      ],
+      "level": "B2",
+      "meaning": "a sudden revolt by a group",
+      "meaning_fr": "soulèvement",
+      "period": "General",
+      "theme": "Revolution",
+      "example": "The uprising spread to other towns.",
+      "tags": [
+        "revolution"
+      ],
+      "key": "81dcd5903d7c5d1ef5bf9746503e3eb426abfdf4",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-17",
+    "level": "C1",
+    "word": {
+      "text": "mitigate",
+      "level": "C1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ˈmɪtɪɡeɪt/",
+      "meaning": "make something bad less severe",
+      "meaning_fr": "atténuer",
+      "example": "Trees can mitigate flooding.",
+      "anki_answer": "atténuer",
+      "tags": [
+        "reduction"
+      ],
+      "key": "e7032623bdb06d7a92f635d65142e169d6dd1557",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈmɪt.ɪ.ɡeɪt/",
+        "definitions": [
+          "To reduce, lessen, or decrease; to make less severe or easier to bear.",
+          "To downplay."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/mitigate-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/reduce\" title=\"reduce\">reduce</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/lessen\" title=\"lessen\">lessen</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/decrease\" title=\"decrease\">decrease</a> and thereby to make less <a rel=\"mw:WikiLink\" href=\"/wiki/severe\" title=\"severe\">severe</a> or easier to <a rel=\"mw:WikiLink\" href=\"/wiki/bear\" title=\"bear\">bear</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt30\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/downplay\" title=\"downplay\">downplay</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt31\" typeof=\"mw:Transclusion\"></span> To give <a rel=\"mw:WikiLink\" href=\"/wiki/force\" title=\"force\">force</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/effect\" title=\"effect\">effect</a> toward preventing a <a rel=\"mw:WikiLink\" href=\"/wiki/problem\" title=\"problem\">problem</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt139\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/mitigated\" title=\"mitigated\">Mitigated</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/alleviated\" title=\"alleviated\">alleviated</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "hedge your bets",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "reduce risk by supporting several options",
+      "meaning_fr": "ne pas mettre tous ses œufs dans le même panier",
+      "example": "Investors hedge their bets.",
+      "anki_answer": "réduire risque",
+      "tags": [
+        "risk"
+      ],
+      "key": "7230adbe8b6f37662f8f5cc16b47e278cda963ce",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "diplomacy",
+      "aliases": [
+        "diplomacy",
+        "diplomatic relations"
+      ],
+      "level": "C1",
+      "meaning": "the management of relations between countries",
+      "meaning_fr": "diplomatie",
+      "period": "Cold War",
+      "theme": "Politics",
+      "example": "Diplomacy prevented another war.",
+      "tags": [
+        "relations"
+      ],
+      "key": "990979c33984d25bf3671aa2f127d070335b156c",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-17",
+    "level": "C2",
+    "word": {
+      "text": "lacuna",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ləˈkjuːnə/",
+      "meaning": "a gap or missing part",
+      "meaning_fr": "lacune",
+      "example": "There is a lacuna in the argument.",
+      "anki_answer": "lacune",
+      "tags": [
+        "reasoning"
+      ],
+      "key": "ee4a0943284fd7bbb14587760848692bdc918624",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ləˈkjuː.nə/",
+        "definitions": [
+          "A small opening; a small pit or depression.",
+          "A small blank space; a gap or vacancy; a hiatus.",
+          "An absent part, especially in a book or other piece of writing, often referring to an ancient manuscript or similar.",
+          "Any gap, break, hole, or lack in a set of things; something missing."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/lacuna-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt15\" typeof=\"mw:Transclusion\"></span> A small <a rel=\"mw:WikiLink\" href=\"/wiki/opening\" title=\"opening\">opening</a>; a small <a rel=\"mw:WikiLink\" href=\"/wiki/pit\" title=\"pit\">pit</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/depression\" title=\"depression\">depression</a>, especially in <a rel=\"mw:WikiLink\" href=\"/wiki/bone\" title=\"bone\">bone</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt17\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/space\" title=\"space\">space</a> visible between <a rel=\"mw:WikiLink\" href=\"/wiki/cell\" title=\"cell\">cells</a>, allowing free <a rel=\"mw:WikiLink\" href=\"/wiki/passage\" title=\"passage\">passage</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/light\" title=\"light\">light</a>.",
+          "A small <a rel=\"mw:WikiLink\" href=\"/wiki/blank\" title=\"blank\">blank</a> <a rel=\"mw:WikiLink\" href=\"/wiki/space\" title=\"space\">space</a>; a <a rel=\"mw:WikiLink\" href=\"/wiki/gap\" title=\"gap\">gap</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/vacancy\" title=\"vacancy\">vacancy</a>; a <a rel=\"mw:WikiLink\" href=\"/wiki/hiatus\" title=\"hiatus\">hiatus</a>.\n\n<ol><li class=\"mw-empty-elt\"></li><li class=\"senseid\" id=\"English:_absent_text\" data-lang=\"en\" data-id=\"absent text\" about=\"#mwt19\" typeof=\"mw:Transclusion\"> An <a rel=\"mw:WikiLink\" href=\"/wiki/absent\" title=\"absent\">absent</a> part, especially in a <a rel=\"mw:WikiLink\" href=\"/wiki/book\" title=\"book\">book</a> or other piece of <a rel=\"mw:WikiLink\" href=\"/wiki/writing\" title=\"writing\">writing</a>, often referring to an <a rel=\"mw:WikiLink\" href=\"/wiki/ancient\" title=\"ancient\">ancient</a> <a rel=\"mw:WikiLink\" href=\"/wiki/manuscript\" title=\"manuscript\">manuscript</a> or similar.",
+          "An <a rel=\"mw:WikiLink\" href=\"/wiki/absent\" title=\"absent\">absent</a> part, especially in a <a rel=\"mw:WikiLink\" href=\"/wiki/book\" title=\"book\">book</a> or other piece of <a rel=\"mw:WikiLink\" href=\"/wiki/writing\" title=\"writing\">writing</a>, often referring to an <a rel=\"mw:WikiLink\" href=\"/wiki/ancient\" title=\"ancient\">ancient</a> <a rel=\"mw:WikiLink\" href=\"/wiki/manuscript\" title=\"manuscript\">manuscript</a> or similar."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "leave someone in the lurch",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "abandon someone in difficulty",
+      "meaning_fr": "laisser quelqu'un dans le pétrin",
+      "example": "He left us in the lurch at the last minute.",
+      "anki_answer": "laisser pétrin",
+      "tags": [
+        "betrayal"
+      ],
+      "key": "35b0c7079b56c4c063b2901950cbfaa33df311a6",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt6\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/abandon\" title=\"abandon\">abandon</a> somebody; especially, to abandon somebody and <a rel=\"mw:WikiLink\" href=\"/wiki/leave\" title=\"leave\">leave</a> them in a <a rel=\"mw:WikiLink\" href=\"/wiki/difficult\" title=\"difficult\">difficult</a> <a rel=\"mw:WikiLink\" href=\"/wiki/situation\" title=\"situation\">situation</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "anachronism",
+      "aliases": [
+        "anachronism",
+        "anachronisms"
+      ],
+      "level": "C2",
+      "meaning": "something belonging to a time other than its context",
+      "meaning_fr": "anachronisme",
+      "period": "General",
+      "theme": "Culture",
+      "example": "The film contained an obvious anachronism.",
+      "tags": [
+        "culture"
+      ],
+      "key": "a025d1c1e569850f6b05f74643ef9965b481f170",
+      "kind": "history"
+    }
+  }
+}

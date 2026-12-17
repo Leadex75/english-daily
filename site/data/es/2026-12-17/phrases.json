@@ -1,0 +1,350 @@
+{
+  "A1": {
+    "date": "2026-12-17",
+    "level": "A1",
+    "word": {
+      "text": "rápido",
+      "level": "A1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈrapido/",
+      "meaning": "que se mueve o ocurre deprisa",
+      "meaning_fr": "rapide",
+      "example": "Dimos un paseo rápido.",
+      "anki_answer": "rápido",
+      "tags": [
+        "velocidad"
+      ],
+      "key": "f336097c1ec6033accdb1d5a5080759ec99fa0f3",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "nos vemos pronto",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "adiós hasta dentro de poco",
+      "meaning_fr": "à bientôt",
+      "example": "Gracias por venir, nos vemos pronto.",
+      "anki_answer": "nos vemos pronto",
+      "tags": [
+        "despedidas"
+      ],
+      "key": "17d8476e1b304198e3dfc47301e71749ca39a448",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "espada",
+      "aliases": [
+        "espada",
+        "espadas"
+      ],
+      "level": "A1",
+      "meaning": "un arma con hoja larga",
+      "meaning_fr": "épée",
+      "period": "Edad Media",
+      "theme": "Guerra",
+      "example": "La espada colgaba en la pared.",
+      "tags": [
+        "armas"
+      ],
+      "key": "a2cc2344bef900db755643dced347ebd9dabb123",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-17",
+    "level": "A2",
+    "word": {
+      "text": "cocina",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/koˈθina/",
+      "meaning": "la habitación donde se prepara la comida",
+      "meaning_fr": "cuisine",
+      "example": "Está cocinando en la cocina.",
+      "anki_answer": "cocina",
+      "tags": [
+        "hogar"
+      ],
+      "key": "cbbb821401de65df0d0298080c51cff928fd8a6d",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "por ejemplo",
+      "level": "A2",
+      "type": "everyday phrase",
+      "meaning": "se usa para introducir un caso",
+      "meaning_fr": "par exemple",
+      "example": "Trae fruta, por ejemplo manzanas.",
+      "anki_answer": "por ejemplo",
+      "tags": [
+        "conectores"
+      ],
+      "key": "36c61d5fdae35e49d6ede690f022c10d1aab40bc",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "ley",
+      "aliases": [
+        "ley",
+        "leyes"
+      ],
+      "level": "A2",
+      "meaning": "una norma creada por un gobierno",
+      "meaning_fr": "loi",
+      "period": "General",
+      "theme": "Política",
+      "example": "La nueva ley protegía a los trabajadores.",
+      "tags": [
+        "política"
+      ],
+      "key": "90fa6666c365d1fe5775f393ae53ad4efbcbec92",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-17",
+    "level": "B1",
+    "word": {
+      "text": "pintor",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/pinˈtoɾ/",
+      "meaning": "una persona que pinta cuadros",
+      "meaning_fr": "peintre",
+      "example": "El pintor preparó el lienzo.",
+      "anki_answer": "pintor",
+      "tags": [
+        "cultura"
+      ],
+      "key": "a8bbb0f2c7fd2bef8f0f851b6abbe2f7707536b5",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "echar un vistazo",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "mirar algo rápidamente",
+      "meaning_fr": "jeter un œil",
+      "example": "Echa un vistazo al mapa.",
+      "anki_answer": "echar un vistazo",
+      "tags": [
+        "observación"
+      ],
+      "key": "169c51afd3ec85ccfcb54b60324a0b7a1c88d10e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "medieval",
+      "aliases": [
+        "medieval",
+        "mediaeval"
+      ],
+      "level": "B1",
+      "meaning": "relativo a la Edad Media",
+      "meaning_fr": "médiéval",
+      "period": "Edad Media",
+      "theme": "Cultura",
+      "example": "El museo guarda armaduras medievales.",
+      "tags": [
+        "tiempo"
+      ],
+      "key": "297fda6b4b680c74be63fcbbf4855685aa4e590f",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-17",
+    "level": "B2",
+    "word": {
+      "text": "levantamiento",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/leβantaˈmjento/",
+      "meaning": "una revuelta repentina de un grupo",
+      "meaning_fr": "soulèvement",
+      "example": "El levantamiento se extendió a otros pueblos.",
+      "anki_answer": "levantamiento",
+      "tags": [
+        "política"
+      ],
+      "key": "ffece8386edd7fb59834ef68bd95f62c3a18e5f4",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "pasar factura",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "tener consecuencias negativas",
+      "meaning_fr": "se faire sentir",
+      "example": "La guerra pasó factura a la economía.",
+      "anki_answer": "pasar factura",
+      "tags": [
+        "consecuencias"
+      ],
+      "key": "d705cdb7c1b7aab8ebd1375a511a4c30c1d8d704",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "textil",
+      "aliases": [
+        "textil",
+        "textiles"
+      ],
+      "level": "B2",
+      "meaning": "relativo a los tejidos",
+      "meaning_fr": "textile",
+      "period": "Siglo XIX",
+      "theme": "Economía",
+      "example": "La industria textil empleaba a muchas mujeres.",
+      "tags": [
+        "trabajo"
+      ],
+      "key": "55540ad6b2a0cce11672010b13e1f04858fc43b3",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-17",
+    "level": "C1",
+    "word": {
+      "text": "mandato",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/manˈdaðo/",
+      "meaning": "la autoridad para gobernar un territorio concedida por un organismo internacional",
+      "meaning_fr": "mandat",
+      "example": "La Sociedad de Naciones emitió un mandato.",
+      "anki_answer": "mandato",
+      "tags": [
+        "política"
+      ],
+      "key": "2cde00f85576e5aa08b318275500ad3eed616574",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "legitimar una reforma",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "dar justificación a una reforma",
+      "meaning_fr": "légitimer une réforme",
+      "example": "El decreto legitimó la reforma.",
+      "anki_answer": "legitimar una reforma",
+      "tags": [
+        "política"
+      ],
+      "key": "92589d7ca095ba6275c2dbaee8e3530d5e16c4c5",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "historiografía",
+      "aliases": [
+        "historiografía",
+        "historiografia"
+      ],
+      "level": "C1",
+      "meaning": "el estudio de cómo se ha escrito la historia",
+      "meaning_fr": "historiographie",
+      "period": "Contemporáneo",
+      "theme": "Cultura",
+      "example": "La historiografía revisó el episodio.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "983a1a1aa10981199ec291dc4c93979d7318deb9",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-17",
+    "level": "C2",
+    "word": {
+      "text": "determinismo",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/deteɾmiˈnismo/",
+      "meaning": "la creencia de que los hechos están fijados por causas previas",
+      "meaning_fr": "déterminisme",
+      "example": "El determinismo económico marcó su teoría.",
+      "anki_answer": "determinismo",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "4026ea3cc87bdf9f19bb15647eb0a90e49e86913",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "trazar una línea de continuidad",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "señalar un vínculo a lo largo del tiempo",
+      "meaning_fr": "tracer une ligne de continuité",
+      "example": "Trazaron una línea de continuidad.",
+      "anki_answer": "trazar una línea de continuidad",
+      "tags": [
+        "historia"
+      ],
+      "key": "3465a4f3e67389b711361c669654ae5ebe9cea5e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "anacronismo",
+      "aliases": [
+        "anacronismo",
+        "anacronismos"
+      ],
+      "level": "C2",
+      "meaning": "algo que pertenece a una época distinta de su contexto",
+      "meaning_fr": "anachronisme",
+      "period": "General",
+      "theme": "Cultura",
+      "example": "El cuadro contenía un anacronismo.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "c58f1cc8f22da7103b74786fd8e7808868270f14",
+      "kind": "history"
+    }
+  }
+}

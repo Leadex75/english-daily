@@ -1,0 +1,676 @@
+{
+  "date": "2026-12-17",
+  "lang": "en",
+  "level": "A1",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": null
+    },
+    "culture": {
+      "text": null,
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-17",
+    "level": "A1",
+    "word": {
+      "text": "teacher",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈtiːtʃər/",
+      "meaning": "a person whose job is to teach",
+      "meaning_fr": "professeur",
+      "example": "Our teacher is very kind.",
+      "anki_answer": "professeur",
+      "tags": [
+        "education"
+      ],
+      "key": "ae34bcee08e0dc85d0e1373cd6e5b8d23b4b844d",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈtiːt͡ʃə/",
+        "definitions": [
+          "A person who teaches, especially one employed in a school.",
+          "The index finger; the forefinger.",
+          "An indication; a lesson.",
+          "The second highest office in the Aaronic priesthood, held by priesthood holders of at least the age of 14."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/teacher-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A person who <a rel=\"mw:WikiLink\" href=\"/wiki/teach\" title=\"teach\">teaches</a>, especially one employed in a <a rel=\"mw:WikiLink\" href=\"/wiki/school\" title=\"school\">school</a>; a <a rel=\"mw:WikiLink\" href=\"/wiki/preceptor\" title=\"preceptor\">preceptor</a>.",
+          "The <a rel=\"mw:WikiLink\" href=\"/wiki/index_finger\" title=\"index finger\">index finger</a>; the <a rel=\"mw:WikiLink\" href=\"/wiki/forefinger\" title=\"forefinger\">forefinger</a>.",
+          "An <a rel=\"mw:WikiLink\" href=\"/wiki/indication\" title=\"indication\">indication</a>; a <a rel=\"mw:WikiLink\" href=\"/wiki/lesson\" title=\"lesson\">lesson</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt21\" typeof=\"mw:Transclusion\"></span> The second highest office in the <a rel=\"mw:WikiLink/Interwiki\" href=\"https://en.wikipedia.org/wiki/Aaronic%20priesthood\" title=\"w:Aaronic priesthood\" class=\"extiw\">Aaronic priesthood</a>, held by priesthood holders of at least the age of 14."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "a cup of tea",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "a drink made with tea",
+      "meaning_fr": "une tasse de thé",
+      "example": "Would you like a cup of tea?",
+      "anki_answer": "tasse, thé",
+      "tags": [
+        "food"
+      ],
+      "key": "7b39eaa3148f90cae4d7a202f962b4c02ad92d29",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "horse",
+      "aliases": [
+        "horse",
+        "horses"
+      ],
+      "level": "A1",
+      "meaning": "a large animal used for riding and transport",
+      "meaning_fr": "cheval",
+      "period": "Middle Ages",
+      "theme": "War",
+      "example": "The knight rode a horse into battle.",
+      "tags": [
+        "animals"
+      ],
+      "key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "ae34bcee08e0dc85d0e1373cd6e5b8d23b4b844d",
+      "kind": "word",
+      "level": "A1",
+      "text": "teacher",
+      "meaning": "a person whose job is to teach",
+      "meaning_fr": "professeur",
+      "example": "Our teacher is very kind.",
+      "phonetic": "/ˈtiːtʃər/",
+      "anki_answer": "professeur",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "key": "7b39eaa3148f90cae4d7a202f962b4c02ad92d29",
+      "kind": "expression",
+      "level": "A1",
+      "text": "a cup of tea",
+      "meaning": "a drink made with tea",
+      "meaning_fr": "une tasse de thé",
+      "example": "Would you like a cup of tea?",
+      "phonetic": "",
+      "anki_answer": "tasse, thé",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a",
+      "kind": "history",
+      "level": "A1",
+      "text": "horse",
+      "meaning": "a large animal used for riding and transport",
+      "meaning_fr": "cheval",
+      "example": "The knight rode a horse into battle.",
+      "phonetic": "",
+      "anki_answer": "cheval",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "key": "2a9a10fe1460ca7beff24d5a18962b5f7487a08a",
+      "kind": "word",
+      "level": "A2",
+      "text": "borrow",
+      "meaning": "take something and return it later",
+      "meaning_fr": "emprunter",
+      "example": "Can I borrow your pen?",
+      "phonetic": "/ˈbɑːroʊ/",
+      "anki_answer": "emprunter",
+      "tags": [
+        "possession"
+      ]
+    },
+    {
+      "key": "de4f5d0a3ad80591311e1097232ef149e6cd84e9",
+      "kind": "expression",
+      "level": "A2",
+      "text": "turn on",
+      "meaning": "start a device or light",
+      "meaning_fr": "allumer",
+      "example": "Please turn on the light.",
+      "phonetic": "",
+      "anki_answer": "allumer",
+      "tags": [
+        "devices"
+      ]
+    },
+    {
+      "key": "554b7747d7f9155dc3f90acfe4feef6db5103dd9",
+      "kind": "history",
+      "level": "A2",
+      "text": "map",
+      "meaning": "a drawing of an area of land",
+      "meaning_fr": "carte",
+      "example": "The map showed the new colonies.",
+      "phonetic": "",
+      "anki_answer": "carte",
+      "tags": [
+        "science"
+      ]
+    },
+    {
+      "key": "8222a5fea834c37b7fd097058cb68ec961f6453f",
+      "kind": "word",
+      "level": "B1",
+      "text": "improve",
+      "meaning": "make something better",
+      "meaning_fr": "améliorer",
+      "example": "I want to improve my English.",
+      "phonetic": "/ɪmˈpruːv/",
+      "anki_answer": "améliorer",
+      "tags": [
+        "change"
+      ]
+    },
+    {
+      "key": "c4426f4161c21d1fac5f9b02c351256e14d66fe6",
+      "kind": "expression",
+      "level": "B1",
+      "text": "be fed up with",
+      "meaning": "be annoyed by something prolonged",
+      "meaning_fr": "en avoir assez de",
+      "example": "I am fed up with the traffic.",
+      "phonetic": "",
+      "anki_answer": "en avoir assez",
+      "tags": [
+        "annoyance"
+      ]
+    },
+    {
+      "key": "805b14216c9e92517697bc8453c108f325ffd5da",
+      "kind": "history",
+      "level": "B1",
+      "text": "migration",
+      "meaning": "movement of people to another place",
+      "meaning_fr": "migration",
+      "example": "Migration changed the cities.",
+      "phonetic": "",
+      "anki_answer": "migration",
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "key": "fd0270e2d64db44cab2c25a03a8757c15ff8f064",
+      "kind": "word",
+      "level": "B2",
+      "text": "relevant",
+      "meaning": "closely connected to the subject",
+      "meaning_fr": "pertinent",
+      "example": "Please include relevant details.",
+      "phonetic": "/ˈreləvənt/",
+      "anki_answer": "pertinent",
+      "tags": [
+        "communication"
+      ]
+    },
+    {
+      "key": "f410860de6f118aa2447f0d2780d699b14b6e88e",
+      "kind": "expression",
+      "level": "B2",
+      "text": "take something with a grain of salt",
+      "meaning": "not believe something completely",
+      "meaning_fr": "prendre avec des pincettes",
+      "example": "Take his stories with a grain of salt.",
+      "phonetic": "",
+      "anki_answer": "pincettes",
+      "tags": [
+        "belief"
+      ]
+    },
+    {
+      "key": "81dcd5903d7c5d1ef5bf9746503e3eb426abfdf4",
+      "kind": "history",
+      "level": "B2",
+      "text": "uprising",
+      "meaning": "a sudden revolt by a group",
+      "meaning_fr": "soulèvement",
+      "example": "The uprising spread to other towns.",
+      "phonetic": "",
+      "anki_answer": "soulèvement",
+      "tags": [
+        "revolution"
+      ]
+    },
+    {
+      "key": "e7032623bdb06d7a92f635d65142e169d6dd1557",
+      "kind": "word",
+      "level": "C1",
+      "text": "mitigate",
+      "meaning": "make something bad less severe",
+      "meaning_fr": "atténuer",
+      "example": "Trees can mitigate flooding.",
+      "phonetic": "/ˈmɪtɪɡeɪt/",
+      "anki_answer": "atténuer",
+      "tags": [
+        "reduction"
+      ]
+    },
+    {
+      "key": "7230adbe8b6f37662f8f5cc16b47e278cda963ce",
+      "kind": "expression",
+      "level": "C1",
+      "text": "hedge your bets",
+      "meaning": "reduce risk by supporting several options",
+      "meaning_fr": "ne pas mettre tous ses œufs dans le même panier",
+      "example": "Investors hedge their bets.",
+      "phonetic": "",
+      "anki_answer": "réduire risque",
+      "tags": [
+        "risk"
+      ]
+    },
+    {
+      "key": "990979c33984d25bf3671aa2f127d070335b156c",
+      "kind": "history",
+      "level": "C1",
+      "text": "diplomacy",
+      "meaning": "the management of relations between countries",
+      "meaning_fr": "diplomatie",
+      "example": "Diplomacy prevented another war.",
+      "phonetic": "",
+      "anki_answer": "diplomatie",
+      "tags": [
+        "relations"
+      ]
+    },
+    {
+      "key": "ee4a0943284fd7bbb14587760848692bdc918624",
+      "kind": "word",
+      "level": "C2",
+      "text": "lacuna",
+      "meaning": "a gap or missing part",
+      "meaning_fr": "lacune",
+      "example": "There is a lacuna in the argument.",
+      "phonetic": "/ləˈkjuːnə/",
+      "anki_answer": "lacune",
+      "tags": [
+        "reasoning"
+      ]
+    },
+    {
+      "key": "35b0c7079b56c4c063b2901950cbfaa33df311a6",
+      "kind": "expression",
+      "level": "C2",
+      "text": "leave someone in the lurch",
+      "meaning": "abandon someone in difficulty",
+      "meaning_fr": "laisser quelqu'un dans le pétrin",
+      "example": "He left us in the lurch at the last minute.",
+      "phonetic": "",
+      "anki_answer": "laisser pétrin",
+      "tags": [
+        "betrayal"
+      ]
+    },
+    {
+      "key": "a025d1c1e569850f6b05f74643ef9965b481f170",
+      "kind": "history",
+      "level": "C2",
+      "text": "anachronism",
+      "meaning": "something belonging to a time other than its context",
+      "meaning_fr": "anachronisme",
+      "example": "The film contained an obvious anachronism.",
+      "phonetic": "",
+      "anki_answer": "anachronisme",
+      "tags": [
+        "culture"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “teacher” mean?",
+      "options": [
+        "améliorer",
+        "atténuer",
+        "emprunter",
+        "lacune"
+      ],
+      "answer": "professeur",
+      "item_key": "ae34bcee08e0dc85d0e1373cd6e5b8d23b4b844d"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: a cup of ____",
+      "options": [
+        "bets",
+        "cup",
+        "fed",
+        "grain"
+      ],
+      "answer": "tea",
+      "item_key": "7b39eaa3148f90cae4d7a202f962b4c02ad92d29"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “horse” belong to?",
+      "options": [
+        "Cold War",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "d1dcc7bf568bdb475492ad72270a7f7765fbe97a"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “borrow” mean?",
+      "options": [
+        "améliorer",
+        "atténuer",
+        "emprunter",
+        "lacune"
+      ],
+      "answer": "emprunter",
+      "item_key": "2a9a10fe1460ca7beff24d5a18962b5f7487a08a"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: ____ on",
+      "options": [
+        "bets",
+        "cup",
+        "fed",
+        "grain"
+      ],
+      "answer": "turn",
+      "item_key": "de4f5d0a3ad80591311e1097232ef149e6cd84e9"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “map” belong to?",
+      "options": [
+        "Cold War",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Early modern",
+      "item_key": "554b7747d7f9155dc3f90acfe4feef6db5103dd9"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “improve” mean?",
+      "options": [
+        "améliorer",
+        "atténuer",
+        "emprunter",
+        "lacune"
+      ],
+      "answer": "améliorer",
+      "item_key": "8222a5fea834c37b7fd097058cb68ec961f6453f"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: be ____ up with",
+      "options": [
+        "bets",
+        "cup",
+        "fed",
+        "grain"
+      ],
+      "answer": "fed",
+      "item_key": "c4426f4161c21d1fac5f9b02c351256e14d66fe6"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “migration” belong to?",
+      "options": [
+        "Cold War",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "805b14216c9e92517697bc8453c108f325ffd5da"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “relevant” mean?",
+      "options": [
+        "améliorer",
+        "atténuer",
+        "emprunter",
+        "lacune"
+      ],
+      "answer": "pertinent",
+      "item_key": "fd0270e2d64db44cab2c25a03a8757c15ff8f064"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: take ____ with a grain of salt",
+      "options": [
+        "bets",
+        "cup",
+        "fed",
+        "grain"
+      ],
+      "answer": "something",
+      "item_key": "f410860de6f118aa2447f0d2780d699b14b6e88e"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “uprising” belong to?",
+      "options": [
+        "Cold War",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "81dcd5903d7c5d1ef5bf9746503e3eb426abfdf4"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “mitigate” mean?",
+      "options": [
+        "améliorer",
+        "atténuer",
+        "emprunter",
+        "lacune"
+      ],
+      "answer": "atténuer",
+      "item_key": "e7032623bdb06d7a92f635d65142e169d6dd1557"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: ____ your bets",
+      "options": [
+        "bets",
+        "cup",
+        "fed",
+        "grain"
+      ],
+      "answer": "hedge",
+      "item_key": "7230adbe8b6f37662f8f5cc16b47e278cda963ce"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “diplomacy” belong to?",
+      "options": [
+        "Cold War",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Cold War",
+      "item_key": "990979c33984d25bf3671aa2f127d070335b156c"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “lacuna” mean?",
+      "options": [
+        "améliorer",
+        "atténuer",
+        "emprunter",
+        "lacune"
+      ],
+      "answer": "lacune",
+      "item_key": "ee4a0943284fd7bbb14587760848692bdc918624"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: leave ____ in the lurch",
+      "options": [
+        "bets",
+        "cup",
+        "fed",
+        "grain"
+      ],
+      "answer": "someone",
+      "item_key": "35b0c7079b56c4c063b2901950cbfaa33df311a6"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “anachronism” belong to?",
+      "options": [
+        "Cold War",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "a025d1c1e569850f6b05f74643ef9965b481f170"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 0,
+    "total": 6,
+    "origins": {},
+    "source_count": 0,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-17.json"
+  }
+}

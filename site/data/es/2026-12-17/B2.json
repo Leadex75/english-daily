@@ -1,0 +1,758 @@
+{
+  "date": "2026-12-17",
+  "lang": "es",
+  "level": "B2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 1887566445,
+        "title": "Los violentos enfrentamientos que sacuden a Líbano por el intento del gobierno de desarmar a la milicia de Hezbolá",
+        "source": "BBC Mundo (texto)",
+        "source_id": "es_bbc_mundo_text",
+        "category": "news",
+        "url": "https://www.bbc.com/mundo/articles/crq5vn5qlpjvo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T04:20:45",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "C1",
+        "word_count": 1361,
+        "duration_sec": null,
+        "body_text": "Los violentos enfrentamientos que sacuden a Líbano por el intento del gobierno de desarmar a la milicia de Hezbolá - Autor, - Título del autor, Corresponsal de BBC en Medio Oriente - Informa desde, Beirut - Fecha de publicación - Tiempo de lectura: 7 min Durante más de dos semanas, Hezbolá, la milicia y partido político chiita de Líbano…",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "c798d95888f8456385c87588193c773754ee416a",
+        "summary": "En el centro del conflicto se encuentra una cuestión que ha dividido al país durante mucho tiempo: el arsenal de Hezbolá y la cuestión de quién tiene derecho a poseer armas.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: C1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Los violentos enfrentamientos que sacuden a Líbano por el intento del gobierno de desarmar a la milicia de Hezbolá — BBC Mundo (texto)",
+        "duration_formatted": "",
+        "source_url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+        "reading_time_min": 7
+      },
+      "audio": {
+        "id": 1887566466,
+        "title": "VerificaRTVE: no insultan a Sánchez ni a Ayuso en un concierto de Aitana, es un audio manipulado",
+        "source": "RNE 24 horas",
+        "source_id": "es_rne_24_horas",
+        "category": "news",
+        "url": "https://www.rtve.es/play/audios/24-horas/verificartve-no-insultan-sanchez-ni-ayuso-concierto-aitana-audio-manipulado/17361257/",
+        "published_at": "2026-12-16T19:08:28",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 80,
+        "duration_sec": 191,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_S24HOR/mp3/2/1/1797447126612.mp3?idasset=17361257&download-token=1797507560_0x17115e9da7fa3b2e5e45031783b51fc675a5d1bc",
+        "description": "En 24 horas de RNE explicamos el bulo del concierto de Aitana: manipulan un audio para que parezca que el público corea insultos contra el presidente del Gobierno en funciones, Pedro Sánchez, o la presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso. Es un bulo que circula desde 2024. Lo explica Mario Pérez Galindo, de VerificaRTVE. Más información, en la página web de VerificaRTVE. Envía tus consultas al 659 800 555 o a verificartve@rtve.es. Y recuerda, mejor verificar que reenviar. Escuchar audio",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "929f8fed57088e0ea6079013d1f01a78909126dd",
+        "summary": "En 24 horas de RNE explicamos el bulo del concierto de Aitana: manipulan un audio para que parezca que el público corea insultos contra el presidente del Gobierno en funciones, Pedro Sánchez, o la presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso. Es un bulo que circula desde 2024. Lo explica Mario Pérez Galindo, de VerificaRTVE. Más información, en la página web de VerificaRTVE. Envía tus consultas al 659 800 555 o a verificartve@rtve.es. Y recuerda, mejor verificar que reenviar. Escuchar audio",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "VerificaRTVE: no insultan a Sánchez ni a Ayuso en un concierto de Aitana, es un audio manipulado — RNE 24 horas",
+        "duration_formatted": "3:11",
+        "source_url": "https://www.rtve.es/api/programas/1871/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": null,
+      "audio": {
+        "id": 1887566485,
+        "title": "El Ojo Crítico - Camila Gutiérrez: deseo, precariedad y OnlyFans en 'Pedid y se os dará'",
+        "source": "RNE El ojo crítico",
+        "source_id": "es_rne_el_ojo_critico",
+        "category": "culture",
+        "url": "https://www.rtve.es/play/audios/el-ojo-critico/camila-gutierrez-deseo-precariedad-onlyfans-pedid-se-dara/17360994/",
+        "published_at": "2026-12-16T16:51:19",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "C1",
+        "word_count": 438,
+        "duration_sec": 2860,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_SELOJO/mp3/3/9/1797438776393.mp3?idasset=17360994&download-token=1797507593_0x7e454cb5a39b837ad9074154c15986d0929d575e",
+        "description": "¿Qué nos cuenta OnlyFans sobre el deseo, la precariedad económica y nuestra forma de relacionarnos en la era digital ? La escritora chilena afincada en Barcelona Camila Gutiérrez explora estos interrogantes en Pedid y se os dará , una novela de autoficción publicada en formato miniatura por la editorial Tránsito. La autora de Joven y alocada condensa cinco años de experiencia en esta plataforma en menos de 150 páginas. Una escritura vertiginosa que nos invita a reflexionar sobre la mirada del deseo, los vínculos virtuales, la educación religiosa y las circunstancias económicas que llevan a muchas mujeres a estas plataformas. En la actualidad literaria, conocemos las quince novelas preseleccionadas para el Premio Aena de Narrativa Hispanoamericana , dotado con un millón de euros. Entre ellas se encuentra Reliquia , de Pol Guasch , Premio El Ojo Crítico de Narrativa 2026. En el ámbito cinematográfico, el director estadounidense Gus Van Sant recibirá el Oso de Oro honorífico de la Berlinale en reconocimiento a su trayectoria, entre el cine independiente y Hollywood. Y La bola negra , de Javier Calvo y Javier Ambrossi , continúa su carrera hacia los Oscar tras ser preseleccionada en cinco categorías : película internacional, dirección de casting, fotografía, canción original y banda sonora. Nos acercamos al Teatro Real de Madrid , que acoge una de las óperas más oscuras de Verdi con una propuesta escenográfica del artista Anish Kapoor . También hablamos de la esperada adaptación televisiva del universo de Harry Potter . Con la mirada puesta en el centenario de la Generación del 27 , celebramos la reapertura de la casa natal de Luis Cernuda en Sevilla y la recuperación de cuarenta libros en braille pertenecientes al Lyceum Club Femenino . Un hallazgo que reivindica la labor de esta asociación de mujeres en favor de la emancipación femenina y el acceso universal a la cultura. Viajamos hasta Barcelona para descubrir Jujol. 400 metros , la exposición del Museu Nacional d'Ar",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "ad0f295effa926fb455a00eb7e0c0a9e1ca8ac48",
+        "summary": "¿Qué nos cuenta OnlyFans sobre el deseo, la precariedad económica y nuestra forma de relacionarnos en la era digital ? La escritora chilena afincada en Barcelona Camila Gutiérrez explora estos interrogantes en Pedid y se os dará , una novela de autoficción publicada en formato miniatura por la editorial Tránsito. La autora de Joven y alocada condensa cinco años de experiencia en esta plataforma en menos de 150 páginas. Una escritura vertiginosa que nos invita a reflexionar sobre la mirada del deseo, los vínculos virtuales, la educación religiosa y las circunstancias económicas que llevan a muchas mujeres a estas plataformas. En la actualidad literaria, conocemos las quince novelas preseleccionadas para el Premio Aena de Narrativa Hispanoamericana , dotado con un millón de euros. Entre ellas se encuentra Reliquia , de Pol Guasch , Premio El Ojo Crítico de Narrativa 2026. En el ámbito cinematográfico, el director estadounidense Gus Van Sant recibirá el Oso de Oro honorífico de la Berlinale en reconocimiento a su trayectoria, entre el cine independiente y Hollywood. Y La bola negra , de Javier Calvo y Javier Ambrossi , continúa su carrera hacia los Oscar tras ser preseleccionada en cinco categorías : película internacional, dirección de casting, fotografía, canción original y banda sonora. Nos acercamos al Teatro Real de Madrid , que acoge una de las óperas más oscuras de Verdi con una propuesta escenográfica del artista Anish Kapoor . También hablamos de la esperada adaptación televisiva del universo de Harry Potter . Con la mirada puesta en el centenario de la Generación del 27 , celebramos la reapertura de la casa natal de Luis Cernuda en Sevilla y la recuperación de cuarenta libros en braille pertenecientes al Lyceum Club Femenino . Un hallazgo que reivindica la labor de esta asociación de mujeres en favor de la emancipación femenina y el acceso universal a la cultura. Viajamos hasta Barcelona para descubrir Jujol. 400 metros , la exposición del Museu Nacional d'Ar",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: C1",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "El Ojo Crítico - Camila Gutiérrez: deseo, precariedad y OnlyFans en 'Pedid y se os dará' — RNE El ojo crítico",
+        "duration_formatted": "47:40",
+        "source_url": "https://www.rtve.es/api/programas/1957/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-17",
+    "level": "B2",
+    "word": {
+      "text": "levantamiento",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/leβantaˈmjento/",
+      "meaning": "una revuelta repentina de un grupo",
+      "meaning_fr": "soulèvement",
+      "example": "El levantamiento se extendió a otros pueblos.",
+      "anki_answer": "levantamiento",
+      "tags": [
+        "política"
+      ],
+      "key": "ffece8386edd7fb59834ef68bd95f62c3a18e5f4",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "pasar factura",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "tener consecuencias negativas",
+      "meaning_fr": "se faire sentir",
+      "example": "La guerra pasó factura a la economía.",
+      "anki_answer": "pasar factura",
+      "tags": [
+        "consecuencias"
+      ],
+      "key": "d705cdb7c1b7aab8ebd1375a511a4c30c1d8d704",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "textil",
+      "aliases": [
+        "textil",
+        "textiles"
+      ],
+      "level": "B2",
+      "meaning": "relativo a los tejidos",
+      "meaning_fr": "textile",
+      "period": "Siglo XIX",
+      "theme": "Economía",
+      "example": "La industria textil empleaba a muchas mujeres.",
+      "tags": [
+        "trabajo"
+      ],
+      "key": "55540ad6b2a0cce11672010b13e1f04858fc43b3",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "f336097c1ec6033accdb1d5a5080759ec99fa0f3",
+      "kind": "word",
+      "level": "A1",
+      "text": "rápido",
+      "meaning": "que se mueve o ocurre deprisa",
+      "meaning_fr": "rapide",
+      "example": "Dimos un paseo rápido.",
+      "phonetic": "/ˈrapido/",
+      "anki_answer": "rápido",
+      "tags": [
+        "velocidad"
+      ]
+    },
+    {
+      "key": "17d8476e1b304198e3dfc47301e71749ca39a448",
+      "kind": "expression",
+      "level": "A1",
+      "text": "nos vemos pronto",
+      "meaning": "adiós hasta dentro de poco",
+      "meaning_fr": "à bientôt",
+      "example": "Gracias por venir, nos vemos pronto.",
+      "phonetic": "",
+      "anki_answer": "nos vemos pronto",
+      "tags": [
+        "despedidas"
+      ]
+    },
+    {
+      "key": "a2cc2344bef900db755643dced347ebd9dabb123",
+      "kind": "history",
+      "level": "A1",
+      "text": "espada",
+      "meaning": "un arma con hoja larga",
+      "meaning_fr": "épée",
+      "example": "La espada colgaba en la pared.",
+      "phonetic": "",
+      "anki_answer": "épée",
+      "tags": [
+        "armas"
+      ]
+    },
+    {
+      "key": "cbbb821401de65df0d0298080c51cff928fd8a6d",
+      "kind": "word",
+      "level": "A2",
+      "text": "cocina",
+      "meaning": "la habitación donde se prepara la comida",
+      "meaning_fr": "cuisine",
+      "example": "Está cocinando en la cocina.",
+      "phonetic": "/koˈθina/",
+      "anki_answer": "cocina",
+      "tags": [
+        "hogar"
+      ]
+    },
+    {
+      "key": "36c61d5fdae35e49d6ede690f022c10d1aab40bc",
+      "kind": "expression",
+      "level": "A2",
+      "text": "por ejemplo",
+      "meaning": "se usa para introducir un caso",
+      "meaning_fr": "par exemple",
+      "example": "Trae fruta, por ejemplo manzanas.",
+      "phonetic": "",
+      "anki_answer": "por ejemplo",
+      "tags": [
+        "conectores"
+      ]
+    },
+    {
+      "key": "90fa6666c365d1fe5775f393ae53ad4efbcbec92",
+      "kind": "history",
+      "level": "A2",
+      "text": "ley",
+      "meaning": "una norma creada por un gobierno",
+      "meaning_fr": "loi",
+      "example": "La nueva ley protegía a los trabajadores.",
+      "phonetic": "",
+      "anki_answer": "loi",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "a8bbb0f2c7fd2bef8f0f851b6abbe2f7707536b5",
+      "kind": "word",
+      "level": "B1",
+      "text": "pintor",
+      "meaning": "una persona que pinta cuadros",
+      "meaning_fr": "peintre",
+      "example": "El pintor preparó el lienzo.",
+      "phonetic": "/pinˈtoɾ/",
+      "anki_answer": "pintor",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "169c51afd3ec85ccfcb54b60324a0b7a1c88d10e",
+      "kind": "expression",
+      "level": "B1",
+      "text": "echar un vistazo",
+      "meaning": "mirar algo rápidamente",
+      "meaning_fr": "jeter un œil",
+      "example": "Echa un vistazo al mapa.",
+      "phonetic": "",
+      "anki_answer": "echar un vistazo",
+      "tags": [
+        "observación"
+      ]
+    },
+    {
+      "key": "297fda6b4b680c74be63fcbbf4855685aa4e590f",
+      "kind": "history",
+      "level": "B1",
+      "text": "medieval",
+      "meaning": "relativo a la Edad Media",
+      "meaning_fr": "médiéval",
+      "example": "El museo guarda armaduras medievales.",
+      "phonetic": "",
+      "anki_answer": "médiéval",
+      "tags": [
+        "tiempo"
+      ]
+    },
+    {
+      "key": "ffece8386edd7fb59834ef68bd95f62c3a18e5f4",
+      "kind": "word",
+      "level": "B2",
+      "text": "levantamiento",
+      "meaning": "una revuelta repentina de un grupo",
+      "meaning_fr": "soulèvement",
+      "example": "El levantamiento se extendió a otros pueblos.",
+      "phonetic": "/leβantaˈmjento/",
+      "anki_answer": "levantamiento",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "d705cdb7c1b7aab8ebd1375a511a4c30c1d8d704",
+      "kind": "expression",
+      "level": "B2",
+      "text": "pasar factura",
+      "meaning": "tener consecuencias negativas",
+      "meaning_fr": "se faire sentir",
+      "example": "La guerra pasó factura a la economía.",
+      "phonetic": "",
+      "anki_answer": "pasar factura",
+      "tags": [
+        "consecuencias"
+      ]
+    },
+    {
+      "key": "55540ad6b2a0cce11672010b13e1f04858fc43b3",
+      "kind": "history",
+      "level": "B2",
+      "text": "textil",
+      "meaning": "relativo a los tejidos",
+      "meaning_fr": "textile",
+      "example": "La industria textil empleaba a muchas mujeres.",
+      "phonetic": "",
+      "anki_answer": "textile",
+      "tags": [
+        "trabajo"
+      ]
+    },
+    {
+      "key": "2cde00f85576e5aa08b318275500ad3eed616574",
+      "kind": "word",
+      "level": "C1",
+      "text": "mandato",
+      "meaning": "la autoridad para gobernar un territorio concedida por un organismo internacional",
+      "meaning_fr": "mandat",
+      "example": "La Sociedad de Naciones emitió un mandato.",
+      "phonetic": "/manˈdaðo/",
+      "anki_answer": "mandato",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "92589d7ca095ba6275c2dbaee8e3530d5e16c4c5",
+      "kind": "expression",
+      "level": "C1",
+      "text": "legitimar una reforma",
+      "meaning": "dar justificación a una reforma",
+      "meaning_fr": "légitimer une réforme",
+      "example": "El decreto legitimó la reforma.",
+      "phonetic": "",
+      "anki_answer": "legitimar una reforma",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "983a1a1aa10981199ec291dc4c93979d7318deb9",
+      "kind": "history",
+      "level": "C1",
+      "text": "historiografía",
+      "meaning": "el estudio de cómo se ha escrito la historia",
+      "meaning_fr": "historiographie",
+      "example": "La historiografía revisó el episodio.",
+      "phonetic": "",
+      "anki_answer": "historiographie",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "4026ea3cc87bdf9f19bb15647eb0a90e49e86913",
+      "kind": "word",
+      "level": "C2",
+      "text": "determinismo",
+      "meaning": "la creencia de que los hechos están fijados por causas previas",
+      "meaning_fr": "déterminisme",
+      "example": "El determinismo económico marcó su teoría.",
+      "phonetic": "/deteɾmiˈnismo/",
+      "anki_answer": "determinismo",
+      "tags": [
+        "ciencia"
+      ]
+    },
+    {
+      "key": "3465a4f3e67389b711361c669654ae5ebe9cea5e",
+      "kind": "expression",
+      "level": "C2",
+      "text": "trazar una línea de continuidad",
+      "meaning": "señalar un vínculo a lo largo del tiempo",
+      "meaning_fr": "tracer une ligne de continuité",
+      "example": "Trazaron una línea de continuidad.",
+      "phonetic": "",
+      "anki_answer": "trazar una línea de continuidad",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "c58f1cc8f22da7103b74786fd8e7808868270f14",
+      "kind": "history",
+      "level": "C2",
+      "text": "anacronismo",
+      "meaning": "algo que pertenece a una época distinta de su contexto",
+      "meaning_fr": "anachronisme",
+      "example": "El cuadro contenía un anacronismo.",
+      "phonetic": "",
+      "anki_answer": "anachronisme",
+      "tags": [
+        "cultura"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “rápido”?",
+      "options": [
+        "cuisine",
+        "déterminisme",
+        "mandat",
+        "peintre"
+      ],
+      "answer": "rapide",
+      "item_key": "f336097c1ec6033accdb1d5a5080759ec99fa0f3"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: nos vemos ____",
+      "options": [
+        "continuidad",
+        "echar",
+        "ejemplo",
+        "factura"
+      ],
+      "answer": "pronto",
+      "item_key": "17d8476e1b304198e3dfc47301e71749ca39a448"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “espada”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Edad Media",
+      "item_key": "a2cc2344bef900db755643dced347ebd9dabb123"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “cocina”?",
+      "options": [
+        "cuisine",
+        "déterminisme",
+        "mandat",
+        "peintre"
+      ],
+      "answer": "cuisine",
+      "item_key": "cbbb821401de65df0d0298080c51cff928fd8a6d"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: por ____",
+      "options": [
+        "continuidad",
+        "echar",
+        "ejemplo",
+        "factura"
+      ],
+      "answer": "ejemplo",
+      "item_key": "36c61d5fdae35e49d6ede690f022c10d1aab40bc"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “ley”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "90fa6666c365d1fe5775f393ae53ad4efbcbec92"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “pintor”?",
+      "options": [
+        "cuisine",
+        "déterminisme",
+        "mandat",
+        "peintre"
+      ],
+      "answer": "peintre",
+      "item_key": "a8bbb0f2c7fd2bef8f0f851b6abbe2f7707536b5"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: echar un ____",
+      "options": [
+        "continuidad",
+        "echar",
+        "ejemplo",
+        "factura"
+      ],
+      "answer": "vistazo",
+      "item_key": "169c51afd3ec85ccfcb54b60324a0b7a1c88d10e"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “medieval”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Edad Media",
+      "item_key": "297fda6b4b680c74be63fcbbf4855685aa4e590f"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “levantamiento”?",
+      "options": [
+        "cuisine",
+        "déterminisme",
+        "mandat",
+        "peintre"
+      ],
+      "answer": "soulèvement",
+      "item_key": "ffece8386edd7fb59834ef68bd95f62c3a18e5f4"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: pasar ____",
+      "options": [
+        "continuidad",
+        "echar",
+        "ejemplo",
+        "factura"
+      ],
+      "answer": "factura",
+      "item_key": "d705cdb7c1b7aab8ebd1375a511a4c30c1d8d704"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “textil”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "55540ad6b2a0cce11672010b13e1f04858fc43b3"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “mandato”?",
+      "options": [
+        "cuisine",
+        "déterminisme",
+        "mandat",
+        "peintre"
+      ],
+      "answer": "mandat",
+      "item_key": "2cde00f85576e5aa08b318275500ad3eed616574"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ una reforma",
+      "options": [
+        "continuidad",
+        "echar",
+        "ejemplo",
+        "factura"
+      ],
+      "answer": "legitimar",
+      "item_key": "92589d7ca095ba6275c2dbaee8e3530d5e16c4c5"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “historiografía”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Contemporáneo",
+      "item_key": "983a1a1aa10981199ec291dc4c93979d7318deb9"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “determinismo”?",
+      "options": [
+        "cuisine",
+        "déterminisme",
+        "mandat",
+        "peintre"
+      ],
+      "answer": "déterminisme",
+      "item_key": "4026ea3cc87bdf9f19bb15647eb0a90e49e86913"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: trazar una línea de ____",
+      "options": [
+        "continuidad",
+        "echar",
+        "ejemplo",
+        "factura"
+      ],
+      "answer": "continuidad",
+      "item_key": "3465a4f3e67389b711361c669654ae5ebe9cea5e"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “anacronismo”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "c58f1cc8f22da7103b74786fd8e7808868270f14"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 3,
+    "total": 6,
+    "origins": {
+      "adjacent": 2,
+      "fresh": 1
+    },
+    "source_count": 3,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-17.json"
+  }
+}
