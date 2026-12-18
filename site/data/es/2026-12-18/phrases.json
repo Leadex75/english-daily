@@ -1,0 +1,349 @@
+{
+  "A1": {
+    "date": "2026-12-18",
+    "level": "A1",
+    "word": {
+      "text": "escuela",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/esˈkwela/",
+      "meaning": "un lugar donde los niños aprenden",
+      "meaning_fr": "école",
+      "example": "La escuela abre a las ocho.",
+      "anki_answer": "escuela",
+      "tags": [
+        "educación"
+      ],
+      "key": "059ffeb30b05764c590c8b75da4b1f042ad3b32d",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "todos los días",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "cada día",
+      "meaning_fr": "tous les jours",
+      "example": "Camino al trabajo todos los días.",
+      "anki_answer": "todos los días",
+      "tags": [
+        "tiempo"
+      ],
+      "key": "cf95736e835f06c13662ce970c987f191513c4e1",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "nombre",
+      "aliases": [
+        "nombre",
+        "nombres"
+      ],
+      "level": "A1",
+      "meaning": "la palabra que identifica a alguien o algo",
+      "meaning_fr": "nom",
+      "period": "General",
+      "theme": "Sociedad",
+      "example": "La ciudad cambió de nombre.",
+      "tags": [
+        "lenguaje"
+      ],
+      "key": "db7612ad0b7461713e002a6fb16c57adc38057c8",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-18",
+    "level": "A2",
+    "word": {
+      "text": "viaje",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈbjaχe/",
+      "meaning": "el acto de viajar a otro lugar",
+      "meaning_fr": "voyage",
+      "example": "El viaje duró tres horas.",
+      "anki_answer": "viaje",
+      "tags": [
+        "viajes"
+      ],
+      "key": "46795912b3ee42f36cf5fd776870b1026852abcd",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "ser bueno en",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "hacer algo bien",
+      "meaning_fr": "être doué pour",
+      "example": "Es buena en matemáticas.",
+      "anki_answer": "ser bueno en",
+      "tags": [
+        "habilidades"
+      ],
+      "key": "8579b49f6a2b83086690754cb470ffa640011b03",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "alcalde",
+      "aliases": [
+        "alcalde",
+        "alcaldes"
+      ],
+      "level": "A2",
+      "meaning": "la autoridad principal de un municipio",
+      "meaning_fr": "maire",
+      "period": "Edad Media",
+      "theme": "Política",
+      "example": "El alcalde abrió el mercado.",
+      "tags": [
+        "política"
+      ],
+      "key": "4204ed4ec3e181f73f9b5beb0f55b52294ee822f",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-18",
+    "level": "B1",
+    "word": {
+      "text": "biblioteca",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/biblioˈteka/",
+      "meaning": "un lugar con libros para leer o consultar",
+      "meaning_fr": "bibliothèque",
+      "example": "La biblioteca abre por la mañana.",
+      "anki_answer": "biblioteca",
+      "tags": [
+        "cultura"
+      ],
+      "key": "c0b4299a2b4fe2c7a90c562e3e5cedbea159d750",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "tomar una decisión",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "decidir algo",
+      "meaning_fr": "prendre une décision",
+      "example": "Tomaron una decisión difícil.",
+      "anki_answer": "tomar una decisión",
+      "tags": [
+        "decisiones"
+      ],
+      "key": "b085a51e06cadbf09c1bcfa8e5a7d7c84199374f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "imperio",
+      "aliases": [
+        "imperio",
+        "imperios"
+      ],
+      "level": "B1",
+      "meaning": "un conjunto de territorios gobernados por un emperador",
+      "meaning_fr": "empire",
+      "period": "Antigüedad",
+      "theme": "Imperio",
+      "example": "El imperio abarcaba tres continentes.",
+      "tags": [
+        "imperio"
+      ],
+      "key": "ba1ce24c541acf65490cc81c4f5f4d22fe2506ef",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-18",
+    "level": "B2",
+    "word": {
+      "text": "fábrica",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈfaβɾika/",
+      "meaning": "un edificio donde se fabrican productos",
+      "meaning_fr": "usine",
+      "example": "La fábrica empleaba a cientos de personas.",
+      "anki_answer": "fábrica",
+      "tags": [
+        "trabajo"
+      ],
+      "key": "3f5f6dc2292a8f5d84b05fd4b7d7fd423f910961",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "hacer balance",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "resumir resultados",
+      "meaning_fr": "faire le bilan",
+      "example": "Hicieron balance del año.",
+      "anki_answer": "hacer balance",
+      "tags": [
+        "evaluación"
+      ],
+      "key": "20b5be911e696631802f36dab5e10d70676d230b",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "economía",
+      "aliases": [
+        "economía",
+        "economias"
+      ],
+      "level": "B2",
+      "meaning": "la producción y distribución de bienes",
+      "meaning_fr": "économie",
+      "period": "General",
+      "theme": "Economía",
+      "example": "La economía dependía del comercio.",
+      "tags": [
+        "economía"
+      ],
+      "key": "a2342d8ab63d9b1602b891a44c1d43afb22bcf01",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-18",
+    "level": "C1",
+    "word": {
+      "text": "igualitario",
+      "level": "C1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/iɣwaliˈtaɾjo/",
+      "meaning": "que defiende la igualdad de derechos",
+      "meaning_fr": "égalitaire",
+      "example": "El movimiento igualitario creció tras 1830.",
+      "anki_answer": "igualitario",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "6e8ed0c613cbec10a2d7e0586d2b91dbafda626d",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "promover la reconciliación",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "favorecer la paz entre grupos",
+      "meaning_fr": "promouvoir la réconciliation",
+      "example": "Promovieron la reconciliación nacional.",
+      "anki_answer": "promover la reconciliación",
+      "tags": [
+        "paz"
+      ],
+      "key": "1b08efd391a07537b2e753ae60e0c3d245701cb7",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "neutralidad",
+      "aliases": [
+        "neutralidad"
+      ],
+      "level": "C1",
+      "meaning": "la postura de no participar en un conflicto",
+      "meaning_fr": "neutralité",
+      "period": "Primera Guerra Mundial",
+      "theme": "Política",
+      "example": "El país declaró su neutralidad.",
+      "tags": [
+        "política"
+      ],
+      "key": "b911cf63aae2f13567e347527f1a39e963261bd0",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-18",
+    "level": "C2",
+    "word": {
+      "text": "legitimismo",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/leχitiˈmismo/",
+      "meaning": "el apoyo al derecho tradicional de una dinastía a gobernar",
+      "meaning_fr": "légitimisme",
+      "example": "El legitimismo se opuso al nuevo régimen.",
+      "anki_answer": "legitimismo",
+      "tags": [
+        "política"
+      ],
+      "key": "13e2c6c2336da50336e5e63a1da21be3b9caaa21",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "recalibrar la cronología",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "ajustar la secuencia temporal",
+      "meaning_fr": "recalibrer la chronologie",
+      "example": "Recalibraron la cronología de la batalla.",
+      "anki_answer": "recalibrar la cronología",
+      "tags": [
+        "historia"
+      ],
+      "key": "a95168142f679f7898f0e807e770f52d9fbabd9f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "historiometría",
+      "aliases": [
+        "historiometría",
+        "historiometria"
+      ],
+      "level": "C2",
+      "meaning": "el uso de métodos cuantitativos para estudiar la historia",
+      "meaning_fr": "historiométrie",
+      "period": "Contemporáneo",
+      "theme": "Ciencia",
+      "example": "La historiometría contabilizó decretos.",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "0afcb2dd84ac8ffbb4392164bd023e3660f30d7b",
+      "kind": "history"
+    }
+  }
+}

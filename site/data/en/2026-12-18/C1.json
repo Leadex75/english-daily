@@ -1,0 +1,771 @@
+{
+  "date": "2026-12-18",
+  "lang": "en",
+  "level": "C1",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 36,
+        "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
+        "source": "The Guardian - World news",
+        "source_id": "guardian_world",
+        "category": "news",
+        "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
+        "published_at": "2026-12-17T16:38:44",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 359,
+        "duration_sec": null,
+        "body_text": "Mark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite company. The opposition leader called the penalty a “slap on the wrist”.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "73efe01485c00afd3bc75d0bdf8ff3dc48fee6fa",
+        "summary": "Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decision Mark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite company. The opposition leader called the penalty a “slap on the wrist”. On Wednesday, the conflict of interest and ethics commissioner, Konrad von Finckenstein, said his office had levied the penalty against the prime minister over a decades-long relationship with the chief executive of Telesat, Dan Goldberg.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO — The Guardian - World news",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/world/rss",
+        "reading_time_min": 2
+      },
+      "audio": {
+        "id": 6,
+        "title": "Lutnick Shifts Blame For Chip Smuggling, Epstein Veto Override, Mangione Sentencing",
+        "source": "NPR Up First",
+        "source_id": "npr_up_first",
+        "category": "news",
+        "url": "https://www.npr.org/2026/12/18/nx-s1-6084783/lutnick-shifts-blame-for-chip-smuggling-epstein-veto-override-mangione-sentencing",
+        "published_at": "2026-12-18T10:51:23",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 86,
+        "duration_sec": 754,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/538196bf-2ced-461b-848f-33294c58f1ab/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_36fd5fae686352c09f191fb6e2701883_14340209.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=538196bf-2ced-461b-848f-33294c58f1ab&feed=HMwRVgVt&t=podcast&e=nx-s1-6084783&p=510318&d=754&size=12076138&hash_redirect=1&x-total-bytes=14340209&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_351__340754f384d9dba495ffdc91dfc1cdbb36b24d61",
+        "description": "Commerce Secretary Howard Lutnick blames other Trump administration officials for delays in cracking down on AI chip smuggling to China, as lawmakers expand their investigation into the Nvidia scandal. Congress overrides President Trump’s veto of a bipartisan bill aimed at releasing more Jeffrey Epstein files and giving survivors the ability to sue the Justice Department if it unlawfully withholds records. Luigi Mangione faces sentencing in federal court for killing UnitedHealthcare CEO Brian Thompson, with prosecutors seeking life in prison and his defense team asking for 25 years.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "6b7198f646ad35ba7c35ac6090e2deb37ee312bf",
+        "summary": "Commerce Secretary Howard Lutnick blames other Trump administration officials for delays in cracking down on AI chip smuggling to China, as lawmakers expand their investigation into the Nvidia scandal. Congress overrides President Trump’s veto of a bipartisan bill aimed at releasing more Jeffrey Epstein files and giving survivors the ability to sue the Justice Department if it unlawfully withholds records. Luigi Mangione faces sentencing in federal court for killing UnitedHealthcare CEO Brian Thompson, with prosecutors seeking life in prison and his defense team asking for 25 years.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Lutnick Shifts Blame For Chip Smuggling, Epstein Veto Override, Mangione Sentencing — NPR Up First",
+        "duration_formatted": "12:34",
+        "source_url": "https://feeds.npr.org/510318/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": {
+        "id": 49,
+        "title": "Woman experienced ‘hibernation-like’ state in winter for more than 30 years",
+        "source": "The Guardian - Science",
+        "source_id": "guardian_science",
+        "category": "culture",
+        "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+        "published_at": "2026-12-18T06:00:04",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 213,
+        "duration_sec": null,
+        "body_text": "In winter many animals go into hibernation, a state of reduced metabolic activity with markedly low body temperature. This adaptation helps them survive the cold weather and reduced food supply. As a rule primates, including humans, do not hibernate. This is why a recent finding by the Amsterdam University Medical Centre was so remarkable.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "3143f07fe4e5bb56a40445b8aa888ff7c863f12d",
+        "summary": "Scientists investigate patient who became torpid every winter and displayed traits found in hibernating animals In winter many animals go into hibernation, a state of reduced metabolic activity with markedly low body temperature. This adaptation helps them survive the cold weather and reduced food supply. As a rule primates, including humans, do not hibernate. This is why a recent finding by the Amsterdam University Medical Centre was so remarkable. Chun-Xia Yi, an associate professor, reported a case in which a patient became torpid every winter throughout her adult life, which Yi termed a “hibernation-like syndrome”.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Woman experienced ‘hibernation-like’ state in winter for more than 30 years — The Guardian - Science",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/science/rss",
+        "reading_time_min": 2
+      },
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-18",
+    "level": "C1",
+    "word": {
+      "text": "inevitable",
+      "level": "C1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ɪnˈevɪtəbl/",
+      "meaning": "certain to happen",
+      "meaning_fr": "inévitable",
+      "example": "Some mistakes are inevitable.",
+      "anki_answer": "inévitable",
+      "tags": [
+        "certainty"
+      ],
+      "key": "20d43eff7db9a5430c4248683909836068a55ff2",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ɪnˈɛvɪtəbəl/",
+        "definitions": [
+          "Something that is predictable, necessary, or cannot be avoided.",
+          "Impossible to avoid or prevent.",
+          "Predictable, or always happening."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/inevitable-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt17\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/impossible#English\" title=\"impossible\">Impossible</a></span> to <a rel=\"mw:WikiLink\" href=\"/wiki/avoid\" title=\"avoid\">avoid</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/prevent\" title=\"prevent\">prevent</a>.",
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt21\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/predictable#English\" title=\"predictable\">Predictable</a></span> or <a rel=\"mw:WikiLink\" href=\"/wiki/always\" title=\"always\">always</a> <a rel=\"mw:WikiLink\" href=\"/wiki/happening\" title=\"happening\">happening</a>.",
+          "Something that is <a rel=\"mw:WikiLink\" href=\"/wiki/predictable\" title=\"predictable\">predictable</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/necessary\" title=\"necessary\">necessary</a>, or cannot be avoided.",
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt163\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/inevitable#English\" class=\"mw-selflink-fragment\">inevitable</a></span>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "jump on the bandwagon",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "join a popular trend",
+      "meaning_fr": "sauter sur la bandwagon, suivre la mode",
+      "example": "Many firms jumped on the bandwagon.",
+      "anki_answer": "suivre mode",
+      "tags": [
+        "trends"
+      ],
+      "key": "112597fab7c0ad7c31414cc64af827a3621fdfed",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/profit\" title=\"profit\">profit</a> from a <a rel=\"mw:WikiLink\" href=\"/wiki/craze\" title=\"craze\">craze</a>; to join a <a rel=\"mw:WikiLink\" href=\"/wiki/trend\" title=\"trend\">trend</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "secularization",
+      "aliases": [
+        "secularization",
+        "secularisation"
+      ],
+      "level": "C1",
+      "meaning": "the process of reducing religious influence in public life",
+      "meaning_fr": "laïcisation",
+      "period": "19th century",
+      "theme": "Religion",
+      "example": "Secularization changed schools.",
+      "tags": [
+        "religion"
+      ],
+      "key": "123bdc7735ba60f1840d9d2fa3055a7c314183dc",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "cd8e4ef76d4b68bc592c9a8527068d8929e2f65a",
+      "kind": "word",
+      "level": "A1",
+      "text": "happy",
+      "meaning": "feeling good and pleased",
+      "meaning_fr": "heureux",
+      "example": "I am happy to see you.",
+      "phonetic": "/ˈhæpi/",
+      "anki_answer": "heureux",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "key": "e09585e6eea0632fc31e310f09ddfe83cd940c31",
+      "kind": "expression",
+      "level": "A1",
+      "text": "read a book",
+      "meaning": "look at and understand a book",
+      "meaning_fr": "lire un livre",
+      "example": "I read a book before sleep.",
+      "phonetic": "",
+      "anki_answer": "lire livre",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "0d972cc4d81fea341ea058b4590a76ea36dd15b1",
+      "kind": "history",
+      "level": "A1",
+      "text": "story",
+      "meaning": "an account of past events",
+      "meaning_fr": "histoire, récit",
+      "example": "She told us a story about the past.",
+      "phonetic": "",
+      "anki_answer": "histoire, récit",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "key": "4dc9d3512ebaa08d7e4d16e13611ecb91259b756",
+      "kind": "word",
+      "level": "A2",
+      "text": "weather",
+      "meaning": "the conditions outside such as rain or sun",
+      "meaning_fr": "temps, météo",
+      "example": "The weather is nice today.",
+      "phonetic": "/ˈweðər/",
+      "anki_answer": "météo",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "key": "4fd9232d86b1de9fe42a39f907b5c09723e82bc9",
+      "kind": "expression",
+      "level": "A2",
+      "text": "go for a walk",
+      "meaning": "walk for pleasure",
+      "meaning_fr": "aller se promener",
+      "example": "Let's go for a walk in the park.",
+      "phonetic": "",
+      "anki_answer": "promener",
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "key": "b06b660f24007d3c4fa00d6e881fdcf4fc4c8ee1",
+      "kind": "history",
+      "level": "A2",
+      "text": "captain",
+      "meaning": "an officer who leads a group",
+      "meaning_fr": "capitaine",
+      "example": "The captain commanded the ship.",
+      "phonetic": "",
+      "anki_answer": "capitaine",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "20e8cb1cf79d40d94932d1ea6e96a18921137075",
+      "kind": "word",
+      "level": "B1",
+      "text": "ancient",
+      "meaning": "from a very long time ago",
+      "meaning_fr": "ancien",
+      "example": "The museum has ancient coins.",
+      "phonetic": "/ˈeɪnʃənt/",
+      "anki_answer": "ancien",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "key": "c017bc0c70d441018ed44700e9ccf44d91a0bcce",
+      "kind": "expression",
+      "level": "B1",
+      "text": "make sure",
+      "meaning": "check that something is true",
+      "meaning_fr": "s'assurer que",
+      "example": "Make sure the door is locked.",
+      "phonetic": "",
+      "anki_answer": "s'assurer",
+      "tags": [
+        "checking"
+      ]
+    },
+    {
+      "key": "297fda6b4b680c74be63fcbbf4855685aa4e590f",
+      "kind": "history",
+      "level": "B1",
+      "text": "medieval",
+      "meaning": "relating to the Middle Ages",
+      "meaning_fr": "médiéval",
+      "example": "The museum has medieval armour.",
+      "phonetic": "",
+      "anki_answer": "médiéval",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "0bebacf71f31eece1843faf68096298b142ca717",
+      "kind": "word",
+      "level": "B2",
+      "text": "maintain",
+      "meaning": "keep something in good condition",
+      "meaning_fr": "entretenir, maintenir",
+      "example": "They maintain the old bridge.",
+      "phonetic": "/meɪnˈteɪn/",
+      "anki_answer": "entretenir",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "272afaaf0249aa1275073f8cae647d4653be0949",
+      "kind": "expression",
+      "level": "B2",
+      "text": "go the extra mile",
+      "meaning": "make more effort than expected",
+      "meaning_fr": "aller plus loin que prévu",
+      "example": "She always goes the extra mile for clients.",
+      "phonetic": "",
+      "anki_answer": "effort supplémentaire",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "00cf0339fcb37038453f314f05ee8e72dbe3908b",
+      "kind": "history",
+      "level": "B2",
+      "text": "constitution",
+      "meaning": "the main set of laws and principles of a state",
+      "meaning_fr": "constitution",
+      "example": "The constitution protects citizens' rights.",
+      "phonetic": "",
+      "anki_answer": "constitution",
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "key": "20d43eff7db9a5430c4248683909836068a55ff2",
+      "kind": "word",
+      "level": "C1",
+      "text": "inevitable",
+      "meaning": "certain to happen",
+      "meaning_fr": "inévitable",
+      "example": "Some mistakes are inevitable.",
+      "phonetic": "/ɪnˈevɪtəbl/",
+      "anki_answer": "inévitable",
+      "tags": [
+        "certainty"
+      ]
+    },
+    {
+      "key": "112597fab7c0ad7c31414cc64af827a3621fdfed",
+      "kind": "expression",
+      "level": "C1",
+      "text": "jump on the bandwagon",
+      "meaning": "join a popular trend",
+      "meaning_fr": "sauter sur la bandwagon, suivre la mode",
+      "example": "Many firms jumped on the bandwagon.",
+      "phonetic": "",
+      "anki_answer": "suivre mode",
+      "tags": [
+        "trends"
+      ]
+    },
+    {
+      "key": "123bdc7735ba60f1840d9d2fa3055a7c314183dc",
+      "kind": "history",
+      "level": "C1",
+      "text": "secularization",
+      "meaning": "the process of reducing religious influence in public life",
+      "meaning_fr": "laïcisation",
+      "example": "Secularization changed schools.",
+      "phonetic": "",
+      "anki_answer": "laïcisation",
+      "tags": [
+        "religion"
+      ]
+    },
+    {
+      "key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a",
+      "kind": "word",
+      "level": "C2",
+      "text": "proscribe",
+      "meaning": "forbid something officially",
+      "meaning_fr": "proscrire",
+      "example": "The law proscribes public smoking.",
+      "phonetic": "/proʊˈskraɪb/",
+      "anki_answer": "proscrire",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "key": "b127e1cb6bf90af612377b59b053d1c4ba865dd6",
+      "kind": "expression",
+      "level": "C2",
+      "text": "set great store by",
+      "meaning": "consider something very important",
+      "meaning_fr": "attacher une grande importance à",
+      "example": "She sets great store by punctuality.",
+      "phonetic": "",
+      "anki_answer": "grande importance",
+      "tags": [
+        "values"
+      ]
+    },
+    {
+      "key": "1d3cb88cf608523076fe33e31ec3d8d0ca3abc26",
+      "kind": "history",
+      "level": "C2",
+      "text": "historiography",
+      "meaning": "the study of how history is written and interpreted",
+      "meaning_fr": "historiographie",
+      "example": "Historiography re-examined old sources.",
+      "phonetic": "",
+      "anki_answer": "historiographie",
+      "tags": [
+        "academic"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “happy” mean?",
+      "options": [
+        "ancien",
+        "entretenir, maintenir",
+        "heureux",
+        "inévitable"
+      ],
+      "answer": "heureux",
+      "item_key": "cd8e4ef76d4b68bc592c9a8527068d8929e2f65a"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ a book",
+      "options": [
+        "bandwagon",
+        "book",
+        "extra",
+        "great"
+      ],
+      "answer": "read",
+      "item_key": "e09585e6eea0632fc31e310f09ddfe83cd940c31"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “story” belong to?",
+      "options": [
+        "18th century",
+        "19th century",
+        "Contemporary",
+        "Early modern"
+      ],
+      "answer": "General",
+      "item_key": "0d972cc4d81fea341ea058b4590a76ea36dd15b1"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “weather” mean?",
+      "options": [
+        "ancien",
+        "entretenir, maintenir",
+        "heureux",
+        "inévitable"
+      ],
+      "answer": "temps, météo",
+      "item_key": "4dc9d3512ebaa08d7e4d16e13611ecb91259b756"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: go for a ____",
+      "options": [
+        "bandwagon",
+        "book",
+        "extra",
+        "great"
+      ],
+      "answer": "walk",
+      "item_key": "4fd9232d86b1de9fe42a39f907b5c09723e82bc9"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “captain” belong to?",
+      "options": [
+        "18th century",
+        "19th century",
+        "Contemporary",
+        "Early modern"
+      ],
+      "answer": "Early modern",
+      "item_key": "b06b660f24007d3c4fa00d6e881fdcf4fc4c8ee1"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “ancient” mean?",
+      "options": [
+        "ancien",
+        "entretenir, maintenir",
+        "heureux",
+        "inévitable"
+      ],
+      "answer": "ancien",
+      "item_key": "20e8cb1cf79d40d94932d1ea6e96a18921137075"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: make ____",
+      "options": [
+        "bandwagon",
+        "book",
+        "extra",
+        "great"
+      ],
+      "answer": "sure",
+      "item_key": "c017bc0c70d441018ed44700e9ccf44d91a0bcce"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “medieval” belong to?",
+      "options": [
+        "18th century",
+        "19th century",
+        "Contemporary",
+        "Early modern"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "297fda6b4b680c74be63fcbbf4855685aa4e590f"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “maintain” mean?",
+      "options": [
+        "ancien",
+        "entretenir, maintenir",
+        "heureux",
+        "inévitable"
+      ],
+      "answer": "entretenir, maintenir",
+      "item_key": "0bebacf71f31eece1843faf68096298b142ca717"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: go the ____ mile",
+      "options": [
+        "bandwagon",
+        "book",
+        "extra",
+        "great"
+      ],
+      "answer": "extra",
+      "item_key": "272afaaf0249aa1275073f8cae647d4653be0949"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “constitution” belong to?",
+      "options": [
+        "18th century",
+        "19th century",
+        "Contemporary",
+        "Early modern"
+      ],
+      "answer": "18th century",
+      "item_key": "00cf0339fcb37038453f314f05ee8e72dbe3908b"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “inevitable” mean?",
+      "options": [
+        "ancien",
+        "entretenir, maintenir",
+        "heureux",
+        "inévitable"
+      ],
+      "answer": "inévitable",
+      "item_key": "20d43eff7db9a5430c4248683909836068a55ff2"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: jump on the ____",
+      "options": [
+        "bandwagon",
+        "book",
+        "extra",
+        "great"
+      ],
+      "answer": "bandwagon",
+      "item_key": "112597fab7c0ad7c31414cc64af827a3621fdfed"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “secularization” belong to?",
+      "options": [
+        "18th century",
+        "19th century",
+        "Contemporary",
+        "Early modern"
+      ],
+      "answer": "19th century",
+      "item_key": "123bdc7735ba60f1840d9d2fa3055a7c314183dc"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “proscribe” mean?",
+      "options": [
+        "ancien",
+        "entretenir, maintenir",
+        "heureux",
+        "inévitable"
+      ],
+      "answer": "proscrire",
+      "item_key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: set great ____ by",
+      "options": [
+        "bandwagon",
+        "book",
+        "extra",
+        "great"
+      ],
+      "answer": "store",
+      "item_key": "b127e1cb6bf90af612377b59b053d1c4ba865dd6"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “historiography” belong to?",
+      "options": [
+        "18th century",
+        "19th century",
+        "Contemporary",
+        "Early modern"
+      ],
+      "answer": "Contemporary",
+      "item_key": "1d3cb88cf608523076fe33e31ec3d8d0ca3abc26"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 3,
+    "total": 6,
+    "origins": {
+      "fresh": 3
+    },
+    "source_count": 3,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-18.json"
+  }
+}

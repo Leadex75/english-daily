@@ -1,0 +1,711 @@
+{
+  "date": "2026-12-18",
+  "lang": "en",
+  "level": "A1",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 1014723903,
+        "title": "Project Gutenberg #3026",
+        "source": "Project Gutenberg",
+        "source_id": "gutenberg_text",
+        "category": "culture",
+        "url": "https://www.gutenberg.org/ebooks/3026",
+        "published_at": "2026-12-18T10:58:06",
+        "level": "A1",
+        "slot_level": "A1",
+        "source_level": "A2",
+        "word_count": 905,
+        "duration_sec": null,
+        "body_text": "for yourself. But, Warren, please remember how it is: He's come to help you ditch the meadow. He has a plan. You mustn't laugh at him. He may not speak of it, and then he may. I'll sit and see if that small sailing cloud Will hit or miss the moon.\" It hit the moon. Then there were three there, making a dim row, The moon, the little silver cloud, and she. Warren returned--too soon, it seemed to her, Slipped to her side, caught up her hand and waited. \"Warren,\" she questioned. \"Dead,\" was all he answered. The Mountain THE mountain held the town as in a shadow I saw so much before I slept there once: I noticed that I missed stars in the west, Where its black body cut into the sky. Near me it seemed: I felt it like a wall Behind which I was sheltered from a wind. And yet between the town and it I found, When I walked forth at dawn to see new things, Were fields, a river, and beyond, more fields. The river at the time was fallen away, And made a widespread brawl on cobble-stones; But the signs showed what it had done in spring; Good grass-land gullied out, and in the grass Ridges of sand, and driftwood stripped of bark. I crossed the river and swung round the mountain. And there I met a man who moved so slow With white-faced oxen in a heavy cart, It seemed no hand to stop him altogether. \"What town is this?\" I asked. \"This? Lunenburg.\" Then I was wrong: the town of my sojourn, Beyond the bridge, was not that of the mountain, But only felt at night its shadowy presence. \"Where is your village? Very far from here?\" \"There is no village--only scattered farms. We were but sixty voters last election. We can't in nature grow to many more: That thing takes all the room!\" He moved his goad. The mountain stood there to be pointed at. Pasture ran up the side a little way, And then there was a wall of trees with trunks: After that only tops of trees, and cliffs Imperfectly concealed among the leaves. A dry ravine emerged from under boughs Into the pasture. \"That looks like a path. Is that the way to reach the top from here?-- Not for this morning, but some other time: I must be getting back to breakfast now.\" \"I don't advise your trying from this side. There is no proper path, but those that have Been up, I understand, have climbed from Ladd's. That's five miles back. You can't mistake the place: They logged it there last winter some way up. I'd take you, but I'm bound the other way.\" \"You've never climbed it?\" \"I've been on the sides Deer-hunting and trout-fishing. There's a brook That starts up on it somewhere--I've heard say Right on the top, tip-top--a curious thing. But what would interest you about the brook, It's always cold in summer, warm in winter. One of the great sights going is to see It steam in winter like an ox's breath, Until the bushes all along its banks Are inch-deep with the frosty spines and bristles-- You know the kind. Then let the sun shine on it!\" \"There ought to be a view around the world From such a mountain--if it isn't wooded Clear to the top.\" I saw through leafy screens Great granite terraces in sun and shadow, Shelves one could rest a knee on getting up-- With depths behind him sheer a hundred feet; Or turn and sit on and look out and down, With little ferns in crevices at his elbow. \"As to that I can't say. But there's the spring, Right on the summit, almost like a fountain. That ought to be worth seeing.\" \"If it's there. You never saw it?\" \"I guess there's no doubt About its being there. I never saw it. It may not be right on the very top: It wouldn't have to be a long way down To have some head of water from above, And a good distance down might not be noticed By anyone who'd come a long way up. One time I asked a fellow climbing it To look and tell me later how it was.\" \"What did he say?\" \"He said there was a lake Somewhere in Ireland on a mountain top.\" \"But a lake's different. What about the spring?\" \"He never got up high enough to see. That's why I don't advise your trying this side. He tried this side. I've always meant to go And look myself, but you know how it is: It doesn't seem so much to climb a mountain You've worked around the foot of all your life. What would I do? Go in my overalls, With a big stick, the same as when the cows Haven't come down to the bars at milking time? Or with a shotgun for a stray black bear? 'Twouldn't seem real to climb for climbing it.\" \"I shouldn't climb it if I didn't want to-- Not for the sake of climbing. What's its name?\" \"We call it Hor: I don't know if that's right.\" \"Can one walk around it? Would it be too far?\" \"You can drive round and keep in Lunenburg, But it's as much as ever you can do, The boundary lines keep",
+        "audio_url": null,
+        "description": null,
+        "license": "public_domain",
+        "attribution": "Project Gutenberg",
+        "truncated": false,
+        "guid_hash": "3137155d725adbbd53e6a02b641dd725489eddd3",
+        "summary": "for yourself. But, Warren, please remember how it is: He's come to help you ditch the meadow. He has a plan. You mustn't laugh at him. He may not speak of it, and then he may. I'll sit and see if that small sailing cloud Will hit or miss the moon.\" It hit the moon. Then there were three there, making a dim row, The moon, the little silver cloud, and she. Warren returned--too soon, it seemed to her",
+        "origin": "adjacent",
+        "badges": [
+          "Reserve · Project Gutenberg",
+          "Closest level: A2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Project Gutenberg #3026 — Project Gutenberg",
+        "duration_formatted": "",
+        "source_url": "https://www.gutenberg.org/cache/epub/",
+        "reading_time_min": 5
+      },
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-18",
+    "level": "A1",
+    "word": {
+      "text": "happy",
+      "level": "A1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈhæpi/",
+      "meaning": "feeling good and pleased",
+      "meaning_fr": "heureux",
+      "example": "I am happy to see you.",
+      "anki_answer": "heureux",
+      "tags": [
+        "feelings"
+      ],
+      "key": "cd8e4ef76d4b68bc592c9a8527068d8929e2f65a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈhæpiː/",
+        "definitions": [
+          "A happy event, thing, person, etc.",
+          "Preceded by the: happy people as a group.",
+          "Often followed by up: to become happy; to brighten up, to cheer up.",
+          "Often followed by up: to make happy; to brighten, to cheer, to enliven."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/happy-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Having a <a rel=\"mw:WikiLink\" href=\"/wiki/feeling\" title=\"feeling\">feeling</a> <a rel=\"mw:WikiLink\" href=\"/wiki/arise\" title=\"arise\">arising</a> from a <a rel=\"mw:WikiLink\" href=\"/wiki/consciousness\" title=\"consciousness\">consciousness</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/well-being\" title=\"well-being\">well-being</a> or of <a rel=\"mw:WikiLink\" href=\"/wiki/enjoyment\" title=\"enjoyment\">enjoyment</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/enjoy\" title=\"enjoy\">enjoying</a> <a rel=\"mw:WikiLink\" href=\"/wiki/good\" title=\"good\">good</a> of any kind, such as <a rel=\"mw:WikiLink\" href=\"/wiki/comfort\" title=\"comfort\">comfort</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/peace\" title=\"peace\">peace</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/tranquillity\" title=\"tranquillity\">tranquillity</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/blissful\" title=\"blissful\">blissful</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/contented\" title=\"contented\">contented</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/joyous\" title=\"joyous\">joyous</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt43\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/experience#Verb\" title=\"experience\">Experiencing</a> the effect of <a rel=\"mw:WikiLink\" href=\"/wiki/favourable\" title=\"favourable\">favourable</a> <a rel=\"mw:WikiLink\" href=\"/wiki/fortune\" title=\"fortune\">fortune</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/favor#Verb\" title=\"favor\">favored</a> by fortune or <a rel=\"mw:WikiLink\" href=\"/wiki/luck\" title=\"luck\">luck</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/fortunate\" title=\"fortunate\">fortunate</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/lucky\" title=\"lucky\">lucky</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt48\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/elect\" title=\"elect\">Elect</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/saved\" title=\"saved\">saved</a> after <a rel=\"mw:WikiLink\" href=\"/wiki/death\" title=\"death\">death</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/blessed\" title=\"blessed\">blessed</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/content#Adjective\" title=\"content\">Content</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/willing\" title=\"willing\">willing</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/satisfied\" title=\"satisfied\">satisfied</a> (with or to do something); having no <a rel=\"mw:WikiLink\" href=\"/wiki/objection\" title=\"objection\">objection</a> (to something)."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "read a book",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "look at and understand a book",
+      "meaning_fr": "lire un livre",
+      "example": "I read a book before sleep.",
+      "anki_answer": "lire livre",
+      "tags": [
+        "daily"
+      ],
+      "key": "e09585e6eea0632fc31e310f09ddfe83cd940c31",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "story",
+      "aliases": [
+        "story",
+        "tales"
+      ],
+      "level": "A1",
+      "meaning": "an account of past events",
+      "meaning_fr": "histoire, récit",
+      "period": "General",
+      "theme": "Culture",
+      "example": "She told us a story about the past.",
+      "tags": [
+        "culture"
+      ],
+      "key": "0d972cc4d81fea341ea058b4590a76ea36dd15b1",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "cd8e4ef76d4b68bc592c9a8527068d8929e2f65a",
+      "kind": "word",
+      "level": "A1",
+      "text": "happy",
+      "meaning": "feeling good and pleased",
+      "meaning_fr": "heureux",
+      "example": "I am happy to see you.",
+      "phonetic": "/ˈhæpi/",
+      "anki_answer": "heureux",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "key": "e09585e6eea0632fc31e310f09ddfe83cd940c31",
+      "kind": "expression",
+      "level": "A1",
+      "text": "read a book",
+      "meaning": "look at and understand a book",
+      "meaning_fr": "lire un livre",
+      "example": "I read a book before sleep.",
+      "phonetic": "",
+      "anki_answer": "lire livre",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "0d972cc4d81fea341ea058b4590a76ea36dd15b1",
+      "kind": "history",
+      "level": "A1",
+      "text": "story",
+      "meaning": "an account of past events",
+      "meaning_fr": "histoire, récit",
+      "example": "She told us a story about the past.",
+      "phonetic": "",
+      "anki_answer": "histoire, récit",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "key": "4dc9d3512ebaa08d7e4d16e13611ecb91259b756",
+      "kind": "word",
+      "level": "A2",
+      "text": "weather",
+      "meaning": "the conditions outside such as rain or sun",
+      "meaning_fr": "temps, météo",
+      "example": "The weather is nice today.",
+      "phonetic": "/ˈweðər/",
+      "anki_answer": "météo",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "key": "4fd9232d86b1de9fe42a39f907b5c09723e82bc9",
+      "kind": "expression",
+      "level": "A2",
+      "text": "go for a walk",
+      "meaning": "walk for pleasure",
+      "meaning_fr": "aller se promener",
+      "example": "Let's go for a walk in the park.",
+      "phonetic": "",
+      "anki_answer": "promener",
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "key": "b06b660f24007d3c4fa00d6e881fdcf4fc4c8ee1",
+      "kind": "history",
+      "level": "A2",
+      "text": "captain",
+      "meaning": "an officer who leads a group",
+      "meaning_fr": "capitaine",
+      "example": "The captain commanded the ship.",
+      "phonetic": "",
+      "anki_answer": "capitaine",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "20e8cb1cf79d40d94932d1ea6e96a18921137075",
+      "kind": "word",
+      "level": "B1",
+      "text": "ancient",
+      "meaning": "from a very long time ago",
+      "meaning_fr": "ancien",
+      "example": "The museum has ancient coins.",
+      "phonetic": "/ˈeɪnʃənt/",
+      "anki_answer": "ancien",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "key": "c017bc0c70d441018ed44700e9ccf44d91a0bcce",
+      "kind": "expression",
+      "level": "B1",
+      "text": "make sure",
+      "meaning": "check that something is true",
+      "meaning_fr": "s'assurer que",
+      "example": "Make sure the door is locked.",
+      "phonetic": "",
+      "anki_answer": "s'assurer",
+      "tags": [
+        "checking"
+      ]
+    },
+    {
+      "key": "297fda6b4b680c74be63fcbbf4855685aa4e590f",
+      "kind": "history",
+      "level": "B1",
+      "text": "medieval",
+      "meaning": "relating to the Middle Ages",
+      "meaning_fr": "médiéval",
+      "example": "The museum has medieval armour.",
+      "phonetic": "",
+      "anki_answer": "médiéval",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "0bebacf71f31eece1843faf68096298b142ca717",
+      "kind": "word",
+      "level": "B2",
+      "text": "maintain",
+      "meaning": "keep something in good condition",
+      "meaning_fr": "entretenir, maintenir",
+      "example": "They maintain the old bridge.",
+      "phonetic": "/meɪnˈteɪn/",
+      "anki_answer": "entretenir",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "272afaaf0249aa1275073f8cae647d4653be0949",
+      "kind": "expression",
+      "level": "B2",
+      "text": "go the extra mile",
+      "meaning": "make more effort than expected",
+      "meaning_fr": "aller plus loin que prévu",
+      "example": "She always goes the extra mile for clients.",
+      "phonetic": "",
+      "anki_answer": "effort supplémentaire",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "00cf0339fcb37038453f314f05ee8e72dbe3908b",
+      "kind": "history",
+      "level": "B2",
+      "text": "constitution",
+      "meaning": "the main set of laws and principles of a state",
+      "meaning_fr": "constitution",
+      "example": "The constitution protects citizens' rights.",
+      "phonetic": "",
+      "anki_answer": "constitution",
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "key": "20d43eff7db9a5430c4248683909836068a55ff2",
+      "kind": "word",
+      "level": "C1",
+      "text": "inevitable",
+      "meaning": "certain to happen",
+      "meaning_fr": "inévitable",
+      "example": "Some mistakes are inevitable.",
+      "phonetic": "/ɪnˈevɪtəbl/",
+      "anki_answer": "inévitable",
+      "tags": [
+        "certainty"
+      ]
+    },
+    {
+      "key": "112597fab7c0ad7c31414cc64af827a3621fdfed",
+      "kind": "expression",
+      "level": "C1",
+      "text": "jump on the bandwagon",
+      "meaning": "join a popular trend",
+      "meaning_fr": "sauter sur la bandwagon, suivre la mode",
+      "example": "Many firms jumped on the bandwagon.",
+      "phonetic": "",
+      "anki_answer": "suivre mode",
+      "tags": [
+        "trends"
+      ]
+    },
+    {
+      "key": "123bdc7735ba60f1840d9d2fa3055a7c314183dc",
+      "kind": "history",
+      "level": "C1",
+      "text": "secularization",
+      "meaning": "the process of reducing religious influence in public life",
+      "meaning_fr": "laïcisation",
+      "example": "Secularization changed schools.",
+      "phonetic": "",
+      "anki_answer": "laïcisation",
+      "tags": [
+        "religion"
+      ]
+    },
+    {
+      "key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a",
+      "kind": "word",
+      "level": "C2",
+      "text": "proscribe",
+      "meaning": "forbid something officially",
+      "meaning_fr": "proscrire",
+      "example": "The law proscribes public smoking.",
+      "phonetic": "/proʊˈskraɪb/",
+      "anki_answer": "proscrire",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "key": "b127e1cb6bf90af612377b59b053d1c4ba865dd6",
+      "kind": "expression",
+      "level": "C2",
+      "text": "set great store by",
+      "meaning": "consider something very important",
+      "meaning_fr": "attacher une grande importance à",
+      "example": "She sets great store by punctuality.",
+      "phonetic": "",
+      "anki_answer": "grande importance",
+      "tags": [
+        "values"
+      ]
+    },
+    {
+      "key": "1d3cb88cf608523076fe33e31ec3d8d0ca3abc26",
+      "kind": "history",
+      "level": "C2",
+      "text": "historiography",
+      "meaning": "the study of how history is written and interpreted",
+      "meaning_fr": "historiographie",
+      "example": "Historiography re-examined old sources.",
+      "phonetic": "",
+      "anki_answer": "historiographie",
+      "tags": [
+        "academic"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “happy” mean?",
+      "options": [
+        "ancien",
+        "entretenir, maintenir",
+        "heureux",
+        "inévitable"
+      ],
+      "answer": "heureux",
+      "item_key": "cd8e4ef76d4b68bc592c9a8527068d8929e2f65a"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ a book",
+      "options": [
+        "bandwagon",
+        "book",
+        "extra",
+        "great"
+      ],
+      "answer": "read",
+      "item_key": "e09585e6eea0632fc31e310f09ddfe83cd940c31"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “story” belong to?",
+      "options": [
+        "18th century",
+        "19th century",
+        "Contemporary",
+        "Early modern"
+      ],
+      "answer": "General",
+      "item_key": "0d972cc4d81fea341ea058b4590a76ea36dd15b1"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “weather” mean?",
+      "options": [
+        "ancien",
+        "entretenir, maintenir",
+        "heureux",
+        "inévitable"
+      ],
+      "answer": "temps, météo",
+      "item_key": "4dc9d3512ebaa08d7e4d16e13611ecb91259b756"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: go for a ____",
+      "options": [
+        "bandwagon",
+        "book",
+        "extra",
+        "great"
+      ],
+      "answer": "walk",
+      "item_key": "4fd9232d86b1de9fe42a39f907b5c09723e82bc9"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “captain” belong to?",
+      "options": [
+        "18th century",
+        "19th century",
+        "Contemporary",
+        "Early modern"
+      ],
+      "answer": "Early modern",
+      "item_key": "b06b660f24007d3c4fa00d6e881fdcf4fc4c8ee1"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “ancient” mean?",
+      "options": [
+        "ancien",
+        "entretenir, maintenir",
+        "heureux",
+        "inévitable"
+      ],
+      "answer": "ancien",
+      "item_key": "20e8cb1cf79d40d94932d1ea6e96a18921137075"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: make ____",
+      "options": [
+        "bandwagon",
+        "book",
+        "extra",
+        "great"
+      ],
+      "answer": "sure",
+      "item_key": "c017bc0c70d441018ed44700e9ccf44d91a0bcce"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “medieval” belong to?",
+      "options": [
+        "18th century",
+        "19th century",
+        "Contemporary",
+        "Early modern"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "297fda6b4b680c74be63fcbbf4855685aa4e590f"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “maintain” mean?",
+      "options": [
+        "ancien",
+        "entretenir, maintenir",
+        "heureux",
+        "inévitable"
+      ],
+      "answer": "entretenir, maintenir",
+      "item_key": "0bebacf71f31eece1843faf68096298b142ca717"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: go the ____ mile",
+      "options": [
+        "bandwagon",
+        "book",
+        "extra",
+        "great"
+      ],
+      "answer": "extra",
+      "item_key": "272afaaf0249aa1275073f8cae647d4653be0949"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “constitution” belong to?",
+      "options": [
+        "18th century",
+        "19th century",
+        "Contemporary",
+        "Early modern"
+      ],
+      "answer": "18th century",
+      "item_key": "00cf0339fcb37038453f314f05ee8e72dbe3908b"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “inevitable” mean?",
+      "options": [
+        "ancien",
+        "entretenir, maintenir",
+        "heureux",
+        "inévitable"
+      ],
+      "answer": "inévitable",
+      "item_key": "20d43eff7db9a5430c4248683909836068a55ff2"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: jump on the ____",
+      "options": [
+        "bandwagon",
+        "book",
+        "extra",
+        "great"
+      ],
+      "answer": "bandwagon",
+      "item_key": "112597fab7c0ad7c31414cc64af827a3621fdfed"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “secularization” belong to?",
+      "options": [
+        "18th century",
+        "19th century",
+        "Contemporary",
+        "Early modern"
+      ],
+      "answer": "19th century",
+      "item_key": "123bdc7735ba60f1840d9d2fa3055a7c314183dc"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “proscribe” mean?",
+      "options": [
+        "ancien",
+        "entretenir, maintenir",
+        "heureux",
+        "inévitable"
+      ],
+      "answer": "proscrire",
+      "item_key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: set great ____ by",
+      "options": [
+        "bandwagon",
+        "book",
+        "extra",
+        "great"
+      ],
+      "answer": "store",
+      "item_key": "b127e1cb6bf90af612377b59b053d1c4ba865dd6"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “historiography” belong to?",
+      "options": [
+        "18th century",
+        "19th century",
+        "Contemporary",
+        "Early modern"
+      ],
+      "answer": "Contemporary",
+      "item_key": "1d3cb88cf608523076fe33e31ec3d8d0ca3abc26"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 1,
+    "total": 6,
+    "origins": {
+      "adjacent": 1
+    },
+    "source_count": 1,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-18.json"
+  }
+}

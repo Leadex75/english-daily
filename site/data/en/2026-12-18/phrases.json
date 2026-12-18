@@ -1,0 +1,462 @@
+{
+  "A1": {
+    "date": "2026-12-18",
+    "level": "A1",
+    "word": {
+      "text": "happy",
+      "level": "A1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈhæpi/",
+      "meaning": "feeling good and pleased",
+      "meaning_fr": "heureux",
+      "example": "I am happy to see you.",
+      "anki_answer": "heureux",
+      "tags": [
+        "feelings"
+      ],
+      "key": "cd8e4ef76d4b68bc592c9a8527068d8929e2f65a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈhæpiː/",
+        "definitions": [
+          "A happy event, thing, person, etc.",
+          "Preceded by the: happy people as a group.",
+          "Often followed by up: to become happy; to brighten up, to cheer up.",
+          "Often followed by up: to make happy; to brighten, to cheer, to enliven."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/happy-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Having a <a rel=\"mw:WikiLink\" href=\"/wiki/feeling\" title=\"feeling\">feeling</a> <a rel=\"mw:WikiLink\" href=\"/wiki/arise\" title=\"arise\">arising</a> from a <a rel=\"mw:WikiLink\" href=\"/wiki/consciousness\" title=\"consciousness\">consciousness</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/well-being\" title=\"well-being\">well-being</a> or of <a rel=\"mw:WikiLink\" href=\"/wiki/enjoyment\" title=\"enjoyment\">enjoyment</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/enjoy\" title=\"enjoy\">enjoying</a> <a rel=\"mw:WikiLink\" href=\"/wiki/good\" title=\"good\">good</a> of any kind, such as <a rel=\"mw:WikiLink\" href=\"/wiki/comfort\" title=\"comfort\">comfort</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/peace\" title=\"peace\">peace</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/tranquillity\" title=\"tranquillity\">tranquillity</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/blissful\" title=\"blissful\">blissful</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/contented\" title=\"contented\">contented</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/joyous\" title=\"joyous\">joyous</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt43\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/experience#Verb\" title=\"experience\">Experiencing</a> the effect of <a rel=\"mw:WikiLink\" href=\"/wiki/favourable\" title=\"favourable\">favourable</a> <a rel=\"mw:WikiLink\" href=\"/wiki/fortune\" title=\"fortune\">fortune</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/favor#Verb\" title=\"favor\">favored</a> by fortune or <a rel=\"mw:WikiLink\" href=\"/wiki/luck\" title=\"luck\">luck</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/fortunate\" title=\"fortunate\">fortunate</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/lucky\" title=\"lucky\">lucky</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt48\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/elect\" title=\"elect\">Elect</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/saved\" title=\"saved\">saved</a> after <a rel=\"mw:WikiLink\" href=\"/wiki/death\" title=\"death\">death</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/blessed\" title=\"blessed\">blessed</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/content#Adjective\" title=\"content\">Content</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/willing\" title=\"willing\">willing</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/satisfied\" title=\"satisfied\">satisfied</a> (with or to do something); having no <a rel=\"mw:WikiLink\" href=\"/wiki/objection\" title=\"objection\">objection</a> (to something)."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "read a book",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "look at and understand a book",
+      "meaning_fr": "lire un livre",
+      "example": "I read a book before sleep.",
+      "anki_answer": "lire livre",
+      "tags": [
+        "daily"
+      ],
+      "key": "e09585e6eea0632fc31e310f09ddfe83cd940c31",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "story",
+      "aliases": [
+        "story",
+        "tales"
+      ],
+      "level": "A1",
+      "meaning": "an account of past events",
+      "meaning_fr": "histoire, récit",
+      "period": "General",
+      "theme": "Culture",
+      "example": "She told us a story about the past.",
+      "tags": [
+        "culture"
+      ],
+      "key": "0d972cc4d81fea341ea058b4590a76ea36dd15b1",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-18",
+    "level": "A2",
+    "word": {
+      "text": "weather",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈweðər/",
+      "meaning": "the conditions outside such as rain or sun",
+      "meaning_fr": "temps, météo",
+      "example": "The weather is nice today.",
+      "anki_answer": "météo",
+      "tags": [
+        "nature"
+      ],
+      "key": "4dc9d3512ebaa08d7e4d16e13611ecb91259b756",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈwɛðə/",
+        "definitions": [
+          "The short term state of the atmosphere at a specific time and place, including the temperature, relative humidity, cloud cover, precipitation, wind, etc.",
+          "Unpleasant or destructive atmospheric conditions, and their effects.",
+          "The direction from which the wind is blowing; used attributively to indicate the windward side.",
+          "A situation."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/weather-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "The short-term state of the <a rel=\"mw:WikiLink\" href=\"/wiki/atmosphere\" title=\"atmosphere\">atmosphere</a> at a <a rel=\"mw:WikiLink\" href=\"/wiki/specific\" title=\"specific\">specific</a> <a rel=\"mw:WikiLink\" href=\"/wiki/time\" title=\"time\">time</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/place\" title=\"place\">place</a>, including the <a rel=\"mw:WikiLink\" href=\"/wiki/temperature\" title=\"temperature\">temperature</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/relative_humidity\" title=\"relative humidity\">relative humidity</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/cloud_cover\" title=\"cloud cover\">cloud cover</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/precipitation\" title=\"precipitation\">precipitation</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/wind\" title=\"wind\">wind</a>, etc.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/unpleasant\" title=\"unpleasant\">Unpleasant</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/destructive\" title=\"destructive\">destructive</a> <a rel=\"mw:WikiLink\" href=\"/wiki/atmospheric\" title=\"atmospheric\">atmospheric</a> <a rel=\"mw:WikiLink\" href=\"/wiki/condition\" title=\"condition\">conditions</a>, and their <a rel=\"mw:WikiLink\" href=\"/wiki/effect\" title=\"effect\">effects</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt51\" typeof=\"mw:Transclusion\"></span> The direction from which the <a rel=\"mw:WikiLink\" href=\"/wiki/wind\" title=\"wind\">wind</a> is blowing; <span class=\"use-with-mention\" about=\"#mwt52\" typeof=\"mw:Transclusion\">used attributively to indicate the <a rel=\"mw:WikiLink\" href=\"/wiki/windward#English\" title=\"windward\">windward</a> side</span>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt54\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/situation\" title=\"situation\">situation</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "go for a walk",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "walk for pleasure",
+      "meaning_fr": "aller se promener",
+      "example": "Let's go for a walk in the park.",
+      "anki_answer": "promener",
+      "tags": [
+        "sport"
+      ],
+      "key": "4fd9232d86b1de9fe42a39f907b5c09723e82bc9",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "captain",
+      "aliases": [
+        "captain",
+        "captains"
+      ],
+      "level": "A2",
+      "meaning": "an officer who leads a group",
+      "meaning_fr": "capitaine",
+      "period": "Early modern",
+      "theme": "War",
+      "example": "The captain commanded the ship.",
+      "tags": [
+        "war"
+      ],
+      "key": "b06b660f24007d3c4fa00d6e881fdcf4fc4c8ee1",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-18",
+    "level": "B1",
+    "word": {
+      "text": "ancient",
+      "level": "B1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈeɪnʃənt/",
+      "meaning": "from a very long time ago",
+      "meaning_fr": "ancien",
+      "example": "The museum has ancient coins.",
+      "anki_answer": "ancien",
+      "tags": [
+        "history"
+      ],
+      "key": "20e8cb1cf79d40d94932d1ea6e96a18921137075",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈeɪn.ʃənt/",
+        "definitions": [
+          "A person who is very old.",
+          "A person who lived in ancient times.",
+          "One of the senior members of the Inns of Court or of Chancery.",
+          "A senior; an elder; a predecessor."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/ancient-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Having <a rel=\"mw:WikiLink\" href=\"/wiki/last#Verb\" title=\"last\">lasted</a> from a <a rel=\"mw:WikiLink\" href=\"/wiki/remote#Adjective\" title=\"remote\">remote</a> <a rel=\"mw:WikiLink\" href=\"/wiki/period\" title=\"period\">period</a>; having been of <a rel=\"mw:WikiLink\" href=\"/wiki/long\" title=\"long\">long</a> <a rel=\"mw:WikiLink\" href=\"/wiki/duration\" title=\"duration\">duration</a>; of <a rel=\"mw:WikiLink\" href=\"/wiki/great#Adjective\" title=\"great\">great</a> <a rel=\"mw:WikiLink\" href=\"/wiki/age#Noun\" title=\"age\">age</a>, very <a rel=\"mw:WikiLink\" href=\"/wiki/old\" title=\"old\">old</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/existent\" title=\"existent\">Existent</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/occur\" title=\"occur\">occurring</a> in <a rel=\"mw:WikiLink\" href=\"/wiki/time#Noun\" title=\"time\">time</a> long past, usually in remote ages; belonging to or associated with <a rel=\"mw:WikiLink\" href=\"/wiki/antiquity\" title=\"antiquity\">antiquity</a>; old, as opposed to <a rel=\"mw:WikiLink\" href=\"/wiki/modern\" title=\"modern\">modern</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt35\" typeof=\"mw:Transclusion\"></span> Relating to <a rel=\"mw:WikiLink\" href=\"/wiki/antiquity\" title=\"antiquity\">antiquity</a> as a primarily <a rel=\"mw:WikiLink\" href=\"/wiki/European#Adjective\" title=\"European\">European</a> <a rel=\"mw:WikiLink\" href=\"/wiki/historical\" title=\"historical\">historical</a> <a rel=\"mw:WikiLink\" href=\"/wiki/period\" title=\"period\">period</a>; the time before the <a rel=\"mw:WikiLink\" href=\"/wiki/Middle_Ages\" title=\"Middle Ages\">Middle Ages</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt36\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/experienced#Adjective\" title=\"experienced\">Experienced</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/versed#Adjective\" title=\"versed\">versed</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "make sure",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "check that something is true",
+      "meaning_fr": "s'assurer que",
+      "example": "Make sure the door is locked.",
+      "anki_answer": "s'assurer",
+      "tags": [
+        "checking"
+      ],
+      "key": "c017bc0c70d441018ed44700e9ccf44d91a0bcce",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/ensure\" title=\"ensure\">ensure</a> <i class=\"Latn mention\" lang=\"en\" about=\"#mwt4\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/that#English\" title=\"that\">that</a></i> something specific happens, is done etc., or <i class=\"Latn mention\" lang=\"en\" about=\"#mwt5\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/of#English\" title=\"of\">of</a></i> something happening. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt6\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "To make oneself <a rel=\"mw:WikiLink\" href=\"/wiki/certain\" title=\"certain\">certain</a> (<i class=\"Latn mention\" lang=\"en\" about=\"#mwt11\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/of#English\" title=\"of\">of</a></i> something, or <i class=\"Latn mention\" lang=\"en\" about=\"#mwt12\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/that#English\" title=\"that\">that</a></i> something is the case); to <a rel=\"mw:WikiLink\" href=\"/wiki/verify\" title=\"verify\">verify</a>, to <a rel=\"mw:WikiLink\" href=\"/wiki/ascertain\" title=\"ascertain\">ascertain</a>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt13\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "<span class=\"usage-label-sense\" about=\"#mwt17\" typeof=\"mw:Transclusion\"></span> To feel <a rel=\"mw:WikiLink\" href=\"/wiki/certain\" title=\"certain\">certain</a> <i class=\"Latn mention\" lang=\"en\" about=\"#mwt18\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/of#English\" title=\"of\">of</a></i> something; to be convinced. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt19\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "<span class=\"usage-label-sense\" about=\"#mwt25\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/betroth\" title=\"betroth\">betroth</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "medieval",
+      "aliases": [
+        "medieval",
+        "mediaeval"
+      ],
+      "level": "B1",
+      "meaning": "relating to the Middle Ages",
+      "meaning_fr": "médiéval",
+      "period": "Middle Ages",
+      "theme": "Culture",
+      "example": "The museum has medieval armour.",
+      "tags": [
+        "time"
+      ],
+      "key": "297fda6b4b680c74be63fcbbf4855685aa4e590f",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-18",
+    "level": "B2",
+    "word": {
+      "text": "maintain",
+      "level": "B2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/meɪnˈteɪn/",
+      "meaning": "keep something in good condition",
+      "meaning_fr": "entretenir, maintenir",
+      "example": "They maintain the old bridge.",
+      "anki_answer": "entretenir",
+      "tags": [
+        "work"
+      ],
+      "key": "0bebacf71f31eece1843faf68096298b142ca717",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/meɪnˈteɪn/",
+        "definitions": [
+          "To support (someone), to back up or assist (someone) in an action.",
+          "To keep up; to preserve; to uphold (a state, condition etc.).",
+          "To declare or affirm (a clause) to be true; to assert."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/maintain-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/keep_up\" title=\"keep up\">keep up</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/preserve\" title=\"preserve\">preserve</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/uphold\" title=\"uphold\">uphold</a> (a state, condition etc.). <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt13\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "<span class=\"usage-label-sense\" about=\"#mwt26\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/declare\" title=\"declare\">declare</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/affirm\" title=\"affirm\">affirm</a> (a clause) to be true; to <a rel=\"mw:WikiLink\" href=\"/wiki/assert\" title=\"assert\">assert</a>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt27\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "<span class=\"usage-label-sense\" about=\"#mwt33\" typeof=\"mw:Transclusion\"></span> To keep in good <a rel=\"mw:WikiLink\" href=\"/wiki/condition\" title=\"condition\">condition</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/working_order\" title=\"working order\">working order</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt35\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/support\" title=\"support\">support</a> (someone), to back up or assist (someone) in an action. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt36\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "go the extra mile",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "make more effort than expected",
+      "meaning_fr": "aller plus loin que prévu",
+      "example": "She always goes the extra mile for clients.",
+      "anki_answer": "effort supplémentaire",
+      "tags": [
+        "work"
+      ],
+      "key": "272afaaf0249aa1275073f8cae647d4653be0949",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt9\" typeof=\"mw:Transclusion\"></span> To make an extra <a rel=\"mw:WikiLink\" href=\"/wiki/effort\" title=\"effort\">effort</a>; to do a particularly good job."
+        ]
+      },
+      "audio": {
+        "title": "Go the extra mile",
+        "url": "http://www.bbc.co.uk/programmes/p02rs271",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p02rs273.mp3"
+      }
+    },
+    "history": {
+      "text": "constitution",
+      "aliases": [
+        "constitution",
+        "charter"
+      ],
+      "level": "B2",
+      "meaning": "the main set of laws and principles of a state",
+      "meaning_fr": "constitution",
+      "period": "18th century",
+      "theme": "Politics",
+      "example": "The constitution protects citizens' rights.",
+      "tags": [
+        "law"
+      ],
+      "key": "00cf0339fcb37038453f314f05ee8e72dbe3908b",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-18",
+    "level": "C1",
+    "word": {
+      "text": "inevitable",
+      "level": "C1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ɪnˈevɪtəbl/",
+      "meaning": "certain to happen",
+      "meaning_fr": "inévitable",
+      "example": "Some mistakes are inevitable.",
+      "anki_answer": "inévitable",
+      "tags": [
+        "certainty"
+      ],
+      "key": "20d43eff7db9a5430c4248683909836068a55ff2",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ɪnˈɛvɪtəbəl/",
+        "definitions": [
+          "Something that is predictable, necessary, or cannot be avoided.",
+          "Impossible to avoid or prevent.",
+          "Predictable, or always happening."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/inevitable-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt17\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/impossible#English\" title=\"impossible\">Impossible</a></span> to <a rel=\"mw:WikiLink\" href=\"/wiki/avoid\" title=\"avoid\">avoid</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/prevent\" title=\"prevent\">prevent</a>.",
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt21\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/predictable#English\" title=\"predictable\">Predictable</a></span> or <a rel=\"mw:WikiLink\" href=\"/wiki/always\" title=\"always\">always</a> <a rel=\"mw:WikiLink\" href=\"/wiki/happening\" title=\"happening\">happening</a>.",
+          "Something that is <a rel=\"mw:WikiLink\" href=\"/wiki/predictable\" title=\"predictable\">predictable</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/necessary\" title=\"necessary\">necessary</a>, or cannot be avoided.",
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt163\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/inevitable#English\" class=\"mw-selflink-fragment\">inevitable</a></span>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "jump on the bandwagon",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "join a popular trend",
+      "meaning_fr": "sauter sur la bandwagon, suivre la mode",
+      "example": "Many firms jumped on the bandwagon.",
+      "anki_answer": "suivre mode",
+      "tags": [
+        "trends"
+      ],
+      "key": "112597fab7c0ad7c31414cc64af827a3621fdfed",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/profit\" title=\"profit\">profit</a> from a <a rel=\"mw:WikiLink\" href=\"/wiki/craze\" title=\"craze\">craze</a>; to join a <a rel=\"mw:WikiLink\" href=\"/wiki/trend\" title=\"trend\">trend</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "secularization",
+      "aliases": [
+        "secularization",
+        "secularisation"
+      ],
+      "level": "C1",
+      "meaning": "the process of reducing religious influence in public life",
+      "meaning_fr": "laïcisation",
+      "period": "19th century",
+      "theme": "Religion",
+      "example": "Secularization changed schools.",
+      "tags": [
+        "religion"
+      ],
+      "key": "123bdc7735ba60f1840d9d2fa3055a7c314183dc",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-18",
+    "level": "C2",
+    "word": {
+      "text": "proscribe",
+      "level": "C2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/proʊˈskraɪb/",
+      "meaning": "forbid something officially",
+      "meaning_fr": "proscrire",
+      "example": "The law proscribes public smoking.",
+      "anki_answer": "proscrire",
+      "tags": [
+        "rules"
+      ],
+      "key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈpɹəʊˌskɹaɪb/",
+        "definitions": [
+          "To forbid or prohibit.",
+          "To denounce.",
+          "To banish or exclude."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt15\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/forbid\" title=\"forbid\">forbid</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/prohibit\" title=\"prohibit\">prohibit</a>.",
+          "<span class=\"usage-label-sense\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/denounce\" title=\"denounce\">denounce</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/banish\" title=\"banish\">banish</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/exclude\" title=\"exclude\">exclude</a>.",
+          "<span class=\"form-of-definition use-with-mention\" about=\"#mwt108\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#second_person\" title=\"Appendix:Glossary\">second-person</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#singular_number\" title=\"Appendix:Glossary\">singular</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#present_tense\" title=\"Appendix:Glossary\">present</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#active_voice\" title=\"Appendix:Glossary\">active</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#imperative_mood\" title=\"Appendix:Glossary\">imperative</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"la\"><a rel=\"mw:WikiLink\" href=\"/wiki/proscribo#Latin\" title=\"proscribo\">prōscrībō</a></i></span></span>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "set great store by",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "consider something very important",
+      "meaning_fr": "attacher une grande importance à",
+      "example": "She sets great store by punctuality.",
+      "anki_answer": "grande importance",
+      "tags": [
+        "values"
+      ],
+      "key": "b127e1cb6bf90af612377b59b053d1c4ba865dd6",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "historiography",
+      "aliases": [
+        "historiography",
+        "history writing"
+      ],
+      "level": "C2",
+      "meaning": "the study of how history is written and interpreted",
+      "meaning_fr": "historiographie",
+      "period": "Contemporary",
+      "theme": "Culture",
+      "example": "Historiography re-examined old sources.",
+      "tags": [
+        "academic"
+      ],
+      "key": "1d3cb88cf608523076fe33e31ec3d8d0ca3abc26",
+      "kind": "history"
+    }
+  }
+}
