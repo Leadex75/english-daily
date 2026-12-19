@@ -1,0 +1,740 @@
+{
+  "date": "2026-12-19",
+  "lang": "en",
+  "level": "A2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 24,
+        "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+        "source": "BBC News - World",
+        "source_id": "bbc_news_world",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-18T19:55:02",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 501,
+        "duration_sec": null,
+        "body_text": "Hundreds gathered on Friday for a memorial service honouring Liang 'Jacky' Jie Cai, the chef killed in a brutal New York subway attack last month, including family members, public officials, fellow immigrants and many others who'd never met him. During the service in Brooklyn, Liang, 42, was remembered as a hard worker committed to providing for his family in China.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "f1d3b191971997d63a2cea7ab1c57e24717e4320",
+        "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial — BBC News - World",
+        "duration_formatted": "",
+        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "reading_time_min": 3
+      },
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 1,
+        "title": "Real Easy English: Talking about Christmas",
+        "source": "BBC Learning Easy English (text)",
+        "source_id": "bbc_learning_easy_english_text",
+        "category": "culture",
+        "url": "http://www.bbc.co.uk/programmes/p0ptyz9b",
+        "published_at": "2026-12-18T11:40:00",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "A2",
+        "word_count": 134,
+        "duration_sec": null,
+        "body_text": "Neil and Georgie talk about the magic of Christmas - a holiday celebrated in December, where we exchange gifts, spend time with family and eat far too much! Neil and Georgie talk about the magic of Christmas - a holiday celebrated in December, where we exchange gifts, spend time with family and eat far too much!",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "9517eeb70cfd7a28f43d1a0a0776bb0b996e4827",
+        "summary": "Neil and Georgie talk about the magic of Christmas - a holiday celebrated in December, where we exchange gifts, spend time with family and eat far too much! Learn about being in the Christmas spirit and find out about a time in Georgie's childhood where she discovered a Christmas stocking in the middle of the night! Get more from this episode by practising with the free worksheet: https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/261218 Find more pgorammes at easy level: https://www.bbc.co.uk/learningenglish/english/easy_course Discover more programmes about Christmas on our topic page: https://www.bbc.co.uk/learningenglish/topics/Christmas",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Real Easy English: Talking about Christmas — BBC Learning Easy English (text)",
+        "duration_formatted": "",
+        "source_url": "https://podcasts.files.bbci.co.uk/p0hsrwv5.rss",
+        "reading_time_min": 1
+      },
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-19",
+    "level": "A2",
+    "word": {
+      "text": "answer",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈænsər/",
+      "meaning": "a reply to a question",
+      "meaning_fr": "réponse",
+      "example": "I did not know the answer.",
+      "anki_answer": "réponse",
+      "tags": [
+        "education"
+      ],
+      "key": "2a301402f83492b3c150185b2b7cb241dbb972c7",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈan.sə/",
+        "definitions": [
+          "A response or reply; something said or done in reaction to a statement or question.",
+          "A solution to a problem.",
+          "A document filed in response to a complaint, responding to each point raised in the complaint and raising counterpoints."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/answer-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/response\" title=\"response\">response</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/reply\" title=\"reply\">reply</a>; something <a rel=\"mw:WikiLink\" href=\"/wiki/say\" title=\"say\">said</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/do\" title=\"do\">done</a> in <a rel=\"mw:WikiLink\" href=\"/wiki/reaction\" title=\"reaction\">reaction</a> to a <a rel=\"mw:WikiLink\" href=\"/wiki/statement\" title=\"statement\">statement</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/question\" title=\"question\">question</a>.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/solution\" title=\"solution\">solution</a> to a problem.",
+          "<span class=\"usage-label-sense\" about=\"#mwt52\" typeof=\"mw:Transclusion\"></span> Someone or something that fills a similar role or position.",
+          "<span class=\"usage-label-sense\" about=\"#mwt54\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/document\" title=\"document\">document</a> filed in response to a <a rel=\"mw:WikiLink\" href=\"/wiki/complaint\" title=\"complaint\">complaint</a>, responding to each point raised in the complaint and raising <a rel=\"mw:WikiLink\" href=\"/wiki/counterpoint\" title=\"counterpoint\">counterpoints</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be interested in",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "want to know about something",
+      "meaning_fr": "être intéressé par",
+      "example": "I am interested in history.",
+      "anki_answer": "intéressé",
+      "tags": [
+        "interests"
+      ],
+      "key": "3513f6c408320e6d94779e023fa404f075367587",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "farmer",
+      "aliases": [
+        "farmer",
+        "farmers"
+      ],
+      "level": "A2",
+      "meaning": "a person who works on a farm",
+      "meaning_fr": "agriculteur",
+      "period": "Middle Ages",
+      "theme": "Economy",
+      "example": "The farmer paid taxes on the harvest.",
+      "tags": [
+        "work"
+      ],
+      "key": "53ce9daec5b93e768f86b9932317ff4786c6f36c",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "51a6efc555ed871c9d6363417871684133b115ad",
+      "kind": "word",
+      "level": "A1",
+      "text": "green",
+      "meaning": "the colour of grass",
+      "meaning_fr": "vert",
+      "example": "She wore a green coat.",
+      "phonetic": "/ɡriːn/",
+      "anki_answer": "vert",
+      "tags": [
+        "colours"
+      ]
+    },
+    {
+      "key": "e09585e6eea0632fc31e310f09ddfe83cd940c31",
+      "kind": "expression",
+      "level": "A1",
+      "text": "read a book",
+      "meaning": "look at and understand a book",
+      "meaning_fr": "lire un livre",
+      "example": "I read a book before sleep.",
+      "phonetic": "",
+      "anki_answer": "lire livre",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "f8cb980d7264d04780fd0e129ca7624e23d6a714",
+      "kind": "history",
+      "level": "A1",
+      "text": "book",
+      "meaning": "a written work with pages",
+      "meaning_fr": "livre",
+      "example": "The book describes ancient Rome.",
+      "phonetic": "",
+      "anki_answer": "livre",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "key": "2a301402f83492b3c150185b2b7cb241dbb972c7",
+      "kind": "word",
+      "level": "A2",
+      "text": "answer",
+      "meaning": "a reply to a question",
+      "meaning_fr": "réponse",
+      "example": "I did not know the answer.",
+      "phonetic": "/ˈænsər/",
+      "anki_answer": "réponse",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "key": "3513f6c408320e6d94779e023fa404f075367587",
+      "kind": "expression",
+      "level": "A2",
+      "text": "be interested in",
+      "meaning": "want to know about something",
+      "meaning_fr": "être intéressé par",
+      "example": "I am interested in history.",
+      "phonetic": "",
+      "anki_answer": "intéressé",
+      "tags": [
+        "interests"
+      ]
+    },
+    {
+      "key": "53ce9daec5b93e768f86b9932317ff4786c6f36c",
+      "kind": "history",
+      "level": "A2",
+      "text": "farmer",
+      "meaning": "a person who works on a farm",
+      "meaning_fr": "agriculteur",
+      "example": "The farmer paid taxes on the harvest.",
+      "phonetic": "",
+      "anki_answer": "agriculteur",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "37f41b76494c65e96485ad7d2c8cb4f5763c65ab",
+      "kind": "word",
+      "level": "B1",
+      "text": "village",
+      "meaning": "a small community in the countryside",
+      "meaning_fr": "village",
+      "example": "The village has one shop.",
+      "phonetic": "/ˈvɪlɪdʒ/",
+      "anki_answer": "village",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "598aede1e2ce418da1be149c6edf82b67944ce44",
+      "kind": "expression",
+      "level": "B1",
+      "text": "keep in touch",
+      "meaning": "continue to communicate",
+      "meaning_fr": "garder le contact",
+      "example": "We keep in touch by email.",
+      "phonetic": "",
+      "anki_answer": "garder contact",
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "key": "e1d213ecb43ecd4f13828c452e10d6677945d614",
+      "kind": "history",
+      "level": "B1",
+      "text": "coronation",
+      "meaning": "the ceremony of crowning a ruler",
+      "meaning_fr": "couronnement",
+      "example": "The coronation took place in the cathedral.",
+      "phonetic": "",
+      "anki_answer": "couronnement",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "0bebacf71f31eece1843faf68096298b142ca717",
+      "kind": "word",
+      "level": "B2",
+      "text": "maintain",
+      "meaning": "keep something in good condition",
+      "meaning_fr": "entretenir, maintenir",
+      "example": "They maintain the old bridge.",
+      "phonetic": "/meɪnˈteɪn/",
+      "anki_answer": "entretenir",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "17a25d56cc4890d9aa5e8f62b8611ad452b643ed",
+      "kind": "expression",
+      "level": "B2",
+      "text": "piece together",
+      "meaning": "combine clues to understand something",
+      "meaning_fr": "reconstituer",
+      "example": "Police pieced together the events.",
+      "phonetic": "",
+      "anki_answer": "reconstituer",
+      "tags": [
+        "understanding"
+      ]
+    },
+    {
+      "key": "81dcd5903d7c5d1ef5bf9746503e3eb426abfdf4",
+      "kind": "history",
+      "level": "B2",
+      "text": "uprising",
+      "meaning": "a sudden revolt by a group",
+      "meaning_fr": "soulèvement",
+      "example": "The uprising spread to other towns.",
+      "phonetic": "",
+      "anki_answer": "soulèvement",
+      "tags": [
+        "revolution"
+      ]
+    },
+    {
+      "key": "115c747a4768a42001f31f05b4fc77949ce30016",
+      "kind": "word",
+      "level": "C1",
+      "text": "scrupulous",
+      "meaning": "very careful to do what is correct",
+      "meaning_fr": "scrupuleux",
+      "example": "She is scrupulous about checking sources.",
+      "phonetic": "/ˈskruːpjələs/",
+      "anki_answer": "scrupuleux",
+      "tags": [
+        "care"
+      ]
+    },
+    {
+      "key": "c4273064d140fc10de1aa702eddd60e156410c3c",
+      "kind": "expression",
+      "level": "C1",
+      "text": "call a spade a spade",
+      "meaning": "speak plainly about something unpleasant",
+      "meaning_fr": "appeler un chat un chat",
+      "example": "He calls a spade a spade in meetings.",
+      "phonetic": "",
+      "anki_answer": "appeler chat chat",
+      "tags": [
+        "speech"
+      ]
+    },
+    {
+      "key": "a11f17fe48a90899c8912981c2dc94f62b21335f",
+      "kind": "history",
+      "level": "C1",
+      "text": "absolutism",
+      "meaning": "a system where a ruler has unlimited power",
+      "meaning_fr": "absolutisme",
+      "example": "Absolutism shaped the French state.",
+      "phonetic": "",
+      "anki_answer": "absolutisme",
+      "tags": [
+        "government"
+      ]
+    },
+    {
+      "key": "623fc4180e9699af2e7dbdf0f04db7da1b68be96",
+      "kind": "word",
+      "level": "C2",
+      "text": "soporific",
+      "meaning": "making you feel sleepy",
+      "meaning_fr": "soporifique",
+      "example": "The lecture was soporific.",
+      "phonetic": "/ˌsɑːpəˈrɪfɪk/",
+      "anki_answer": "soporifique",
+      "tags": [
+        "sleep"
+      ]
+    },
+    {
+      "key": "b4799c70fa9002509fc3dbb6b3965dbb799c203b",
+      "kind": "expression",
+      "level": "C2",
+      "text": "a Hobson's choice",
+      "meaning": "a choice between things that are equally unacceptable",
+      "meaning_fr": "un choix qui n'en est pas un",
+      "example": "With no trains left, taking a taxi was a Hobson's choice.",
+      "phonetic": "",
+      "anki_answer": "pas de choix",
+      "tags": [
+        "choices"
+      ]
+    },
+    {
+      "key": "1d3cb88cf608523076fe33e31ec3d8d0ca3abc26",
+      "kind": "history",
+      "level": "C2",
+      "text": "historiography",
+      "meaning": "the study of how history is written and interpreted",
+      "meaning_fr": "historiographie",
+      "example": "Historiography re-examined old sources.",
+      "phonetic": "",
+      "anki_answer": "historiographie",
+      "tags": [
+        "academic"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “green” mean?",
+      "options": [
+        "entretenir, maintenir",
+        "réponse",
+        "scrupuleux",
+        "soporifique"
+      ],
+      "answer": "vert",
+      "item_key": "51a6efc555ed871c9d6363417871684133b115ad"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ a book",
+      "options": [
+        "Hobson's",
+        "book",
+        "call",
+        "choice"
+      ],
+      "answer": "read",
+      "item_key": "e09585e6eea0632fc31e310f09ddfe83cd940c31"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “book” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "f8cb980d7264d04780fd0e129ca7624e23d6a714"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “answer” mean?",
+      "options": [
+        "entretenir, maintenir",
+        "réponse",
+        "scrupuleux",
+        "soporifique"
+      ],
+      "answer": "réponse",
+      "item_key": "2a301402f83492b3c150185b2b7cb241dbb972c7"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: be ____ in",
+      "options": [
+        "Hobson's",
+        "book",
+        "call",
+        "choice"
+      ],
+      "answer": "interested",
+      "item_key": "3513f6c408320e6d94779e023fa404f075367587"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “farmer” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "53ce9daec5b93e768f86b9932317ff4786c6f36c"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “village” mean?",
+      "options": [
+        "entretenir, maintenir",
+        "réponse",
+        "scrupuleux",
+        "soporifique"
+      ],
+      "answer": "village",
+      "item_key": "37f41b76494c65e96485ad7d2c8cb4f5763c65ab"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: keep in ____",
+      "options": [
+        "Hobson's",
+        "book",
+        "call",
+        "choice"
+      ],
+      "answer": "touch",
+      "item_key": "598aede1e2ce418da1be149c6edf82b67944ce44"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “coronation” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "e1d213ecb43ecd4f13828c452e10d6677945d614"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “maintain” mean?",
+      "options": [
+        "entretenir, maintenir",
+        "réponse",
+        "scrupuleux",
+        "soporifique"
+      ],
+      "answer": "entretenir, maintenir",
+      "item_key": "0bebacf71f31eece1843faf68096298b142ca717"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: piece ____",
+      "options": [
+        "Hobson's",
+        "book",
+        "call",
+        "choice"
+      ],
+      "answer": "together",
+      "item_key": "17a25d56cc4890d9aa5e8f62b8611ad452b643ed"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “uprising” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "81dcd5903d7c5d1ef5bf9746503e3eb426abfdf4"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “scrupulous” mean?",
+      "options": [
+        "entretenir, maintenir",
+        "réponse",
+        "scrupuleux",
+        "soporifique"
+      ],
+      "answer": "scrupuleux",
+      "item_key": "115c747a4768a42001f31f05b4fc77949ce30016"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: call a ____ a spade",
+      "options": [
+        "Hobson's",
+        "book",
+        "call",
+        "choice"
+      ],
+      "answer": "spade",
+      "item_key": "c4273064d140fc10de1aa702eddd60e156410c3c"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “absolutism” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Early modern",
+      "item_key": "a11f17fe48a90899c8912981c2dc94f62b21335f"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “soporific” mean?",
+      "options": [
+        "entretenir, maintenir",
+        "réponse",
+        "scrupuleux",
+        "soporifique"
+      ],
+      "answer": "soporifique",
+      "item_key": "623fc4180e9699af2e7dbdf0f04db7da1b68be96"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: a ____ choice",
+      "options": [
+        "Hobson's",
+        "book",
+        "call",
+        "choice"
+      ],
+      "answer": "Hobson's",
+      "item_key": "b4799c70fa9002509fc3dbb6b3965dbb799c203b"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “historiography” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Contemporary",
+      "item_key": "1d3cb88cf608523076fe33e31ec3d8d0ca3abc26"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "fresh": 1,
+      "adjacent": 1
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-19.json"
+  }
+}

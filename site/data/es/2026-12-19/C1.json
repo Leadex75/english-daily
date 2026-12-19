@@ -1,0 +1,754 @@
+{
+  "date": "2026-12-19",
+  "lang": "es",
+  "level": "C1",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 1886804489,
+        "title": "\"Un joven mimado y narcisista\": condenan a Luigi Mangione a más de 35 años de prisión por el asesinato del director de UnitedHealthcare",
+        "source": "BBC Mundo (texto)",
+        "source_id": "es_bbc_mundo_text",
+        "category": "news",
+        "url": "https://www.bbc.com/mundo/articles/cwyvdv4m885po?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-18T22:39:19",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 1397,
+        "duration_sec": null,
+        "body_text": "\"Un joven mimado y narcisista\": condenan a Luigi Mangione a más de 35 años de prisión por el asesinato del director de UnitedHealthcare Luigi Mangione fue condenado este viernes por un tribunal federal a más de 35 años de prisión por asesinar a tiros a Brian Thompson, director ejecutivo de UnitedHealthcare, la mayor aseguradora de salud de EE.UU.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "7a522c4e576101e4dea480c82da0e2c5926c6d3d",
+        "summary": "Mangione fue condenado este viernes a más de 35 años de prisión por asesinar a tiros a Brian Thompson, director ejecutivo de UnitedHealthcare, la mayor aseguradora de salud de EE.UU.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "\"Un joven mimado y narcisista\": condenan a Luigi Mangione a más de 35 años de prisión por el asesinato del director de UnitedHealthcare — BBC Mundo (texto)",
+        "duration_formatted": "",
+        "source_url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+        "reading_time_min": 7
+      },
+      "audio": {
+        "id": 1886804507,
+        "title": "Benedetta Tagliabue: \"Las ciudades no serán más pequeñas, pero sí pueden dar esta sensación de estar en casa\"",
+        "source": "RNE 24 horas",
+        "source_id": "es_rne_24_horas",
+        "category": "news",
+        "url": "https://www.rtve.es/play/audios/24-horas/benedetta-tagliabue-arquitecta-ciudades-sensacion-casa/17366873/",
+        "published_at": "2026-12-18T20:11:33",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 263,
+        "duration_sec": 1690,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_S24HOR/mp3/6/7/1797624410876.mp3?idasset=17366873&download-token=1797676797_0xa37fb34b12020ca41b32dafd67924d1e762a13c7",
+        "description": "Hoy conversamos con la arquitecta Benedetta Tagliabue , directora del estudio de arquitectura Miralles Tagliabue EMBT, cofundado junto a Enric Miralles en los noventa. Tagliabue vive en Barcelona hace más de tres décadas. La arquitecta reconoce que su relación con la capital catalana se ha ido forjando a fuego lento durante muchos años: \"Ahora la encuentro maravillosa\". Asegura que, en los 90, cuando ella llegó al barrio Gótico, aquella era una zona muy olvidada: \"Pero esto me fascinaba\", reconoce. Al fallecer Miralles, Benedetta terminó proyectos que se quedaron sin finalizar: \"Durante esos años empecé a ver que me gustaba seguir hacia adelante, mantener el espíritu de Enric Miralles a mi lado haciendo nuevos proyectos e inventando nuevas cosas. Hemos hecho muchas cosas, siempre pensando que era una continuidad con la manera de hacer de antes y nos hemos divertido en el estudio\", asegura la arquitecta. Tagliabue añade que la manera de crear ahora en el estudio es más colectiva: \" Hacer collage es una manera de hacer un croquis que puede ser hecho de más manos y te lleva de manera subconsciente a encontrar vías para un nuevo proyecto \". Sobre las homogeneización de las ciudades, Tagliabue cree que hay que actuar desde su sector y el urbanístico para que las ciudades sean más acogedoras y más cercanas a darnos un sentimiento de casa, movernos en un lugar que sea nuestro: \" Las ciudades no serán más pequeñas pero sí se puede dar esta sensación de que te pueda acoger y de estar en casa \". Puedes escuchar la entrevista completa con Lara Hermoso en RNE Audio . Escuchar audio",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "390ebe9830fcd97609306b1d69bacf5694b2c4c8",
+        "summary": "Hoy conversamos con la arquitecta Benedetta Tagliabue , directora del estudio de arquitectura Miralles Tagliabue EMBT, cofundado junto a Enric Miralles en los noventa. Tagliabue vive en Barcelona hace más de tres décadas. La arquitecta reconoce que su relación con la capital catalana se ha ido forjando a fuego lento durante muchos años: \"Ahora la encuentro maravillosa\". Asegura que, en los 90, cuando ella llegó al barrio Gótico, aquella era una zona muy olvidada: \"Pero esto me fascinaba\", reconoce. Al fallecer Miralles, Benedetta terminó proyectos que se quedaron sin finalizar: \"Durante esos años empecé a ver que me gustaba seguir hacia adelante, mantener el espíritu de Enric Miralles a mi lado haciendo nuevos proyectos e inventando nuevas cosas. Hemos hecho muchas cosas, siempre pensando que era una continuidad con la manera de hacer de antes y nos hemos divertido en el estudio\", asegura la arquitecta. Tagliabue añade que la manera de crear ahora en el estudio es más colectiva: \" Hacer collage es una manera de hacer un croquis que puede ser hecho de más manos y te lleva de manera subconsciente a encontrar vías para un nuevo proyecto \". Sobre las homogeneización de las ciudades, Tagliabue cree que hay que actuar desde su sector y el urbanístico para que las ciudades sean más acogedoras y más cercanas a darnos un sentimiento de casa, movernos en un lugar que sea nuestro: \" Las ciudades no serán más pequeñas pero sí se puede dar esta sensación de que te pueda acoger y de estar en casa \". Puedes escuchar la entrevista completa con Lara Hermoso en RNE Audio . Escuchar audio",
+        "origin": "fresh",
+        "badges": [
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Benedetta Tagliabue: \"Las ciudades no serán más pequeñas, pero sí pueden dar esta sensación de estar en casa\" — RNE 24 horas",
+        "duration_formatted": "28:10",
+        "source_url": "https://www.rtve.es/api/programas/1871/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": null,
+      "audio": {
+        "id": 1886804515,
+        "title": "No es un día cualquiera - En el país de los blancos con Ousman y Noa",
+        "source": "RNE No es un día cualquiera",
+        "source_id": "es_rne_no_es_un_dia_cualquiera",
+        "category": "culture",
+        "url": "https://www.rtve.es/play/audios/no-es-un-dia-cualquiera/no-dia-cualquiera-pais-blancos-ousman-noa/17367193/",
+        "published_at": "2026-12-19T09:14:17",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 70,
+        "duration_sec": 796,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_SNOESU/mp3/7/8/1797670089287.mp3?idasset=17367193&download-token=1797676810_0xd26c42f444a47121f9ff79a3587e035e927787d6",
+        "description": "En el país de los blancos reflexionamos sobre la mirada occidental hacia África y cómo los estereotipos condicionan nuestra forma de entender y acercarnos al continente. Ousman Umar , cofundador de la ONG NASCO Feeding Minds , conversa con Noa Riera , periodista y voluntaria de NASCO , sobre cómo sus experiencias de voluntariado en Kenia y Ghana le han permitido descubrir otras realidades y entender África más allá de los prejuicios. Escuchar audio",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "6d9cb41c076d82d40bd67e69964ae0e9e81081b2",
+        "summary": "En el país de los blancos reflexionamos sobre la mirada occidental hacia África y cómo los estereotipos condicionan nuestra forma de entender y acercarnos al continente. Ousman Umar , cofundador de la ONG NASCO Feeding Minds , conversa con Noa Riera , periodista y voluntaria de NASCO , sobre cómo sus experiencias de voluntariado en Kenia y Ghana le han permitido descubrir otras realidades y entender África más allá de los prejuicios. Escuchar audio",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "No es un día cualquiera - En el país de los blancos con Ousman y Noa — RNE No es un día cualquiera",
+        "duration_formatted": "13:16",
+        "source_url": "https://www.rtve.es/api/programas/2054/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-19",
+    "level": "C1",
+    "word": {
+      "text": "sufragista",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/suβɾaˈχista/",
+      "meaning": "una mujer que luchaba por el derecho al voto",
+      "meaning_fr": "suffragette",
+      "example": "La sufragista marchó por Londres.",
+      "anki_answer": "sufragista",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "ad153d0af0ba95db417c2b254e3400a86eb8cde1",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "contrastar hipótesis",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "comparar hipótesis entre sí",
+      "meaning_fr": "confronter des hypothèses",
+      "example": "Contrastaron dos hipótesis.",
+      "anki_answer": "contrastar hipótesis",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "7b74e3b3531f27059a8bfe06f4cf2a3e132d28f8",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "absolutismo",
+      "aliases": [
+        "absolutismo",
+        "absolutista"
+      ],
+      "level": "C1",
+      "meaning": "un sistema donde el monarca tiene poder sin límites",
+      "meaning_fr": "absolutisme",
+      "period": "Edad Moderna",
+      "theme": "Política",
+      "example": "El absolutismo se consolidó en el siglo XVII.",
+      "tags": [
+        "política"
+      ],
+      "key": "325efc17b257ebff2622879b871eac8fc1704573",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "a1547463fc0b880c8caa76dac5562743b89b4cd5",
+      "kind": "word",
+      "level": "A1",
+      "text": "escribir",
+      "meaning": "producir palabras con un bolígrafo o teclado",
+      "meaning_fr": "écrire",
+      "example": "Escribo una carta cada semana.",
+      "phonetic": "/eskɾiˈbiɾ/",
+      "anki_answer": "escribir",
+      "tags": [
+        "comunicación"
+      ]
+    },
+    {
+      "key": "4f28930c7aa006407a645ba8cc06fcbc2f94f210",
+      "kind": "expression",
+      "level": "A1",
+      "text": "muchas gracias",
+      "meaning": "una forma enfática de dar las gracias",
+      "meaning_fr": "merci beaucoup",
+      "example": "Muchas gracias por tu ayuda.",
+      "phonetic": "",
+      "anki_answer": "muchas gracias",
+      "tags": [
+        "cortesía"
+      ]
+    },
+    {
+      "key": "e127bb32c1695f2547f69683054f089f7b66c81e",
+      "kind": "history",
+      "level": "A1",
+      "text": "aldea",
+      "meaning": "una comunidad pequeña en el campo",
+      "meaning_fr": "village",
+      "example": "La aldea creció junto a la abadía.",
+      "phonetic": "",
+      "anki_answer": "village",
+      "tags": [
+        "lugares"
+      ]
+    },
+    {
+      "key": "44f702d977fb20940969092f3940cc9baa58ffa6",
+      "kind": "word",
+      "level": "A2",
+      "text": "bolsillo",
+      "meaning": "una pequeña bolsa en la ropa",
+      "meaning_fr": "poche",
+      "example": "La llave está en mi bolsillo.",
+      "phonetic": "/bolˈsiʝo/",
+      "anki_answer": "bolsillo",
+      "tags": [
+        "ropa"
+      ]
+    },
+    {
+      "key": "50d732fa04c6f79aa5537be13600386fddb9ea2f",
+      "kind": "expression",
+      "level": "A2",
+      "text": "estar cansado",
+      "meaning": "necesitar descanso",
+      "meaning_fr": "être fatigué",
+      "example": "Estoy cansado después del viaje.",
+      "phonetic": "",
+      "anki_answer": "estar cansado",
+      "tags": [
+        "sentimientos"
+      ]
+    },
+    {
+      "key": "da94e46ac1aa9e66c158d7b6953ffc1f138cf52a",
+      "kind": "history",
+      "level": "A2",
+      "text": "costumbre",
+      "meaning": "una tradición seguida por un grupo",
+      "meaning_fr": "coutume",
+      "example": "La costumbre sobrevivió siglos.",
+      "phonetic": "",
+      "anki_answer": "coutume",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "56d9bfdb51b8856618bd523a9b5236066c431306",
+      "kind": "word",
+      "level": "B1",
+      "text": "coronación",
+      "meaning": "la ceremonia de coronar a un soberano",
+      "meaning_fr": "couronnement",
+      "example": "La coronación tuvo lugar en la catedral.",
+      "phonetic": "/koɾonaˈθjon/",
+      "anki_answer": "coronación",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "88887f8f01253df46499f8e03733b28f0c52b18c",
+      "kind": "expression",
+      "level": "B1",
+      "text": "seguir adelante",
+      "meaning": "continuar con una acción",
+      "meaning_fr": "continuer",
+      "example": "Seguimos adelante pese al frío.",
+      "phonetic": "",
+      "anki_answer": "seguir adelante",
+      "tags": [
+        "continuidad"
+      ]
+    },
+    {
+      "key": "950c0cc5d1df2fef68e78e266b0243c978702057",
+      "kind": "history",
+      "level": "B1",
+      "text": "conquista",
+      "meaning": "el acto de tomar un territorio por la fuerza",
+      "meaning_fr": "conquête",
+      "example": "La conquista cambió la región.",
+      "phonetic": "",
+      "anki_answer": "conquête",
+      "tags": [
+        "guerra"
+      ]
+    },
+    {
+      "key": "3f5f6dc2292a8f5d84b05fd4b7d7fd423f910961",
+      "kind": "word",
+      "level": "B2",
+      "text": "fábrica",
+      "meaning": "un edificio donde se fabrican productos",
+      "meaning_fr": "usine",
+      "example": "La fábrica empleaba a cientos de personas.",
+      "phonetic": "/ˈfaβɾika/",
+      "anki_answer": "fábrica",
+      "tags": [
+        "trabajo"
+      ]
+    },
+    {
+      "key": "6c6052c420fc446affc9266c38ebe39b41752fb8",
+      "kind": "expression",
+      "level": "B2",
+      "text": "transformarse en",
+      "meaning": "convertirse en otra cosa",
+      "meaning_fr": "se transformer en",
+      "example": "El taller se transformó en una fábrica.",
+      "phonetic": "",
+      "anki_answer": "transformarse en",
+      "tags": [
+        "cambio"
+      ]
+    },
+    {
+      "key": "55540ad6b2a0cce11672010b13e1f04858fc43b3",
+      "kind": "history",
+      "level": "B2",
+      "text": "textil",
+      "meaning": "relativo a los tejidos",
+      "meaning_fr": "textile",
+      "example": "La industria textil empleaba a muchas mujeres.",
+      "phonetic": "",
+      "anki_answer": "textile",
+      "tags": [
+        "trabajo"
+      ]
+    },
+    {
+      "key": "ad153d0af0ba95db417c2b254e3400a86eb8cde1",
+      "kind": "word",
+      "level": "C1",
+      "text": "sufragista",
+      "meaning": "una mujer que luchaba por el derecho al voto",
+      "meaning_fr": "suffragette",
+      "example": "La sufragista marchó por Londres.",
+      "phonetic": "/suβɾaˈχista/",
+      "anki_answer": "sufragista",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "7b74e3b3531f27059a8bfe06f4cf2a3e132d28f8",
+      "kind": "expression",
+      "level": "C1",
+      "text": "contrastar hipótesis",
+      "meaning": "comparar hipótesis entre sí",
+      "meaning_fr": "confronter des hypothèses",
+      "example": "Contrastaron dos hipótesis.",
+      "phonetic": "",
+      "anki_answer": "contrastar hipótesis",
+      "tags": [
+        "ciencia"
+      ]
+    },
+    {
+      "key": "325efc17b257ebff2622879b871eac8fc1704573",
+      "kind": "history",
+      "level": "C1",
+      "text": "absolutismo",
+      "meaning": "un sistema donde el monarca tiene poder sin límites",
+      "meaning_fr": "absolutisme",
+      "example": "El absolutismo se consolidó en el siglo XVII.",
+      "phonetic": "",
+      "anki_answer": "absolutisme",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "834359f676bdca0f5f014f889f573a8330a4f908",
+      "kind": "word",
+      "level": "C2",
+      "text": "palimpsesto",
+      "meaning": "un manuscrito cuyo texto fue raspado y reutilizado",
+      "meaning_fr": "palimpseste",
+      "example": "El palimpsesto guardaba un texto jurídico antiguo.",
+      "phonetic": "/palimpˈsesto/",
+      "anki_answer": "palimpsesto",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "cf55e7b332d211d0654f8712217737afd1699059",
+      "kind": "expression",
+      "level": "C2",
+      "text": "articular una periodización",
+      "meaning": "organizar una propuesta de períodos",
+      "meaning_fr": "articuler une périodisation",
+      "example": "Articuló una periodización alternativa.",
+      "phonetic": "",
+      "anki_answer": "articular una periodización",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "0afcb2dd84ac8ffbb4392164bd023e3660f30d7b",
+      "kind": "history",
+      "level": "C2",
+      "text": "historiometría",
+      "meaning": "el uso de métodos cuantitativos para estudiar la historia",
+      "meaning_fr": "historiométrie",
+      "example": "La historiometría contabilizó decretos.",
+      "phonetic": "",
+      "anki_answer": "historiométrie",
+      "tags": [
+        "ciencia"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “escribir”?",
+      "options": [
+        "couronnement",
+        "palimpseste",
+        "poche",
+        "suffragette"
+      ],
+      "answer": "écrire",
+      "item_key": "a1547463fc0b880c8caa76dac5562743b89b4cd5"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: muchas ____",
+      "options": [
+        "adelante",
+        "articular",
+        "cansado",
+        "contrastar"
+      ],
+      "answer": "gracias",
+      "item_key": "4f28930c7aa006407a645ba8cc06fcbc2f94f210"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “aldea”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna"
+      ],
+      "answer": "Edad Media",
+      "item_key": "e127bb32c1695f2547f69683054f089f7b66c81e"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “bolsillo”?",
+      "options": [
+        "couronnement",
+        "palimpseste",
+        "poche",
+        "suffragette"
+      ],
+      "answer": "poche",
+      "item_key": "44f702d977fb20940969092f3940cc9baa58ffa6"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: estar ____",
+      "options": [
+        "adelante",
+        "articular",
+        "cansado",
+        "contrastar"
+      ],
+      "answer": "cansado",
+      "item_key": "50d732fa04c6f79aa5537be13600386fddb9ea2f"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “costumbre”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna"
+      ],
+      "answer": "General",
+      "item_key": "da94e46ac1aa9e66c158d7b6953ffc1f138cf52a"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “coronación”?",
+      "options": [
+        "couronnement",
+        "palimpseste",
+        "poche",
+        "suffragette"
+      ],
+      "answer": "couronnement",
+      "item_key": "56d9bfdb51b8856618bd523a9b5236066c431306"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: seguir ____",
+      "options": [
+        "adelante",
+        "articular",
+        "cansado",
+        "contrastar"
+      ],
+      "answer": "adelante",
+      "item_key": "88887f8f01253df46499f8e03733b28f0c52b18c"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “conquista”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna"
+      ],
+      "answer": "Antigüedad",
+      "item_key": "950c0cc5d1df2fef68e78e266b0243c978702057"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “fábrica”?",
+      "options": [
+        "couronnement",
+        "palimpseste",
+        "poche",
+        "suffragette"
+      ],
+      "answer": "usine",
+      "item_key": "3f5f6dc2292a8f5d84b05fd4b7d7fd423f910961"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: ____ en",
+      "options": [
+        "adelante",
+        "articular",
+        "cansado",
+        "contrastar"
+      ],
+      "answer": "transformarse",
+      "item_key": "6c6052c420fc446affc9266c38ebe39b41752fb8"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “textil”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "55540ad6b2a0cce11672010b13e1f04858fc43b3"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “sufragista”?",
+      "options": [
+        "couronnement",
+        "palimpseste",
+        "poche",
+        "suffragette"
+      ],
+      "answer": "suffragette",
+      "item_key": "ad153d0af0ba95db417c2b254e3400a86eb8cde1"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ hipótesis",
+      "options": [
+        "adelante",
+        "articular",
+        "cansado",
+        "contrastar"
+      ],
+      "answer": "contrastar",
+      "item_key": "7b74e3b3531f27059a8bfe06f4cf2a3e132d28f8"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “absolutismo”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna"
+      ],
+      "answer": "Edad Moderna",
+      "item_key": "325efc17b257ebff2622879b871eac8fc1704573"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “palimpsesto”?",
+      "options": [
+        "couronnement",
+        "palimpseste",
+        "poche",
+        "suffragette"
+      ],
+      "answer": "palimpseste",
+      "item_key": "834359f676bdca0f5f014f889f573a8330a4f908"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: articular una ____",
+      "options": [
+        "adelante",
+        "articular",
+        "cansado",
+        "contrastar"
+      ],
+      "answer": "periodización",
+      "item_key": "cf55e7b332d211d0654f8712217737afd1699059"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “historiometría”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna"
+      ],
+      "answer": "Contemporáneo",
+      "item_key": "0afcb2dd84ac8ffbb4392164bd023e3660f30d7b"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 3,
+    "total": 6,
+    "origins": {
+      "fresh": 3
+    },
+    "source_count": 3,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-19.json"
+  }
+}

@@ -1,0 +1,856 @@
+{
+  "date": "2026-12-19",
+  "lang": "en",
+  "level": "B1",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 33,
+        "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+        "source": "The Guardian - World news",
+        "source_id": "guardian_world",
+        "category": "news",
+        "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+        "published_at": "2026-12-18T20:48:02",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 647,
+        "duration_sec": null,
+        "body_text": "Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at the age of 84.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "5f1776d3c8d709a07fe51ce8d4c368d4f449ebc5",
+        "summary": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at the age of 84. “With heavy hearts, we say goodbye to our beloved mother, Geneviève Bujold, who passed away early this morning,” her family said in a statement given to the Hollywood Reporter . “She loved two things above all, her family and cinema. That devotion never wavered. She taught us to be true to ourselves and to walk our own path, a lesson evident in both her work and the way she lived her life.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84 — The Guardian - World news",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/world/rss",
+        "reading_time_min": 4
+      },
+      "audio": {
+        "id": 4,
+        "title": "4am ET, December 19 | The latest headlines from NPR",
+        "source": "NPR News Now",
+        "source_id": "npr_news_now",
+        "category": "news",
+        "url": "",
+        "published_at": "2026-12-19T09:09:49",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 23,
+        "duration_sec": 280,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/6d9fafa6-ab9b-49bd-a16d-911dea6b1712/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_143ba27cf75f86a07c58ff3b1ae828ef_5357852.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=6d9fafa6-ab9b-49bd-a16d-911dea6b1712&feed=O9WlY7a5&t=podcast&e=nx-s1-20261219-0400-long&p=500005&d=280&size=4586728&hash_redirect=1&x-total-bytes=5357852&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_352__d50469f86749b38845215262307c93342f635301",
+        "description": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "5ec38f068a3a880f1b9d7d04ff0c9beb0a575cd3",
+        "summary": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "4am ET, December 19 | The latest headlines from NPR — NPR News Now",
+        "duration_formatted": "4:40",
+        "source_url": "https://feeds.npr.org/500005/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": {
+        "id": 47,
+        "title": "What happened next: six people on their life-changing eclipse experiences – from marriage to giving birth",
+        "source": "The Guardian - Science",
+        "source_id": "guardian_science",
+        "category": "culture",
+        "url": "https://www.theguardian.com/science/2026/dec/19/what-happened-next-six-people-on-their-life-changing-eclipse-experiences-from-marriage-to-giving-birth",
+        "published_at": "2026-12-19T05:00:27",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B1",
+        "word_count": 1744,
+        "duration_sec": null,
+        "body_text": "‘It was an astronomical wedding!’ Jerry Bone, 30, Essex My now-husband Jamie and I were planning to get married at some point in 2026. We’ve always had a common interest in following solar and lunar eclipses, so we were keen to make an event out of it.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "8302574e0685d47d6ee39fae04a552b5d5217ff2",
+        "summary": "The 2026 solar eclipse was a rare moment of unity and perspective, as friends and families gathered to watch the sky darken. For some, their lives afterwards will never be the same Jerry Bone, 30, Essex",
+        "origin": "fresh",
+        "badges": [
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "What happened next: six people on their life-changing eclipse experiences – from marriage to giving birth — The Guardian - Science",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/science/rss",
+        "reading_time_min": 9
+      },
+      "audio": null
+    },
+    "history": {
+      "text": {
+        "id": 62,
+        "title": "On this day: 19 December",
+        "source": "Wikipedia On this day",
+        "source_id": "wikipedia_onthisday",
+        "category": "history",
+        "url": "https://en.wikipedia.org/wiki/December_19",
+        "published_at": "2026-12-19T00:00:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 93,
+        "duration_sec": null,
+        "body_text": "2025 — Protests following the death of right-wing political leader Sharif Osman Hadi erupt into arson attacks in Dhaka, Bangladesh, destroying the offices of the major newspapers Prothom Alo and The Daily Star.\n\n2016 — Russian ambassador to Turkey Andrei Karlov is assassinated while at an art exhibition in Ankara. The assassin, Mevlüt Mert Altıntaş, is shot and killed by a Turkish guard.\n\n2016 — A vehicular attack in Berlin, Germany, kills 12 and injures 56 people at a Christmas market.\n\n2013 — Spacecraft Gaia is launched by the European Space Agency.\n\n2012 — Park Geun-hye is elected the first female president of South Korea.",
+        "audio_url": null,
+        "description": null,
+        "license": "cc_by_sa",
+        "attribution": "Wikipedia, CC BY-SA 4.0",
+        "truncated": false,
+        "guid_hash": "7550faa43be99f518035e9e734f335cfe379d222",
+        "summary": "2025 — Protests following the death of right-wing political leader Sharif Osman Hadi erupt into arson attacks in Dhaka, Bangladesh, destroying the offices of the major newspapers Prothom Alo and The Daily Star.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [
+          "General"
+        ],
+        "themes": [
+          "War",
+          "Economy"
+        ],
+        "history_terms": [
+          {
+            "text": "invasion",
+            "aliases": [
+              "invasion",
+              "attack"
+            ],
+            "level": "B1",
+            "meaning": "an attack by an army entering another land",
+            "meaning_fr": "invasion",
+            "period": "General",
+            "theme": "War",
+            "example": "The invasion began in spring.",
+            "tags": [
+              "conflict"
+            ]
+          },
+          {
+            "text": "market",
+            "aliases": [
+              "market",
+              "markets"
+            ],
+            "level": "A1",
+            "meaning": "a place where goods are bought and sold",
+            "meaning_fr": "marché",
+            "period": "General",
+            "theme": "Economy",
+            "example": "The market opened at dawn.",
+            "tags": [
+              "economy"
+            ]
+          }
+        ],
+        "alt_text": "On this day: 19 December — Wikipedia On this day",
+        "duration_formatted": "",
+        "source_url": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/events/MM/DD",
+        "reading_time_min": 1
+      },
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-19",
+    "level": "B1",
+    "word": {
+      "text": "village",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈvɪlɪdʒ/",
+      "meaning": "a small community in the countryside",
+      "meaning_fr": "village",
+      "example": "The village has one shop.",
+      "anki_answer": "village",
+      "tags": [
+        "places"
+      ],
+      "key": "37f41b76494c65e96485ad7d2c8cb4f5763c65ab",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈvɪlɪd͡ʒ/",
+        "definitions": [
+          "A rural habitation of size between a hamlet and a town.",
+          "A rural habitation that has a church, but no market.",
+          "A planned community such as a retirement community or shopping district.",
+          "A gated community."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/village-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/rural\" title=\"rural\">rural</a> <a rel=\"mw:WikiLink\" href=\"/wiki/habitation\" title=\"habitation\">habitation</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/size\" title=\"size\">size</a> between a <a rel=\"mw:WikiLink\" href=\"/wiki/hamlet\" title=\"hamlet\">hamlet</a> and a <a rel=\"mw:WikiLink\" href=\"/wiki/town\" title=\"town\">town</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt27\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/rural\" title=\"rural\">rural</a> <a rel=\"mw:WikiLink\" href=\"/wiki/habitation\" title=\"habitation\">habitation</a> that has a <a rel=\"mw:WikiLink\" href=\"/wiki/church\" title=\"church\">church</a>, but no <a rel=\"mw:WikiLink\" href=\"/wiki/market\" title=\"market\">market</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt29\" typeof=\"mw:Transclusion\"></span> A planned <a rel=\"mw:WikiLink\" href=\"/wiki/community\" title=\"community\">community</a> such as a <a rel=\"mw:WikiLink\" href=\"/wiki/retirement\" title=\"retirement\">retirement</a> community or <a rel=\"mw:WikiLink\" href=\"/wiki/shopping\" title=\"shopping\">shopping</a> <a rel=\"mw:WikiLink\" href=\"/wiki/district\" title=\"district\">district</a>.",
+          "<span class=\"usage-label-sense\"></span> An exclusive <a rel=\"mw:WikiLink\" href=\"/wiki/gated_community\" title=\"gated community\">gated community</a>; a <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/subdivision#English:_Philippines\" title=\"subdivision\">subdivision</a></span>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "keep in touch",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "continue to communicate",
+      "meaning_fr": "garder le contact",
+      "example": "We keep in touch by email.",
+      "anki_answer": "garder contact",
+      "tags": [
+        "social"
+      ],
+      "key": "598aede1e2ce418da1be149c6edf82b67944ce44",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> In <a rel=\"mw:WikiLink\" href=\"/wiki/contact\" title=\"contact\">contact</a>, or in <a rel=\"mw:WikiLink\" href=\"/wiki/communication\" title=\"communication\">communication</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> outside the playing area or touching the <a rel=\"mw:WikiLink\" href=\"/wiki/touchline\" title=\"touchline\">touchlines</a> of the playing area."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "coronation",
+      "aliases": [
+        "coronation",
+        "coronations"
+      ],
+      "level": "B1",
+      "meaning": "the ceremony of crowning a ruler",
+      "meaning_fr": "couronnement",
+      "period": "Middle Ages",
+      "theme": "Politics",
+      "example": "The coronation took place in the cathedral.",
+      "tags": [
+        "politics"
+      ],
+      "key": "e1d213ecb43ecd4f13828c452e10d6677945d614",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "51a6efc555ed871c9d6363417871684133b115ad",
+      "kind": "word",
+      "level": "A1",
+      "text": "green",
+      "meaning": "the colour of grass",
+      "meaning_fr": "vert",
+      "example": "She wore a green coat.",
+      "phonetic": "/ɡriːn/",
+      "anki_answer": "vert",
+      "tags": [
+        "colours"
+      ]
+    },
+    {
+      "key": "e09585e6eea0632fc31e310f09ddfe83cd940c31",
+      "kind": "expression",
+      "level": "A1",
+      "text": "read a book",
+      "meaning": "look at and understand a book",
+      "meaning_fr": "lire un livre",
+      "example": "I read a book before sleep.",
+      "phonetic": "",
+      "anki_answer": "lire livre",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "f8cb980d7264d04780fd0e129ca7624e23d6a714",
+      "kind": "history",
+      "level": "A1",
+      "text": "book",
+      "meaning": "a written work with pages",
+      "meaning_fr": "livre",
+      "example": "The book describes ancient Rome.",
+      "phonetic": "",
+      "anki_answer": "livre",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "key": "2a301402f83492b3c150185b2b7cb241dbb972c7",
+      "kind": "word",
+      "level": "A2",
+      "text": "answer",
+      "meaning": "a reply to a question",
+      "meaning_fr": "réponse",
+      "example": "I did not know the answer.",
+      "phonetic": "/ˈænsər/",
+      "anki_answer": "réponse",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "key": "3513f6c408320e6d94779e023fa404f075367587",
+      "kind": "expression",
+      "level": "A2",
+      "text": "be interested in",
+      "meaning": "want to know about something",
+      "meaning_fr": "être intéressé par",
+      "example": "I am interested in history.",
+      "phonetic": "",
+      "anki_answer": "intéressé",
+      "tags": [
+        "interests"
+      ]
+    },
+    {
+      "key": "53ce9daec5b93e768f86b9932317ff4786c6f36c",
+      "kind": "history",
+      "level": "A2",
+      "text": "farmer",
+      "meaning": "a person who works on a farm",
+      "meaning_fr": "agriculteur",
+      "example": "The farmer paid taxes on the harvest.",
+      "phonetic": "",
+      "anki_answer": "agriculteur",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "37f41b76494c65e96485ad7d2c8cb4f5763c65ab",
+      "kind": "word",
+      "level": "B1",
+      "text": "village",
+      "meaning": "a small community in the countryside",
+      "meaning_fr": "village",
+      "example": "The village has one shop.",
+      "phonetic": "/ˈvɪlɪdʒ/",
+      "anki_answer": "village",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "598aede1e2ce418da1be149c6edf82b67944ce44",
+      "kind": "expression",
+      "level": "B1",
+      "text": "keep in touch",
+      "meaning": "continue to communicate",
+      "meaning_fr": "garder le contact",
+      "example": "We keep in touch by email.",
+      "phonetic": "",
+      "anki_answer": "garder contact",
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "key": "e1d213ecb43ecd4f13828c452e10d6677945d614",
+      "kind": "history",
+      "level": "B1",
+      "text": "coronation",
+      "meaning": "the ceremony of crowning a ruler",
+      "meaning_fr": "couronnement",
+      "example": "The coronation took place in the cathedral.",
+      "phonetic": "",
+      "anki_answer": "couronnement",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "0bebacf71f31eece1843faf68096298b142ca717",
+      "kind": "word",
+      "level": "B2",
+      "text": "maintain",
+      "meaning": "keep something in good condition",
+      "meaning_fr": "entretenir, maintenir",
+      "example": "They maintain the old bridge.",
+      "phonetic": "/meɪnˈteɪn/",
+      "anki_answer": "entretenir",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "17a25d56cc4890d9aa5e8f62b8611ad452b643ed",
+      "kind": "expression",
+      "level": "B2",
+      "text": "piece together",
+      "meaning": "combine clues to understand something",
+      "meaning_fr": "reconstituer",
+      "example": "Police pieced together the events.",
+      "phonetic": "",
+      "anki_answer": "reconstituer",
+      "tags": [
+        "understanding"
+      ]
+    },
+    {
+      "key": "81dcd5903d7c5d1ef5bf9746503e3eb426abfdf4",
+      "kind": "history",
+      "level": "B2",
+      "text": "uprising",
+      "meaning": "a sudden revolt by a group",
+      "meaning_fr": "soulèvement",
+      "example": "The uprising spread to other towns.",
+      "phonetic": "",
+      "anki_answer": "soulèvement",
+      "tags": [
+        "revolution"
+      ]
+    },
+    {
+      "key": "115c747a4768a42001f31f05b4fc77949ce30016",
+      "kind": "word",
+      "level": "C1",
+      "text": "scrupulous",
+      "meaning": "very careful to do what is correct",
+      "meaning_fr": "scrupuleux",
+      "example": "She is scrupulous about checking sources.",
+      "phonetic": "/ˈskruːpjələs/",
+      "anki_answer": "scrupuleux",
+      "tags": [
+        "care"
+      ]
+    },
+    {
+      "key": "c4273064d140fc10de1aa702eddd60e156410c3c",
+      "kind": "expression",
+      "level": "C1",
+      "text": "call a spade a spade",
+      "meaning": "speak plainly about something unpleasant",
+      "meaning_fr": "appeler un chat un chat",
+      "example": "He calls a spade a spade in meetings.",
+      "phonetic": "",
+      "anki_answer": "appeler chat chat",
+      "tags": [
+        "speech"
+      ]
+    },
+    {
+      "key": "a11f17fe48a90899c8912981c2dc94f62b21335f",
+      "kind": "history",
+      "level": "C1",
+      "text": "absolutism",
+      "meaning": "a system where a ruler has unlimited power",
+      "meaning_fr": "absolutisme",
+      "example": "Absolutism shaped the French state.",
+      "phonetic": "",
+      "anki_answer": "absolutisme",
+      "tags": [
+        "government"
+      ]
+    },
+    {
+      "key": "623fc4180e9699af2e7dbdf0f04db7da1b68be96",
+      "kind": "word",
+      "level": "C2",
+      "text": "soporific",
+      "meaning": "making you feel sleepy",
+      "meaning_fr": "soporifique",
+      "example": "The lecture was soporific.",
+      "phonetic": "/ˌsɑːpəˈrɪfɪk/",
+      "anki_answer": "soporifique",
+      "tags": [
+        "sleep"
+      ]
+    },
+    {
+      "key": "b4799c70fa9002509fc3dbb6b3965dbb799c203b",
+      "kind": "expression",
+      "level": "C2",
+      "text": "a Hobson's choice",
+      "meaning": "a choice between things that are equally unacceptable",
+      "meaning_fr": "un choix qui n'en est pas un",
+      "example": "With no trains left, taking a taxi was a Hobson's choice.",
+      "phonetic": "",
+      "anki_answer": "pas de choix",
+      "tags": [
+        "choices"
+      ]
+    },
+    {
+      "key": "1d3cb88cf608523076fe33e31ec3d8d0ca3abc26",
+      "kind": "history",
+      "level": "C2",
+      "text": "historiography",
+      "meaning": "the study of how history is written and interpreted",
+      "meaning_fr": "historiographie",
+      "example": "Historiography re-examined old sources.",
+      "phonetic": "",
+      "anki_answer": "historiographie",
+      "tags": [
+        "academic"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “green” mean?",
+      "options": [
+        "entretenir, maintenir",
+        "réponse",
+        "scrupuleux",
+        "soporifique"
+      ],
+      "answer": "vert",
+      "item_key": "51a6efc555ed871c9d6363417871684133b115ad"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ a book",
+      "options": [
+        "Hobson's",
+        "book",
+        "call",
+        "choice"
+      ],
+      "answer": "read",
+      "item_key": "e09585e6eea0632fc31e310f09ddfe83cd940c31"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “book” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "f8cb980d7264d04780fd0e129ca7624e23d6a714"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “answer” mean?",
+      "options": [
+        "entretenir, maintenir",
+        "réponse",
+        "scrupuleux",
+        "soporifique"
+      ],
+      "answer": "réponse",
+      "item_key": "2a301402f83492b3c150185b2b7cb241dbb972c7"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: be ____ in",
+      "options": [
+        "Hobson's",
+        "book",
+        "call",
+        "choice"
+      ],
+      "answer": "interested",
+      "item_key": "3513f6c408320e6d94779e023fa404f075367587"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “farmer” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "53ce9daec5b93e768f86b9932317ff4786c6f36c"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “village” mean?",
+      "options": [
+        "entretenir, maintenir",
+        "réponse",
+        "scrupuleux",
+        "soporifique"
+      ],
+      "answer": "village",
+      "item_key": "37f41b76494c65e96485ad7d2c8cb4f5763c65ab"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: keep in ____",
+      "options": [
+        "Hobson's",
+        "book",
+        "call",
+        "choice"
+      ],
+      "answer": "touch",
+      "item_key": "598aede1e2ce418da1be149c6edf82b67944ce44"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “coronation” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "e1d213ecb43ecd4f13828c452e10d6677945d614"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “maintain” mean?",
+      "options": [
+        "entretenir, maintenir",
+        "réponse",
+        "scrupuleux",
+        "soporifique"
+      ],
+      "answer": "entretenir, maintenir",
+      "item_key": "0bebacf71f31eece1843faf68096298b142ca717"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: piece ____",
+      "options": [
+        "Hobson's",
+        "book",
+        "call",
+        "choice"
+      ],
+      "answer": "together",
+      "item_key": "17a25d56cc4890d9aa5e8f62b8611ad452b643ed"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “uprising” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "81dcd5903d7c5d1ef5bf9746503e3eb426abfdf4"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “scrupulous” mean?",
+      "options": [
+        "entretenir, maintenir",
+        "réponse",
+        "scrupuleux",
+        "soporifique"
+      ],
+      "answer": "scrupuleux",
+      "item_key": "115c747a4768a42001f31f05b4fc77949ce30016"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: call a ____ a spade",
+      "options": [
+        "Hobson's",
+        "book",
+        "call",
+        "choice"
+      ],
+      "answer": "spade",
+      "item_key": "c4273064d140fc10de1aa702eddd60e156410c3c"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “absolutism” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Early modern",
+      "item_key": "a11f17fe48a90899c8912981c2dc94f62b21335f"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “soporific” mean?",
+      "options": [
+        "entretenir, maintenir",
+        "réponse",
+        "scrupuleux",
+        "soporifique"
+      ],
+      "answer": "soporifique",
+      "item_key": "623fc4180e9699af2e7dbdf0f04db7da1b68be96"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: a ____ choice",
+      "options": [
+        "Hobson's",
+        "book",
+        "call",
+        "choice"
+      ],
+      "answer": "Hobson's",
+      "item_key": "b4799c70fa9002509fc3dbb6b3965dbb799c203b"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “historiography” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Contemporary",
+      "item_key": "1d3cb88cf608523076fe33e31ec3d8d0ca3abc26"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 4,
+    "total": 6,
+    "origins": {
+      "fresh": 1,
+      "adjacent": 3
+    },
+    "source_count": 4,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [
+      "General"
+    ],
+    "history_themes": [
+      "Economy",
+      "War"
+    ],
+    "search_path": "./data/en/search/2026-12-19.json"
+  }
+}

@@ -1,0 +1,738 @@
+{
+  "date": "2026-12-19",
+  "lang": "en",
+  "level": "C2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 26,
+        "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+        "source": "BBC News - World",
+        "source_id": "bbc_news_world",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-19T03:10:23",
+        "level": "C2",
+        "slot_level": "C2",
+        "source_level": "C2",
+        "word_count": 620,
+        "duration_sec": null,
+        "body_text": "Japan's government has approved a record defence spending boost, in response to an increasingly \"complex and severe\" regional environment. The new five-year plan, which is part of a major national security strategy overhaul, includes 66.3 trillion yen (£321bn) in military spending, a 54% increase on the current 2022 budget.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "077b37a11c4f3ea2865422e907debff86063047d",
+        "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Japan approves major defence spending boost in response to 'strong sense of crisis' — BBC News - World",
+        "duration_formatted": "",
+        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "reading_time_min": 4
+      },
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 39,
+        "title": "The 50 best albums of 2026: No 1 – Tinashe: Popstar",
+        "source": "The Guardian - Culture",
+        "source_id": "guardian_culture",
+        "category": "culture",
+        "url": "https://www.theguardian.com/music/2026/dec/18/the-50-best-albums-of-2026-no-1-tinashe-popstar",
+        "published_at": "2026-12-18T14:00:09",
+        "level": "C2",
+        "slot_level": "C2",
+        "source_level": "C2",
+        "word_count": 606,
+        "duration_sec": null,
+        "body_text": "The cover of Tinashe’s eighth album depicts the 33-year-old singer-songwriter with stars literally in her eyes. You could read that as symbolic in a very straightforward, bullish way.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "59513aaffd585caa18ef49b27bfaa7d7161a4c22",
+        "summary": "The US pop star mirrors her conflicted attitude to success – swaggering and stressed – in a wildly adventurous spread of club-pop held together by her keen melodic sensibility • Tinashe on making the album of the year • Share your top five albums of the year​ on socials with our handy template • The 50 best albums of 2026 • More on the best culture of 2026 The cover of Tinashe’s eighth album depicts the 33-year-old singer-songwriter with stars literally in her eyes. You could read that as symbolic in a very straightforward, bullish way. In 2024 and 2025, Tinashe had a couple of major hit singles for the first time in 10 years, an unexpected second bite of the mainstream cherry for an artist who’s spent most of the 2020s in pop’s critically acclaimed hinterlands (or the “ Khia asylum ”, as very online pop fans call it). There’s definitely an occasional hint of I’m back about Popstar: “Bet you thought we stopped, you already know we kept it going,” she brags at one point, “sleeping on me, bitch, you so melatonin”. But it’s far from a simple victory lap or an obvious bid to capitalise on her second flush of success – with respect, anyone intent on maintaining their grip on the Top 10’s upper echelons at all costs probably wouldn’t alight on left-field electronic auteur Arca as an ideal collaborator. In every sense, Popstar turns out to be a vastly more complicated and rewarding album than that.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "The 50 best albums of 2026: No 1 – Tinashe: Popstar — The Guardian - Culture",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/culture/rss",
+        "reading_time_min": 4
+      },
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-19",
+    "level": "C2",
+    "word": {
+      "text": "soporific",
+      "level": "C2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˌsɑːpəˈrɪfɪk/",
+      "meaning": "making you feel sleepy",
+      "meaning_fr": "soporifique",
+      "example": "The lecture was soporific.",
+      "anki_answer": "soporifique",
+      "tags": [
+        "sleep"
+      ],
+      "key": "623fc4180e9699af2e7dbdf0f04db7da1b68be96",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˌsoʊ.pəˈɹɪf.ɪk/",
+        "definitions": [
+          "Something inducing sleep, especially a drug.",
+          "Something boring or dull.",
+          "(pharmaceutical effect) Tending to induce sleep.",
+          "Boring, dull."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/soporific-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/sleep\" title=\"sleep\">sleep</a>-<a rel=\"mw:WikiLink\" href=\"/wiki/induce\" title=\"induce\">inducing</a> <a rel=\"mw:WikiLink\" href=\"/wiki/agent\" title=\"agent\">agent</a>, especially a <a rel=\"mw:WikiLink\" href=\"/wiki/drug\" title=\"drug\">drug</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt17\" typeof=\"mw:Transclusion\"></span> Something <a rel=\"mw:WikiLink\" href=\"/wiki/boring\" title=\"boring\">boring</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/dull\" title=\"dull\">dull</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt64\" typeof=\"mw:Transclusion\"></span> Tending to <a rel=\"mw:WikiLink\" href=\"/wiki/induce\" title=\"induce\">induce</a> <a rel=\"mw:WikiLink\" href=\"/wiki/sleep\" title=\"sleep\">sleep</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt69\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/boring\" title=\"boring\">Boring</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/dull\" title=\"dull\">dull</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "a Hobson's choice",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "a choice between things that are equally unacceptable",
+      "meaning_fr": "un choix qui n'en est pas un",
+      "example": "With no trains left, taking a taxi was a Hobson's choice.",
+      "anki_answer": "pas de choix",
+      "tags": [
+        "choices"
+      ],
+      "key": "b4799c70fa9002509fc3dbb6b3965dbb799c203b",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "historiography",
+      "aliases": [
+        "historiography",
+        "history writing"
+      ],
+      "level": "C2",
+      "meaning": "the study of how history is written and interpreted",
+      "meaning_fr": "historiographie",
+      "period": "Contemporary",
+      "theme": "Culture",
+      "example": "Historiography re-examined old sources.",
+      "tags": [
+        "academic"
+      ],
+      "key": "1d3cb88cf608523076fe33e31ec3d8d0ca3abc26",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "51a6efc555ed871c9d6363417871684133b115ad",
+      "kind": "word",
+      "level": "A1",
+      "text": "green",
+      "meaning": "the colour of grass",
+      "meaning_fr": "vert",
+      "example": "She wore a green coat.",
+      "phonetic": "/ɡriːn/",
+      "anki_answer": "vert",
+      "tags": [
+        "colours"
+      ]
+    },
+    {
+      "key": "e09585e6eea0632fc31e310f09ddfe83cd940c31",
+      "kind": "expression",
+      "level": "A1",
+      "text": "read a book",
+      "meaning": "look at and understand a book",
+      "meaning_fr": "lire un livre",
+      "example": "I read a book before sleep.",
+      "phonetic": "",
+      "anki_answer": "lire livre",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "f8cb980d7264d04780fd0e129ca7624e23d6a714",
+      "kind": "history",
+      "level": "A1",
+      "text": "book",
+      "meaning": "a written work with pages",
+      "meaning_fr": "livre",
+      "example": "The book describes ancient Rome.",
+      "phonetic": "",
+      "anki_answer": "livre",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "key": "2a301402f83492b3c150185b2b7cb241dbb972c7",
+      "kind": "word",
+      "level": "A2",
+      "text": "answer",
+      "meaning": "a reply to a question",
+      "meaning_fr": "réponse",
+      "example": "I did not know the answer.",
+      "phonetic": "/ˈænsər/",
+      "anki_answer": "réponse",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "key": "3513f6c408320e6d94779e023fa404f075367587",
+      "kind": "expression",
+      "level": "A2",
+      "text": "be interested in",
+      "meaning": "want to know about something",
+      "meaning_fr": "être intéressé par",
+      "example": "I am interested in history.",
+      "phonetic": "",
+      "anki_answer": "intéressé",
+      "tags": [
+        "interests"
+      ]
+    },
+    {
+      "key": "53ce9daec5b93e768f86b9932317ff4786c6f36c",
+      "kind": "history",
+      "level": "A2",
+      "text": "farmer",
+      "meaning": "a person who works on a farm",
+      "meaning_fr": "agriculteur",
+      "example": "The farmer paid taxes on the harvest.",
+      "phonetic": "",
+      "anki_answer": "agriculteur",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "37f41b76494c65e96485ad7d2c8cb4f5763c65ab",
+      "kind": "word",
+      "level": "B1",
+      "text": "village",
+      "meaning": "a small community in the countryside",
+      "meaning_fr": "village",
+      "example": "The village has one shop.",
+      "phonetic": "/ˈvɪlɪdʒ/",
+      "anki_answer": "village",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "598aede1e2ce418da1be149c6edf82b67944ce44",
+      "kind": "expression",
+      "level": "B1",
+      "text": "keep in touch",
+      "meaning": "continue to communicate",
+      "meaning_fr": "garder le contact",
+      "example": "We keep in touch by email.",
+      "phonetic": "",
+      "anki_answer": "garder contact",
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "key": "e1d213ecb43ecd4f13828c452e10d6677945d614",
+      "kind": "history",
+      "level": "B1",
+      "text": "coronation",
+      "meaning": "the ceremony of crowning a ruler",
+      "meaning_fr": "couronnement",
+      "example": "The coronation took place in the cathedral.",
+      "phonetic": "",
+      "anki_answer": "couronnement",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "0bebacf71f31eece1843faf68096298b142ca717",
+      "kind": "word",
+      "level": "B2",
+      "text": "maintain",
+      "meaning": "keep something in good condition",
+      "meaning_fr": "entretenir, maintenir",
+      "example": "They maintain the old bridge.",
+      "phonetic": "/meɪnˈteɪn/",
+      "anki_answer": "entretenir",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "17a25d56cc4890d9aa5e8f62b8611ad452b643ed",
+      "kind": "expression",
+      "level": "B2",
+      "text": "piece together",
+      "meaning": "combine clues to understand something",
+      "meaning_fr": "reconstituer",
+      "example": "Police pieced together the events.",
+      "phonetic": "",
+      "anki_answer": "reconstituer",
+      "tags": [
+        "understanding"
+      ]
+    },
+    {
+      "key": "81dcd5903d7c5d1ef5bf9746503e3eb426abfdf4",
+      "kind": "history",
+      "level": "B2",
+      "text": "uprising",
+      "meaning": "a sudden revolt by a group",
+      "meaning_fr": "soulèvement",
+      "example": "The uprising spread to other towns.",
+      "phonetic": "",
+      "anki_answer": "soulèvement",
+      "tags": [
+        "revolution"
+      ]
+    },
+    {
+      "key": "115c747a4768a42001f31f05b4fc77949ce30016",
+      "kind": "word",
+      "level": "C1",
+      "text": "scrupulous",
+      "meaning": "very careful to do what is correct",
+      "meaning_fr": "scrupuleux",
+      "example": "She is scrupulous about checking sources.",
+      "phonetic": "/ˈskruːpjələs/",
+      "anki_answer": "scrupuleux",
+      "tags": [
+        "care"
+      ]
+    },
+    {
+      "key": "c4273064d140fc10de1aa702eddd60e156410c3c",
+      "kind": "expression",
+      "level": "C1",
+      "text": "call a spade a spade",
+      "meaning": "speak plainly about something unpleasant",
+      "meaning_fr": "appeler un chat un chat",
+      "example": "He calls a spade a spade in meetings.",
+      "phonetic": "",
+      "anki_answer": "appeler chat chat",
+      "tags": [
+        "speech"
+      ]
+    },
+    {
+      "key": "a11f17fe48a90899c8912981c2dc94f62b21335f",
+      "kind": "history",
+      "level": "C1",
+      "text": "absolutism",
+      "meaning": "a system where a ruler has unlimited power",
+      "meaning_fr": "absolutisme",
+      "example": "Absolutism shaped the French state.",
+      "phonetic": "",
+      "anki_answer": "absolutisme",
+      "tags": [
+        "government"
+      ]
+    },
+    {
+      "key": "623fc4180e9699af2e7dbdf0f04db7da1b68be96",
+      "kind": "word",
+      "level": "C2",
+      "text": "soporific",
+      "meaning": "making you feel sleepy",
+      "meaning_fr": "soporifique",
+      "example": "The lecture was soporific.",
+      "phonetic": "/ˌsɑːpəˈrɪfɪk/",
+      "anki_answer": "soporifique",
+      "tags": [
+        "sleep"
+      ]
+    },
+    {
+      "key": "b4799c70fa9002509fc3dbb6b3965dbb799c203b",
+      "kind": "expression",
+      "level": "C2",
+      "text": "a Hobson's choice",
+      "meaning": "a choice between things that are equally unacceptable",
+      "meaning_fr": "un choix qui n'en est pas un",
+      "example": "With no trains left, taking a taxi was a Hobson's choice.",
+      "phonetic": "",
+      "anki_answer": "pas de choix",
+      "tags": [
+        "choices"
+      ]
+    },
+    {
+      "key": "1d3cb88cf608523076fe33e31ec3d8d0ca3abc26",
+      "kind": "history",
+      "level": "C2",
+      "text": "historiography",
+      "meaning": "the study of how history is written and interpreted",
+      "meaning_fr": "historiographie",
+      "example": "Historiography re-examined old sources.",
+      "phonetic": "",
+      "anki_answer": "historiographie",
+      "tags": [
+        "academic"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “green” mean?",
+      "options": [
+        "entretenir, maintenir",
+        "réponse",
+        "scrupuleux",
+        "soporifique"
+      ],
+      "answer": "vert",
+      "item_key": "51a6efc555ed871c9d6363417871684133b115ad"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ a book",
+      "options": [
+        "Hobson's",
+        "book",
+        "call",
+        "choice"
+      ],
+      "answer": "read",
+      "item_key": "e09585e6eea0632fc31e310f09ddfe83cd940c31"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “book” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "f8cb980d7264d04780fd0e129ca7624e23d6a714"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “answer” mean?",
+      "options": [
+        "entretenir, maintenir",
+        "réponse",
+        "scrupuleux",
+        "soporifique"
+      ],
+      "answer": "réponse",
+      "item_key": "2a301402f83492b3c150185b2b7cb241dbb972c7"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: be ____ in",
+      "options": [
+        "Hobson's",
+        "book",
+        "call",
+        "choice"
+      ],
+      "answer": "interested",
+      "item_key": "3513f6c408320e6d94779e023fa404f075367587"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “farmer” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "53ce9daec5b93e768f86b9932317ff4786c6f36c"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “village” mean?",
+      "options": [
+        "entretenir, maintenir",
+        "réponse",
+        "scrupuleux",
+        "soporifique"
+      ],
+      "answer": "village",
+      "item_key": "37f41b76494c65e96485ad7d2c8cb4f5763c65ab"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: keep in ____",
+      "options": [
+        "Hobson's",
+        "book",
+        "call",
+        "choice"
+      ],
+      "answer": "touch",
+      "item_key": "598aede1e2ce418da1be149c6edf82b67944ce44"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “coronation” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "e1d213ecb43ecd4f13828c452e10d6677945d614"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “maintain” mean?",
+      "options": [
+        "entretenir, maintenir",
+        "réponse",
+        "scrupuleux",
+        "soporifique"
+      ],
+      "answer": "entretenir, maintenir",
+      "item_key": "0bebacf71f31eece1843faf68096298b142ca717"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: piece ____",
+      "options": [
+        "Hobson's",
+        "book",
+        "call",
+        "choice"
+      ],
+      "answer": "together",
+      "item_key": "17a25d56cc4890d9aa5e8f62b8611ad452b643ed"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “uprising” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "81dcd5903d7c5d1ef5bf9746503e3eb426abfdf4"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “scrupulous” mean?",
+      "options": [
+        "entretenir, maintenir",
+        "réponse",
+        "scrupuleux",
+        "soporifique"
+      ],
+      "answer": "scrupuleux",
+      "item_key": "115c747a4768a42001f31f05b4fc77949ce30016"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: call a ____ a spade",
+      "options": [
+        "Hobson's",
+        "book",
+        "call",
+        "choice"
+      ],
+      "answer": "spade",
+      "item_key": "c4273064d140fc10de1aa702eddd60e156410c3c"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “absolutism” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Early modern",
+      "item_key": "a11f17fe48a90899c8912981c2dc94f62b21335f"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “soporific” mean?",
+      "options": [
+        "entretenir, maintenir",
+        "réponse",
+        "scrupuleux",
+        "soporifique"
+      ],
+      "answer": "soporifique",
+      "item_key": "623fc4180e9699af2e7dbdf0f04db7da1b68be96"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: a ____ choice",
+      "options": [
+        "Hobson's",
+        "book",
+        "call",
+        "choice"
+      ],
+      "answer": "Hobson's",
+      "item_key": "b4799c70fa9002509fc3dbb6b3965dbb799c203b"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “historiography” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Contemporary",
+      "item_key": "1d3cb88cf608523076fe33e31ec3d8d0ca3abc26"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "fresh": 2
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-19.json"
+  }
+}

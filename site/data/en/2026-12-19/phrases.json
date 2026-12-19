@@ -1,0 +1,457 @@
+{
+  "A1": {
+    "date": "2026-12-19",
+    "level": "A1",
+    "word": {
+      "text": "green",
+      "level": "A1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ɡriːn/",
+      "meaning": "the colour of grass",
+      "meaning_fr": "vert",
+      "example": "She wore a green coat.",
+      "anki_answer": "vert",
+      "tags": [
+        "colours"
+      ],
+      "key": "51a6efc555ed871c9d6363417871684133b115ad",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ɡɹiːn/",
+        "definitions": [
+          "Having green as its color.",
+          "(of people) Sickly, unwell.",
+          "Unripe, said of certain fruits that change color when they ripen.",
+          "(of people) Inexperienced."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/green-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "The <a rel=\"mw:WikiLink\" href=\"/wiki/color\" title=\"color\">color</a> of grass and leaves; a <a rel=\"mw:WikiLink\" href=\"/wiki/primary\" title=\"primary\">primary</a> <a rel=\"mw:WikiLink\" href=\"/wiki/additive\" title=\"additive\">additive</a> color midway between <a rel=\"mw:WikiLink\" href=\"/wiki/yellow\" title=\"yellow\">yellow</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/blue\" title=\"blue\">blue</a> which is evoked by light between roughly 495–570 nm.",
+          "<span class=\"usage-label-sense\"></span> A member of a <a rel=\"mw:WikiLink\" href=\"/wiki/green_party\" title=\"green party\">green party</a>; an <a rel=\"mw:WikiLink\" href=\"/wiki/environmentalist\" title=\"environmentalist\">environmentalist</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt56\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/putting_green\" title=\"putting green\">putting green</a>, the part of a <a rel=\"mw:WikiLink\" href=\"/wiki/golf_course\" title=\"golf course\">golf course</a> near the hole.",
+          "<span class=\"usage-label-sense\" about=\"#mwt59\" typeof=\"mw:Transclusion\"></span> The surface upon which <a rel=\"mw:WikiLink\" href=\"/wiki/bowls\" title=\"bowls\">bowls</a> is <!--not \"are\": bowls is a sport--> played."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "read a book",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "look at and understand a book",
+      "meaning_fr": "lire un livre",
+      "example": "I read a book before sleep.",
+      "anki_answer": "lire livre",
+      "tags": [
+        "daily"
+      ],
+      "key": "e09585e6eea0632fc31e310f09ddfe83cd940c31",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "book",
+      "aliases": [
+        "book",
+        "books"
+      ],
+      "level": "A1",
+      "meaning": "a written work with pages",
+      "meaning_fr": "livre",
+      "period": "General",
+      "theme": "Culture",
+      "example": "The book describes ancient Rome.",
+      "tags": [
+        "culture"
+      ],
+      "key": "f8cb980d7264d04780fd0e129ca7624e23d6a714",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-19",
+    "level": "A2",
+    "word": {
+      "text": "answer",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈænsər/",
+      "meaning": "a reply to a question",
+      "meaning_fr": "réponse",
+      "example": "I did not know the answer.",
+      "anki_answer": "réponse",
+      "tags": [
+        "education"
+      ],
+      "key": "2a301402f83492b3c150185b2b7cb241dbb972c7",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈan.sə/",
+        "definitions": [
+          "A response or reply; something said or done in reaction to a statement or question.",
+          "A solution to a problem.",
+          "A document filed in response to a complaint, responding to each point raised in the complaint and raising counterpoints."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/answer-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/response\" title=\"response\">response</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/reply\" title=\"reply\">reply</a>; something <a rel=\"mw:WikiLink\" href=\"/wiki/say\" title=\"say\">said</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/do\" title=\"do\">done</a> in <a rel=\"mw:WikiLink\" href=\"/wiki/reaction\" title=\"reaction\">reaction</a> to a <a rel=\"mw:WikiLink\" href=\"/wiki/statement\" title=\"statement\">statement</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/question\" title=\"question\">question</a>.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/solution\" title=\"solution\">solution</a> to a problem.",
+          "<span class=\"usage-label-sense\" about=\"#mwt52\" typeof=\"mw:Transclusion\"></span> Someone or something that fills a similar role or position.",
+          "<span class=\"usage-label-sense\" about=\"#mwt54\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/document\" title=\"document\">document</a> filed in response to a <a rel=\"mw:WikiLink\" href=\"/wiki/complaint\" title=\"complaint\">complaint</a>, responding to each point raised in the complaint and raising <a rel=\"mw:WikiLink\" href=\"/wiki/counterpoint\" title=\"counterpoint\">counterpoints</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be interested in",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "want to know about something",
+      "meaning_fr": "être intéressé par",
+      "example": "I am interested in history.",
+      "anki_answer": "intéressé",
+      "tags": [
+        "interests"
+      ],
+      "key": "3513f6c408320e6d94779e023fa404f075367587",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "farmer",
+      "aliases": [
+        "farmer",
+        "farmers"
+      ],
+      "level": "A2",
+      "meaning": "a person who works on a farm",
+      "meaning_fr": "agriculteur",
+      "period": "Middle Ages",
+      "theme": "Economy",
+      "example": "The farmer paid taxes on the harvest.",
+      "tags": [
+        "work"
+      ],
+      "key": "53ce9daec5b93e768f86b9932317ff4786c6f36c",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-19",
+    "level": "B1",
+    "word": {
+      "text": "village",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈvɪlɪdʒ/",
+      "meaning": "a small community in the countryside",
+      "meaning_fr": "village",
+      "example": "The village has one shop.",
+      "anki_answer": "village",
+      "tags": [
+        "places"
+      ],
+      "key": "37f41b76494c65e96485ad7d2c8cb4f5763c65ab",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈvɪlɪd͡ʒ/",
+        "definitions": [
+          "A rural habitation of size between a hamlet and a town.",
+          "A rural habitation that has a church, but no market.",
+          "A planned community such as a retirement community or shopping district.",
+          "A gated community."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/village-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/rural\" title=\"rural\">rural</a> <a rel=\"mw:WikiLink\" href=\"/wiki/habitation\" title=\"habitation\">habitation</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/size\" title=\"size\">size</a> between a <a rel=\"mw:WikiLink\" href=\"/wiki/hamlet\" title=\"hamlet\">hamlet</a> and a <a rel=\"mw:WikiLink\" href=\"/wiki/town\" title=\"town\">town</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt27\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/rural\" title=\"rural\">rural</a> <a rel=\"mw:WikiLink\" href=\"/wiki/habitation\" title=\"habitation\">habitation</a> that has a <a rel=\"mw:WikiLink\" href=\"/wiki/church\" title=\"church\">church</a>, but no <a rel=\"mw:WikiLink\" href=\"/wiki/market\" title=\"market\">market</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt29\" typeof=\"mw:Transclusion\"></span> A planned <a rel=\"mw:WikiLink\" href=\"/wiki/community\" title=\"community\">community</a> such as a <a rel=\"mw:WikiLink\" href=\"/wiki/retirement\" title=\"retirement\">retirement</a> community or <a rel=\"mw:WikiLink\" href=\"/wiki/shopping\" title=\"shopping\">shopping</a> <a rel=\"mw:WikiLink\" href=\"/wiki/district\" title=\"district\">district</a>.",
+          "<span class=\"usage-label-sense\"></span> An exclusive <a rel=\"mw:WikiLink\" href=\"/wiki/gated_community\" title=\"gated community\">gated community</a>; a <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/subdivision#English:_Philippines\" title=\"subdivision\">subdivision</a></span>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "keep in touch",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "continue to communicate",
+      "meaning_fr": "garder le contact",
+      "example": "We keep in touch by email.",
+      "anki_answer": "garder contact",
+      "tags": [
+        "social"
+      ],
+      "key": "598aede1e2ce418da1be149c6edf82b67944ce44",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> In <a rel=\"mw:WikiLink\" href=\"/wiki/contact\" title=\"contact\">contact</a>, or in <a rel=\"mw:WikiLink\" href=\"/wiki/communication\" title=\"communication\">communication</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> outside the playing area or touching the <a rel=\"mw:WikiLink\" href=\"/wiki/touchline\" title=\"touchline\">touchlines</a> of the playing area."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "coronation",
+      "aliases": [
+        "coronation",
+        "coronations"
+      ],
+      "level": "B1",
+      "meaning": "the ceremony of crowning a ruler",
+      "meaning_fr": "couronnement",
+      "period": "Middle Ages",
+      "theme": "Politics",
+      "example": "The coronation took place in the cathedral.",
+      "tags": [
+        "politics"
+      ],
+      "key": "e1d213ecb43ecd4f13828c452e10d6677945d614",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-19",
+    "level": "B2",
+    "word": {
+      "text": "maintain",
+      "level": "B2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/meɪnˈteɪn/",
+      "meaning": "keep something in good condition",
+      "meaning_fr": "entretenir, maintenir",
+      "example": "They maintain the old bridge.",
+      "anki_answer": "entretenir",
+      "tags": [
+        "work"
+      ],
+      "key": "0bebacf71f31eece1843faf68096298b142ca717",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/meɪnˈteɪn/",
+        "definitions": [
+          "To support (someone), to back up or assist (someone) in an action.",
+          "To keep up; to preserve; to uphold (a state, condition etc.).",
+          "To declare or affirm (a clause) to be true; to assert."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/maintain-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/keep_up\" title=\"keep up\">keep up</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/preserve\" title=\"preserve\">preserve</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/uphold\" title=\"uphold\">uphold</a> (a state, condition etc.). <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt13\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "<span class=\"usage-label-sense\" about=\"#mwt26\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/declare\" title=\"declare\">declare</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/affirm\" title=\"affirm\">affirm</a> (a clause) to be true; to <a rel=\"mw:WikiLink\" href=\"/wiki/assert\" title=\"assert\">assert</a>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt27\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "<span class=\"usage-label-sense\" about=\"#mwt33\" typeof=\"mw:Transclusion\"></span> To keep in good <a rel=\"mw:WikiLink\" href=\"/wiki/condition\" title=\"condition\">condition</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/working_order\" title=\"working order\">working order</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt35\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/support\" title=\"support\">support</a> (someone), to back up or assist (someone) in an action. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt36\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "piece together",
+      "level": "B2",
+      "type": "phrasal verb",
+      "meaning": "combine clues to understand something",
+      "meaning_fr": "reconstituer",
+      "example": "Police pieced together the events.",
+      "anki_answer": "reconstituer",
+      "tags": [
+        "understanding"
+      ],
+      "key": "17a25d56cc4890d9aa5e8f62b8611ad452b643ed",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/physically\" title=\"physically\">physically</a> <a rel=\"mw:WikiLink\" href=\"/wiki/assemble\" title=\"assemble\">assemble</a> (or <a rel=\"mw:WikiLink\" href=\"/wiki/reassemble\" title=\"reassemble\">reassemble</a>) from <a rel=\"mw:WikiLink\" href=\"/wiki/fragment\" title=\"fragment\">fragments</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/piece\" title=\"piece\">pieces</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt8\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/reconstruct\" title=\"reconstruct\">reconstruct</a> an event or goal from <a rel=\"mw:WikiLink\" href=\"/wiki/incomplete\" title=\"incomplete\">incomplete</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/flawed\" title=\"flawed\">flawed</a> elements."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "uprising",
+      "aliases": [
+        "uprising",
+        "uprisings"
+      ],
+      "level": "B2",
+      "meaning": "a sudden revolt by a group",
+      "meaning_fr": "soulèvement",
+      "period": "General",
+      "theme": "Revolution",
+      "example": "The uprising spread to other towns.",
+      "tags": [
+        "revolution"
+      ],
+      "key": "81dcd5903d7c5d1ef5bf9746503e3eb426abfdf4",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-19",
+    "level": "C1",
+    "word": {
+      "text": "scrupulous",
+      "level": "C1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈskruːpjələs/",
+      "meaning": "very careful to do what is correct",
+      "meaning_fr": "scrupuleux",
+      "example": "She is scrupulous about checking sources.",
+      "anki_answer": "scrupuleux",
+      "tags": [
+        "care"
+      ],
+      "key": "115c747a4768a42001f31f05b4fc77949ce30016",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈskɹu.pjə.ləs/",
+        "definitions": [
+          "Exactly and carefully conducted.",
+          "Having scruples or compunctions.",
+          "Precise; exact or strict"
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/scrupulous-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Exactly and carefully conducted.",
+          "Having <a rel=\"mw:WikiLink\" href=\"/wiki/scruple\" title=\"scruple\">scruples</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/compunction\" title=\"compunction\">compunctions</a>.",
+          "Precise; exact or strict.",
+          "Wrongly feeling guilt or anxiety about one’s morality; suffering from <a rel=\"mw:WikiLink\" href=\"/wiki/scrupulosity\" title=\"scrupulosity\">scrupulosity</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "call a spade a spade",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "speak plainly about something unpleasant",
+      "meaning_fr": "appeler un chat un chat",
+      "example": "He calls a spade a spade in meetings.",
+      "anki_answer": "appeler chat chat",
+      "tags": [
+        "speech"
+      ],
+      "key": "c4273064d140fc10de1aa702eddd60e156410c3c",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/put\" title=\"put\">put</a> it <a rel=\"mw:WikiLink\" href=\"/wiki/bluntly\" title=\"bluntly\">bluntly</a>, to be <a rel=\"mw:WikiLink\" href=\"/wiki/outspoken\" title=\"outspoken\">outspoken</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/speak\" title=\"speak\">speak</a> the truth, to describe things as they really are."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "absolutism",
+      "aliases": [
+        "absolutism",
+        "absolute monarchy"
+      ],
+      "level": "C1",
+      "meaning": "a system where a ruler has unlimited power",
+      "meaning_fr": "absolutisme",
+      "period": "Early modern",
+      "theme": "Politics",
+      "example": "Absolutism shaped the French state.",
+      "tags": [
+        "government"
+      ],
+      "key": "a11f17fe48a90899c8912981c2dc94f62b21335f",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-19",
+    "level": "C2",
+    "word": {
+      "text": "soporific",
+      "level": "C2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˌsɑːpəˈrɪfɪk/",
+      "meaning": "making you feel sleepy",
+      "meaning_fr": "soporifique",
+      "example": "The lecture was soporific.",
+      "anki_answer": "soporifique",
+      "tags": [
+        "sleep"
+      ],
+      "key": "623fc4180e9699af2e7dbdf0f04db7da1b68be96",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˌsoʊ.pəˈɹɪf.ɪk/",
+        "definitions": [
+          "Something inducing sleep, especially a drug.",
+          "Something boring or dull.",
+          "(pharmaceutical effect) Tending to induce sleep.",
+          "Boring, dull."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/soporific-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/sleep\" title=\"sleep\">sleep</a>-<a rel=\"mw:WikiLink\" href=\"/wiki/induce\" title=\"induce\">inducing</a> <a rel=\"mw:WikiLink\" href=\"/wiki/agent\" title=\"agent\">agent</a>, especially a <a rel=\"mw:WikiLink\" href=\"/wiki/drug\" title=\"drug\">drug</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt17\" typeof=\"mw:Transclusion\"></span> Something <a rel=\"mw:WikiLink\" href=\"/wiki/boring\" title=\"boring\">boring</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/dull\" title=\"dull\">dull</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt64\" typeof=\"mw:Transclusion\"></span> Tending to <a rel=\"mw:WikiLink\" href=\"/wiki/induce\" title=\"induce\">induce</a> <a rel=\"mw:WikiLink\" href=\"/wiki/sleep\" title=\"sleep\">sleep</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt69\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/boring\" title=\"boring\">Boring</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/dull\" title=\"dull\">dull</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "a Hobson's choice",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "a choice between things that are equally unacceptable",
+      "meaning_fr": "un choix qui n'en est pas un",
+      "example": "With no trains left, taking a taxi was a Hobson's choice.",
+      "anki_answer": "pas de choix",
+      "tags": [
+        "choices"
+      ],
+      "key": "b4799c70fa9002509fc3dbb6b3965dbb799c203b",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "historiography",
+      "aliases": [
+        "historiography",
+        "history writing"
+      ],
+      "level": "C2",
+      "meaning": "the study of how history is written and interpreted",
+      "meaning_fr": "historiographie",
+      "period": "Contemporary",
+      "theme": "Culture",
+      "example": "Historiography re-examined old sources.",
+      "tags": [
+        "academic"
+      ],
+      "key": "1d3cb88cf608523076fe33e31ec3d8d0ca3abc26",
+      "kind": "history"
+    }
+  }
+}

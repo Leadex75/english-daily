@@ -1,0 +1,350 @@
+{
+  "A1": {
+    "date": "2026-12-19",
+    "level": "A1",
+    "word": {
+      "text": "escribir",
+      "level": "A1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/eskɾiˈbiɾ/",
+      "meaning": "producir palabras con un bolígrafo o teclado",
+      "meaning_fr": "écrire",
+      "example": "Escribo una carta cada semana.",
+      "anki_answer": "escribir",
+      "tags": [
+        "comunicación"
+      ],
+      "key": "a1547463fc0b880c8caa76dac5562743b89b4cd5",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "muchas gracias",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "una forma enfática de dar las gracias",
+      "meaning_fr": "merci beaucoup",
+      "example": "Muchas gracias por tu ayuda.",
+      "anki_answer": "muchas gracias",
+      "tags": [
+        "cortesía"
+      ],
+      "key": "4f28930c7aa006407a645ba8cc06fcbc2f94f210",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "aldea",
+      "aliases": [
+        "aldea",
+        "aldeas"
+      ],
+      "level": "A1",
+      "meaning": "una comunidad pequeña en el campo",
+      "meaning_fr": "village",
+      "period": "Edad Media",
+      "theme": "Sociedad",
+      "example": "La aldea creció junto a la abadía.",
+      "tags": [
+        "lugares"
+      ],
+      "key": "e127bb32c1695f2547f69683054f089f7b66c81e",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-19",
+    "level": "A2",
+    "word": {
+      "text": "bolsillo",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/bolˈsiʝo/",
+      "meaning": "una pequeña bolsa en la ropa",
+      "meaning_fr": "poche",
+      "example": "La llave está en mi bolsillo.",
+      "anki_answer": "bolsillo",
+      "tags": [
+        "ropa"
+      ],
+      "key": "44f702d977fb20940969092f3940cc9baa58ffa6",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "estar cansado",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "necesitar descanso",
+      "meaning_fr": "être fatigué",
+      "example": "Estoy cansado después del viaje.",
+      "anki_answer": "estar cansado",
+      "tags": [
+        "sentimientos"
+      ],
+      "key": "50d732fa04c6f79aa5537be13600386fddb9ea2f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "costumbre",
+      "aliases": [
+        "costumbre",
+        "costumbres"
+      ],
+      "level": "A2",
+      "meaning": "una tradición seguida por un grupo",
+      "meaning_fr": "coutume",
+      "period": "General",
+      "theme": "Sociedad",
+      "example": "La costumbre sobrevivió siglos.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "da94e46ac1aa9e66c158d7b6953ffc1f138cf52a",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-19",
+    "level": "B1",
+    "word": {
+      "text": "coronación",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/koɾonaˈθjon/",
+      "meaning": "la ceremonia de coronar a un soberano",
+      "meaning_fr": "couronnement",
+      "example": "La coronación tuvo lugar en la catedral.",
+      "anki_answer": "coronación",
+      "tags": [
+        "historia"
+      ],
+      "key": "56d9bfdb51b8856618bd523a9b5236066c431306",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "seguir adelante",
+      "level": "B1",
+      "type": "phrasal verb",
+      "meaning": "continuar con una acción",
+      "meaning_fr": "continuer",
+      "example": "Seguimos adelante pese al frío.",
+      "anki_answer": "seguir adelante",
+      "tags": [
+        "continuidad"
+      ],
+      "key": "88887f8f01253df46499f8e03733b28f0c52b18c",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "conquista",
+      "aliases": [
+        "conquista",
+        "conquistas"
+      ],
+      "level": "B1",
+      "meaning": "el acto de tomar un territorio por la fuerza",
+      "meaning_fr": "conquête",
+      "period": "Antigüedad",
+      "theme": "Guerra",
+      "example": "La conquista cambió la región.",
+      "tags": [
+        "guerra"
+      ],
+      "key": "950c0cc5d1df2fef68e78e266b0243c978702057",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-19",
+    "level": "B2",
+    "word": {
+      "text": "fábrica",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈfaβɾika/",
+      "meaning": "un edificio donde se fabrican productos",
+      "meaning_fr": "usine",
+      "example": "La fábrica empleaba a cientos de personas.",
+      "anki_answer": "fábrica",
+      "tags": [
+        "trabajo"
+      ],
+      "key": "3f5f6dc2292a8f5d84b05fd4b7d7fd423f910961",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "transformarse en",
+      "level": "B2",
+      "type": "phrasal verb",
+      "meaning": "convertirse en otra cosa",
+      "meaning_fr": "se transformer en",
+      "example": "El taller se transformó en una fábrica.",
+      "anki_answer": "transformarse en",
+      "tags": [
+        "cambio"
+      ],
+      "key": "6c6052c420fc446affc9266c38ebe39b41752fb8",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "textil",
+      "aliases": [
+        "textil",
+        "textiles"
+      ],
+      "level": "B2",
+      "meaning": "relativo a los tejidos",
+      "meaning_fr": "textile",
+      "period": "Siglo XIX",
+      "theme": "Economía",
+      "example": "La industria textil empleaba a muchas mujeres.",
+      "tags": [
+        "trabajo"
+      ],
+      "key": "55540ad6b2a0cce11672010b13e1f04858fc43b3",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-19",
+    "level": "C1",
+    "word": {
+      "text": "sufragista",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/suβɾaˈχista/",
+      "meaning": "una mujer que luchaba por el derecho al voto",
+      "meaning_fr": "suffragette",
+      "example": "La sufragista marchó por Londres.",
+      "anki_answer": "sufragista",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "ad153d0af0ba95db417c2b254e3400a86eb8cde1",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "contrastar hipótesis",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "comparar hipótesis entre sí",
+      "meaning_fr": "confronter des hypothèses",
+      "example": "Contrastaron dos hipótesis.",
+      "anki_answer": "contrastar hipótesis",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "7b74e3b3531f27059a8bfe06f4cf2a3e132d28f8",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "absolutismo",
+      "aliases": [
+        "absolutismo",
+        "absolutista"
+      ],
+      "level": "C1",
+      "meaning": "un sistema donde el monarca tiene poder sin límites",
+      "meaning_fr": "absolutisme",
+      "period": "Edad Moderna",
+      "theme": "Política",
+      "example": "El absolutismo se consolidó en el siglo XVII.",
+      "tags": [
+        "política"
+      ],
+      "key": "325efc17b257ebff2622879b871eac8fc1704573",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-19",
+    "level": "C2",
+    "word": {
+      "text": "palimpsesto",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/palimpˈsesto/",
+      "meaning": "un manuscrito cuyo texto fue raspado y reutilizado",
+      "meaning_fr": "palimpseste",
+      "example": "El palimpsesto guardaba un texto jurídico antiguo.",
+      "anki_answer": "palimpsesto",
+      "tags": [
+        "cultura"
+      ],
+      "key": "834359f676bdca0f5f014f889f573a8330a4f908",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "articular una periodización",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "organizar una propuesta de períodos",
+      "meaning_fr": "articuler une périodisation",
+      "example": "Articuló una periodización alternativa.",
+      "anki_answer": "articular una periodización",
+      "tags": [
+        "historia"
+      ],
+      "key": "cf55e7b332d211d0654f8712217737afd1699059",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "historiometría",
+      "aliases": [
+        "historiometría",
+        "historiometria"
+      ],
+      "level": "C2",
+      "meaning": "el uso de métodos cuantitativos para estudiar la historia",
+      "meaning_fr": "historiométrie",
+      "period": "Contemporáneo",
+      "theme": "Ciencia",
+      "example": "La historiometría contabilizó decretos.",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "0afcb2dd84ac8ffbb4392164bd023e3660f30d7b",
+      "kind": "history"
+    }
+  }
+}
