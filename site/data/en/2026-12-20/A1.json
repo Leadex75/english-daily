@@ -1,0 +1,716 @@
+{
+  "date": "2026-12-20",
+  "lang": "en",
+  "level": "A1",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 1514954025,
+        "title": "Project Gutenberg #11757",
+        "source": "Project Gutenberg",
+        "source_id": "gutenberg_text",
+        "category": "culture",
+        "url": "https://www.gutenberg.org/ebooks/11757",
+        "published_at": "2026-12-20T10:37:18",
+        "level": "A1",
+        "slot_level": "A1",
+        "source_level": "A2",
+        "word_count": 900,
+        "duration_sec": null,
+        "body_text": "Time \"You must have your old Bunny!\" she said. \"Fancy all that fuss for a toy!\" The Boy sat up in bed and stretched out his hands. \"Give me my Bunny!\" he said. \"You mustn't say that. He isn't a toy. He's REAL!\" When the little Rabbit heard that he was happy, for he knew that what the Skin Horse had said was true at last. The nursery magic had happened to him, and he was a toy no longer. He was Real. The Boy himself had said it. That night he was almost too happy to sleep, and so much love stirred in his little sawdust heart that it almost burst. And into his boot-button eyes, that had long ago lost their polish, there came a look of wisdom and beauty, so that even Nana noticed it next morning when she picked him up, and said, \"I declare if that old Bunny hasn't got quite a knowing expression!\" That was a wonderful Summer! Near the house where they lived there was a wood, and in the long June evenings the Boy liked to go there after tea to play. He took the Velveteen Rabbit with him, and before he wandered off to pick flowers, or play at brigands among the trees, he always made the Rabbit a little nest somewhere among the bracken, where he would be quite cosy, for he was a kind-hearted little boy and he liked Bunny to be comfortable. One evening, while the Rabbit was lying there alone, watching the ants that ran to and fro between his velvet paws in the grass, he saw two strange beings creep out of the tall bracken near him. They were rabbits like himself, but quite furry and brand-new. They must have been very well made, for their seams didn't show at all, and they changed shape in a queer way when they moved; one minute they were long and thin and the next minute fat and bunchy, instead of always staying the same like he did. Their feet padded softly on the ground, and they crept quite close to him, twitching their noses, while the Rabbit stared hard to see which side the clockwork stuck out, for he knew that people who jump generally have something to wind them up. But he couldn't see it. They were evidently a new kind of rabbit altogether. Summer Days They stared at him, and the little Rabbit stared back. And all the time their noses twitched. \"Why don't you get up and play with us?\" one of them asked. \"I don't feel like it,\" said the Rabbit, for he didn't want to explain that he had no clockwork. \"Ho!\" said the furry rabbit. \"It's as easy as anything,\" And he gave a big hop sideways and stood on his hind legs. \"I don't believe you can!\" he said. \"I can!\" said the little Rabbit. \"I can jump higher than anything!\" He meant when the Boy threw him, but of course he didn't want to say so. \"Can you hop on your hind legs?\" asked the furry rabbit. That was a dreadful question, for the Velveteen Rabbit had no hind legs at all! The back of him was made all in one piece, like a pincushion. He sat still in the bracken, and hoped that the other rabbits wouldn't notice. \"I don't want to!\" he said again. But the wild rabbits have very sharp eyes. And this one stretched out his neck and looked. \"He hasn't got any hind legs!\" he called out. \"Fancy a rabbit without any hind legs!\" And he began to laugh. \"I have!\" cried the little Rabbit. \"I have got hind legs! I am sitting on them!\" \"Then stretch them out and show me, like this!\" said the wild rabbit. And he began to whirl round and dance, till the little Rabbit got quite dizzy. \"I don't like dancing,\" he said. \"I'd rather sit still!\" But all the while he was longing to dance, for a funny new tickly feeling ran through him, and he felt he would give anything in the world to be able to jump about like these rabbits did. The strange rabbit stopped dancing, and came quite close. He came so close this time that his long whiskers brushed the Velveteen Rabbit's ear, and then he wrinkled his nose suddenly and flattened his ears and jumped backwards. \"He doesn't smell right!\" he exclaimed. \"He isn't a rabbit at all! He isn't real!\" \"I am Real!\" said the little Rabbit. \"I am Real! The Boy said so!\" And he nearly began to cry. Just then there was a sound of footsteps, and the Boy ran past near them, and with a stamp of feet and a flash of white tails the two strange rabbits disappeared. \"Come back and play with me!\" called the little Rabbit. \"Oh, do come back! I know I am Real!\" But there was no answer, only the little ants ran to and fro, and the bracken swayed gently where the two strangers had passed. The Velveteen Rabbit was all alone. \"Oh, dear!\" he thought. \"Why did they run away like that? Why couldn't they stop and talk to me?\" For a long time he lay very still, watching the bracken, and hoping that they would come back. But they never returned, and presently the sun sank lower and the little",
+        "audio_url": null,
+        "description": null,
+        "license": "public_domain",
+        "attribution": "Project Gutenberg",
+        "truncated": false,
+        "guid_hash": "8ebb2fccdae4bfb22d410ab1c4dc43efad0bd465",
+        "summary": "Time \"You must have your old Bunny!\" she said. \"Fancy all that fuss for a toy!\" The Boy sat up in bed and stretched out his hands. \"Give me my Bunny!\" he said. \"You mustn't say that. He isn't a toy. He's REAL!\" When the little Rabbit heard that he was happy, for he knew that what the Skin Horse had said was true at last. The nursery magic had happened to him, and he was a toy no longer. He was Rea",
+        "origin": "adjacent",
+        "badges": [
+          "Reserve · Project Gutenberg",
+          "Closest level: A2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Project Gutenberg #11757 — Project Gutenberg",
+        "duration_formatted": "",
+        "source_url": "https://www.gutenberg.org/cache/epub/",
+        "reading_time_min": 5
+      },
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-20",
+    "level": "A1",
+    "word": {
+      "text": "write",
+      "level": "A1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/raɪt/",
+      "meaning": "produce words with a pen or keyboard",
+      "meaning_fr": "écrire",
+      "example": "I write a letter every week.",
+      "anki_answer": "écrire",
+      "tags": [
+        "communication"
+      ],
+      "key": "3d96087a2974bace2b7d3a27dbe04a48c1f60d6b",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ɹaɪt/",
+        "definitions": [
+          "The act or style of writing.",
+          "The operation of storing data, as in memory or onto disk.",
+          "To form letters, words or symbols on a surface in order to communicate.",
+          "To be the author of (a book, article, poem, etc.)."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/write-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt38\" typeof=\"mw:Transclusion\"></span> To form letters, words or symbols on a surface in order to communicate.",
+          "<span class=\"usage-label-sense\" about=\"#mwt41\" typeof=\"mw:Transclusion\"></span> To be the author of (a book, article, poem, etc.).",
+          "<span class=\"usage-label-sense\" about=\"#mwt45\" typeof=\"mw:Transclusion\"></span> To compose and send written information (to).",
+          "<span class=\"usage-label-sense\" about=\"#mwt50\" typeof=\"mw:Transclusion\"></span> To compose and send (written information or a written message, e.g. a letter) to."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "look for",
+      "level": "A1",
+      "type": "phrasal verb",
+      "meaning": "try to find something",
+      "meaning_fr": "chercher",
+      "example": "I am looking for my keys.",
+      "anki_answer": "chercher",
+      "tags": [
+        "daily"
+      ],
+      "key": "a70eded93fdff121e8fe1ea1f77624701fb1ac14",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/seek\" title=\"seek\">seek</a>, to <a rel=\"mw:WikiLink\" href=\"/wiki/try\" title=\"try\">try</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/find\" title=\"find\">find</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/expect\" title=\"expect\">expect</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "road",
+      "aliases": [
+        "road",
+        "roads"
+      ],
+      "level": "A1",
+      "meaning": "a route for travelling between places",
+      "meaning_fr": "route",
+      "period": "Antiquity",
+      "theme": "Society",
+      "example": "The old road crossed the mountains.",
+      "tags": [
+        "places"
+      ],
+      "key": "05a9f0450ca7cd4417b9176f00c6705399b8c594",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "3d96087a2974bace2b7d3a27dbe04a48c1f60d6b",
+      "kind": "word",
+      "level": "A1",
+      "text": "write",
+      "meaning": "produce words with a pen or keyboard",
+      "meaning_fr": "écrire",
+      "example": "I write a letter every week.",
+      "phonetic": "/raɪt/",
+      "anki_answer": "écrire",
+      "tags": [
+        "communication"
+      ]
+    },
+    {
+      "key": "a70eded93fdff121e8fe1ea1f77624701fb1ac14",
+      "kind": "expression",
+      "level": "A1",
+      "text": "look for",
+      "meaning": "try to find something",
+      "meaning_fr": "chercher",
+      "example": "I am looking for my keys.",
+      "phonetic": "",
+      "anki_answer": "chercher",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "05a9f0450ca7cd4417b9176f00c6705399b8c594",
+      "kind": "history",
+      "level": "A1",
+      "text": "road",
+      "meaning": "a route for travelling between places",
+      "meaning_fr": "route",
+      "example": "The old road crossed the mountains.",
+      "phonetic": "",
+      "anki_answer": "route",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "71434316f63fba69a2e40e44bf7658ab4b91ae01",
+      "kind": "word",
+      "level": "A2",
+      "text": "forget",
+      "meaning": "fail to keep something in mind",
+      "meaning_fr": "oublier",
+      "example": "Do not forget your keys.",
+      "phonetic": "/fərˈɡet/",
+      "anki_answer": "oublier",
+      "tags": [
+        "memory"
+      ]
+    },
+    {
+      "key": "cb06d2cef8fbc99d4b893eb0ee5f9828834f4b4b",
+      "kind": "expression",
+      "level": "A2",
+      "text": "be similar to",
+      "meaning": "almost the same as",
+      "meaning_fr": "être similaire à",
+      "example": "Their answers were similar to mine.",
+      "phonetic": "",
+      "anki_answer": "similaire",
+      "tags": [
+        "comparison"
+      ]
+    },
+    {
+      "key": "0adff7f1ad2f3d26091b22ea6ab7f5a09551b68d",
+      "kind": "history",
+      "level": "A2",
+      "text": "revolution",
+      "meaning": "a major change in government or society",
+      "meaning_fr": "révolution",
+      "example": "The revolution changed the country.",
+      "phonetic": "",
+      "anki_answer": "révolution",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "7349f24ed2b76acd5f3fed884a7af762a13b851b",
+      "kind": "word",
+      "level": "B1",
+      "text": "apprentice",
+      "meaning": "a young person learning a trade",
+      "meaning_fr": "apprenti",
+      "example": "The apprentice worked with a master carpenter.",
+      "phonetic": "/əˈprentɪs/",
+      "anki_answer": "apprenti",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "4a4abb2e0564141d514bc63073b49208ba1a626e",
+      "kind": "expression",
+      "level": "B1",
+      "text": "make the most of",
+      "meaning": "use something as well as possible",
+      "meaning_fr": "profiter pleinement de",
+      "example": "Make the most of your holiday.",
+      "phonetic": "",
+      "anki_answer": "profiter pleinement",
+      "tags": [
+        "value"
+      ]
+    },
+    {
+      "key": "23ccc7db2f77ca9b53a1481302c1fd46ffdbad9a",
+      "kind": "history",
+      "level": "B1",
+      "text": "merchant",
+      "meaning": "a person who buys and sells goods",
+      "meaning_fr": "marchand",
+      "example": "The merchant travelled with silk.",
+      "phonetic": "",
+      "anki_answer": "marchand",
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "key": "4b2f70ab4b7df17fe9de36905b5bd9caa71f6acb",
+      "kind": "word",
+      "level": "B2",
+      "text": "opportunity",
+      "meaning": "a chance to do something",
+      "meaning_fr": "occasion",
+      "example": "Do not miss this opportunity.",
+      "phonetic": "/ˌɑːpərˈtuːnəti/",
+      "anki_answer": "occasion",
+      "tags": [
+        "opportunity"
+      ]
+    },
+    {
+      "key": "5b96ef7d7f62633141c2d7c23d64427dc28aa8ab",
+      "kind": "expression",
+      "level": "B2",
+      "text": "speak your mind",
+      "meaning": "say what you really think",
+      "meaning_fr": "dire ce que l'on pense",
+      "example": "She is not afraid to speak her mind.",
+      "phonetic": "",
+      "anki_answer": "dire pensée",
+      "tags": [
+        "communication"
+      ]
+    },
+    {
+      "key": "abcb5815467737f8d1b664f581c39320e9a38830",
+      "kind": "history",
+      "level": "B2",
+      "text": "renaissance",
+      "meaning": "a European cultural revival from the fourteenth to seventeenth century",
+      "meaning_fr": "renaissance",
+      "example": "The renaissance produced great art.",
+      "phonetic": "",
+      "anki_answer": "renaissance",
+      "tags": [
+        "art"
+      ]
+    },
+    {
+      "key": "1caf3e81b13b5595b8ccfa23854fd754414803b9",
+      "kind": "word",
+      "level": "C1",
+      "text": "incentive",
+      "meaning": "something that encourages an action",
+      "meaning_fr": "incitation",
+      "example": "Tax breaks are an incentive to invest.",
+      "phonetic": "/ɪnˈsentɪv/",
+      "anki_answer": "incitation",
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "key": "b4435623a79f4ce712d5efa31060548fdd77ae5d",
+      "kind": "expression",
+      "level": "C1",
+      "text": "a blessing in disguise",
+      "meaning": "something bad that leads to a good result",
+      "meaning_fr": "un mal pour un bien",
+      "example": "Losing that job was a blessing in disguise.",
+      "phonetic": "",
+      "anki_answer": "mal pour bien",
+      "tags": [
+        "fortune"
+      ]
+    },
+    {
+      "key": "79289014f01475a6394e26a55a5610d17bb4937b",
+      "kind": "history",
+      "level": "C1",
+      "text": "armistice",
+      "meaning": "an agreement to stop fighting temporarily",
+      "meaning_fr": "armistice",
+      "example": "The armistice was signed in November 1918.",
+      "phonetic": "",
+      "anki_answer": "armistice",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "618ee0302adeed989252da900e51c393e4f72536",
+      "kind": "word",
+      "level": "C2",
+      "text": "exculpate",
+      "meaning": "show that someone is not guilty",
+      "meaning_fr": "disculper",
+      "example": "The evidence exculpated the driver.",
+      "phonetic": "/ˈekskʌlpeɪt/",
+      "anki_answer": "disculper",
+      "tags": [
+        "justice"
+      ]
+    },
+    {
+      "key": "e06ca292effced01cfdc66ef7955c82c2424ed27",
+      "kind": "expression",
+      "level": "C2",
+      "text": "make a virtue of necessity",
+      "meaning": "present something unavoidable as a choice",
+      "meaning_fr": "faire une vertu de la nécessité",
+      "example": "They made a virtue of necessity and cancelled the trip.",
+      "phonetic": "",
+      "anki_answer": "vertu nécessité",
+      "tags": [
+        "attitude"
+      ]
+    },
+    {
+      "key": "4bd4789be4e3e7965ec8d57a569e2210e8c2c931",
+      "kind": "history",
+      "level": "C2",
+      "text": "cartography",
+      "meaning": "the art and science of making maps",
+      "meaning_fr": "cartographie",
+      "example": "Portuguese cartography improved rapidly.",
+      "phonetic": "",
+      "anki_answer": "cartographie",
+      "tags": [
+        "science"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “write” mean?",
+      "options": [
+        "apprenti",
+        "disculper",
+        "incitation",
+        "occasion"
+      ],
+      "answer": "écrire",
+      "item_key": "3d96087a2974bace2b7d3a27dbe04a48c1f60d6b"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ for",
+      "options": [
+        "blessing",
+        "disguise",
+        "look",
+        "make"
+      ],
+      "answer": "look",
+      "item_key": "a70eded93fdff121e8fe1ea1f77624701fb1ac14"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “road” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "World War I"
+      ],
+      "answer": "Antiquity",
+      "item_key": "05a9f0450ca7cd4417b9176f00c6705399b8c594"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “forget” mean?",
+      "options": [
+        "apprenti",
+        "disculper",
+        "incitation",
+        "occasion"
+      ],
+      "answer": "oublier",
+      "item_key": "71434316f63fba69a2e40e44bf7658ab4b91ae01"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: be ____ to",
+      "options": [
+        "blessing",
+        "disguise",
+        "look",
+        "make"
+      ],
+      "answer": "similar",
+      "item_key": "cb06d2cef8fbc99d4b893eb0ee5f9828834f4b4b"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “revolution” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "World War I"
+      ],
+      "answer": "General",
+      "item_key": "0adff7f1ad2f3d26091b22ea6ab7f5a09551b68d"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “apprentice” mean?",
+      "options": [
+        "apprenti",
+        "disculper",
+        "incitation",
+        "occasion"
+      ],
+      "answer": "apprenti",
+      "item_key": "7349f24ed2b76acd5f3fed884a7af762a13b851b"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: make the ____ of",
+      "options": [
+        "blessing",
+        "disguise",
+        "look",
+        "make"
+      ],
+      "answer": "most",
+      "item_key": "4a4abb2e0564141d514bc63073b49208ba1a626e"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “merchant” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "World War I"
+      ],
+      "answer": "General",
+      "item_key": "23ccc7db2f77ca9b53a1481302c1fd46ffdbad9a"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “opportunity” mean?",
+      "options": [
+        "apprenti",
+        "disculper",
+        "incitation",
+        "occasion"
+      ],
+      "answer": "occasion",
+      "item_key": "4b2f70ab4b7df17fe9de36905b5bd9caa71f6acb"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: ____ your mind",
+      "options": [
+        "blessing",
+        "disguise",
+        "look",
+        "make"
+      ],
+      "answer": "speak",
+      "item_key": "5b96ef7d7f62633141c2d7c23d64427dc28aa8ab"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “renaissance” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "World War I"
+      ],
+      "answer": "Early modern",
+      "item_key": "abcb5815467737f8d1b664f581c39320e9a38830"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “incentive” mean?",
+      "options": [
+        "apprenti",
+        "disculper",
+        "incitation",
+        "occasion"
+      ],
+      "answer": "incitation",
+      "item_key": "1caf3e81b13b5595b8ccfa23854fd754414803b9"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: a blessing in ____",
+      "options": [
+        "blessing",
+        "disguise",
+        "look",
+        "make"
+      ],
+      "answer": "disguise",
+      "item_key": "b4435623a79f4ce712d5efa31060548fdd77ae5d"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “armistice” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "World War I"
+      ],
+      "answer": "World War I",
+      "item_key": "79289014f01475a6394e26a55a5610d17bb4937b"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “exculpate” mean?",
+      "options": [
+        "apprenti",
+        "disculper",
+        "incitation",
+        "occasion"
+      ],
+      "answer": "disculper",
+      "item_key": "618ee0302adeed989252da900e51c393e4f72536"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: make a virtue of ____",
+      "options": [
+        "blessing",
+        "disguise",
+        "look",
+        "make"
+      ],
+      "answer": "necessity",
+      "item_key": "e06ca292effced01cfdc66ef7955c82c2424ed27"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “cartography” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "World War I"
+      ],
+      "answer": "Early modern",
+      "item_key": "4bd4789be4e3e7965ec8d57a569e2210e8c2c931"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 1,
+    "total": 6,
+    "origins": {
+      "adjacent": 1
+    },
+    "source_count": 1,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-20.json"
+  }
+}

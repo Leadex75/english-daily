@@ -1,0 +1,350 @@
+{
+  "A1": {
+    "date": "2026-12-20",
+    "level": "A1",
+    "word": {
+      "text": "verde",
+      "level": "A1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈbeɾðe/",
+      "meaning": "del color de la hierba",
+      "meaning_fr": "vert",
+      "example": "Llevaba un abrigo verde.",
+      "anki_answer": "verde",
+      "tags": [
+        "colores"
+      ],
+      "key": "da5e4189548007455daaf89c7dd85a17ad2e7fed",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "un montón de",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "una gran cantidad de algo",
+      "meaning_fr": "beaucoup de",
+      "example": "Hay un montón de libros aquí.",
+      "anki_answer": "un montón de",
+      "tags": [
+        "cantidad"
+      ],
+      "key": "fa8060ae7ad129a497e0ae82916b7e5fbceb635e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "niño",
+      "aliases": [
+        "niño",
+        "niños"
+      ],
+      "level": "A1",
+      "meaning": "un ser humano joven",
+      "meaning_fr": "enfant",
+      "period": "General",
+      "theme": "Sociedad",
+      "example": "El niño escuchaba la historia.",
+      "tags": [
+        "personas"
+      ],
+      "key": "8a9bbd99583a4b6ee574b78340269c4bc79e3623",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-20",
+    "level": "A2",
+    "word": {
+      "text": "mercado",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/meɾˈkaðo/",
+      "meaning": "un lugar donde se compran y venden productos",
+      "meaning_fr": "marché",
+      "example": "El mercado abre al amanecer.",
+      "anki_answer": "mercado",
+      "tags": [
+        "economía"
+      ],
+      "key": "ff4881c47131d37994a2f5efcd5684c64794d10f",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "interesarse por",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "querer saber sobre algo",
+      "meaning_fr": "s'intéresser à",
+      "example": "Me intereso por la historia.",
+      "anki_answer": "interesarse por",
+      "tags": [
+        "intereses"
+      ],
+      "key": "d86e0a625692c7f09db0571700f39cb1ffde17b2",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "puerto",
+      "aliases": [
+        "puerto",
+        "puertos"
+      ],
+      "level": "A2",
+      "meaning": "un lugar seguro para los barcos",
+      "meaning_fr": "port",
+      "period": "General",
+      "theme": "Economía",
+      "example": "Los barcos esperaban en el puerto.",
+      "tags": [
+        "comercio"
+      ],
+      "key": "0057951d1325157bfaa8e57f68b6ccb1c1979fc7",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-20",
+    "level": "B1",
+    "word": {
+      "text": "campesino",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/kampeˈsino/",
+      "meaning": "una persona que trabaja la tierra",
+      "meaning_fr": "paysan",
+      "example": "El campesino pagaba impuestos.",
+      "anki_answer": "campesino",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "a7c0ee55440f29be3a2d056ef0720e51ae108157",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "tomar una decisión",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "decidir algo",
+      "meaning_fr": "prendre une décision",
+      "example": "Tomaron una decisión difícil.",
+      "anki_answer": "tomar una decisión",
+      "tags": [
+        "decisiones"
+      ],
+      "key": "b085a51e06cadbf09c1bcfa8e5a7d7c84199374f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "impresor",
+      "aliases": [
+        "impresor",
+        "impresores"
+      ],
+      "level": "B1",
+      "meaning": "una persona que imprime libros",
+      "meaning_fr": "imprimeur",
+      "period": "Edad Moderna",
+      "theme": "Cultura",
+      "example": "El impresor publicó un folleto.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "530ecdf5fa18cc968ade374db24a99676181cc49",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-20",
+    "level": "B2",
+    "word": {
+      "text": "imperio",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/imˈpeɾjo/",
+      "meaning": "un conjunto de territorios gobernados por un emperador",
+      "meaning_fr": "empire",
+      "example": "El imperio se expandió por Europa.",
+      "anki_answer": "imperio",
+      "tags": [
+        "historia"
+      ],
+      "key": "a133d28b70895407b457a3b4add98b6cd7488188",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "desempeñar un papel",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "tener una función en un proceso",
+      "meaning_fr": "jouer un rôle",
+      "example": "El puerto desempeñó un papel clave.",
+      "anki_answer": "desempeñar un papel",
+      "tags": [
+        "función"
+      ],
+      "key": "35510d6c43671a726ab6ede91b2568c9e05abc09",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "soberanía",
+      "aliases": [
+        "soberanía",
+        "soberanias"
+      ],
+      "level": "B2",
+      "meaning": "el poder supremo de un Estado",
+      "meaning_fr": "souveraineté",
+      "period": "Edad Moderna",
+      "theme": "Política",
+      "example": "El tratado reconoció la soberanía.",
+      "tags": [
+        "política"
+      ],
+      "key": "a367b5afbd95673b5d2c0ae3ad2217ffca3b0860",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-20",
+    "level": "C1",
+    "word": {
+      "text": "historiografía",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/istoɾjoɣɾaˈfia/",
+      "meaning": "el estudio de cómo se escribe la historia",
+      "meaning_fr": "historiographie",
+      "example": "La historiografía marxista influyó en la escuela.",
+      "anki_answer": "historiografía",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "1ac469f6ba83575b96dd0958b95f826b4ab70353",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "articular un discurso",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "organizar un mensaje coherente",
+      "meaning_fr": "articuler un discours",
+      "example": "Articuló un discurso histórico.",
+      "anki_answer": "articular un discurso",
+      "tags": [
+        "comunicación"
+      ],
+      "key": "74df0421110a193e49b137108a42d0706c6801f2",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "cronología",
+      "aliases": [
+        "cronología",
+        "cronologias"
+      ],
+      "level": "C1",
+      "meaning": "la ordenación de hechos en el tiempo",
+      "meaning_fr": "chronologie",
+      "period": "General",
+      "theme": "Ciencia",
+      "example": "La cronología se apoyaba en monedas.",
+      "tags": [
+        "tiempo"
+      ],
+      "key": "d4390f5c6e1bfd233ff01b32efcfa5e5707eaad8",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-20",
+    "level": "C2",
+    "word": {
+      "text": "causalidad",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/kausaˈliðað/",
+      "meaning": "la relación entre una causa y su efecto",
+      "meaning_fr": "causalité",
+      "example": "Los historiadores debatieron la causalidad de la crisis.",
+      "anki_answer": "causalidad",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "5a3785b84713b98a75e990e5014ee69cf2962f40",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "someter a escrutinio",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "examinar algo con rigor",
+      "meaning_fr": "soumettre au scrutin",
+      "example": "Someteremos la fuente a escrutinio.",
+      "anki_answer": "someter a escrutinio",
+      "tags": [
+        "análisis"
+      ],
+      "key": "b3b79c6c8232ee3acc996b31ac8becaf135cab6e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "cartografía",
+      "aliases": [
+        "cartografía",
+        "cartografia"
+      ],
+      "level": "C2",
+      "meaning": "el arte y la ciencia de elaborar mapas",
+      "meaning_fr": "cartographie",
+      "period": "Edad Moderna",
+      "theme": "Ciencia",
+      "example": "La cartografía portuguesa avanzó rápido.",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "2da340c3e6bc8b48cb4c5f7edceb3d693c19405a",
+      "kind": "history"
+    }
+  }
+}

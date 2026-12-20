@@ -1,0 +1,771 @@
+{
+  "date": "2026-12-20",
+  "lang": "en",
+  "level": "C1",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 19,
+        "title": "Serbia seeks international help to investigate factory explosion",
+        "source": "BBC News - World",
+        "source_id": "bbc_news_world",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-20T02:00:53",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 402,
+        "duration_sec": null,
+        "body_text": "Serbia is seeking international assistance with an investigation into a massive explosion at a factory near Belgrade that killed 16 people and injured more than 1,700 a week ago.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "0ca49eacd622a4f22a27d1cefe237e650193567b",
+        "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Serbia seeks international help to investigate factory explosion — BBC News - World",
+        "duration_formatted": "",
+        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "reading_time_min": 3
+      },
+      "audio": {
+        "id": 7,
+        "title": "An FAA Whistleblower, AI Chips Smuggled to China, Amazon in NYC",
+        "source": "NPR Up First",
+        "source_id": "npr_up_first",
+        "category": "news",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6085180/an-faa-whistleblower-ai-chips-smuggled-to-china-amazon-in-nyc",
+        "published_at": "2026-12-19T13:50:10",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "B2",
+        "word_count": 60,
+        "duration_sec": 979,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/8a954968-56da-4485-b716-2482e567a716/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_7f822d04969866e828a07ef5882525da_18125665.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=8a954968-56da-4485-b716-2482e567a716&feed=HMwRVgVt&t=podcast&e=nx-s1-6085180&p=510318&d=979&size=15669334&hash_redirect=1&x-total-bytes=18125665&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_353__e99a36ede6b2c89a42e33dbfc9116c038677da9d",
+        "description": "Congress approved new aviation safety laws after last year’s deadly midair collision in D.C., while a whistleblower raised concerns over new AI-enhanced air traffic control software. Commerce Secretary Howard Lutnick tried to deflect the blame for advanced AI chips getting smuggled into China. New York City has a new law to regulate Amazon deliveries, designed to protect delivery workers.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "b322daeefd138a967dbc5e57db00b267f76004c8",
+        "summary": "Congress approved new aviation safety laws after last year’s deadly midair collision in D.C., while a whistleblower raised concerns over new AI-enhanced air traffic control software. Commerce Secretary Howard Lutnick tried to deflect the blame for advanced AI chips getting smuggled into China. New York City has a new law to regulate Amazon deliveries, designed to protect delivery workers.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "An FAA Whistleblower, AI Chips Smuggled to China, Amazon in NYC — NPR Up First",
+        "duration_formatted": "16:19",
+        "source_url": "https://feeds.npr.org/510318/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": {
+        "id": 38,
+        "title": "Avengers: Doomsday has shown that Hollywood has learned nothing in 2026",
+        "source": "The Guardian - Culture",
+        "source_id": "guardian_culture",
+        "category": "culture",
+        "url": "https://www.theguardian.com/film/2026/dec/18/avengers-doomsday-hollywood-marvel",
+        "published_at": "2026-12-18T15:50:11",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 846,
+        "duration_sec": null,
+        "body_text": "What did we learn about Hollywood and geek cinema in 2026? Among other things, that the perfect Star Wars movie can be sold to audiences with no prior knowledge of Star Wars, while the ultimate Avengers movie demands a postgraduate degree in Marvel studies.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "4e609f591c31b9ce1abb71e7eb422a7e3a302bf4",
+        "summary": "You need a degree in Marvel studies to enjoy its latest superhero outing – but charming sci-fi Project Hail Mary and the refreshingly simple Star Wars: Starfighter are beacons of hope for next year What did we learn about Hollywood and geek cinema in 2026? Among other things, that the perfect Star Wars movie can be sold to audiences with no prior knowledge of Star Wars, while the ultimate Avengers movie demands a postgraduate degree in Marvel studies. That audiences are so terrified of unfamiliar characters that Hollywood needs to bring back Gollum, despite one of the biggest science fiction hits of the year, Project Hail Mary, finding a story new to cinema. And that after years of searching for somebody who knew what to do with Superman, the sensible approach was, apparently, to give him the sack. The curious thing about the lessons of the past year is that no two studios seem to have learned the same ones. Take Marvel, which is now selling superhero movies on the very things that were supposed to be putting people off them. With Avengers: Doomsday , the studio has swallowed great chunks of another cinematic universe, bringing back the original big-screen X-Men to fight alongside Earth’s mightiest heroes. Historians of the Marvel Cinematic Universe may one day conclude that the most consequential event in the history of the multiverse was not Thanos getting his hands on the Infinity Stones, but Disney getting its mitts on 21st Century Fox.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Avengers: Doomsday has shown that Hollywood has learned nothing in 2026 — The Guardian - Culture",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/culture/rss",
+        "reading_time_min": 5
+      },
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-20",
+    "level": "C1",
+    "word": {
+      "text": "incentive",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ɪnˈsentɪv/",
+      "meaning": "something that encourages an action",
+      "meaning_fr": "incitation",
+      "example": "Tax breaks are an incentive to invest.",
+      "anki_answer": "incitation",
+      "tags": [
+        "motivation"
+      ],
+      "key": "1caf3e81b13b5595b8ccfa23854fd754414803b9",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ɪnˈsɛntɪv/",
+        "definitions": [
+          "Something that motivates, rouses, or encourages.",
+          "A bonus or reward, often monetary, to work harder.",
+          "Inciting; encouraging or moving; rousing to action; stimulating.",
+          "Serving to kindle or set on fire."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/incentive-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Something that <a rel=\"mw:WikiLink\" href=\"/wiki/motivate\" title=\"motivate\">motivates</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/rouse\" title=\"rouse\">rouses</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/encourage\" title=\"encourage\">encourages</a>.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/bonus\" title=\"bonus\">bonus</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/reward\" title=\"reward\">reward</a>, often <a rel=\"mw:WikiLink\" href=\"/wiki/monetary\" title=\"monetary\">monetary</a>, to work harder.",
+          "Inciting; encouraging or moving; rousing to action; stimulating.",
+          "Serving to <a rel=\"mw:WikiLink\" href=\"/wiki/kindle\" title=\"kindle\">kindle</a> or set on fire."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "a blessing in disguise",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "something bad that leads to a good result",
+      "meaning_fr": "un mal pour un bien",
+      "example": "Losing that job was a blessing in disguise.",
+      "anki_answer": "mal pour bien",
+      "tags": [
+        "fortune"
+      ],
+      "key": "b4435623a79f4ce712d5efa31060548fdd77ae5d",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "armistice",
+      "aliases": [
+        "armistice",
+        "armistices"
+      ],
+      "level": "C1",
+      "meaning": "an agreement to stop fighting temporarily",
+      "meaning_fr": "armistice",
+      "period": "World War I",
+      "theme": "War",
+      "example": "The armistice was signed in November 1918.",
+      "tags": [
+        "war"
+      ],
+      "key": "79289014f01475a6394e26a55a5610d17bb4937b",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "3d96087a2974bace2b7d3a27dbe04a48c1f60d6b",
+      "kind": "word",
+      "level": "A1",
+      "text": "write",
+      "meaning": "produce words with a pen or keyboard",
+      "meaning_fr": "écrire",
+      "example": "I write a letter every week.",
+      "phonetic": "/raɪt/",
+      "anki_answer": "écrire",
+      "tags": [
+        "communication"
+      ]
+    },
+    {
+      "key": "a70eded93fdff121e8fe1ea1f77624701fb1ac14",
+      "kind": "expression",
+      "level": "A1",
+      "text": "look for",
+      "meaning": "try to find something",
+      "meaning_fr": "chercher",
+      "example": "I am looking for my keys.",
+      "phonetic": "",
+      "anki_answer": "chercher",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "05a9f0450ca7cd4417b9176f00c6705399b8c594",
+      "kind": "history",
+      "level": "A1",
+      "text": "road",
+      "meaning": "a route for travelling between places",
+      "meaning_fr": "route",
+      "example": "The old road crossed the mountains.",
+      "phonetic": "",
+      "anki_answer": "route",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "71434316f63fba69a2e40e44bf7658ab4b91ae01",
+      "kind": "word",
+      "level": "A2",
+      "text": "forget",
+      "meaning": "fail to keep something in mind",
+      "meaning_fr": "oublier",
+      "example": "Do not forget your keys.",
+      "phonetic": "/fərˈɡet/",
+      "anki_answer": "oublier",
+      "tags": [
+        "memory"
+      ]
+    },
+    {
+      "key": "cb06d2cef8fbc99d4b893eb0ee5f9828834f4b4b",
+      "kind": "expression",
+      "level": "A2",
+      "text": "be similar to",
+      "meaning": "almost the same as",
+      "meaning_fr": "être similaire à",
+      "example": "Their answers were similar to mine.",
+      "phonetic": "",
+      "anki_answer": "similaire",
+      "tags": [
+        "comparison"
+      ]
+    },
+    {
+      "key": "0adff7f1ad2f3d26091b22ea6ab7f5a09551b68d",
+      "kind": "history",
+      "level": "A2",
+      "text": "revolution",
+      "meaning": "a major change in government or society",
+      "meaning_fr": "révolution",
+      "example": "The revolution changed the country.",
+      "phonetic": "",
+      "anki_answer": "révolution",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "7349f24ed2b76acd5f3fed884a7af762a13b851b",
+      "kind": "word",
+      "level": "B1",
+      "text": "apprentice",
+      "meaning": "a young person learning a trade",
+      "meaning_fr": "apprenti",
+      "example": "The apprentice worked with a master carpenter.",
+      "phonetic": "/əˈprentɪs/",
+      "anki_answer": "apprenti",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "4a4abb2e0564141d514bc63073b49208ba1a626e",
+      "kind": "expression",
+      "level": "B1",
+      "text": "make the most of",
+      "meaning": "use something as well as possible",
+      "meaning_fr": "profiter pleinement de",
+      "example": "Make the most of your holiday.",
+      "phonetic": "",
+      "anki_answer": "profiter pleinement",
+      "tags": [
+        "value"
+      ]
+    },
+    {
+      "key": "23ccc7db2f77ca9b53a1481302c1fd46ffdbad9a",
+      "kind": "history",
+      "level": "B1",
+      "text": "merchant",
+      "meaning": "a person who buys and sells goods",
+      "meaning_fr": "marchand",
+      "example": "The merchant travelled with silk.",
+      "phonetic": "",
+      "anki_answer": "marchand",
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "key": "4b2f70ab4b7df17fe9de36905b5bd9caa71f6acb",
+      "kind": "word",
+      "level": "B2",
+      "text": "opportunity",
+      "meaning": "a chance to do something",
+      "meaning_fr": "occasion",
+      "example": "Do not miss this opportunity.",
+      "phonetic": "/ˌɑːpərˈtuːnəti/",
+      "anki_answer": "occasion",
+      "tags": [
+        "opportunity"
+      ]
+    },
+    {
+      "key": "5b96ef7d7f62633141c2d7c23d64427dc28aa8ab",
+      "kind": "expression",
+      "level": "B2",
+      "text": "speak your mind",
+      "meaning": "say what you really think",
+      "meaning_fr": "dire ce que l'on pense",
+      "example": "She is not afraid to speak her mind.",
+      "phonetic": "",
+      "anki_answer": "dire pensée",
+      "tags": [
+        "communication"
+      ]
+    },
+    {
+      "key": "abcb5815467737f8d1b664f581c39320e9a38830",
+      "kind": "history",
+      "level": "B2",
+      "text": "renaissance",
+      "meaning": "a European cultural revival from the fourteenth to seventeenth century",
+      "meaning_fr": "renaissance",
+      "example": "The renaissance produced great art.",
+      "phonetic": "",
+      "anki_answer": "renaissance",
+      "tags": [
+        "art"
+      ]
+    },
+    {
+      "key": "1caf3e81b13b5595b8ccfa23854fd754414803b9",
+      "kind": "word",
+      "level": "C1",
+      "text": "incentive",
+      "meaning": "something that encourages an action",
+      "meaning_fr": "incitation",
+      "example": "Tax breaks are an incentive to invest.",
+      "phonetic": "/ɪnˈsentɪv/",
+      "anki_answer": "incitation",
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "key": "b4435623a79f4ce712d5efa31060548fdd77ae5d",
+      "kind": "expression",
+      "level": "C1",
+      "text": "a blessing in disguise",
+      "meaning": "something bad that leads to a good result",
+      "meaning_fr": "un mal pour un bien",
+      "example": "Losing that job was a blessing in disguise.",
+      "phonetic": "",
+      "anki_answer": "mal pour bien",
+      "tags": [
+        "fortune"
+      ]
+    },
+    {
+      "key": "79289014f01475a6394e26a55a5610d17bb4937b",
+      "kind": "history",
+      "level": "C1",
+      "text": "armistice",
+      "meaning": "an agreement to stop fighting temporarily",
+      "meaning_fr": "armistice",
+      "example": "The armistice was signed in November 1918.",
+      "phonetic": "",
+      "anki_answer": "armistice",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "618ee0302adeed989252da900e51c393e4f72536",
+      "kind": "word",
+      "level": "C2",
+      "text": "exculpate",
+      "meaning": "show that someone is not guilty",
+      "meaning_fr": "disculper",
+      "example": "The evidence exculpated the driver.",
+      "phonetic": "/ˈekskʌlpeɪt/",
+      "anki_answer": "disculper",
+      "tags": [
+        "justice"
+      ]
+    },
+    {
+      "key": "e06ca292effced01cfdc66ef7955c82c2424ed27",
+      "kind": "expression",
+      "level": "C2",
+      "text": "make a virtue of necessity",
+      "meaning": "present something unavoidable as a choice",
+      "meaning_fr": "faire une vertu de la nécessité",
+      "example": "They made a virtue of necessity and cancelled the trip.",
+      "phonetic": "",
+      "anki_answer": "vertu nécessité",
+      "tags": [
+        "attitude"
+      ]
+    },
+    {
+      "key": "4bd4789be4e3e7965ec8d57a569e2210e8c2c931",
+      "kind": "history",
+      "level": "C2",
+      "text": "cartography",
+      "meaning": "the art and science of making maps",
+      "meaning_fr": "cartographie",
+      "example": "Portuguese cartography improved rapidly.",
+      "phonetic": "",
+      "anki_answer": "cartographie",
+      "tags": [
+        "science"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “write” mean?",
+      "options": [
+        "apprenti",
+        "disculper",
+        "incitation",
+        "occasion"
+      ],
+      "answer": "écrire",
+      "item_key": "3d96087a2974bace2b7d3a27dbe04a48c1f60d6b"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ for",
+      "options": [
+        "blessing",
+        "disguise",
+        "look",
+        "make"
+      ],
+      "answer": "look",
+      "item_key": "a70eded93fdff121e8fe1ea1f77624701fb1ac14"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “road” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "World War I"
+      ],
+      "answer": "Antiquity",
+      "item_key": "05a9f0450ca7cd4417b9176f00c6705399b8c594"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “forget” mean?",
+      "options": [
+        "apprenti",
+        "disculper",
+        "incitation",
+        "occasion"
+      ],
+      "answer": "oublier",
+      "item_key": "71434316f63fba69a2e40e44bf7658ab4b91ae01"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: be ____ to",
+      "options": [
+        "blessing",
+        "disguise",
+        "look",
+        "make"
+      ],
+      "answer": "similar",
+      "item_key": "cb06d2cef8fbc99d4b893eb0ee5f9828834f4b4b"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “revolution” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "World War I"
+      ],
+      "answer": "General",
+      "item_key": "0adff7f1ad2f3d26091b22ea6ab7f5a09551b68d"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “apprentice” mean?",
+      "options": [
+        "apprenti",
+        "disculper",
+        "incitation",
+        "occasion"
+      ],
+      "answer": "apprenti",
+      "item_key": "7349f24ed2b76acd5f3fed884a7af762a13b851b"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: make the ____ of",
+      "options": [
+        "blessing",
+        "disguise",
+        "look",
+        "make"
+      ],
+      "answer": "most",
+      "item_key": "4a4abb2e0564141d514bc63073b49208ba1a626e"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “merchant” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "World War I"
+      ],
+      "answer": "General",
+      "item_key": "23ccc7db2f77ca9b53a1481302c1fd46ffdbad9a"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “opportunity” mean?",
+      "options": [
+        "apprenti",
+        "disculper",
+        "incitation",
+        "occasion"
+      ],
+      "answer": "occasion",
+      "item_key": "4b2f70ab4b7df17fe9de36905b5bd9caa71f6acb"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: ____ your mind",
+      "options": [
+        "blessing",
+        "disguise",
+        "look",
+        "make"
+      ],
+      "answer": "speak",
+      "item_key": "5b96ef7d7f62633141c2d7c23d64427dc28aa8ab"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “renaissance” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "World War I"
+      ],
+      "answer": "Early modern",
+      "item_key": "abcb5815467737f8d1b664f581c39320e9a38830"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “incentive” mean?",
+      "options": [
+        "apprenti",
+        "disculper",
+        "incitation",
+        "occasion"
+      ],
+      "answer": "incitation",
+      "item_key": "1caf3e81b13b5595b8ccfa23854fd754414803b9"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: a blessing in ____",
+      "options": [
+        "blessing",
+        "disguise",
+        "look",
+        "make"
+      ],
+      "answer": "disguise",
+      "item_key": "b4435623a79f4ce712d5efa31060548fdd77ae5d"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “armistice” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "World War I"
+      ],
+      "answer": "World War I",
+      "item_key": "79289014f01475a6394e26a55a5610d17bb4937b"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “exculpate” mean?",
+      "options": [
+        "apprenti",
+        "disculper",
+        "incitation",
+        "occasion"
+      ],
+      "answer": "disculper",
+      "item_key": "618ee0302adeed989252da900e51c393e4f72536"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: make a virtue of ____",
+      "options": [
+        "blessing",
+        "disguise",
+        "look",
+        "make"
+      ],
+      "answer": "necessity",
+      "item_key": "e06ca292effced01cfdc66ef7955c82c2424ed27"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “cartography” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "World War I"
+      ],
+      "answer": "Early modern",
+      "item_key": "4bd4789be4e3e7965ec8d57a569e2210e8c2c931"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 3,
+    "total": 6,
+    "origins": {
+      "fresh": 2,
+      "adjacent": 1
+    },
+    "source_count": 3,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-20.json"
+  }
+}

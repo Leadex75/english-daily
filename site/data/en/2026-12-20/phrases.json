@@ -1,0 +1,451 @@
+{
+  "A1": {
+    "date": "2026-12-20",
+    "level": "A1",
+    "word": {
+      "text": "write",
+      "level": "A1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/raɪt/",
+      "meaning": "produce words with a pen or keyboard",
+      "meaning_fr": "écrire",
+      "example": "I write a letter every week.",
+      "anki_answer": "écrire",
+      "tags": [
+        "communication"
+      ],
+      "key": "3d96087a2974bace2b7d3a27dbe04a48c1f60d6b",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ɹaɪt/",
+        "definitions": [
+          "The act or style of writing.",
+          "The operation of storing data, as in memory or onto disk.",
+          "To form letters, words or symbols on a surface in order to communicate.",
+          "To be the author of (a book, article, poem, etc.)."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/write-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt38\" typeof=\"mw:Transclusion\"></span> To form letters, words or symbols on a surface in order to communicate.",
+          "<span class=\"usage-label-sense\" about=\"#mwt41\" typeof=\"mw:Transclusion\"></span> To be the author of (a book, article, poem, etc.).",
+          "<span class=\"usage-label-sense\" about=\"#mwt45\" typeof=\"mw:Transclusion\"></span> To compose and send written information (to).",
+          "<span class=\"usage-label-sense\" about=\"#mwt50\" typeof=\"mw:Transclusion\"></span> To compose and send (written information or a written message, e.g. a letter) to."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "look for",
+      "level": "A1",
+      "type": "phrasal verb",
+      "meaning": "try to find something",
+      "meaning_fr": "chercher",
+      "example": "I am looking for my keys.",
+      "anki_answer": "chercher",
+      "tags": [
+        "daily"
+      ],
+      "key": "a70eded93fdff121e8fe1ea1f77624701fb1ac14",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/seek\" title=\"seek\">seek</a>, to <a rel=\"mw:WikiLink\" href=\"/wiki/try\" title=\"try\">try</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/find\" title=\"find\">find</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/expect\" title=\"expect\">expect</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "road",
+      "aliases": [
+        "road",
+        "roads"
+      ],
+      "level": "A1",
+      "meaning": "a route for travelling between places",
+      "meaning_fr": "route",
+      "period": "Antiquity",
+      "theme": "Society",
+      "example": "The old road crossed the mountains.",
+      "tags": [
+        "places"
+      ],
+      "key": "05a9f0450ca7cd4417b9176f00c6705399b8c594",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-20",
+    "level": "A2",
+    "word": {
+      "text": "forget",
+      "level": "A2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/fərˈɡet/",
+      "meaning": "fail to keep something in mind",
+      "meaning_fr": "oublier",
+      "example": "Do not forget your keys.",
+      "anki_answer": "oublier",
+      "tags": [
+        "memory"
+      ],
+      "key": "71434316f63fba69a2e40e44bf7658ab4b91ae01",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/fəˈɡɛt/",
+        "definitions": [
+          "To lose remembrance of.",
+          "To unintentionally not do, neglect.",
+          "To unintentionally leave something behind.",
+          "To cease remembering."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/forget-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt44\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/lose\" title=\"lose\">lose</a> <a rel=\"mw:WikiLink\" href=\"/wiki/remembrance\" title=\"remembrance\">remembrance</a> of.",
+          "<span class=\"usage-label-sense\" about=\"#mwt52\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/unintentionally\" title=\"unintentionally\">unintentionally</a> not <a rel=\"mw:WikiLink\" href=\"/wiki/do\" title=\"do\">do</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/neglect\" title=\"neglect\">neglect</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt55\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/unintentionally\" title=\"unintentionally\">unintentionally</a> leave something behind.",
+          "<span class=\"usage-label-sense\" about=\"#mwt57\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/cease\" title=\"cease\">cease</a> <a rel=\"mw:WikiLink\" href=\"/wiki/remembering\" title=\"remembering\">remembering</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be similar to",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "almost the same as",
+      "meaning_fr": "être similaire à",
+      "example": "Their answers were similar to mine.",
+      "anki_answer": "similaire",
+      "tags": [
+        "comparison"
+      ],
+      "key": "cb06d2cef8fbc99d4b893eb0ee5f9828834f4b4b",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "revolution",
+      "aliases": [
+        "revolution",
+        "revolt"
+      ],
+      "level": "A2",
+      "meaning": "a major change in government or society",
+      "meaning_fr": "révolution",
+      "period": "General",
+      "theme": "Revolution",
+      "example": "The revolution changed the country.",
+      "tags": [
+        "politics"
+      ],
+      "key": "0adff7f1ad2f3d26091b22ea6ab7f5a09551b68d",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-20",
+    "level": "B1",
+    "word": {
+      "text": "apprentice",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/əˈprentɪs/",
+      "meaning": "a young person learning a trade",
+      "meaning_fr": "apprenti",
+      "example": "The apprentice worked with a master carpenter.",
+      "anki_answer": "apprenti",
+      "tags": [
+        "work"
+      ],
+      "key": "7349f24ed2b76acd5f3fed884a7af762a13b851b",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/əˈpɹɛntɪs/",
+        "definitions": [
+          "A trainee, especially in a skilled trade.",
+          "One who is bound by indentures or by legal agreement to serve a tradesperson, or other person, for a certain time, with a view to learn the art, or trade, in which his master is bound to instruct him.",
+          "One not well versed in a subject; a tyro or newbie.",
+          "To put under the care and supervision of a master, for the purpose of instruction in a trade or business."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/trainee\" title=\"trainee\">trainee</a>, especially in a <a rel=\"mw:WikiLink\" href=\"/wiki/skilled\" title=\"skilled\">skilled</a> <a rel=\"mw:WikiLink\" href=\"/wiki/trade\" title=\"trade\">trade</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt24\" typeof=\"mw:Transclusion\"></span> One who is bound by <a rel=\"mw:WikiLink\" href=\"/wiki/indentures\" title=\"indentures\">indentures</a> or by <a rel=\"mw:WikiLink\" href=\"/wiki/legal\" title=\"legal\">legal</a> <a rel=\"mw:WikiLink\" href=\"/wiki/agreement\" title=\"agreement\">agreement</a> to serve a <a rel=\"mw:WikiLink\" href=\"/wiki/tradesperson\" title=\"tradesperson\">tradesperson</a>, or other person, for a certain time, with a view to learn the art, or <a rel=\"mw:WikiLink\" href=\"/wiki/trade\" title=\"trade\">trade</a>, in which his master is bound to instruct him.",
+          "<span class=\"usage-label-sense\" about=\"#mwt25\" typeof=\"mw:Transclusion\"></span> One not well versed in a subject; a <a rel=\"mw:WikiLink\" href=\"/wiki/tyro\" title=\"tyro\">tyro</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/newbie\" title=\"newbie\">newbie</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt188\" typeof=\"mw:Transclusion\"></span> To put under the <a rel=\"mw:WikiLink\" href=\"/wiki/care\" title=\"care\">care</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/supervision\" title=\"supervision\">supervision</a> of a <a rel=\"mw:WikiLink\" href=\"/wiki/master\" title=\"master\">master</a>, for the purpose of <a rel=\"mw:WikiLink\" href=\"/wiki/instruction\" title=\"instruction\">instruction</a> in a <a rel=\"mw:WikiLink\" href=\"/wiki/trade\" title=\"trade\">trade</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/business\" title=\"business\">business</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "make the most of",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "use something as well as possible",
+      "meaning_fr": "profiter pleinement de",
+      "example": "Make the most of your holiday.",
+      "anki_answer": "profiter pleinement",
+      "tags": [
+        "value"
+      ],
+      "key": "4a4abb2e0564141d514bc63073b49208ba1a626e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/realize\" title=\"realize\">realize</a> the <a rel=\"mw:WikiLink\" href=\"/wiki/maximal\" title=\"maximal\">maximal</a> value, <a rel=\"mw:WikiLink\" href=\"/wiki/worth\" title=\"worth\">worth</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/potential\" title=\"potential\">potential</a> of (something); to <a rel=\"mw:WikiLink\" href=\"/wiki/derive\" title=\"derive\">derive</a> as much <a rel=\"mw:WikiLink\" href=\"/wiki/benefit\" title=\"benefit\">benefit</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/profit\" title=\"profit\">profit</a> from (something) as is <a rel=\"mw:WikiLink\" href=\"/wiki/possible\" title=\"possible\">possible</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "merchant",
+      "aliases": [
+        "merchant",
+        "merchants"
+      ],
+      "level": "B1",
+      "meaning": "a person who buys and sells goods",
+      "meaning_fr": "marchand",
+      "period": "General",
+      "theme": "Economy",
+      "example": "The merchant travelled with silk.",
+      "tags": [
+        "economy"
+      ],
+      "key": "23ccc7db2f77ca9b53a1481302c1fd46ffdbad9a",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-20",
+    "level": "B2",
+    "word": {
+      "text": "opportunity",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˌɑːpərˈtuːnəti/",
+      "meaning": "a chance to do something",
+      "meaning_fr": "occasion",
+      "example": "Do not miss this opportunity.",
+      "anki_answer": "occasion",
+      "tags": [
+        "opportunity"
+      ],
+      "key": "4b2f70ab4b7df17fe9de36905b5bd9caa71f6acb",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˌɒp.əˈtjuː.nɪ.tɪ/",
+        "definitions": [
+          "A chance for advancement, progress or profit.",
+          "A favorable circumstance or occasion.",
+          "(Euro-English) opportuneness"
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/opportunity-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/chance\" title=\"chance\">chance</a> for <a rel=\"mw:WikiLink\" href=\"/wiki/advancement\" title=\"advancement\">advancement</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/progress\" title=\"progress\">progress</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/profit\" title=\"profit\">profit</a>.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/favorable\" title=\"favorable\">favorable</a> <a rel=\"mw:WikiLink\" href=\"/wiki/circumstance\" title=\"circumstance\">circumstance</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/occasion\" title=\"occasion\">occasion</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt28\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/opportuneness\" title=\"opportuneness\">Opportuneness</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "speak your mind",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "say what you really think",
+      "meaning_fr": "dire ce que l'on pense",
+      "example": "She is not afraid to speak her mind.",
+      "anki_answer": "dire pensée",
+      "tags": [
+        "communication"
+      ],
+      "key": "5b96ef7d7f62633141c2d7c23d64427dc28aa8ab",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "renaissance",
+      "aliases": [
+        "renaissance",
+        "rebirth"
+      ],
+      "level": "B2",
+      "meaning": "a European cultural revival from the fourteenth to seventeenth century",
+      "meaning_fr": "renaissance",
+      "period": "Early modern",
+      "theme": "Culture",
+      "example": "The renaissance produced great art.",
+      "tags": [
+        "art"
+      ],
+      "key": "abcb5815467737f8d1b664f581c39320e9a38830",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-20",
+    "level": "C1",
+    "word": {
+      "text": "incentive",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ɪnˈsentɪv/",
+      "meaning": "something that encourages an action",
+      "meaning_fr": "incitation",
+      "example": "Tax breaks are an incentive to invest.",
+      "anki_answer": "incitation",
+      "tags": [
+        "motivation"
+      ],
+      "key": "1caf3e81b13b5595b8ccfa23854fd754414803b9",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ɪnˈsɛntɪv/",
+        "definitions": [
+          "Something that motivates, rouses, or encourages.",
+          "A bonus or reward, often monetary, to work harder.",
+          "Inciting; encouraging or moving; rousing to action; stimulating.",
+          "Serving to kindle or set on fire."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/incentive-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Something that <a rel=\"mw:WikiLink\" href=\"/wiki/motivate\" title=\"motivate\">motivates</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/rouse\" title=\"rouse\">rouses</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/encourage\" title=\"encourage\">encourages</a>.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/bonus\" title=\"bonus\">bonus</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/reward\" title=\"reward\">reward</a>, often <a rel=\"mw:WikiLink\" href=\"/wiki/monetary\" title=\"monetary\">monetary</a>, to work harder.",
+          "Inciting; encouraging or moving; rousing to action; stimulating.",
+          "Serving to <a rel=\"mw:WikiLink\" href=\"/wiki/kindle\" title=\"kindle\">kindle</a> or set on fire."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "a blessing in disguise",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "something bad that leads to a good result",
+      "meaning_fr": "un mal pour un bien",
+      "example": "Losing that job was a blessing in disguise.",
+      "anki_answer": "mal pour bien",
+      "tags": [
+        "fortune"
+      ],
+      "key": "b4435623a79f4ce712d5efa31060548fdd77ae5d",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "armistice",
+      "aliases": [
+        "armistice",
+        "armistices"
+      ],
+      "level": "C1",
+      "meaning": "an agreement to stop fighting temporarily",
+      "meaning_fr": "armistice",
+      "period": "World War I",
+      "theme": "War",
+      "example": "The armistice was signed in November 1918.",
+      "tags": [
+        "war"
+      ],
+      "key": "79289014f01475a6394e26a55a5610d17bb4937b",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-20",
+    "level": "C2",
+    "word": {
+      "text": "exculpate",
+      "level": "C2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ˈekskʌlpeɪt/",
+      "meaning": "show that someone is not guilty",
+      "meaning_fr": "disculper",
+      "example": "The evidence exculpated the driver.",
+      "anki_answer": "disculper",
+      "tags": [
+        "justice"
+      ],
+      "key": "618ee0302adeed989252da900e51c393e4f72536",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈɛkskəlpeɪt/",
+        "definitions": [
+          "To clear of or to free from guilt; exonerate."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "To clear of or to free from <a rel=\"mw:WikiLink\" href=\"/wiki/guilt\" title=\"guilt\">guilt</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/exonerate\" title=\"exonerate\">exonerate</a>.",
+          "<span class=\"form-of-definition use-with-mention\" about=\"#mwt43\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#second_person\" title=\"Appendix:Glossary\">second-person</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#singular_number\" title=\"Appendix:Glossary\">singular</a> <i><span class=\"Latn\" lang=\"es\"><a rel=\"mw:WikiLink\" href=\"/wiki/voseo#Spanish\" title=\"voseo\">voseo</a></span></i> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#imperative_mood\" title=\"Appendix:Glossary\">imperative</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"es\"><a rel=\"mw:WikiLink\" href=\"/wiki/exculpar#Spanish\" title=\"exculpar\">exculpar</a></i></span> combined with <i class=\"Latn mention\" lang=\"es\"><a rel=\"mw:WikiLink\" href=\"/wiki/te#Spanish\" title=\"te\">te</a></i></span>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "make a virtue of necessity",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "present something unavoidable as a choice",
+      "meaning_fr": "faire une vertu de la nécessité",
+      "example": "They made a virtue of necessity and cancelled the trip.",
+      "anki_answer": "vertu nécessité",
+      "tags": [
+        "attitude"
+      ],
+      "key": "e06ca292effced01cfdc66ef7955c82c2424ed27",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To make the best of a <a rel=\"mw:WikiLink\" href=\"/wiki/difficult\" title=\"difficult\">difficult</a> situation; to <a rel=\"mw:WikiLink\" href=\"/wiki/recast\" title=\"recast\">recast</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/portray\" title=\"portray\">portray</a> an <a rel=\"mw:WikiLink\" href=\"/wiki/action\" title=\"action\">action</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/situation\" title=\"situation\">situation</a> in which one has no <a rel=\"mw:WikiLink\" href=\"/wiki/alternative\" title=\"alternative\">alternatives</a> as an action or situation which was <a rel=\"mw:WikiLink\" href=\"/wiki/deliberately\" title=\"deliberately\">deliberately</a> <a rel=\"mw:WikiLink\" href=\"/wiki/chosen\" title=\"chosen\">chosen</a> on its <a rel=\"mw:WikiLink\" href=\"/wiki/merit\" title=\"merit\">merits</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "cartography",
+      "aliases": [
+        "cartography"
+      ],
+      "level": "C2",
+      "meaning": "the art and science of making maps",
+      "meaning_fr": "cartographie",
+      "period": "Early modern",
+      "theme": "Science",
+      "example": "Portuguese cartography improved rapidly.",
+      "tags": [
+        "science"
+      ],
+      "key": "4bd4789be4e3e7965ec8d57a569e2210e8c2c931",
+      "kind": "history"
+    }
+  }
+}
