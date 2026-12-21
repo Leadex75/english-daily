@@ -1,0 +1,777 @@
+{
+  "date": "2026-12-21",
+  "lang": "en",
+  "level": "C1",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 19,
+        "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+        "source": "BBC News - World",
+        "source_id": "bbc_news_world",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-21T11:21:05",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 489,
+        "duration_sec": null,
+        "body_text": "China has threatened to take \"resolute measures\" ahead of a US vote on new laws to restrict Beijing's access to advanced AI chips, following the scandal at American semiconductor giant Nvidia. The legislation would impose controls on countries that build equipment containing US AI chips, and requirements for firms to track semiconductors to prevent smuggling to restricted nations.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "ac8a760220c4d9d3795df26d26f73fece32bfc87",
+        "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "China threatens 'measures' against US laws to restrict AI chip exports — BBC News - World",
+        "duration_formatted": "",
+        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "reading_time_min": 3
+      },
+      "audio": {
+        "id": 6,
+        "title": "Trump Lame-Duck President, Senate Wraps Up The Year, Violent Protests In Israel",
+        "source": "NPR Up First",
+        "source_id": "npr_up_first",
+        "category": "news",
+        "url": "https://www.npr.org/2026/12/21/nx-s1-6087669/trump-lame-duck-president-senate-wraps-up-the-year-violent-protests-in-israel",
+        "published_at": "2026-12-21T11:03:51",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 77,
+        "duration_sec": 861,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/4c0a3405-6b6e-4973-b6f5-d5a7b761cf3a/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_cF9mX3NraXA9aSAg_d4cc08bd6c6a0cea5cf3eaa285a37ee7_13857052.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=4c0a3405-6b6e-4973-b6f5-d5a7b761cf3a&feed=HMwRVgVt&t=podcast&e=nx-s1-6087669&p=510318&d=861&size=13792698&hash_redirect=1&x-total-bytes=13857052&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_354__8973238ebc8c1dbfb482a706fb05790124fa74db",
+        "description": "President Trump faces growing resistance from his own party as he prepares to govern without Republican control of Congress. The Senate wraps up its work for the year after confirming more than 100 of Trump’s nominees but failing to pass the annual defense policy bill. Israel’s former Prime Minister Benjamin Netanyahu vows to continue protests until the new government of Prime Minister Gadi Eisenkot falls, as demonstrations turn violent with attacks on police and Palestinian citizens of Israel.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "14329c83b434ebd88189eee7ff038036a4e17d2d",
+        "summary": "President Trump faces growing resistance from his own party as he prepares to govern without Republican control of Congress. The Senate wraps up its work for the year after confirming more than 100 of Trump’s nominees but failing to pass the annual defense policy bill. Israel’s former Prime Minister Benjamin Netanyahu vows to continue protests until the new government of Prime Minister Gadi Eisenkot falls, as demonstrations turn violent with attacks on police and Palestinian citizens of Israel.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Trump Lame-Duck President, Senate Wraps Up The Year, Violent Protests In Israel — NPR Up First",
+        "duration_formatted": "14:21",
+        "source_url": "https://feeds.npr.org/510318/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": {
+        "id": 47,
+        "title": "Saturday Night Live: Timothée Chalamet drops surprise F-bomb in stellar episode",
+        "source": "The Guardian - Culture",
+        "source_id": "guardian_culture",
+        "category": "culture",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/saturday-night-live-timothee-chalamet-snl-host-episode",
+        "published_at": "2026-12-21T11:24:09",
+        "level": "C1",
+        "slot_level": "C1",
+        "source_level": "C1",
+        "word_count": 1335,
+        "duration_sec": null,
+        "body_text": "The final Saturday Night Live before the new year kicks off with another congressional hearing. This time, it’s secretary of commerce Howard Lutnick’s (Pete Davidson) turn to answer questions from the Senate about his role in the Nvidia scandal.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "d45905933c15588cab2ddaa69846d2a5c8e88011",
+        "summary": "The Dune star is an excellent host once again and makes an energised plea to be careful over AI in a standout seasonal show The final Saturday Night Live before the new year kicks off with another congressional hearing. This time, it’s secretary of commerce Howard Lutnick’s (Pete Davidson) turn to answer questions from the Senate about his role in the Nvidia scandal. Davidson seems like an odd choice to play Lutnick at first, but the reasoning becomes clear when he reveals his testimony strategy: “Every question you ask me, I’m either gonna say, ‘That’s not fair,’ or bring up that I lost people in 9/11. Because I believe if you lost someone in 9/11, you should get to do whatever you want.” (Davidson’s father was a firefighter who died in the attacks on the World Trade Center.) For the third week in a row, Louisiana senator John Kennedy (Andrew Dismukes) gets the spotlight, dispensing a string of bayou babble: “Your excuses are like a pelican that flew into a fanboat – all over the place!” Maryland Democrat Chris Van Hollen (Jeremy Culhane) tries to score points with his giant graph (“Which was so insanely hard to carry here, walking through the streets of DC like an absolute PSYCHO”), while Alabama Republican Katie Britt (Ashley Padilla), who otherwise supports all of Trump’s appointees, makes an exception for Lutnick, telling him: “You must be a Pride flag, because I’m about to take you down.”",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Saturday Night Live: Timothée Chalamet drops surprise F-bomb in stellar episode — The Guardian - Culture",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/culture/rss",
+        "reading_time_min": 7
+      },
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-21",
+    "level": "C1",
+    "word": {
+      "text": "subtle",
+      "level": "C1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈsʌtl/",
+      "meaning": "not obvious, but still important",
+      "meaning_fr": "subtil",
+      "example": "There is a subtle difference in meaning.",
+      "anki_answer": "subtil",
+      "tags": [
+        "detail"
+      ],
+      "key": "8128c11168ce3aa69c79c8e6e88257dee4dc5bf1",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈsʌt(ə)l/",
+        "definitions": [
+          "Hard to grasp; not obvious or easily understood; barely noticeable.",
+          "(of a thing) Cleverly contrived.",
+          "(of a person or animal) Cunning, skillful.",
+          "Insidious."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/subtle-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"use-with-mention\" about=\"#mwt48\" typeof=\"mw:Transclusion\">Senses relating to <a rel=\"mw:WikiLink\" href=\"/wiki/tangible#Adjective\" title=\"tangible\">tangible</a> <a rel=\"mw:WikiLink\" href=\"/wiki/thing#English\" title=\"thing\">things</a>.</span>\n<ol><li>Of an <a rel=\"mw:WikiLink\" href=\"/wiki/action#Noun\" title=\"action\">action</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/movement\" title=\"movement\">movement</a>: very <a rel=\"mw:WikiLink\" href=\"/wiki/delicate#Adjective\" title=\"delicate\">delicate</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/slight#Adjective\" title=\"slight\">slight</a>, and thus <a rel=\"mw:WikiLink\" href=\"/wiki/barely\" title=\"barely\">barely</a> <a rel=\"mw:WikiLink\" href=\"/wiki/noticeable\" title=\"noticeable\">noticeable</a>; not <a rel=\"mw:WikiLink\" href=\"/wiki/obvious\" title=\"obvious\">obvious</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/inconspicuous\" title=\"inconspicuous\">inconspicuous</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/unintrusive\" title=\"unintrusive\">unintrusive</a>.\n</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt52\" typeof=\"mw:Transclusion\"></span> Having a delicate or <a rel=\"mw:WikiLink\" href=\"/wiki/fine#Adjective\" title=\"fine\">fine</a> <a rel=\"mw:WikiLink\" href=\"/wiki/substance#Noun\" title=\"substance\">substance</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/texture#Noun\" title=\"texture\">texture</a>; hence, <a rel=\"mw:WikiLink\" href=\"/wiki/exquisite#Adjective\" title=\"exquisite\">exquisite</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/refined#Adjective\" title=\"refined\">refined</a>.</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt53\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/slender\" title=\"slender\">Slender</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/thin#Adjective\" title=\"thin\">thin</a>.</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt54\" typeof=\"mw:Transclusion\"></span> Of a substance: <a rel=\"mw:WikiLink\" href=\"/wiki/finely\" title=\"finely\">finely</a> <a rel=\"mw:WikiLink\" href=\"/wiki/powdered#Adjective\" title=\"powdered\">powdered</a>; also, of <a rel=\"mw:WikiLink\" href=\"/wiki/particle\" title=\"particle\">particles</a> of a substance: very fine or <a rel=\"mw:WikiLink\" href=\"/wiki/small#Adjective\" title=\"small\">small</a>.</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt55\" typeof=\"mw:Transclusion\"></span> Of <a rel=\"mw:WikiLink\" href=\"/wiki/weight#Noun\" title=\"weight\">weight</a>: after the <span class=\"Latn\" lang=\"en\" about=\"#mwt56\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/tare#English\" title=\"tare\">tare</a></span><span about=\"#mwt56\"> </span><span class=\"mention-gloss-paren annotation-paren\" about=\"#mwt56\">(</span><span class=\"mention-gloss-double-quote\" about=\"#mwt56\">“</span><span class=\"mention-gloss\" about=\"#mwt56\">weight of an <a rel=\"mw:WikiLink\" href=\"/wiki/empty#Adjective\" title=\"empty\">empty</a> <a rel=\"mw:WikiLink\" href=\"/wiki/container\" title=\"container\">container</a></span><span class=\"mention-gloss-double-quote\" about=\"#mwt56\">”</span><span class=\"mention-gloss-paren annotation-paren\" about=\"#mwt56\">)</span> has been <a rel=\"mw:WikiLink\" href=\"/wiki/subtract\" title=\"subtract\">subtracted</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/net#Adjective\" title=\"net\">net</a>.",
+          "Of an <a rel=\"mw:WikiLink\" href=\"/wiki/action#Noun\" title=\"action\">action</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/movement\" title=\"movement\">movement</a>: very <a rel=\"mw:WikiLink\" href=\"/wiki/delicate#Adjective\" title=\"delicate\">delicate</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/slight#Adjective\" title=\"slight\">slight</a>, and thus <a rel=\"mw:WikiLink\" href=\"/wiki/barely\" title=\"barely\">barely</a> <a rel=\"mw:WikiLink\" href=\"/wiki/noticeable\" title=\"noticeable\">noticeable</a>; not <a rel=\"mw:WikiLink\" href=\"/wiki/obvious\" title=\"obvious\">obvious</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/inconspicuous\" title=\"inconspicuous\">inconspicuous</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/unintrusive\" title=\"unintrusive\">unintrusive</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt52\" typeof=\"mw:Transclusion\"></span> Having a delicate or <a rel=\"mw:WikiLink\" href=\"/wiki/fine#Adjective\" title=\"fine\">fine</a> <a rel=\"mw:WikiLink\" href=\"/wiki/substance#Noun\" title=\"substance\">substance</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/texture#Noun\" title=\"texture\">texture</a>; hence, <a rel=\"mw:WikiLink\" href=\"/wiki/exquisite#Adjective\" title=\"exquisite\">exquisite</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/refined#Adjective\" title=\"refined\">refined</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt53\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/slender\" title=\"slender\">Slender</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/thin#Adjective\" title=\"thin\">thin</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "beat around the bush",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "avoid saying something directly",
+      "meaning_fr": "tourner autour du pot",
+      "example": "Stop beating around the bush and tell me.",
+      "anki_answer": "tourner pot",
+      "tags": [
+        "speech"
+      ],
+      "key": "c26bfa9cc0924492b32ec6d8c8155e7abce1b66a",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt15\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/treat\" title=\"treat\">treat</a> a topic, but <a rel=\"mw:WikiLink\" href=\"/wiki/omit\" title=\"omit\">omit</a> its main <a rel=\"mw:WikiLink\" href=\"/wiki/points\" title=\"points\">points</a>, often <a rel=\"mw:WikiLink\" href=\"/wiki/intentionally\" title=\"intentionally\">intentionally</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt16\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/delay\" title=\"delay\">delay</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/avoid\" title=\"avoid\">avoid</a> talking about something difficult or unpleasant."
+        ]
+      },
+      "audio": {
+        "title": "Beat around the bush",
+        "url": "http://www.bbc.co.uk/programmes/p02rs34x",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p02rs34z.mp3"
+      }
+    },
+    "history": {
+      "text": "suffragette",
+      "aliases": [
+        "suffragette",
+        "suffragettes"
+      ],
+      "level": "C1",
+      "meaning": "a woman campaigning for the right to vote",
+      "meaning_fr": "suffragette",
+      "period": "19th century",
+      "theme": "Society",
+      "example": "The suffragette marched through London.",
+      "tags": [
+        "society"
+      ],
+      "key": "395b41ad358b9db3e13cc35e15aea1a1fb4c7be1",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "45ec82195c5bc0379f855bfa44b17f87f9939f48",
+      "kind": "word",
+      "level": "A1",
+      "text": "school",
+      "meaning": "a place where children learn",
+      "meaning_fr": "école",
+      "example": "The school opens at eight.",
+      "phonetic": "/skuːl/",
+      "anki_answer": "école",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "key": "8fccbf03287050358d8b15bfe5d7a5def315072f",
+      "kind": "expression",
+      "level": "A1",
+      "text": "go to bed",
+      "meaning": "go to sleep at night",
+      "meaning_fr": "aller au lit",
+      "example": "I go to bed before ten.",
+      "phonetic": "",
+      "anki_answer": "lit, dormir",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "c0ce5d0f9b1ab30208617abeec44f2b2b273399f",
+      "kind": "history",
+      "level": "A1",
+      "text": "food",
+      "meaning": "what people and animals eat",
+      "meaning_fr": "nourriture",
+      "example": "Food was scarce during the siege.",
+      "phonetic": "",
+      "anki_answer": "nourriture",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "1f24eef38819ef0b1201213b5f53075bb33f203e",
+      "kind": "word",
+      "level": "A2",
+      "text": "heavy",
+      "meaning": "weighing a lot",
+      "meaning_fr": "lourd",
+      "example": "This box is too heavy.",
+      "phonetic": "/ˈhevi/",
+      "anki_answer": "lourd",
+      "tags": [
+        "weight"
+      ]
+    },
+    {
+      "key": "ed39de237e76fa71603f675ecb42d1735547f32e",
+      "kind": "expression",
+      "level": "A2",
+      "text": "run out of",
+      "meaning": "have none left",
+      "meaning_fr": "n'avoir plus de",
+      "example": "We have run out of milk.",
+      "phonetic": "",
+      "anki_answer": "plus de",
+      "tags": [
+        "quantity"
+      ]
+    },
+    {
+      "key": "94ef431a20b36a5b249b549ee72009aea83d242f",
+      "kind": "history",
+      "level": "A2",
+      "text": "trade",
+      "meaning": "the buying and selling of goods",
+      "meaning_fr": "commerce",
+      "example": "Trade linked the two continents.",
+      "phonetic": "",
+      "anki_answer": "commerce",
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "key": "0bdef72dc0ddb627dcd1a2903b5c06329cd90651",
+      "kind": "word",
+      "level": "B1",
+      "text": "border",
+      "meaning": "the line separating two countries",
+      "meaning_fr": "frontière",
+      "example": "They crossed the border at night.",
+      "phonetic": "/ˈbɔːrdər/",
+      "anki_answer": "frontière",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "key": "e4e601282b7555b76095119bdd15431633f57aa3",
+      "kind": "expression",
+      "level": "B1",
+      "text": "put off",
+      "meaning": "delay doing something",
+      "meaning_fr": "reporter",
+      "example": "Do not put off the decision until Friday.",
+      "phonetic": "",
+      "anki_answer": "reporter",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "154bd5c281c5bbdcccc04fe4ed83708497fc3373",
+      "kind": "history",
+      "level": "B1",
+      "text": "conquest",
+      "meaning": "the act of taking land by force",
+      "meaning_fr": "conquête",
+      "example": "The conquest changed the region.",
+      "phonetic": "",
+      "anki_answer": "conquête",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "af8a1c3dabc8f03b3f4ec18d95d7c5db4858e473",
+      "kind": "word",
+      "level": "B2",
+      "text": "challenge",
+      "meaning": "a difficult task or situation",
+      "meaning_fr": "défi",
+      "example": "The job is an interesting challenge.",
+      "phonetic": "/ˈtʃælɪndʒ/",
+      "anki_answer": "défi",
+      "tags": [
+        "difficulty"
+      ]
+    },
+    {
+      "key": "cdb3c753464ee6b3db9d0e51293982e6ef4bda50",
+      "kind": "expression",
+      "level": "B2",
+      "text": "cut corners",
+      "meaning": "do something badly to save time or money",
+      "meaning_fr": "prendre des raccourcis",
+      "example": "Do not cut corners on safety.",
+      "phonetic": "",
+      "anki_answer": "raccourcis",
+      "tags": [
+        "quality"
+      ]
+    },
+    {
+      "key": "81dcd5903d7c5d1ef5bf9746503e3eb426abfdf4",
+      "kind": "history",
+      "level": "B2",
+      "text": "uprising",
+      "meaning": "a sudden revolt by a group",
+      "meaning_fr": "soulèvement",
+      "example": "The uprising spread to other towns.",
+      "phonetic": "",
+      "anki_answer": "soulèvement",
+      "tags": [
+        "revolution"
+      ]
+    },
+    {
+      "key": "8128c11168ce3aa69c79c8e6e88257dee4dc5bf1",
+      "kind": "word",
+      "level": "C1",
+      "text": "subtle",
+      "meaning": "not obvious, but still important",
+      "meaning_fr": "subtil",
+      "example": "There is a subtle difference in meaning.",
+      "phonetic": "/ˈsʌtl/",
+      "anki_answer": "subtil",
+      "tags": [
+        "detail"
+      ]
+    },
+    {
+      "key": "c26bfa9cc0924492b32ec6d8c8155e7abce1b66a",
+      "kind": "expression",
+      "level": "C1",
+      "text": "beat around the bush",
+      "meaning": "avoid saying something directly",
+      "meaning_fr": "tourner autour du pot",
+      "example": "Stop beating around the bush and tell me.",
+      "phonetic": "",
+      "anki_answer": "tourner pot",
+      "tags": [
+        "speech"
+      ]
+    },
+    {
+      "key": "395b41ad358b9db3e13cc35e15aea1a1fb4c7be1",
+      "kind": "history",
+      "level": "C1",
+      "text": "suffragette",
+      "meaning": "a woman campaigning for the right to vote",
+      "meaning_fr": "suffragette",
+      "example": "The suffragette marched through London.",
+      "phonetic": "",
+      "anki_answer": "suffragette",
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "key": "f7127ceb720840dc3786dd5cfa8f95f800f9be75",
+      "kind": "word",
+      "level": "C2",
+      "text": "privation",
+      "meaning": "the state of lacking basic comforts",
+      "meaning_fr": "privation",
+      "example": "The refugees endured years of privation.",
+      "phonetic": "/praɪˈveɪʃn/",
+      "anki_answer": "privation",
+      "tags": [
+        "hardship"
+      ]
+    },
+    {
+      "key": "b127e1cb6bf90af612377b59b053d1c4ba865dd6",
+      "kind": "expression",
+      "level": "C2",
+      "text": "set great store by",
+      "meaning": "consider something very important",
+      "meaning_fr": "attacher une grande importance à",
+      "example": "She sets great store by punctuality.",
+      "phonetic": "",
+      "anki_answer": "grande importance",
+      "tags": [
+        "values"
+      ]
+    },
+    {
+      "key": "84bbe10e5d397ace37cc5ea22f6c5e1c2d9108cf",
+      "kind": "history",
+      "level": "C2",
+      "text": "discontinuity",
+      "meaning": "a break in the continuity of a process",
+      "meaning_fr": "discontinuité",
+      "example": "The novel emphasised historical discontinuity.",
+      "phonetic": "",
+      "anki_answer": "discontinuité",
+      "tags": [
+        "culture"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “school” mean?",
+      "options": [
+        "défi",
+        "frontière",
+        "lourd",
+        "privation"
+      ],
+      "answer": "école",
+      "item_key": "45ec82195c5bc0379f855bfa44b17f87f9939f48"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: go to ____",
+      "options": [
+        "around",
+        "beat",
+        "bed",
+        "bush"
+      ],
+      "answer": "bed",
+      "item_key": "8fccbf03287050358d8b15bfe5d7a5def315072f"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “food” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Contemporary",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "c0ce5d0f9b1ab30208617abeec44f2b2b273399f"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “heavy” mean?",
+      "options": [
+        "défi",
+        "frontière",
+        "lourd",
+        "privation"
+      ],
+      "answer": "lourd",
+      "item_key": "1f24eef38819ef0b1201213b5f53075bb33f203e"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: ____ out of",
+      "options": [
+        "around",
+        "beat",
+        "bed",
+        "bush"
+      ],
+      "answer": "run",
+      "item_key": "ed39de237e76fa71603f675ecb42d1735547f32e"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “trade” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Contemporary",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "94ef431a20b36a5b249b549ee72009aea83d242f"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “border” mean?",
+      "options": [
+        "défi",
+        "frontière",
+        "lourd",
+        "privation"
+      ],
+      "answer": "frontière",
+      "item_key": "0bdef72dc0ddb627dcd1a2903b5c06329cd90651"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: ____ off",
+      "options": [
+        "around",
+        "beat",
+        "bed",
+        "bush"
+      ],
+      "answer": "put",
+      "item_key": "e4e601282b7555b76095119bdd15431633f57aa3"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “conquest” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Contemporary",
+        "General"
+      ],
+      "answer": "Antiquity",
+      "item_key": "154bd5c281c5bbdcccc04fe4ed83708497fc3373"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “challenge” mean?",
+      "options": [
+        "défi",
+        "frontière",
+        "lourd",
+        "privation"
+      ],
+      "answer": "défi",
+      "item_key": "af8a1c3dabc8f03b3f4ec18d95d7c5db4858e473"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: cut ____",
+      "options": [
+        "around",
+        "beat",
+        "bed",
+        "bush"
+      ],
+      "answer": "corners",
+      "item_key": "cdb3c753464ee6b3db9d0e51293982e6ef4bda50"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “uprising” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Contemporary",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "81dcd5903d7c5d1ef5bf9746503e3eb426abfdf4"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “subtle” mean?",
+      "options": [
+        "défi",
+        "frontière",
+        "lourd",
+        "privation"
+      ],
+      "answer": "subtil",
+      "item_key": "8128c11168ce3aa69c79c8e6e88257dee4dc5bf1"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: beat ____ the bush",
+      "options": [
+        "around",
+        "beat",
+        "bed",
+        "bush"
+      ],
+      "answer": "around",
+      "item_key": "c26bfa9cc0924492b32ec6d8c8155e7abce1b66a"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “suffragette” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Contemporary",
+        "General"
+      ],
+      "answer": "19th century",
+      "item_key": "395b41ad358b9db3e13cc35e15aea1a1fb4c7be1"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “privation” mean?",
+      "options": [
+        "défi",
+        "frontière",
+        "lourd",
+        "privation"
+      ],
+      "answer": "privation",
+      "item_key": "f7127ceb720840dc3786dd5cfa8f95f800f9be75"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: set great ____ by",
+      "options": [
+        "around",
+        "beat",
+        "bed",
+        "bush"
+      ],
+      "answer": "store",
+      "item_key": "b127e1cb6bf90af612377b59b053d1c4ba865dd6"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “discontinuity” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "Contemporary",
+        "General"
+      ],
+      "answer": "Contemporary",
+      "item_key": "84bbe10e5d397ace37cc5ea22f6c5e1c2d9108cf"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 3,
+    "total": 6,
+    "origins": {
+      "fresh": 3
+    },
+    "source_count": 3,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-21.json"
+  }
+}

@@ -1,0 +1,484 @@
+{
+  "A1": {
+    "date": "2026-12-21",
+    "level": "A1",
+    "word": {
+      "text": "school",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/skuːl/",
+      "meaning": "a place where children learn",
+      "meaning_fr": "école",
+      "example": "The school opens at eight.",
+      "anki_answer": "école",
+      "tags": [
+        "education"
+      ],
+      "key": "45ec82195c5bc0379f855bfa44b17f87f9939f48",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/skuːl/",
+        "definitions": [
+          "(collective) A group of fish or a group of marine mammals such as porpoises, dolphins, or whales.",
+          "A multitude.",
+          "(of fish) To form into, or travel in a school."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/school-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt40\" typeof=\"mw:Transclusion\"></span> An <a rel=\"mw:WikiLink\" href=\"/wiki/institution\" title=\"institution\">institution</a> dedicated to <a rel=\"mw:WikiLink\" href=\"/wiki/teaching\" title=\"teaching\">teaching</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/learning\" title=\"learning\">learning</a>; an <a rel=\"mw:WikiLink\" href=\"/wiki/educational\" title=\"educational\">educational</a> institution.",
+          "<span class=\"usage-label-sense\" about=\"#mwt45\" typeof=\"mw:Transclusion\"></span> An <a rel=\"mw:WikiLink\" href=\"/wiki/educational_institution\" title=\"educational institution\">educational institution</a> providing <a rel=\"mw:WikiLink\" href=\"/wiki/primary_education\" title=\"primary education\">primary</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/secondary_education\" title=\"secondary education\">secondary education</a>, prior to <a rel=\"mw:WikiLink\" href=\"/wiki/tertiary_education\" title=\"tertiary education\">tertiary education</a> (<a rel=\"mw:WikiLink\" href=\"/wiki/college\" title=\"college\">college</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/university\" title=\"university\">university</a>).",
+          "<span class=\"usage-label-sense\" about=\"#mwt47\" typeof=\"mw:Transclusion\"></span> At <a rel=\"mw:WikiLink/Interwiki\" href=\"https://en.wikipedia.org/wiki/Eton%20College\" title=\"w:Eton College\" about=\"#mwt48\" typeof=\"mw:Transclusion\" class=\"extiw\">Eton College</a>, a <a rel=\"mw:WikiLink\" href=\"/wiki/period\" title=\"period\">period</a> or session of teaching.",
+          "Within a larger educational institution, an organizational unit, such as a <a rel=\"mw:WikiLink\" href=\"/wiki/department\" title=\"department\">department</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/institute\" title=\"institute\">institute</a>, which is dedicated to a specific subject area."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "go to bed",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "go to sleep at night",
+      "meaning_fr": "aller au lit",
+      "example": "I go to bed before ten.",
+      "anki_answer": "lit, dormir",
+      "tags": [
+        "daily"
+      ],
+      "key": "8fccbf03287050358d8b15bfe5d7a5def315072f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/lie_down\" title=\"lie down\">lie down</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/sleep\" title=\"sleep\">sleep</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/put\" title=\"put\">put</a> oneself in one's <a rel=\"mw:WikiLink\" href=\"/wiki/bed\" title=\"bed\">bed</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/have_sex\" title=\"have sex\">have sex</a>; to go to have sex.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> Of a <a rel=\"mw:WikiLink\" href=\"/wiki/newspaper\" title=\"newspaper\">newspaper</a>: to finish being <a rel=\"mw:WikiLink\" href=\"/wiki/prepare\" title=\"prepare\">prepared</a> for <a rel=\"mw:WikiLink\" href=\"/wiki/printing\" title=\"printing\">printing</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "food",
+      "aliases": [
+        "food",
+        "foods"
+      ],
+      "level": "A1",
+      "meaning": "what people and animals eat",
+      "meaning_fr": "nourriture",
+      "period": "General",
+      "theme": "Society",
+      "example": "Food was scarce during the siege.",
+      "tags": [
+        "daily"
+      ],
+      "key": "c0ce5d0f9b1ab30208617abeec44f2b2b273399f",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-21",
+    "level": "A2",
+    "word": {
+      "text": "heavy",
+      "level": "A2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈhevi/",
+      "meaning": "weighing a lot",
+      "meaning_fr": "lourd",
+      "example": "This box is too heavy.",
+      "anki_answer": "lourd",
+      "tags": [
+        "weight"
+      ],
+      "key": "1f24eef38819ef0b1201213b5f53075bb33f203e",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈhe.vi/",
+        "definitions": [
+          "A villain or bad guy; the one responsible for evil or aggressive acts.",
+          "A doorman, bouncer or bodyguard.",
+          "A large multi-engined aircraft. (The term heavy normally follows the call-sign when used by air traffic controllers.)",
+          "(often with \"up\") To make heavier."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/heavy-1-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt40\" typeof=\"mw:Transclusion\"></span> Having great <a rel=\"mw:WikiLink\" href=\"/wiki/weight\" title=\"weight\">weight</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt46\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/heavyset#Adjective\" title=\"heavyset\">Heavyset</a>: <a rel=\"mw:WikiLink\" href=\"/wiki/overweight#Adjective\" title=\"overweight\">overweight</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt48\" typeof=\"mw:Transclusion\"></span> <span class=\"Latn\" lang=\"en\" about=\"#mwt49\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/serious#English\" title=\"serious\">Serious</a></span>, <a rel=\"mw:WikiLink\" href=\"/wiki/somber\" title=\"somber\">somber</a>.",
+          "Not easy to <a rel=\"mw:WikiLink\" href=\"/wiki/bear\" title=\"bear\">bear</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/burdensome\" title=\"burdensome\">burdensome</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/oppressive\" title=\"oppressive\">oppressive</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "run out of",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "have none left",
+      "meaning_fr": "n'avoir plus de",
+      "example": "We have run out of milk.",
+      "anki_answer": "plus de",
+      "tags": [
+        "quantity"
+      ],
+      "key": "ed39de237e76fa71603f675ecb42d1735547f32e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"form-of-definition use-with-mention\" about=\"#mwt5\" typeof=\"mw:Transclusion\">Alternative form of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/runout#English\" title=\"runout\">runout</a></i></span></span>.",
+          "<span class=\"usage-label-sense\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/use_up\" title=\"use up\">use up</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/consume\" title=\"consume\">consume</a> all <style data-mw-deduplicate=\"TemplateStyles:r90144471\" typeof=\"mw:Extension/templatestyles\" about=\"#mwt10\">.mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}</style>[<i>with</i> <b class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/of#English\" title=\"of\">of</a></b> <small>‘something’</small> ]",
+          "<span class=\"usage-label-sense\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/expire\" title=\"expire\">expire</a>; to come to an <a rel=\"mw:WikiLink\" href=\"/wiki/end\" title=\"end\">end</a>.",
+          "To be completely used up or consumed."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "trade",
+      "aliases": [
+        "trade",
+        "trading"
+      ],
+      "level": "A2",
+      "meaning": "the buying and selling of goods",
+      "meaning_fr": "commerce",
+      "period": "General",
+      "theme": "Economy",
+      "example": "Trade linked the two continents.",
+      "tags": [
+        "economy"
+      ],
+      "key": "94ef431a20b36a5b249b549ee72009aea83d242f",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-21",
+    "level": "B1",
+    "word": {
+      "text": "border",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈbɔːrdər/",
+      "meaning": "the line separating two countries",
+      "meaning_fr": "frontière",
+      "example": "They crossed the border at night.",
+      "anki_answer": "frontière",
+      "tags": [
+        "travel"
+      ],
+      "key": "0bdef72dc0ddb627dcd1a2903b5c06329cd90651",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈbɔədə/",
+        "definitions": [
+          "The outer edge of something.",
+          "A decorative strip around the edge of something.",
+          "A strip of ground in which ornamental plants are grown.",
+          "The line or frontier area separating political or geographical regions."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/border-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "The <a rel=\"mw:WikiLink\" href=\"/wiki/line\" title=\"line\">line</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/frontier\" title=\"frontier\">frontier</a> <a rel=\"mw:WikiLink\" href=\"/wiki/area\" title=\"area\">area</a> <a rel=\"mw:WikiLink\" href=\"/wiki/separating\" title=\"separating\">separating</a> <a rel=\"mw:WikiLink\" href=\"/wiki/political\" title=\"political\">political</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/geographical\" title=\"geographical\">geographical</a> <a rel=\"mw:WikiLink\" href=\"/wiki/region\" title=\"region\">regions</a>.",
+          "The <a rel=\"mw:WikiLink\" href=\"/wiki/outer\" title=\"outer\">outer</a> <a rel=\"mw:WikiLink\" href=\"/wiki/edge\" title=\"edge\">edge</a> of something.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/decorative\" title=\"decorative\">decorative</a> <a rel=\"mw:WikiLink\" href=\"/wiki/strip\" title=\"strip\">strip</a> around the edge of something.",
+          "A strip of <a rel=\"mw:WikiLink\" href=\"/wiki/ground\" title=\"ground\">ground</a> in which <a rel=\"mw:WikiLink\" href=\"/wiki/ornamental\" title=\"ornamental\">ornamental</a> <a rel=\"mw:WikiLink\" href=\"/wiki/plant\" title=\"plant\">plants</a> are <a rel=\"mw:WikiLink\" href=\"/wiki/grown\" title=\"grown\">grown</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "put off",
+      "level": "B1",
+      "type": "phrasal verb",
+      "meaning": "delay doing something",
+      "meaning_fr": "reporter",
+      "example": "Do not put off the decision until Friday.",
+      "anki_answer": "reporter",
+      "tags": [
+        "time"
+      ],
+      "key": "e4e601282b7555b76095119bdd15431633f57aa3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/postpone\" title=\"postpone\">postpone</a>, especially through <a rel=\"mw:WikiLink\" href=\"/wiki/procrastination\" title=\"procrastination\">procrastination</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt8\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/delay\" title=\"delay\">delay</a> (a task, event, etc.).",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> To distract; to disturb the concentration of.",
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> To cause to dislike; to <a rel=\"mw:WikiLink\" href=\"/wiki/discourage\" title=\"discourage\">discourage</a> (from doing)."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "conquest",
+      "aliases": [
+        "conquest",
+        "conquests"
+      ],
+      "level": "B1",
+      "meaning": "the act of taking land by force",
+      "meaning_fr": "conquête",
+      "period": "Antiquity",
+      "theme": "War",
+      "example": "The conquest changed the region.",
+      "tags": [
+        "war"
+      ],
+      "key": "154bd5c281c5bbdcccc04fe4ed83708497fc3373",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-21",
+    "level": "B2",
+    "word": {
+      "text": "challenge",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈtʃælɪndʒ/",
+      "meaning": "a difficult task or situation",
+      "meaning_fr": "défi",
+      "example": "The job is an interesting challenge.",
+      "anki_answer": "défi",
+      "tags": [
+        "difficulty"
+      ],
+      "key": "af8a1c3dabc8f03b3f4ec18d95d7c5db4858e473",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈtʃæl.əndʒ/",
+        "definitions": [
+          "A confrontation; a dare.",
+          "A difficult task, especially one that the person making the attempt finds more enjoyable because of that difficulty.",
+          "A procedure or action.",
+          "The opening and crying of hounds at first finding the scent of their game."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/challenge-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/confrontation\" title=\"confrontation\">confrontation</a>; a <a rel=\"mw:WikiLink\" href=\"/wiki/dare\" title=\"dare\">dare</a>.\n<ol><li>An <a rel=\"mw:WikiLink\" href=\"/wiki/antagonization\" title=\"antagonization\">antagonization</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/instigation\" title=\"instigation\">instigation</a> intended to convince a <a rel=\"mw:WikiLink\" href=\"/wiki/person\" title=\"person\">person</a> to perform an <a rel=\"mw:WikiLink\" href=\"/wiki/action\" title=\"action\">action</a> they otherwise would not.\n</li>\n<li>A <a rel=\"mw:WikiLink\" href=\"/wiki/bid\" title=\"bid\">bid</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/overcome\" title=\"overcome\">overcome</a> something.",
+          "An <a rel=\"mw:WikiLink\" href=\"/wiki/antagonization\" title=\"antagonization\">antagonization</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/instigation\" title=\"instigation\">instigation</a> intended to convince a <a rel=\"mw:WikiLink\" href=\"/wiki/person\" title=\"person\">person</a> to perform an <a rel=\"mw:WikiLink\" href=\"/wiki/action\" title=\"action\">action</a> they otherwise would not.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/bid\" title=\"bid\">bid</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/overcome\" title=\"overcome\">overcome</a> something.",
+          "<span class=\"usage-label-sense\" about=\"#mwt24\" typeof=\"mw:Transclusion\"></span> An <a rel=\"mw:WikiLink\" href=\"/wiki/attempt\" title=\"attempt\">attempt</a> to take <a rel=\"mw:WikiLink\" href=\"/wiki/possession\" title=\"possession\">possession</a>; a <a rel=\"mw:WikiLink\" href=\"/wiki/tackle\" title=\"tackle\">tackle</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "cut corners",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "do something badly to save time or money",
+      "meaning_fr": "prendre des raccourcis",
+      "example": "Do not cut corners on safety.",
+      "anki_answer": "raccourcis",
+      "tags": [
+        "quality"
+      ],
+      "key": "cdb3c753464ee6b3db9d0e51293982e6ef4bda50",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/bypass\" title=\"bypass\">bypass</a> a <a rel=\"mw:WikiLink\" href=\"/wiki/prescribed\" title=\"prescribed\">prescribed</a> <a rel=\"mw:WikiLink\" href=\"/wiki/route\" title=\"route\">route</a> so as to gain a <a rel=\"mw:WikiLink\" href=\"/wiki/competitive\" title=\"competitive\">competitive</a> <a rel=\"mw:WikiLink\" href=\"/wiki/advantage\" title=\"advantage\">advantage</a> or to <a rel=\"mw:WikiLink\" href=\"/wiki/circumvent\" title=\"circumvent\">circumvent</a> <a rel=\"mw:WikiLink\" href=\"/wiki/traffic_signal\" title=\"traffic signal\">traffic signals</a> or other <a rel=\"mw:WikiLink\" href=\"/wiki/rules_of_the_road\" title=\"rules of the road\">rules of the road</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt7\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/reduce\" title=\"reduce\">reduce</a> the <a rel=\"mw:WikiLink\" href=\"/wiki/time\" title=\"time\">time</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/cost\" title=\"cost\">cost</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/effort\" title=\"effort\">effort</a> <a rel=\"mw:WikiLink\" href=\"/wiki/required\" title=\"required\">required</a> for an <a rel=\"mw:WikiLink\" href=\"/wiki/undertaking\" title=\"undertaking\">undertaking</a> by <a rel=\"mw:WikiLink\" href=\"/wiki/omit\" title=\"omit\">omitting</a> <a rel=\"mw:WikiLink\" href=\"/wiki/necessary\" title=\"necessary\">necessary</a> <a rel=\"mw:WikiLink\" href=\"/wiki/step\" title=\"step\">steps</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/neglecting\" title=\"neglecting\">neglecting</a> <a rel=\"mw:WikiLink\" href=\"/wiki/relevant\" title=\"relevant\">relevant</a> <a rel=\"mw:WikiLink\" href=\"/wiki/detail\" title=\"detail\">details</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/compromising\" title=\"compromising\">compromising</a> <a rel=\"mw:WikiLink\" href=\"/wiki/established\" title=\"established\">established</a> <a rel=\"mw:WikiLink\" href=\"/wiki/standard\" title=\"standard\">standards</a>, thereby <a rel=\"mw:WikiLink\" href=\"/wiki/diminish\" title=\"diminish\">diminishing</a> the <a rel=\"mw:WikiLink\" href=\"/wiki/quality\" title=\"quality\">quality</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/adequacy\" title=\"adequacy\">adequacy</a> of the <a rel=\"mw:WikiLink\" href=\"/wiki/result\" title=\"result\">result</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> Breaking rules about a <a rel=\"mw:WikiLink\" href=\"/wiki/racetrack\" title=\"racetrack\">racetrack</a> corner's <a rel=\"mw:WikiLink\" href=\"/wiki/track_limit\" title=\"track limit\">track limits</a> by driving too far on the inside."
+        ]
+      },
+      "audio": {
+        "title": "The English We Speak: Cut corners",
+        "url": "http://www.bbc.co.uk/programmes/p0n5r4t1",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0n5r38c.mp3"
+      }
+    },
+    "history": {
+      "text": "uprising",
+      "aliases": [
+        "uprising",
+        "uprisings"
+      ],
+      "level": "B2",
+      "meaning": "a sudden revolt by a group",
+      "meaning_fr": "soulèvement",
+      "period": "General",
+      "theme": "Revolution",
+      "example": "The uprising spread to other towns.",
+      "tags": [
+        "revolution"
+      ],
+      "key": "81dcd5903d7c5d1ef5bf9746503e3eb426abfdf4",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-21",
+    "level": "C1",
+    "word": {
+      "text": "subtle",
+      "level": "C1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈsʌtl/",
+      "meaning": "not obvious, but still important",
+      "meaning_fr": "subtil",
+      "example": "There is a subtle difference in meaning.",
+      "anki_answer": "subtil",
+      "tags": [
+        "detail"
+      ],
+      "key": "8128c11168ce3aa69c79c8e6e88257dee4dc5bf1",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈsʌt(ə)l/",
+        "definitions": [
+          "Hard to grasp; not obvious or easily understood; barely noticeable.",
+          "(of a thing) Cleverly contrived.",
+          "(of a person or animal) Cunning, skillful.",
+          "Insidious."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/subtle-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"use-with-mention\" about=\"#mwt48\" typeof=\"mw:Transclusion\">Senses relating to <a rel=\"mw:WikiLink\" href=\"/wiki/tangible#Adjective\" title=\"tangible\">tangible</a> <a rel=\"mw:WikiLink\" href=\"/wiki/thing#English\" title=\"thing\">things</a>.</span>\n<ol><li>Of an <a rel=\"mw:WikiLink\" href=\"/wiki/action#Noun\" title=\"action\">action</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/movement\" title=\"movement\">movement</a>: very <a rel=\"mw:WikiLink\" href=\"/wiki/delicate#Adjective\" title=\"delicate\">delicate</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/slight#Adjective\" title=\"slight\">slight</a>, and thus <a rel=\"mw:WikiLink\" href=\"/wiki/barely\" title=\"barely\">barely</a> <a rel=\"mw:WikiLink\" href=\"/wiki/noticeable\" title=\"noticeable\">noticeable</a>; not <a rel=\"mw:WikiLink\" href=\"/wiki/obvious\" title=\"obvious\">obvious</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/inconspicuous\" title=\"inconspicuous\">inconspicuous</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/unintrusive\" title=\"unintrusive\">unintrusive</a>.\n</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt52\" typeof=\"mw:Transclusion\"></span> Having a delicate or <a rel=\"mw:WikiLink\" href=\"/wiki/fine#Adjective\" title=\"fine\">fine</a> <a rel=\"mw:WikiLink\" href=\"/wiki/substance#Noun\" title=\"substance\">substance</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/texture#Noun\" title=\"texture\">texture</a>; hence, <a rel=\"mw:WikiLink\" href=\"/wiki/exquisite#Adjective\" title=\"exquisite\">exquisite</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/refined#Adjective\" title=\"refined\">refined</a>.</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt53\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/slender\" title=\"slender\">Slender</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/thin#Adjective\" title=\"thin\">thin</a>.</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt54\" typeof=\"mw:Transclusion\"></span> Of a substance: <a rel=\"mw:WikiLink\" href=\"/wiki/finely\" title=\"finely\">finely</a> <a rel=\"mw:WikiLink\" href=\"/wiki/powdered#Adjective\" title=\"powdered\">powdered</a>; also, of <a rel=\"mw:WikiLink\" href=\"/wiki/particle\" title=\"particle\">particles</a> of a substance: very fine or <a rel=\"mw:WikiLink\" href=\"/wiki/small#Adjective\" title=\"small\">small</a>.</li>\n<li><span class=\"usage-label-sense\" about=\"#mwt55\" typeof=\"mw:Transclusion\"></span> Of <a rel=\"mw:WikiLink\" href=\"/wiki/weight#Noun\" title=\"weight\">weight</a>: after the <span class=\"Latn\" lang=\"en\" about=\"#mwt56\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/tare#English\" title=\"tare\">tare</a></span><span about=\"#mwt56\"> </span><span class=\"mention-gloss-paren annotation-paren\" about=\"#mwt56\">(</span><span class=\"mention-gloss-double-quote\" about=\"#mwt56\">“</span><span class=\"mention-gloss\" about=\"#mwt56\">weight of an <a rel=\"mw:WikiLink\" href=\"/wiki/empty#Adjective\" title=\"empty\">empty</a> <a rel=\"mw:WikiLink\" href=\"/wiki/container\" title=\"container\">container</a></span><span class=\"mention-gloss-double-quote\" about=\"#mwt56\">”</span><span class=\"mention-gloss-paren annotation-paren\" about=\"#mwt56\">)</span> has been <a rel=\"mw:WikiLink\" href=\"/wiki/subtract\" title=\"subtract\">subtracted</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/net#Adjective\" title=\"net\">net</a>.",
+          "Of an <a rel=\"mw:WikiLink\" href=\"/wiki/action#Noun\" title=\"action\">action</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/movement\" title=\"movement\">movement</a>: very <a rel=\"mw:WikiLink\" href=\"/wiki/delicate#Adjective\" title=\"delicate\">delicate</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/slight#Adjective\" title=\"slight\">slight</a>, and thus <a rel=\"mw:WikiLink\" href=\"/wiki/barely\" title=\"barely\">barely</a> <a rel=\"mw:WikiLink\" href=\"/wiki/noticeable\" title=\"noticeable\">noticeable</a>; not <a rel=\"mw:WikiLink\" href=\"/wiki/obvious\" title=\"obvious\">obvious</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/inconspicuous\" title=\"inconspicuous\">inconspicuous</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/unintrusive\" title=\"unintrusive\">unintrusive</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt52\" typeof=\"mw:Transclusion\"></span> Having a delicate or <a rel=\"mw:WikiLink\" href=\"/wiki/fine#Adjective\" title=\"fine\">fine</a> <a rel=\"mw:WikiLink\" href=\"/wiki/substance#Noun\" title=\"substance\">substance</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/texture#Noun\" title=\"texture\">texture</a>; hence, <a rel=\"mw:WikiLink\" href=\"/wiki/exquisite#Adjective\" title=\"exquisite\">exquisite</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/refined#Adjective\" title=\"refined\">refined</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt53\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/slender\" title=\"slender\">Slender</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/thin#Adjective\" title=\"thin\">thin</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "beat around the bush",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "avoid saying something directly",
+      "meaning_fr": "tourner autour du pot",
+      "example": "Stop beating around the bush and tell me.",
+      "anki_answer": "tourner pot",
+      "tags": [
+        "speech"
+      ],
+      "key": "c26bfa9cc0924492b32ec6d8c8155e7abce1b66a",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt15\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/treat\" title=\"treat\">treat</a> a topic, but <a rel=\"mw:WikiLink\" href=\"/wiki/omit\" title=\"omit\">omit</a> its main <a rel=\"mw:WikiLink\" href=\"/wiki/points\" title=\"points\">points</a>, often <a rel=\"mw:WikiLink\" href=\"/wiki/intentionally\" title=\"intentionally\">intentionally</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt16\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/delay\" title=\"delay\">delay</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/avoid\" title=\"avoid\">avoid</a> talking about something difficult or unpleasant."
+        ]
+      },
+      "audio": {
+        "title": "Beat around the bush",
+        "url": "http://www.bbc.co.uk/programmes/p02rs34x",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p02rs34z.mp3"
+      }
+    },
+    "history": {
+      "text": "suffragette",
+      "aliases": [
+        "suffragette",
+        "suffragettes"
+      ],
+      "level": "C1",
+      "meaning": "a woman campaigning for the right to vote",
+      "meaning_fr": "suffragette",
+      "period": "19th century",
+      "theme": "Society",
+      "example": "The suffragette marched through London.",
+      "tags": [
+        "society"
+      ],
+      "key": "395b41ad358b9db3e13cc35e15aea1a1fb4c7be1",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-21",
+    "level": "C2",
+    "word": {
+      "text": "privation",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/praɪˈveɪʃn/",
+      "meaning": "the state of lacking basic comforts",
+      "meaning_fr": "privation",
+      "example": "The refugees endured years of privation.",
+      "anki_answer": "privation",
+      "tags": [
+        "hardship"
+      ],
+      "key": "f7127ceb720840dc3786dd5cfa8f95f800f9be75",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/pɹaɪˈveɪʃən/",
+        "definitions": [
+          "The state of being deprived of or lacking an attribute formerly or properly possessed; the loss or absence of such an attribute.",
+          "The state of being very poor, and lacking the basic necessities of life.",
+          "The act of depriving someone of such basic necessities; deprivation.",
+          "Degradation or suspension from an office."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/privation-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt17\" typeof=\"mw:Transclusion\"></span> The state of being deprived of or lacking an <a rel=\"mw:WikiLink\" href=\"/wiki/attribute\" title=\"attribute\">attribute</a> formerly or properly possessed; the loss or absence of such an attribute.",
+          "The state of being very <a rel=\"mw:WikiLink\" href=\"/wiki/poor\" title=\"poor\">poor</a>, and lacking the basic <a rel=\"mw:WikiLink\" href=\"/wiki/necessities\" title=\"necessities\">necessities</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/life\" title=\"life\">life</a>.",
+          "The <a rel=\"mw:WikiLink\" href=\"/wiki/act\" title=\"act\">act</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/depriving\" title=\"depriving\">depriving</a> someone of such basic necessities; <a rel=\"mw:WikiLink\" href=\"/wiki/deprivation\" title=\"deprivation\">deprivation</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> Degradation or suspension from an office."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "set great store by",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "consider something very important",
+      "meaning_fr": "attacher une grande importance à",
+      "example": "She sets great store by punctuality.",
+      "anki_answer": "grande importance",
+      "tags": [
+        "values"
+      ],
+      "key": "b127e1cb6bf90af612377b59b053d1c4ba865dd6",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "discontinuity",
+      "aliases": [
+        "discontinuity",
+        "discontinuities"
+      ],
+      "level": "C2",
+      "meaning": "a break in the continuity of a process",
+      "meaning_fr": "discontinuité",
+      "period": "Contemporary",
+      "theme": "Culture",
+      "example": "The novel emphasised historical discontinuity.",
+      "tags": [
+        "culture"
+      ],
+      "key": "84bbe10e5d397ace37cc5ea22f6c5e1c2d9108cf",
+      "kind": "history"
+    }
+  }
+}

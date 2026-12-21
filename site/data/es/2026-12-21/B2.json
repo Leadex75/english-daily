@@ -1,0 +1,871 @@
+{
+  "date": "2026-12-21",
+  "lang": "es",
+  "level": "B2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 1853033072,
+        "title": "La familia que lleva usando el mismo árbol Navidad por 116 años",
+        "source": "BBC Mundo (texto)",
+        "source_id": "es_bbc_mundo_text",
+        "category": "news",
+        "url": "https://www.bbc.com/mundo/articles/ckge3ex970dpo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-21T11:15:53",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "C1",
+        "word_count": 578,
+        "duration_sec": null,
+        "body_text": "La familia que lleva usando el mismo árbol Navidad por 116 años - Autor, - Título del autor, BBC News - Fecha de publicación - Tiempo de lectura: 3 min El propietario de un árbol de Navidad de 116 años asegura que su familia sin duda hizo una buena inversión cuando lo compró por allá en 1910.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "9fe387ad35aeed7f7b3fe1b287e1f39e983739ca",
+        "summary": "Un árbol, que con pequeñas reparaciones, ha sobrevivido más de un siglo en la misma familia.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: C1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "La familia que lleva usando el mismo árbol Navidad por 116 años — BBC Mundo (texto)",
+        "duration_formatted": "",
+        "source_url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+        "reading_time_min": 3
+      },
+      "audio": null
+    },
+    "culture": {
+      "text": null,
+      "audio": {
+        "id": 1853033114,
+        "title": "Lo Invisible - Ferra-lo Vento de Adra Pallón",
+        "source": "RNE El ojo crítico",
+        "source_id": "es_rne_el_ojo_critico",
+        "category": "culture",
+        "url": "https://www.rtve.es/play/audios/el-ojo-critico/invisible-ferra-vento-adra-pallon/17368275/",
+        "published_at": "2026-12-18T08:00:00",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 36,
+        "duration_sec": 306,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_SELOJO/mp3/7/3/1797794588837.mp3?idasset=17368275&download-token=1797857383_0x970c847079c1fb9b1bb24ec403f35d6aa29e84e5",
+        "description": "Nos adentramos en el mundo de las bestas y los beteiros de la Serra do Xistral con el fotolibro 'Ferra-lo vento' de Adra Pallón, con diseño de Belén Cordero y textos de Nieves Neira. Escuchar audio",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "c4d08e26ed89da9ff817aa4f74df357d9d1dc774",
+        "summary": "Nos adentramos en el mundo de las bestas y los beteiros de la Serra do Xistral con el fotolibro 'Ferra-lo vento' de Adra Pallón, con diseño de Belén Cordero y textos de Nieves Neira. Escuchar audio",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Lo Invisible - Ferra-lo Vento de Adra Pallón — RNE El ojo crítico",
+        "duration_formatted": "5:06",
+        "source_url": "https://www.rtve.es/api/programas/1957/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": {
+        "id": 1853033119,
+        "title": "Documentos RNE - La Escuela de Salamanca, origen del pensamiento moderno - 21/12/26",
+        "source": "RNE Documentos RNE",
+        "source_id": "es_rne_documentos_rne",
+        "category": "history",
+        "url": "https://www.rtve.es/play/audios/documentos-rne/escuela-salamanca-pensamiento-moderno/17366587/",
+        "published_at": "2026-12-20T23:55:26",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "C1",
+        "word_count": 351,
+        "duration_sec": 3497,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_SRDOCU/mp3/4/2/1797604263724.mp3?idasset=17366587&download-token=1797857390_0xd85f64b85997e2e75cc46e3b865ad58ec157f0a6",
+        "description": "Los derechos humanos universales o el derecho internacional como hoy lo conocemos tienen su antecedente, a inicios de la Edad Moderna, en las reflexiones de la llamada Escuela de Salamanca. El conocimiento del espíritu humano para dar respuesta a los problemas de cada momento histórico fue la base de este movimiento intelectual inaugurado hace cinco siglos, en 1526, con la llegada del dominico Francisco de Vitoria a la cátedra de teología de la universidad salmantina. Destacados autores como Domingo de Soto , Melchor Cano , Martín de Azpilcueta , Tomás de Mercado , Bartolomé de las Casas , Domingo Báñez o Fray Luis de León se encuentran entre los muchos pensadores, juristas y teólogos que integraron esta escuela. Ellos también realizaron aportaciones fundamentales en teoría política, economía, ciencia e incluso en las artes. El descubrimiento de América fue el gran punto de partida para sus disquisiciones morales: aquel choque de mundos sentó las bases del ius gentium (derecho de gentes) y puso en el centro la dignidad humana frente a los abusos del poder. Sus pensadores defendieron el derecho natural y recordaron que la autoridad política tiene límites y debe responder al bien común. Por otra parte, analizaron desde una perspectiva moral y racional cuestiones como la propiedad privada, el precio justo, el comercio, el dinero o la inflación. Este documental sonoro, con guion de Ana Vega-Toscano y realización de Mayca Aguilera , cuenta con investigadores de la Universidad de Salamanca: María Martín Gómez , profesora del departamento de Filosofía, Estética y Lógica; Esther del Brío González , catedrática de Economía Financiera y Contabilidad; Antonio Notario Ruiz , catedrático de Estética y Teoría de las Artes; y Nieves Sanz Mulas , catedrática de Derecho Penal y autora del libro 'La escuela de Salamanca y los derechos humanos. Un recordatorio frente a la desmemoria'. Participan también Miguel Anxo Pena González , catedrático de Teología de la Universidad Pontificia d",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "bc24774e2a0408c2f61066f644ea797ed996b7a2",
+        "summary": "Los derechos humanos universales o el derecho internacional como hoy lo conocemos tienen su antecedente, a inicios de la Edad Moderna, en las reflexiones de la llamada Escuela de Salamanca. El conocimiento del espíritu humano para dar respuesta a los problemas de cada momento histórico fue la base de este movimiento intelectual inaugurado hace cinco siglos, en 1526, con la llegada del dominico Francisco de Vitoria a la cátedra de teología de la universidad salmantina. Destacados autores como Domingo de Soto , Melchor Cano , Martín de Azpilcueta , Tomás de Mercado , Bartolomé de las Casas , Domingo Báñez o Fray Luis de León se encuentran entre los muchos pensadores, juristas y teólogos que integraron esta escuela. Ellos también realizaron aportaciones fundamentales en teoría política, economía, ciencia e incluso en las artes. El descubrimiento de América fue el gran punto de partida para sus disquisiciones morales: aquel choque de mundos sentó las bases del ius gentium (derecho de gentes) y puso en el centro la dignidad humana frente a los abusos del poder. Sus pensadores defendieron el derecho natural y recordaron que la autoridad política tiene límites y debe responder al bien común. Por otra parte, analizaron desde una perspectiva moral y racional cuestiones como la propiedad privada, el precio justo, el comercio, el dinero o la inflación. Este documental sonoro, con guion de Ana Vega-Toscano y realización de Mayca Aguilera , cuenta con investigadores de la Universidad de Salamanca: María Martín Gómez , profesora del departamento de Filosofía, Estética y Lógica; Esther del Brío González , catedrática de Economía Financiera y Contabilidad; Antonio Notario Ruiz , catedrático de Estética y Teoría de las Artes; y Nieves Sanz Mulas , catedrática de Derecho Penal y autora del libro 'La escuela de Salamanca y los derechos humanos. Un recordatorio frente a la desmemoria'. Participan también Miguel Anxo Pena González , catedrático de Teología de la Universidad Pontificia d",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: C1",
+          "Outside preferred window"
+        ],
+        "periods": [
+          "General",
+          "Edad Moderna"
+        ],
+        "themes": [
+          "Sociedad",
+          "Economía",
+          "Cultura",
+          "Política"
+        ],
+        "history_terms": [
+          {
+            "text": "casa",
+            "aliases": [
+              "casa",
+              "casas"
+            ],
+            "level": "A1",
+            "meaning": "un edificio donde vive la gente",
+            "meaning_fr": "maison",
+            "period": "General",
+            "theme": "Sociedad",
+            "example": "La familia volvió a casa tras la guerra.",
+            "tags": [
+              "hogar"
+            ]
+          },
+          {
+            "text": "mercado",
+            "aliases": [
+              "mercado",
+              "mercados"
+            ],
+            "level": "A1",
+            "meaning": "un lugar donde se compra y vende",
+            "meaning_fr": "marché",
+            "period": "General",
+            "theme": "Economía",
+            "example": "El mercado abría al amanecer.",
+            "tags": [
+              "economía"
+            ]
+          },
+          {
+            "text": "libro",
+            "aliases": [
+              "libro",
+              "libros"
+            ],
+            "level": "A1",
+            "meaning": "una obra escrita con páginas",
+            "meaning_fr": "livre",
+            "period": "General",
+            "theme": "Cultura",
+            "example": "El libro describe la Roma antigua.",
+            "tags": [
+              "cultura"
+            ]
+          },
+          {
+            "text": "comercio",
+            "aliases": [
+              "comercio",
+              "comercios"
+            ],
+            "level": "A2",
+            "meaning": "la compra y venta de productos",
+            "meaning_fr": "commerce",
+            "period": "General",
+            "theme": "Economía",
+            "example": "El comercio unía dos continentes.",
+            "tags": [
+              "economía"
+            ]
+          },
+          {
+            "text": "monarquía",
+            "aliases": [
+              "monarquía",
+              "monarquías"
+            ],
+            "level": "B2",
+            "meaning": "un sistema gobernado por un rey o una reina",
+            "meaning_fr": "monarchie",
+            "period": "Edad Moderna",
+            "theme": "Política",
+            "example": "La monarquía perdió poder en 1789.",
+            "tags": [
+              "política"
+            ]
+          },
+          {
+            "text": "economía",
+            "aliases": [
+              "economía",
+              "economias"
+            ],
+            "level": "B2",
+            "meaning": "la producción y distribución de bienes",
+            "meaning_fr": "économie",
+            "period": "General",
+            "theme": "Economía",
+            "example": "La economía dependía del comercio.",
+            "tags": [
+              "economía"
+            ]
+          }
+        ],
+        "alt_text": "Documentos RNE - La Escuela de Salamanca, origen del pensamiento moderno - 21/12/26 — RNE Documentos RNE",
+        "duration_formatted": "58:17",
+        "source_url": "https://www.rtve.es/api/programas/1938/audios.rss",
+        "reading_time_min": 0
+      }
+    }
+  },
+  "phrase": {
+    "date": "2026-12-21",
+    "level": "B2",
+    "word": {
+      "text": "artefacto",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/aɾteˈfakto/",
+      "meaning": "un objeto hecho por una persona",
+      "meaning_fr": "artefact",
+      "example": "El artefacto data del año 300 a. C.",
+      "anki_answer": "artefacto",
+      "tags": [
+        "cultura"
+      ],
+      "key": "c2e68a38f78cc2b21b48e97d0fa5415508b16e14",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "dar por terminado",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "considerar algo finalizado",
+      "meaning_fr": "considérer comme terminé",
+      "example": "Dieron por terminado el debate.",
+      "anki_answer": "dar por terminado",
+      "tags": [
+        "finalización"
+      ],
+      "key": "869fefd91c0ef5723b92f160ecc342e05a14e03a",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "textil",
+      "aliases": [
+        "textil",
+        "textiles"
+      ],
+      "level": "B2",
+      "meaning": "relativo a los tejidos",
+      "meaning_fr": "textile",
+      "period": "Siglo XIX",
+      "theme": "Economía",
+      "example": "La industria textil empleaba a muchas mujeres.",
+      "tags": [
+        "trabajo"
+      ],
+      "key": "55540ad6b2a0cce11672010b13e1f04858fc43b3",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "4bd4dae8d29fa09894ed94be8532349f5c3a13ea",
+      "kind": "word",
+      "level": "A1",
+      "text": "pan",
+      "meaning": "un alimento común hecho con harina",
+      "meaning_fr": "pain",
+      "example": "Compramos pan y queso.",
+      "phonetic": "/pan/",
+      "anki_answer": "pan",
+      "tags": [
+        "comida"
+      ]
+    },
+    {
+      "key": "17d8476e1b304198e3dfc47301e71749ca39a448",
+      "kind": "expression",
+      "level": "A1",
+      "text": "nos vemos pronto",
+      "meaning": "adiós hasta dentro de poco",
+      "meaning_fr": "à bientôt",
+      "example": "Gracias por venir, nos vemos pronto.",
+      "phonetic": "",
+      "anki_answer": "nos vemos pronto",
+      "tags": [
+        "despedidas"
+      ]
+    },
+    {
+      "key": "1ea11e6e6776cffa4a6e7bd93d71ee0a14c6a0ff",
+      "kind": "history",
+      "level": "A1",
+      "text": "campo",
+      "meaning": "un terreno abierto",
+      "meaning_fr": "champ",
+      "example": "Los campesinos trabajaban en el campo.",
+      "phonetic": "",
+      "anki_answer": "champ",
+      "tags": [
+        "naturaleza"
+      ]
+    },
+    {
+      "key": "f273bb953ea2ffbde89ca8be5130e9ea42d75fe7",
+      "kind": "word",
+      "level": "A2",
+      "text": "olvidar",
+      "meaning": "no conservar algo en la memoria",
+      "meaning_fr": "oublier",
+      "example": "No olvides las llaves.",
+      "phonetic": "/olbiˈdaɾ/",
+      "anki_answer": "olvidar",
+      "tags": [
+        "memoria"
+      ]
+    },
+    {
+      "key": "50d732fa04c6f79aa5537be13600386fddb9ea2f",
+      "kind": "expression",
+      "level": "A2",
+      "text": "estar cansado",
+      "meaning": "necesitar descanso",
+      "meaning_fr": "être fatigué",
+      "example": "Estoy cansado después del viaje.",
+      "phonetic": "",
+      "anki_answer": "estar cansado",
+      "tags": [
+        "sentimientos"
+      ]
+    },
+    {
+      "key": "968f939ff16d4e610d600b6bcc1212f0a0819572",
+      "kind": "history",
+      "level": "A2",
+      "text": "templo",
+      "meaning": "un edificio para el culto religioso",
+      "meaning_fr": "temple",
+      "example": "El templo estaba dedicado a Apolo.",
+      "phonetic": "",
+      "anki_answer": "temple",
+      "tags": [
+        "religión"
+      ]
+    },
+    {
+      "key": "77dc445459a720fe7aaf023da760c01f9b48c997",
+      "kind": "word",
+      "level": "B1",
+      "text": "comerciante",
+      "meaning": "una persona que compra y vende productos",
+      "meaning_fr": "marchand",
+      "example": "El comerciante viajaba con seda.",
+      "phonetic": "/komeɾˈθjante/",
+      "anki_answer": "comerciante",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "ecc658f35283f5d3f3f9b0be113158e2a19386e1",
+      "kind": "expression",
+      "level": "B1",
+      "text": "dar un paso adelante",
+      "meaning": "avanzar o asumir responsabilidad",
+      "meaning_fr": "faire un pas en avant",
+      "example": "El equipo dio un paso adelante.",
+      "phonetic": "",
+      "anki_answer": "dar un paso adelante",
+      "tags": [
+        "movimiento"
+      ]
+    },
+    {
+      "key": "579105cb6487909caee03df8eb9a0640c242e250",
+      "kind": "history",
+      "level": "B1",
+      "text": "colono",
+      "meaning": "una persona que se establece en una tierra nueva",
+      "meaning_fr": "colon",
+      "example": "El colono construyó una casa pequeña.",
+      "phonetic": "",
+      "anki_answer": "colon",
+      "tags": [
+        "imperio"
+      ]
+    },
+    {
+      "key": "c2e68a38f78cc2b21b48e97d0fa5415508b16e14",
+      "kind": "word",
+      "level": "B2",
+      "text": "artefacto",
+      "meaning": "un objeto hecho por una persona",
+      "meaning_fr": "artefact",
+      "example": "El artefacto data del año 300 a. C.",
+      "phonetic": "/aɾteˈfakto/",
+      "anki_answer": "artefacto",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "869fefd91c0ef5723b92f160ecc342e05a14e03a",
+      "kind": "expression",
+      "level": "B2",
+      "text": "dar por terminado",
+      "meaning": "considerar algo finalizado",
+      "meaning_fr": "considérer comme terminé",
+      "example": "Dieron por terminado el debate.",
+      "phonetic": "",
+      "anki_answer": "dar por terminado",
+      "tags": [
+        "finalización"
+      ]
+    },
+    {
+      "key": "55540ad6b2a0cce11672010b13e1f04858fc43b3",
+      "kind": "history",
+      "level": "B2",
+      "text": "textil",
+      "meaning": "relativo a los tejidos",
+      "meaning_fr": "textile",
+      "example": "La industria textil empleaba a muchas mujeres.",
+      "phonetic": "",
+      "anki_answer": "textile",
+      "tags": [
+        "trabajo"
+      ]
+    },
+    {
+      "key": "5443a564190cf200720427921046041b69386c47",
+      "kind": "word",
+      "level": "C1",
+      "text": "trinchera",
+      "meaning": "una zanja larga usada como defensa",
+      "meaning_fr": "tranchée",
+      "example": "Los soldados vivían en trincheras embarradas.",
+      "phonetic": "/tɾinˈtʃeɾa/",
+      "anki_answer": "trinchera",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "975de09ea116cd5a333b7e6df82175a60b13884d",
+      "kind": "expression",
+      "level": "C1",
+      "text": "contextualizar un documento",
+      "meaning": "situar un texto en su contexto",
+      "meaning_fr": "contextualiser un document",
+      "example": "Contextualizaron el documento antes de citarlo.",
+      "phonetic": "",
+      "anki_answer": "contextualizar un documento",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "2ad216683a4842c70ca97a1c49af1f660bffb269",
+      "kind": "history",
+      "level": "C1",
+      "text": "sufragista",
+      "meaning": "una persona que luchaba por el sufragio femenino",
+      "meaning_fr": "suffragette",
+      "example": "La sufragista fue detenida en la manifestación.",
+      "phonetic": "",
+      "anki_answer": "suffragette",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "e8959a5afbe03e68847247c4a3c14dc3868e0288",
+      "kind": "word",
+      "level": "C2",
+      "text": "interregno",
+      "meaning": "el período entre dos reinados",
+      "meaning_fr": "interrègne",
+      "example": "Tras la muerte del rey hubo un interregno.",
+      "phonetic": "/inteɾˈreɣno/",
+      "anki_answer": "interregno",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "e1e4f0da59d611b1c916555952047434342770d4",
+      "kind": "expression",
+      "level": "C2",
+      "text": "reivindicar una genealogía",
+      "meaning": "reclamar una línea de ascendencia",
+      "meaning_fr": "revendiquer une généalogie",
+      "example": "Reivindicaron una genealogía medieval.",
+      "phonetic": "",
+      "anki_answer": "reivindicar una genealogía",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "8fc8ac9176b1a7a98a1ce06e6d61fbaea13c35da",
+      "kind": "history",
+      "level": "C2",
+      "text": "discontinuidad",
+      "meaning": "una ruptura en la continuidad de un proceso",
+      "meaning_fr": "discontinuité",
+      "example": "La obra subrayó la discontinuidad.",
+      "phonetic": "",
+      "anki_answer": "discontinuité",
+      "tags": [
+        "cultura"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “pan”?",
+      "options": [
+        "artefact",
+        "interrègne",
+        "marchand",
+        "oublier"
+      ],
+      "answer": "pain",
+      "item_key": "4bd4dae8d29fa09894ed94be8532349f5c3a13ea"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: nos vemos ____",
+      "options": [
+        "adelante",
+        "cansado",
+        "contextualizar",
+        "dar"
+      ],
+      "answer": "pronto",
+      "item_key": "17d8476e1b304198e3dfc47301e71749ca39a448"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “campo”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "1ea11e6e6776cffa4a6e7bd93d71ee0a14c6a0ff"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “olvidar”?",
+      "options": [
+        "artefact",
+        "interrègne",
+        "marchand",
+        "oublier"
+      ],
+      "answer": "oublier",
+      "item_key": "f273bb953ea2ffbde89ca8be5130e9ea42d75fe7"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: estar ____",
+      "options": [
+        "adelante",
+        "cansado",
+        "contextualizar",
+        "dar"
+      ],
+      "answer": "cansado",
+      "item_key": "50d732fa04c6f79aa5537be13600386fddb9ea2f"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “templo”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Antigüedad",
+      "item_key": "968f939ff16d4e610d600b6bcc1212f0a0819572"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “comerciante”?",
+      "options": [
+        "artefact",
+        "interrègne",
+        "marchand",
+        "oublier"
+      ],
+      "answer": "marchand",
+      "item_key": "77dc445459a720fe7aaf023da760c01f9b48c997"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: dar un paso ____",
+      "options": [
+        "adelante",
+        "cansado",
+        "contextualizar",
+        "dar"
+      ],
+      "answer": "adelante",
+      "item_key": "ecc658f35283f5d3f3f9b0be113158e2a19386e1"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “colono”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "579105cb6487909caee03df8eb9a0640c242e250"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “artefacto”?",
+      "options": [
+        "artefact",
+        "interrègne",
+        "marchand",
+        "oublier"
+      ],
+      "answer": "artefact",
+      "item_key": "c2e68a38f78cc2b21b48e97d0fa5415508b16e14"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: dar por ____",
+      "options": [
+        "adelante",
+        "cansado",
+        "contextualizar",
+        "dar"
+      ],
+      "answer": "terminado",
+      "item_key": "869fefd91c0ef5723b92f160ecc342e05a14e03a"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “textil”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "55540ad6b2a0cce11672010b13e1f04858fc43b3"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “trinchera”?",
+      "options": [
+        "artefact",
+        "interrègne",
+        "marchand",
+        "oublier"
+      ],
+      "answer": "tranchée",
+      "item_key": "5443a564190cf200720427921046041b69386c47"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ un documento",
+      "options": [
+        "adelante",
+        "cansado",
+        "contextualizar",
+        "dar"
+      ],
+      "answer": "contextualizar",
+      "item_key": "975de09ea116cd5a333b7e6df82175a60b13884d"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “sufragista”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "2ad216683a4842c70ca97a1c49af1f660bffb269"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “interregno”?",
+      "options": [
+        "artefact",
+        "interrègne",
+        "marchand",
+        "oublier"
+      ],
+      "answer": "interrègne",
+      "item_key": "e8959a5afbe03e68847247c4a3c14dc3868e0288"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: ____ una genealogía",
+      "options": [
+        "adelante",
+        "cansado",
+        "contextualizar",
+        "dar"
+      ],
+      "answer": "reivindicar",
+      "item_key": "e1e4f0da59d611b1c916555952047434342770d4"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “discontinuidad”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Contemporáneo",
+      "item_key": "8fc8ac9176b1a7a98a1ce06e6d61fbaea13c35da"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 3,
+    "total": 6,
+    "origins": {
+      "fresh": 1,
+      "adjacent": 2
+    },
+    "source_count": 3,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [
+      "Edad Moderna",
+      "General"
+    ],
+    "history_themes": [
+      "Cultura",
+      "Economía",
+      "Política",
+      "Sociedad"
+    ],
+    "search_path": "./data/es/search/2026-12-21.json"
+  }
+}

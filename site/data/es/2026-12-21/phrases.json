@@ -1,0 +1,349 @@
+{
+  "A1": {
+    "date": "2026-12-21",
+    "level": "A1",
+    "word": {
+      "text": "pan",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/pan/",
+      "meaning": "un alimento común hecho con harina",
+      "meaning_fr": "pain",
+      "example": "Compramos pan y queso.",
+      "anki_answer": "pan",
+      "tags": [
+        "comida"
+      ],
+      "key": "4bd4dae8d29fa09894ed94be8532349f5c3a13ea",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "nos vemos pronto",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "adiós hasta dentro de poco",
+      "meaning_fr": "à bientôt",
+      "example": "Gracias por venir, nos vemos pronto.",
+      "anki_answer": "nos vemos pronto",
+      "tags": [
+        "despedidas"
+      ],
+      "key": "17d8476e1b304198e3dfc47301e71749ca39a448",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "campo",
+      "aliases": [
+        "campo",
+        "campos"
+      ],
+      "level": "A1",
+      "meaning": "un terreno abierto",
+      "meaning_fr": "champ",
+      "period": "General",
+      "theme": "Economía",
+      "example": "Los campesinos trabajaban en el campo.",
+      "tags": [
+        "naturaleza"
+      ],
+      "key": "1ea11e6e6776cffa4a6e7bd93d71ee0a14c6a0ff",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-21",
+    "level": "A2",
+    "word": {
+      "text": "olvidar",
+      "level": "A2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/olbiˈdaɾ/",
+      "meaning": "no conservar algo en la memoria",
+      "meaning_fr": "oublier",
+      "example": "No olvides las llaves.",
+      "anki_answer": "olvidar",
+      "tags": [
+        "memoria"
+      ],
+      "key": "f273bb953ea2ffbde89ca8be5130e9ea42d75fe7",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "estar cansado",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "necesitar descanso",
+      "meaning_fr": "être fatigué",
+      "example": "Estoy cansado después del viaje.",
+      "anki_answer": "estar cansado",
+      "tags": [
+        "sentimientos"
+      ],
+      "key": "50d732fa04c6f79aa5537be13600386fddb9ea2f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "templo",
+      "aliases": [
+        "templo",
+        "templos"
+      ],
+      "level": "A2",
+      "meaning": "un edificio para el culto religioso",
+      "meaning_fr": "temple",
+      "period": "Antigüedad",
+      "theme": "Religión",
+      "example": "El templo estaba dedicado a Apolo.",
+      "tags": [
+        "religión"
+      ],
+      "key": "968f939ff16d4e610d600b6bcc1212f0a0819572",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-21",
+    "level": "B1",
+    "word": {
+      "text": "comerciante",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/komeɾˈθjante/",
+      "meaning": "una persona que compra y vende productos",
+      "meaning_fr": "marchand",
+      "example": "El comerciante viajaba con seda.",
+      "anki_answer": "comerciante",
+      "tags": [
+        "economía"
+      ],
+      "key": "77dc445459a720fe7aaf023da760c01f9b48c997",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "dar un paso adelante",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "avanzar o asumir responsabilidad",
+      "meaning_fr": "faire un pas en avant",
+      "example": "El equipo dio un paso adelante.",
+      "anki_answer": "dar un paso adelante",
+      "tags": [
+        "movimiento"
+      ],
+      "key": "ecc658f35283f5d3f3f9b0be113158e2a19386e1",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "colono",
+      "aliases": [
+        "colono",
+        "colonos"
+      ],
+      "level": "B1",
+      "meaning": "una persona que se establece en una tierra nueva",
+      "meaning_fr": "colon",
+      "period": "Siglo XIX",
+      "theme": "Imperio",
+      "example": "El colono construyó una casa pequeña.",
+      "tags": [
+        "imperio"
+      ],
+      "key": "579105cb6487909caee03df8eb9a0640c242e250",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-21",
+    "level": "B2",
+    "word": {
+      "text": "artefacto",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/aɾteˈfakto/",
+      "meaning": "un objeto hecho por una persona",
+      "meaning_fr": "artefact",
+      "example": "El artefacto data del año 300 a. C.",
+      "anki_answer": "artefacto",
+      "tags": [
+        "cultura"
+      ],
+      "key": "c2e68a38f78cc2b21b48e97d0fa5415508b16e14",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "dar por terminado",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "considerar algo finalizado",
+      "meaning_fr": "considérer comme terminé",
+      "example": "Dieron por terminado el debate.",
+      "anki_answer": "dar por terminado",
+      "tags": [
+        "finalización"
+      ],
+      "key": "869fefd91c0ef5723b92f160ecc342e05a14e03a",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "textil",
+      "aliases": [
+        "textil",
+        "textiles"
+      ],
+      "level": "B2",
+      "meaning": "relativo a los tejidos",
+      "meaning_fr": "textile",
+      "period": "Siglo XIX",
+      "theme": "Economía",
+      "example": "La industria textil empleaba a muchas mujeres.",
+      "tags": [
+        "trabajo"
+      ],
+      "key": "55540ad6b2a0cce11672010b13e1f04858fc43b3",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-21",
+    "level": "C1",
+    "word": {
+      "text": "trinchera",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/tɾinˈtʃeɾa/",
+      "meaning": "una zanja larga usada como defensa",
+      "meaning_fr": "tranchée",
+      "example": "Los soldados vivían en trincheras embarradas.",
+      "anki_answer": "trinchera",
+      "tags": [
+        "historia"
+      ],
+      "key": "5443a564190cf200720427921046041b69386c47",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "contextualizar un documento",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "situar un texto en su contexto",
+      "meaning_fr": "contextualiser un document",
+      "example": "Contextualizaron el documento antes de citarlo.",
+      "anki_answer": "contextualizar un documento",
+      "tags": [
+        "historia"
+      ],
+      "key": "975de09ea116cd5a333b7e6df82175a60b13884d",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "sufragista",
+      "aliases": [
+        "sufragista",
+        "sufragistas"
+      ],
+      "level": "C1",
+      "meaning": "una persona que luchaba por el sufragio femenino",
+      "meaning_fr": "suffragette",
+      "period": "Siglo XIX",
+      "theme": "Sociedad",
+      "example": "La sufragista fue detenida en la manifestación.",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "2ad216683a4842c70ca97a1c49af1f660bffb269",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-21",
+    "level": "C2",
+    "word": {
+      "text": "interregno",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/inteɾˈreɣno/",
+      "meaning": "el período entre dos reinados",
+      "meaning_fr": "interrègne",
+      "example": "Tras la muerte del rey hubo un interregno.",
+      "anki_answer": "interregno",
+      "tags": [
+        "política"
+      ],
+      "key": "e8959a5afbe03e68847247c4a3c14dc3868e0288",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "reivindicar una genealogía",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "reclamar una línea de ascendencia",
+      "meaning_fr": "revendiquer une généalogie",
+      "example": "Reivindicaron una genealogía medieval.",
+      "anki_answer": "reivindicar una genealogía",
+      "tags": [
+        "historia"
+      ],
+      "key": "e1e4f0da59d611b1c916555952047434342770d4",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "discontinuidad",
+      "aliases": [
+        "discontinuidad"
+      ],
+      "level": "C2",
+      "meaning": "una ruptura en la continuidad de un proceso",
+      "meaning_fr": "discontinuité",
+      "period": "Contemporáneo",
+      "theme": "Cultura",
+      "example": "La obra subrayó la discontinuidad.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "8fc8ac9176b1a7a98a1ce06e6d61fbaea13c35da",
+      "kind": "history"
+    }
+  }
+}

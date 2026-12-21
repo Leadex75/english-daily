@@ -1,0 +1,727 @@
+{
+  "date": "2026-12-21",
+  "lang": "es",
+  "level": "B1",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": {
+        "id": 1853033096,
+        "title": "24 Horas - Hablamos de economía - 17/12/26",
+        "source": "RNE 24 horas",
+        "source_id": "es_rne_24_horas",
+        "category": "news",
+        "url": "https://www.rtve.es/play/audios/24-horas/hablamos-economia-17-12-26/17365313/",
+        "published_at": "2026-12-17T20:30:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 1,
+        "duration_sec": 1801,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_S24HOR/mp3/7/3/1797544381537.mp3?idasset=17365313&download-token=1797857356_0xebd8e1ec9c81a3bd2a3375cfe40523aba8d1d12a",
+        "description": "null",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "e5e8488ed9c30f79500de66115517955714d19dc",
+        "summary": "null",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "24 Horas - Hablamos de economía - 17/12/26 — RNE 24 horas",
+        "duration_formatted": "30:01",
+        "source_url": "https://www.rtve.es/api/programas/1871/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": null,
+      "audio": {
+        "id": 1853033104,
+        "title": "No es un día cualquiera - Agencia de detectives con José Antonio Marina",
+        "source": "RNE No es un día cualquiera",
+        "source_id": "es_rne_no_es_un_dia_cualquiera",
+        "category": "culture",
+        "url": "https://www.rtve.es/play/audios/no-es-un-dia-cualquiera/no-dia-cualquiera-agencia-detectives-jose-antonio-marina/17367884/",
+        "published_at": "2026-12-20T10:13:52",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 80,
+        "duration_sec": 936,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_SNOESU/mp3/8/7/1797760761478.mp3?idasset=17367884&download-token=1797857368_0x547b5f3fe5ba8b1b9db17992410a70a69dd0ad6d",
+        "description": "En Agencia de detectives , José Antonio Marina nos propone un nuevo caso: \"Los niños lo hacen bien… si pueden\" . A partir de la idea de que la pereza infantil puede esconder dificultades de aprendizaje, organización, motivación o atención, reflexionamos sobre cómo identificar los verdaderos obstáculos antes de buscar soluciones. Además, Marina nos invita a entrenar nuestra competencia heurística, el arte de resolver problemas, y nos plantea un enigma sobre las tecnologías adictivas de plataformas como Facebook y TikTok. Escuchar audio",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "f433663271c0247bfec5140b29e4bb5c9876de4c",
+        "summary": "En Agencia de detectives , José Antonio Marina nos propone un nuevo caso: \"Los niños lo hacen bien… si pueden\" . A partir de la idea de que la pereza infantil puede esconder dificultades de aprendizaje, organización, motivación o atención, reflexionamos sobre cómo identificar los verdaderos obstáculos antes de buscar soluciones. Además, Marina nos invita a entrenar nuestra competencia heurística, el arte de resolver problemas, y nos plantea un enigma sobre las tecnologías adictivas de plataformas como Facebook y TikTok. Escuchar audio",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "No es un día cualquiera - Agencia de detectives con José Antonio Marina — RNE No es un día cualquiera",
+        "duration_formatted": "15:36",
+        "source_url": "https://www.rtve.es/api/programas/2054/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-21",
+    "level": "B1",
+    "word": {
+      "text": "comerciante",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/komeɾˈθjante/",
+      "meaning": "una persona que compra y vende productos",
+      "meaning_fr": "marchand",
+      "example": "El comerciante viajaba con seda.",
+      "anki_answer": "comerciante",
+      "tags": [
+        "economía"
+      ],
+      "key": "77dc445459a720fe7aaf023da760c01f9b48c997",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "dar un paso adelante",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "avanzar o asumir responsabilidad",
+      "meaning_fr": "faire un pas en avant",
+      "example": "El equipo dio un paso adelante.",
+      "anki_answer": "dar un paso adelante",
+      "tags": [
+        "movimiento"
+      ],
+      "key": "ecc658f35283f5d3f3f9b0be113158e2a19386e1",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "colono",
+      "aliases": [
+        "colono",
+        "colonos"
+      ],
+      "level": "B1",
+      "meaning": "una persona que se establece en una tierra nueva",
+      "meaning_fr": "colon",
+      "period": "Siglo XIX",
+      "theme": "Imperio",
+      "example": "El colono construyó una casa pequeña.",
+      "tags": [
+        "imperio"
+      ],
+      "key": "579105cb6487909caee03df8eb9a0640c242e250",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "4bd4dae8d29fa09894ed94be8532349f5c3a13ea",
+      "kind": "word",
+      "level": "A1",
+      "text": "pan",
+      "meaning": "un alimento común hecho con harina",
+      "meaning_fr": "pain",
+      "example": "Compramos pan y queso.",
+      "phonetic": "/pan/",
+      "anki_answer": "pan",
+      "tags": [
+        "comida"
+      ]
+    },
+    {
+      "key": "17d8476e1b304198e3dfc47301e71749ca39a448",
+      "kind": "expression",
+      "level": "A1",
+      "text": "nos vemos pronto",
+      "meaning": "adiós hasta dentro de poco",
+      "meaning_fr": "à bientôt",
+      "example": "Gracias por venir, nos vemos pronto.",
+      "phonetic": "",
+      "anki_answer": "nos vemos pronto",
+      "tags": [
+        "despedidas"
+      ]
+    },
+    {
+      "key": "1ea11e6e6776cffa4a6e7bd93d71ee0a14c6a0ff",
+      "kind": "history",
+      "level": "A1",
+      "text": "campo",
+      "meaning": "un terreno abierto",
+      "meaning_fr": "champ",
+      "example": "Los campesinos trabajaban en el campo.",
+      "phonetic": "",
+      "anki_answer": "champ",
+      "tags": [
+        "naturaleza"
+      ]
+    },
+    {
+      "key": "f273bb953ea2ffbde89ca8be5130e9ea42d75fe7",
+      "kind": "word",
+      "level": "A2",
+      "text": "olvidar",
+      "meaning": "no conservar algo en la memoria",
+      "meaning_fr": "oublier",
+      "example": "No olvides las llaves.",
+      "phonetic": "/olbiˈdaɾ/",
+      "anki_answer": "olvidar",
+      "tags": [
+        "memoria"
+      ]
+    },
+    {
+      "key": "50d732fa04c6f79aa5537be13600386fddb9ea2f",
+      "kind": "expression",
+      "level": "A2",
+      "text": "estar cansado",
+      "meaning": "necesitar descanso",
+      "meaning_fr": "être fatigué",
+      "example": "Estoy cansado después del viaje.",
+      "phonetic": "",
+      "anki_answer": "estar cansado",
+      "tags": [
+        "sentimientos"
+      ]
+    },
+    {
+      "key": "968f939ff16d4e610d600b6bcc1212f0a0819572",
+      "kind": "history",
+      "level": "A2",
+      "text": "templo",
+      "meaning": "un edificio para el culto religioso",
+      "meaning_fr": "temple",
+      "example": "El templo estaba dedicado a Apolo.",
+      "phonetic": "",
+      "anki_answer": "temple",
+      "tags": [
+        "religión"
+      ]
+    },
+    {
+      "key": "77dc445459a720fe7aaf023da760c01f9b48c997",
+      "kind": "word",
+      "level": "B1",
+      "text": "comerciante",
+      "meaning": "una persona que compra y vende productos",
+      "meaning_fr": "marchand",
+      "example": "El comerciante viajaba con seda.",
+      "phonetic": "/komeɾˈθjante/",
+      "anki_answer": "comerciante",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "ecc658f35283f5d3f3f9b0be113158e2a19386e1",
+      "kind": "expression",
+      "level": "B1",
+      "text": "dar un paso adelante",
+      "meaning": "avanzar o asumir responsabilidad",
+      "meaning_fr": "faire un pas en avant",
+      "example": "El equipo dio un paso adelante.",
+      "phonetic": "",
+      "anki_answer": "dar un paso adelante",
+      "tags": [
+        "movimiento"
+      ]
+    },
+    {
+      "key": "579105cb6487909caee03df8eb9a0640c242e250",
+      "kind": "history",
+      "level": "B1",
+      "text": "colono",
+      "meaning": "una persona que se establece en una tierra nueva",
+      "meaning_fr": "colon",
+      "example": "El colono construyó una casa pequeña.",
+      "phonetic": "",
+      "anki_answer": "colon",
+      "tags": [
+        "imperio"
+      ]
+    },
+    {
+      "key": "c2e68a38f78cc2b21b48e97d0fa5415508b16e14",
+      "kind": "word",
+      "level": "B2",
+      "text": "artefacto",
+      "meaning": "un objeto hecho por una persona",
+      "meaning_fr": "artefact",
+      "example": "El artefacto data del año 300 a. C.",
+      "phonetic": "/aɾteˈfakto/",
+      "anki_answer": "artefacto",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "869fefd91c0ef5723b92f160ecc342e05a14e03a",
+      "kind": "expression",
+      "level": "B2",
+      "text": "dar por terminado",
+      "meaning": "considerar algo finalizado",
+      "meaning_fr": "considérer comme terminé",
+      "example": "Dieron por terminado el debate.",
+      "phonetic": "",
+      "anki_answer": "dar por terminado",
+      "tags": [
+        "finalización"
+      ]
+    },
+    {
+      "key": "55540ad6b2a0cce11672010b13e1f04858fc43b3",
+      "kind": "history",
+      "level": "B2",
+      "text": "textil",
+      "meaning": "relativo a los tejidos",
+      "meaning_fr": "textile",
+      "example": "La industria textil empleaba a muchas mujeres.",
+      "phonetic": "",
+      "anki_answer": "textile",
+      "tags": [
+        "trabajo"
+      ]
+    },
+    {
+      "key": "5443a564190cf200720427921046041b69386c47",
+      "kind": "word",
+      "level": "C1",
+      "text": "trinchera",
+      "meaning": "una zanja larga usada como defensa",
+      "meaning_fr": "tranchée",
+      "example": "Los soldados vivían en trincheras embarradas.",
+      "phonetic": "/tɾinˈtʃeɾa/",
+      "anki_answer": "trinchera",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "975de09ea116cd5a333b7e6df82175a60b13884d",
+      "kind": "expression",
+      "level": "C1",
+      "text": "contextualizar un documento",
+      "meaning": "situar un texto en su contexto",
+      "meaning_fr": "contextualiser un document",
+      "example": "Contextualizaron el documento antes de citarlo.",
+      "phonetic": "",
+      "anki_answer": "contextualizar un documento",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "2ad216683a4842c70ca97a1c49af1f660bffb269",
+      "kind": "history",
+      "level": "C1",
+      "text": "sufragista",
+      "meaning": "una persona que luchaba por el sufragio femenino",
+      "meaning_fr": "suffragette",
+      "example": "La sufragista fue detenida en la manifestación.",
+      "phonetic": "",
+      "anki_answer": "suffragette",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "e8959a5afbe03e68847247c4a3c14dc3868e0288",
+      "kind": "word",
+      "level": "C2",
+      "text": "interregno",
+      "meaning": "el período entre dos reinados",
+      "meaning_fr": "interrègne",
+      "example": "Tras la muerte del rey hubo un interregno.",
+      "phonetic": "/inteɾˈreɣno/",
+      "anki_answer": "interregno",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "e1e4f0da59d611b1c916555952047434342770d4",
+      "kind": "expression",
+      "level": "C2",
+      "text": "reivindicar una genealogía",
+      "meaning": "reclamar una línea de ascendencia",
+      "meaning_fr": "revendiquer une généalogie",
+      "example": "Reivindicaron una genealogía medieval.",
+      "phonetic": "",
+      "anki_answer": "reivindicar una genealogía",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "8fc8ac9176b1a7a98a1ce06e6d61fbaea13c35da",
+      "kind": "history",
+      "level": "C2",
+      "text": "discontinuidad",
+      "meaning": "una ruptura en la continuidad de un proceso",
+      "meaning_fr": "discontinuité",
+      "example": "La obra subrayó la discontinuidad.",
+      "phonetic": "",
+      "anki_answer": "discontinuité",
+      "tags": [
+        "cultura"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “pan”?",
+      "options": [
+        "artefact",
+        "interrègne",
+        "marchand",
+        "oublier"
+      ],
+      "answer": "pain",
+      "item_key": "4bd4dae8d29fa09894ed94be8532349f5c3a13ea"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: nos vemos ____",
+      "options": [
+        "adelante",
+        "cansado",
+        "contextualizar",
+        "dar"
+      ],
+      "answer": "pronto",
+      "item_key": "17d8476e1b304198e3dfc47301e71749ca39a448"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “campo”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "1ea11e6e6776cffa4a6e7bd93d71ee0a14c6a0ff"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “olvidar”?",
+      "options": [
+        "artefact",
+        "interrègne",
+        "marchand",
+        "oublier"
+      ],
+      "answer": "oublier",
+      "item_key": "f273bb953ea2ffbde89ca8be5130e9ea42d75fe7"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: estar ____",
+      "options": [
+        "adelante",
+        "cansado",
+        "contextualizar",
+        "dar"
+      ],
+      "answer": "cansado",
+      "item_key": "50d732fa04c6f79aa5537be13600386fddb9ea2f"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “templo”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Antigüedad",
+      "item_key": "968f939ff16d4e610d600b6bcc1212f0a0819572"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “comerciante”?",
+      "options": [
+        "artefact",
+        "interrègne",
+        "marchand",
+        "oublier"
+      ],
+      "answer": "marchand",
+      "item_key": "77dc445459a720fe7aaf023da760c01f9b48c997"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: dar un paso ____",
+      "options": [
+        "adelante",
+        "cansado",
+        "contextualizar",
+        "dar"
+      ],
+      "answer": "adelante",
+      "item_key": "ecc658f35283f5d3f3f9b0be113158e2a19386e1"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “colono”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "579105cb6487909caee03df8eb9a0640c242e250"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “artefacto”?",
+      "options": [
+        "artefact",
+        "interrègne",
+        "marchand",
+        "oublier"
+      ],
+      "answer": "artefact",
+      "item_key": "c2e68a38f78cc2b21b48e97d0fa5415508b16e14"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: dar por ____",
+      "options": [
+        "adelante",
+        "cansado",
+        "contextualizar",
+        "dar"
+      ],
+      "answer": "terminado",
+      "item_key": "869fefd91c0ef5723b92f160ecc342e05a14e03a"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “textil”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "55540ad6b2a0cce11672010b13e1f04858fc43b3"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “trinchera”?",
+      "options": [
+        "artefact",
+        "interrègne",
+        "marchand",
+        "oublier"
+      ],
+      "answer": "tranchée",
+      "item_key": "5443a564190cf200720427921046041b69386c47"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ un documento",
+      "options": [
+        "adelante",
+        "cansado",
+        "contextualizar",
+        "dar"
+      ],
+      "answer": "contextualizar",
+      "item_key": "975de09ea116cd5a333b7e6df82175a60b13884d"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “sufragista”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "2ad216683a4842c70ca97a1c49af1f660bffb269"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “interregno”?",
+      "options": [
+        "artefact",
+        "interrègne",
+        "marchand",
+        "oublier"
+      ],
+      "answer": "interrègne",
+      "item_key": "e8959a5afbe03e68847247c4a3c14dc3868e0288"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: ____ una genealogía",
+      "options": [
+        "adelante",
+        "cansado",
+        "contextualizar",
+        "dar"
+      ],
+      "answer": "reivindicar",
+      "item_key": "e1e4f0da59d611b1c916555952047434342770d4"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “discontinuidad”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Contemporáneo",
+      "item_key": "8fc8ac9176b1a7a98a1ce06e6d61fbaea13c35da"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "adjacent": 2
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-21.json"
+  }
+}

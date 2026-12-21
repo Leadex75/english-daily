@@ -1,0 +1,727 @@
+{
+  "date": "2026-12-21",
+  "lang": "es",
+  "level": "A2",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": {
+        "id": 1853033079,
+        "title": "1819. La Navidad por el mundo",
+        "source": "Charlas Hispanas",
+        "source_id": "es_charlas_hispanas",
+        "category": "news",
+        "url": "https://charlashispanas.com/1819-la-navidad-por-el-mundo/?utm_source=rss&utm_medium=rss&utm_campaign=1819-la-navidad-por-el-mundo",
+        "published_at": "2026-12-21T12:30:05",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 14,
+        "duration_sec": 699,
+        "body_text": null,
+        "audio_url": "https://content.blubrry.com/charlashispanas/Episodio_1819-La_navidad_por_el_mundo.mp3",
+        "description": "El día de hoy charlaremos sobre cómo se celebra la Navidad en otros países.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "8931edeefb101373421d26401f296aa2d66d53c2",
+        "summary": "El día de hoy charlaremos sobre cómo se celebra la Navidad en otros países.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "1819. La Navidad por el mundo — Charlas Hispanas",
+        "duration_formatted": "11:39",
+        "source_url": "https://charlashispanas.com/feed/podcast/",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": null,
+      "audio": {
+        "id": 1853033085,
+        "title": "Contar historias en pasado: pretérito e imperfecto en la Navidad - EP435",
+        "source": "How to Spanish",
+        "source_id": "es_how_to_spanish",
+        "category": "culture",
+        "url": "https://podcasters.spotify.com/pod/show/david-gugolastico/episodes/Contar-historias-en-pasado-pretrito-e-imperfecto-en-la-Navidad---EP435-e3umer1",
+        "published_at": "2026-12-21T11:25:00",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 221,
+        "duration_sec": 1483,
+        "body_text": null,
+        "audio_url": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-11-21/440035000-44100-2-b7fce69b02e3f8.mp3",
+        "description": "¿Sabías que en México el día más importante no es el 25, sino el 24? En este episodio Ana y David platican cómo vivían la Navidad y el Día de Reyes cuando eran niños, qué regalos recibían, cómo se vestía la familia en la Nochebuena y por qué muchas familias salen a comprar juguetes la noche del 5 de enero. También hablamos del aguinaldo, de la presión social de los regalos, de las luces y los desfiles en las ciudades y de cómo se vive esta temporada ahora con un hijo pequeño. Además es un episodio perfecto para practicar el pasado. Cuando contamos historias cambiamos entre pretérito e imperfecto todo el tiempo. Lee la transcripción y fíjate en cada cambio. Join 🌮La Taquería 🌮 ⁠https://community.howtospanishpodcast.com ⁠ the community we built for Spanish learners. Practice speaking almost every day of the week, meet like-minded people and make Spanish truly part of your life! + the transcript and vocab guide for each episode are there too! 😎 We have an app (personalized Spanish plans + access to all our courses) ⁠https://studio.com/howtospanishpodcast ⁠ 🔸ABOUT US🔸 Our purpose is to SERVE others by teaching them REAL-LIFE and clean SPANISH that they can actually use. As Christians, we try to honor God in everything we do and say and in the way we treat others. Welcome to our community!",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "7ad0d1f52a8d2f04c14666274990b8776ad1cc68",
+        "summary": "¿Sabías que en México el día más importante no es el 25, sino el 24? En este episodio Ana y David platican cómo vivían la Navidad y el Día de Reyes cuando eran niños, qué regalos recibían, cómo se vestía la familia en la Nochebuena y por qué muchas familias salen a comprar juguetes la noche del 5 de enero. También hablamos del aguinaldo, de la presión social de los regalos, de las luces y los desfiles en las ciudades y de cómo se vive esta temporada ahora con un hijo pequeño. Además es un episodio perfecto para practicar el pasado. Cuando contamos historias cambiamos entre pretérito e imperfecto todo el tiempo. Lee la transcripción y fíjate en cada cambio. Join 🌮La Taquería 🌮 ⁠https://community.howtospanishpodcast.com ⁠ the community we built for Spanish learners. Practice speaking almost every day of the week, meet like-minded people and make Spanish truly part of your life! + the transcript and vocab guide for each episode are there too! 😎 We have an app (personalized Spanish plans + access to all our courses) ⁠https://studio.com/howtospanishpodcast ⁠ 🔸ABOUT US🔸 Our purpose is to SERVE others by teaching them REAL-LIFE and clean SPANISH that they can actually use. As Christians, we try to honor God in everything we do and say and in the way we treat others. Welcome to our community!",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Contar historias en pasado: pretérito e imperfecto en la Navidad - EP435 — How to Spanish",
+        "duration_formatted": "24:43",
+        "source_url": "https://anchor.fm/s/10594f934/podcast/rss",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-21",
+    "level": "A2",
+    "word": {
+      "text": "olvidar",
+      "level": "A2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/olbiˈdaɾ/",
+      "meaning": "no conservar algo en la memoria",
+      "meaning_fr": "oublier",
+      "example": "No olvides las llaves.",
+      "anki_answer": "olvidar",
+      "tags": [
+        "memoria"
+      ],
+      "key": "f273bb953ea2ffbde89ca8be5130e9ea42d75fe7",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "estar cansado",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "necesitar descanso",
+      "meaning_fr": "être fatigué",
+      "example": "Estoy cansado después del viaje.",
+      "anki_answer": "estar cansado",
+      "tags": [
+        "sentimientos"
+      ],
+      "key": "50d732fa04c6f79aa5537be13600386fddb9ea2f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "templo",
+      "aliases": [
+        "templo",
+        "templos"
+      ],
+      "level": "A2",
+      "meaning": "un edificio para el culto religioso",
+      "meaning_fr": "temple",
+      "period": "Antigüedad",
+      "theme": "Religión",
+      "example": "El templo estaba dedicado a Apolo.",
+      "tags": [
+        "religión"
+      ],
+      "key": "968f939ff16d4e610d600b6bcc1212f0a0819572",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "4bd4dae8d29fa09894ed94be8532349f5c3a13ea",
+      "kind": "word",
+      "level": "A1",
+      "text": "pan",
+      "meaning": "un alimento común hecho con harina",
+      "meaning_fr": "pain",
+      "example": "Compramos pan y queso.",
+      "phonetic": "/pan/",
+      "anki_answer": "pan",
+      "tags": [
+        "comida"
+      ]
+    },
+    {
+      "key": "17d8476e1b304198e3dfc47301e71749ca39a448",
+      "kind": "expression",
+      "level": "A1",
+      "text": "nos vemos pronto",
+      "meaning": "adiós hasta dentro de poco",
+      "meaning_fr": "à bientôt",
+      "example": "Gracias por venir, nos vemos pronto.",
+      "phonetic": "",
+      "anki_answer": "nos vemos pronto",
+      "tags": [
+        "despedidas"
+      ]
+    },
+    {
+      "key": "1ea11e6e6776cffa4a6e7bd93d71ee0a14c6a0ff",
+      "kind": "history",
+      "level": "A1",
+      "text": "campo",
+      "meaning": "un terreno abierto",
+      "meaning_fr": "champ",
+      "example": "Los campesinos trabajaban en el campo.",
+      "phonetic": "",
+      "anki_answer": "champ",
+      "tags": [
+        "naturaleza"
+      ]
+    },
+    {
+      "key": "f273bb953ea2ffbde89ca8be5130e9ea42d75fe7",
+      "kind": "word",
+      "level": "A2",
+      "text": "olvidar",
+      "meaning": "no conservar algo en la memoria",
+      "meaning_fr": "oublier",
+      "example": "No olvides las llaves.",
+      "phonetic": "/olbiˈdaɾ/",
+      "anki_answer": "olvidar",
+      "tags": [
+        "memoria"
+      ]
+    },
+    {
+      "key": "50d732fa04c6f79aa5537be13600386fddb9ea2f",
+      "kind": "expression",
+      "level": "A2",
+      "text": "estar cansado",
+      "meaning": "necesitar descanso",
+      "meaning_fr": "être fatigué",
+      "example": "Estoy cansado después del viaje.",
+      "phonetic": "",
+      "anki_answer": "estar cansado",
+      "tags": [
+        "sentimientos"
+      ]
+    },
+    {
+      "key": "968f939ff16d4e610d600b6bcc1212f0a0819572",
+      "kind": "history",
+      "level": "A2",
+      "text": "templo",
+      "meaning": "un edificio para el culto religioso",
+      "meaning_fr": "temple",
+      "example": "El templo estaba dedicado a Apolo.",
+      "phonetic": "",
+      "anki_answer": "temple",
+      "tags": [
+        "religión"
+      ]
+    },
+    {
+      "key": "77dc445459a720fe7aaf023da760c01f9b48c997",
+      "kind": "word",
+      "level": "B1",
+      "text": "comerciante",
+      "meaning": "una persona que compra y vende productos",
+      "meaning_fr": "marchand",
+      "example": "El comerciante viajaba con seda.",
+      "phonetic": "/komeɾˈθjante/",
+      "anki_answer": "comerciante",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "ecc658f35283f5d3f3f9b0be113158e2a19386e1",
+      "kind": "expression",
+      "level": "B1",
+      "text": "dar un paso adelante",
+      "meaning": "avanzar o asumir responsabilidad",
+      "meaning_fr": "faire un pas en avant",
+      "example": "El equipo dio un paso adelante.",
+      "phonetic": "",
+      "anki_answer": "dar un paso adelante",
+      "tags": [
+        "movimiento"
+      ]
+    },
+    {
+      "key": "579105cb6487909caee03df8eb9a0640c242e250",
+      "kind": "history",
+      "level": "B1",
+      "text": "colono",
+      "meaning": "una persona que se establece en una tierra nueva",
+      "meaning_fr": "colon",
+      "example": "El colono construyó una casa pequeña.",
+      "phonetic": "",
+      "anki_answer": "colon",
+      "tags": [
+        "imperio"
+      ]
+    },
+    {
+      "key": "c2e68a38f78cc2b21b48e97d0fa5415508b16e14",
+      "kind": "word",
+      "level": "B2",
+      "text": "artefacto",
+      "meaning": "un objeto hecho por una persona",
+      "meaning_fr": "artefact",
+      "example": "El artefacto data del año 300 a. C.",
+      "phonetic": "/aɾteˈfakto/",
+      "anki_answer": "artefacto",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "869fefd91c0ef5723b92f160ecc342e05a14e03a",
+      "kind": "expression",
+      "level": "B2",
+      "text": "dar por terminado",
+      "meaning": "considerar algo finalizado",
+      "meaning_fr": "considérer comme terminé",
+      "example": "Dieron por terminado el debate.",
+      "phonetic": "",
+      "anki_answer": "dar por terminado",
+      "tags": [
+        "finalización"
+      ]
+    },
+    {
+      "key": "55540ad6b2a0cce11672010b13e1f04858fc43b3",
+      "kind": "history",
+      "level": "B2",
+      "text": "textil",
+      "meaning": "relativo a los tejidos",
+      "meaning_fr": "textile",
+      "example": "La industria textil empleaba a muchas mujeres.",
+      "phonetic": "",
+      "anki_answer": "textile",
+      "tags": [
+        "trabajo"
+      ]
+    },
+    {
+      "key": "5443a564190cf200720427921046041b69386c47",
+      "kind": "word",
+      "level": "C1",
+      "text": "trinchera",
+      "meaning": "una zanja larga usada como defensa",
+      "meaning_fr": "tranchée",
+      "example": "Los soldados vivían en trincheras embarradas.",
+      "phonetic": "/tɾinˈtʃeɾa/",
+      "anki_answer": "trinchera",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "975de09ea116cd5a333b7e6df82175a60b13884d",
+      "kind": "expression",
+      "level": "C1",
+      "text": "contextualizar un documento",
+      "meaning": "situar un texto en su contexto",
+      "meaning_fr": "contextualiser un document",
+      "example": "Contextualizaron el documento antes de citarlo.",
+      "phonetic": "",
+      "anki_answer": "contextualizar un documento",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "2ad216683a4842c70ca97a1c49af1f660bffb269",
+      "kind": "history",
+      "level": "C1",
+      "text": "sufragista",
+      "meaning": "una persona que luchaba por el sufragio femenino",
+      "meaning_fr": "suffragette",
+      "example": "La sufragista fue detenida en la manifestación.",
+      "phonetic": "",
+      "anki_answer": "suffragette",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "e8959a5afbe03e68847247c4a3c14dc3868e0288",
+      "kind": "word",
+      "level": "C2",
+      "text": "interregno",
+      "meaning": "el período entre dos reinados",
+      "meaning_fr": "interrègne",
+      "example": "Tras la muerte del rey hubo un interregno.",
+      "phonetic": "/inteɾˈreɣno/",
+      "anki_answer": "interregno",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "e1e4f0da59d611b1c916555952047434342770d4",
+      "kind": "expression",
+      "level": "C2",
+      "text": "reivindicar una genealogía",
+      "meaning": "reclamar una línea de ascendencia",
+      "meaning_fr": "revendiquer une généalogie",
+      "example": "Reivindicaron una genealogía medieval.",
+      "phonetic": "",
+      "anki_answer": "reivindicar una genealogía",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "8fc8ac9176b1a7a98a1ce06e6d61fbaea13c35da",
+      "kind": "history",
+      "level": "C2",
+      "text": "discontinuidad",
+      "meaning": "una ruptura en la continuidad de un proceso",
+      "meaning_fr": "discontinuité",
+      "example": "La obra subrayó la discontinuidad.",
+      "phonetic": "",
+      "anki_answer": "discontinuité",
+      "tags": [
+        "cultura"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “pan”?",
+      "options": [
+        "artefact",
+        "interrègne",
+        "marchand",
+        "oublier"
+      ],
+      "answer": "pain",
+      "item_key": "4bd4dae8d29fa09894ed94be8532349f5c3a13ea"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: nos vemos ____",
+      "options": [
+        "adelante",
+        "cansado",
+        "contextualizar",
+        "dar"
+      ],
+      "answer": "pronto",
+      "item_key": "17d8476e1b304198e3dfc47301e71749ca39a448"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “campo”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "1ea11e6e6776cffa4a6e7bd93d71ee0a14c6a0ff"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “olvidar”?",
+      "options": [
+        "artefact",
+        "interrègne",
+        "marchand",
+        "oublier"
+      ],
+      "answer": "oublier",
+      "item_key": "f273bb953ea2ffbde89ca8be5130e9ea42d75fe7"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: estar ____",
+      "options": [
+        "adelante",
+        "cansado",
+        "contextualizar",
+        "dar"
+      ],
+      "answer": "cansado",
+      "item_key": "50d732fa04c6f79aa5537be13600386fddb9ea2f"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “templo”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Antigüedad",
+      "item_key": "968f939ff16d4e610d600b6bcc1212f0a0819572"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “comerciante”?",
+      "options": [
+        "artefact",
+        "interrègne",
+        "marchand",
+        "oublier"
+      ],
+      "answer": "marchand",
+      "item_key": "77dc445459a720fe7aaf023da760c01f9b48c997"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: dar un paso ____",
+      "options": [
+        "adelante",
+        "cansado",
+        "contextualizar",
+        "dar"
+      ],
+      "answer": "adelante",
+      "item_key": "ecc658f35283f5d3f3f9b0be113158e2a19386e1"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “colono”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "579105cb6487909caee03df8eb9a0640c242e250"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “artefacto”?",
+      "options": [
+        "artefact",
+        "interrègne",
+        "marchand",
+        "oublier"
+      ],
+      "answer": "artefact",
+      "item_key": "c2e68a38f78cc2b21b48e97d0fa5415508b16e14"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: dar por ____",
+      "options": [
+        "adelante",
+        "cansado",
+        "contextualizar",
+        "dar"
+      ],
+      "answer": "terminado",
+      "item_key": "869fefd91c0ef5723b92f160ecc342e05a14e03a"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “textil”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "55540ad6b2a0cce11672010b13e1f04858fc43b3"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “trinchera”?",
+      "options": [
+        "artefact",
+        "interrègne",
+        "marchand",
+        "oublier"
+      ],
+      "answer": "tranchée",
+      "item_key": "5443a564190cf200720427921046041b69386c47"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ un documento",
+      "options": [
+        "adelante",
+        "cansado",
+        "contextualizar",
+        "dar"
+      ],
+      "answer": "contextualizar",
+      "item_key": "975de09ea116cd5a333b7e6df82175a60b13884d"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “sufragista”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "2ad216683a4842c70ca97a1c49af1f660bffb269"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “interregno”?",
+      "options": [
+        "artefact",
+        "interrègne",
+        "marchand",
+        "oublier"
+      ],
+      "answer": "interrègne",
+      "item_key": "e8959a5afbe03e68847247c4a3c14dc3868e0288"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: ____ una genealogía",
+      "options": [
+        "adelante",
+        "cansado",
+        "contextualizar",
+        "dar"
+      ],
+      "answer": "reivindicar",
+      "item_key": "e1e4f0da59d611b1c916555952047434342770d4"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “discontinuidad”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Contemporáneo",
+      "item_key": "8fc8ac9176b1a7a98a1ce06e6d61fbaea13c35da"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "adjacent": 2
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-21.json"
+  }
+}
