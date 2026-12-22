@@ -1,0 +1,469 @@
+{
+  "A1": {
+    "date": "2026-12-22",
+    "level": "A1",
+    "word": {
+      "text": "chair",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/tʃeər/",
+      "meaning": "a seat for one person",
+      "meaning_fr": "chaise",
+      "example": "Please take a chair.",
+      "anki_answer": "chaise",
+      "tags": [
+        "home"
+      ],
+      "key": "4370339a3c1248b1f4475e97732ad4036f8acf39",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/t͡ʃɛə(ɹ)/",
+        "definitions": [
+          "An item of furniture used to sit on or in, comprising a seat, legs, back, and sometimes arm rests, for use by one person. Compare stool, couch, sofa, settee, loveseat and bench.",
+          "The seating position of a particular musician in an orchestra.",
+          "An iron block used on railways to support the rails and secure them to the sleepers, and similar devices.",
+          "One of two possible conformers of cyclohexane rings (the other being boat), shaped roughly like a chair."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/chair-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "An item of <a rel=\"mw:WikiLink\" href=\"/wiki/furniture\" title=\"furniture\">furniture</a> used to sit on or in, comprising a <a rel=\"mw:WikiLink\" href=\"/wiki/seat\" title=\"seat\">seat</a>, legs or wheels, back, and sometimes arm rests, for use by one person.",
+          "<span class=\"usage-label-sense\"></span> <span class=\"form-of-definition use-with-mention\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#clipping\" title=\"Appendix:Glossary\">Clipping</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/chairperson#English\" title=\"chairperson\">chairperson</a></i></span></span><link rel=\"mw:PageProp/Category\" href=\"./Category:English_clippings#CHAIR\">.",
+          "<span class=\"usage-label-sense\" about=\"#mwt62\" typeof=\"mw:Transclusion\"></span> The post or position of chairperson.",
+          "<span class=\"usage-label-sense\"></span> The seating position of a particular musician in an orchestra."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "of course",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "yes, naturally",
+      "meaning_fr": "bien sûr",
+      "example": "Of course you can come with us.",
+      "anki_answer": "bien sûr",
+      "tags": [
+        "polite"
+      ],
+      "key": "760c9b8ec712547e3c7cb90a1c89b687f5c6a771",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt13\" typeof=\"mw:Transclusion\"></span> That is part of ordinary behaviour or custom; <a rel=\"mw:WikiLink\" href=\"/wiki/customary\" title=\"customary\">customary</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/natural\" title=\"natural\">natural</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt14\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "<span class=\"usage-label-sense\" about=\"#mwt20\" typeof=\"mw:Transclusion\"></span> <span class=\"Latn\" lang=\"en\" about=\"#mwt21\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/in_due_course#English\" title=\"in due course\">In due course</a></span>; as a <a rel=\"mw:WikiLink\" href=\"/wiki/matter_of_course\" title=\"matter of course\">matter of course</a>; as a natural result. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt22\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt27\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/naturally#English\" title=\"naturally\">Naturally</a></span>; as would be expected; for obvious reasons, <a rel=\"mw:WikiLink\" href=\"/wiki/obviously\" title=\"obviously\">obviously</a>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt28\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "<span class=\"use-with-mention\" about=\"#mwt234\" typeof=\"mw:Transclusion\">Indicates enthusiastic agreement.</span>"
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "village",
+      "aliases": [
+        "village",
+        "villages"
+      ],
+      "level": "A1",
+      "meaning": "a small community in the countryside",
+      "meaning_fr": "village",
+      "period": "Middle Ages",
+      "theme": "Society",
+      "example": "The village grew around the abbey.",
+      "tags": [
+        "places"
+      ],
+      "key": "51fde588a2f6794a804352b0b28d6ccf6b82e71d",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-22",
+    "level": "A2",
+    "word": {
+      "text": "bridge",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/brɪdʒ/",
+      "meaning": "a structure crossing a river or road",
+      "meaning_fr": "pont",
+      "example": "The bridge crosses the river.",
+      "anki_answer": "pont",
+      "tags": [
+        "places"
+      ],
+      "key": "7755305373a281a2c91bfb28401bc158fb264590",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/bɹɪd͡ʒ/",
+        "definitions": [
+          "A construction or natural feature that spans a divide.",
+          "An arch or superstructure.",
+          "A connection, real or abstract.",
+          "Any of several electrical devices that measure characteristics such as impedance and inductance by balancing different parts of a circuit"
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/bridge-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/construction\" title=\"construction\">construction</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/natural\" title=\"natural\">natural</a> <a rel=\"mw:WikiLink\" href=\"/wiki/feature\" title=\"feature\">feature</a> that <a rel=\"mw:WikiLink\" href=\"/wiki/span\" title=\"span\">spans</a> a <a rel=\"mw:WikiLink\" href=\"/wiki/divide\" title=\"divide\">divide</a>.\n<ol><li class=\"senseid\" id=\"English:_Q12280\" data-lang=\"en\" data-id=\"Q12280\"> A construction spanning a <a rel=\"mw:WikiLink\" href=\"/wiki/waterway\" title=\"waterway\">waterway</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/ravine\" title=\"ravine\">ravine</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/valley\" title=\"valley\">valley</a> from a <a rel=\"mw:WikiLink\" href=\"/wiki/height\" title=\"height\">height</a>, allowing for the passage of <a rel=\"mw:WikiLink\" href=\"/wiki/vehicle\" title=\"vehicle\">vehicles</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/pedestrian\" title=\"pedestrian\">pedestrians</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/train\" title=\"train\">trains</a>, etc.",
+          "A construction spanning a <a rel=\"mw:WikiLink\" href=\"/wiki/waterway\" title=\"waterway\">waterway</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/ravine\" title=\"ravine\">ravine</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/valley\" title=\"valley\">valley</a> from a <a rel=\"mw:WikiLink\" href=\"/wiki/height\" title=\"height\">height</a>, allowing for the passage of <a rel=\"mw:WikiLink\" href=\"/wiki/vehicle\" title=\"vehicle\">vehicles</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/pedestrian\" title=\"pedestrian\">pedestrians</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/train\" title=\"train\">trains</a>, etc.",
+          "<span class=\"usage-label-sense\"></span> The <a rel=\"mw:WikiLink\" href=\"/wiki/upper\" title=\"upper\">upper</a> <a rel=\"mw:WikiLink\" href=\"/wiki/bony\" title=\"bony\">bony</a> <a rel=\"mw:WikiLink\" href=\"/wiki/ridge\" title=\"ridge\">ridge</a> of the <a rel=\"mw:WikiLink\" href=\"/wiki/human\" title=\"human\">human</a> <a rel=\"mw:WikiLink\" href=\"/wiki/nose\" title=\"nose\">nose</a>.",
+          "<span class=\"usage-label-sense\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/prosthesis\" title=\"prosthesis\">prosthesis</a> replacing one or several adjacent <a rel=\"mw:WikiLink\" href=\"/wiki/tooth\" title=\"tooth\">teeth</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be interested in",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "want to know about something",
+      "meaning_fr": "être intéressé par",
+      "example": "I am interested in history.",
+      "anki_answer": "intéressé",
+      "tags": [
+        "interests"
+      ],
+      "key": "3513f6c408320e6d94779e023fa404f075367587",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "castle",
+      "aliases": [
+        "castle",
+        "fortress"
+      ],
+      "level": "A2",
+      "meaning": "a strong building from the Middle Ages",
+      "meaning_fr": "château",
+      "period": "Middle Ages",
+      "theme": "War",
+      "example": "The castle stands on a hill.",
+      "tags": [
+        "places"
+      ],
+      "key": "8391409731bf858babbdef8315d9bd81155e390c",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-22",
+    "level": "B1",
+    "word": {
+      "text": "crowd",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/kraʊd/",
+      "meaning": "a large group of people together",
+      "meaning_fr": "foule",
+      "example": "A crowd gathered in the square.",
+      "anki_answer": "foule",
+      "tags": [
+        "people"
+      ],
+      "key": "be781f11417a9157eb6caa87cdc66214d6e6239a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/kɹaʊd/",
+        "definitions": [
+          "A group of people congregated or collected into a close body without order.",
+          "Several things collected or closely pressed together; also, some things adjacent to each other.",
+          "(with definite article) The so-called lower orders of people; the populace, vulgar.",
+          "A group of people united or at least characterised by a common interest."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/crowd-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt34\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/press\" title=\"press\">press</a> <a rel=\"mw:WikiLink\" href=\"/wiki/forward\" title=\"forward\">forward</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/advance\" title=\"advance\">advance</a> by <a rel=\"mw:WikiLink\" href=\"/wiki/push\" title=\"push\">pushing</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt37\" typeof=\"mw:Transclusion\"></span> To press together or <a rel=\"mw:WikiLink\" href=\"/wiki/collect\" title=\"collect\">collect</a> in numbers.",
+          "<span class=\"usage-label-sense\" about=\"#mwt42\" typeof=\"mw:Transclusion\"></span> To press or <a rel=\"mw:WikiLink\" href=\"/wiki/drive\" title=\"drive\">drive</a> together, especially into a small space; to <a rel=\"mw:WikiLink\" href=\"/wiki/cram\" title=\"cram\">cram</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt45\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/fill\" title=\"fill\">fill</a> by pressing or thronging together"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "deal with",
+      "level": "B1",
+      "type": "phrasal verb",
+      "meaning": "handle a problem or person",
+      "meaning_fr": "s'occuper de, gérer",
+      "example": "We need to deal with this issue.",
+      "anki_answer": "gérer",
+      "tags": [
+        "problems"
+      ],
+      "key": "28e24268b273fbbd95ba4904c6f8a0c40342585c",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To handle verbally or in some form of artistic expression; to <a rel=\"mw:WikiLink\" href=\"/wiki/address\" title=\"address\">address</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/discuss\" title=\"discuss\">discuss</a> as a <a rel=\"mw:WikiLink\" href=\"/wiki/subject\" title=\"subject\">subject</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt8\" typeof=\"mw:Transclusion\"></span> To take action with <a rel=\"mw:WikiLink\" href=\"/wiki/respect\" title=\"respect\">respect</a> to (someone or something).",
+          "<span class=\"usage-label-sense\" about=\"#mwt15\" typeof=\"mw:Transclusion\"></span> To consider, as an example.",
+          "<span class=\"usage-label-sense\" about=\"#mwt18\" typeof=\"mw:Transclusion\"></span> To confront or overcome any difficulties presented by."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "rebellion",
+      "aliases": [
+        "rebellion",
+        "uprising"
+      ],
+      "level": "B1",
+      "meaning": "a fight against a ruler or government",
+      "meaning_fr": "rébellion",
+      "period": "General",
+      "theme": "Revolution",
+      "example": "The rebellion lasted six months.",
+      "tags": [
+        "conflict"
+      ],
+      "key": "fa49edded74ce3e1306513ecf49724696d9ea8cd",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-22",
+    "level": "B2",
+    "word": {
+      "text": "relevant",
+      "level": "B2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈreləvənt/",
+      "meaning": "closely connected to the subject",
+      "meaning_fr": "pertinent",
+      "example": "Please include relevant details.",
+      "anki_answer": "pertinent",
+      "tags": [
+        "communication"
+      ],
+      "key": "fd0270e2d64db44cab2c25a03a8757c15ff8f064",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈɹɛləvənt/",
+        "definitions": [
+          "Directly related, connected, or pertinent to a topic.",
+          "Not out of date; current."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/related#Adjective\" title=\"related\">Related</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/connected#Adjective\" title=\"connected\">connected</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/pertinent\" title=\"pertinent\">pertinent</a> to a <a rel=\"mw:WikiLink\" href=\"/wiki/topic\" title=\"topic\">topic</a>.\n<ol><li><span class=\"usage-label-sense\" about=\"#mwt16\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/directly\" title=\"directly\">Directly</a> related, connected, or pertinent, with <a rel=\"mw:WikiLink\" href=\"/wiki/important\" title=\"important\">important</a> <a rel=\"mw:WikiLink\" href=\"/wiki/ramification#Noun\" title=\"ramification\">ramifications</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/implication#Noun\" title=\"implication\">implications</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt16\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/directly\" title=\"directly\">Directly</a> related, connected, or pertinent, with <a rel=\"mw:WikiLink\" href=\"/wiki/important\" title=\"important\">important</a> <a rel=\"mw:WikiLink\" href=\"/wiki/ramification#Noun\" title=\"ramification\">ramifications</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/implication#Noun\" title=\"implication\">implications</a>.",
+          "Not <a rel=\"mw:WikiLink\" href=\"/wiki/out_of_date\" title=\"out of date\">out of date</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/current\" title=\"current\">current</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt21\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/famous\" title=\"famous\">Famous</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/popular\" title=\"popular\">popular</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/noteworthy\" title=\"noteworthy\">noteworthy</a> in a <a rel=\"mw:WikiLink\" href=\"/wiki/contemporary\" title=\"contemporary\">contemporary</a> <a rel=\"mw:WikiLink\" href=\"/wiki/context\" title=\"context\">context</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "bite the bullet",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "do something difficult but necessary",
+      "meaning_fr": "prendre son courage à deux mains",
+      "example": "We bit the bullet and paid the bill.",
+      "anki_answer": "courage, payer",
+      "tags": [
+        "difficulty"
+      ],
+      "key": "44553b66f1bf3bd6f619d5ddf21767396bd23ab6",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt7\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/accept\" title=\"accept\">accept</a> a <a rel=\"mw:WikiLink\" href=\"/wiki/negative\" title=\"negative\">negative</a> <a rel=\"mw:WikiLink\" href=\"/wiki/aspect\" title=\"aspect\">aspect</a> of a situation in order to proceed.",
+          "<span class=\"usage-label-sense\" about=\"#mwt9\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/accept\" title=\"accept\">accept</a> an <a rel=\"mw:WikiLink\" href=\"/wiki/undesirable\" title=\"undesirable\">undesirable</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/counterintuitive\" title=\"counterintuitive\">counterintuitive</a> <a rel=\"mw:WikiLink\" href=\"/wiki/implication\" title=\"implication\">implication</a> of an <a rel=\"mw:WikiLink\" href=\"/wiki/argument\" title=\"argument\">argument</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/view\" title=\"view\">view</a>."
+        ]
+      },
+      "audio": {
+        "title": "Bite the bullet",
+        "url": "http://www.bbc.co.uk/programmes/p08jztb9",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p08jzt0y.mp3"
+      }
+    },
+    "history": {
+      "text": "census",
+      "aliases": [
+        "census",
+        "censuses"
+      ],
+      "level": "B2",
+      "meaning": "an official count of a population",
+      "meaning_fr": "recensement",
+      "period": "General",
+      "theme": "Society",
+      "example": "The census listed every household.",
+      "tags": [
+        "society"
+      ],
+      "key": "a7fb6fe8610a64d8f599c8d4eca4ff4cbe61736d",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-22",
+    "level": "C1",
+    "word": {
+      "text": "incentive",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ɪnˈsentɪv/",
+      "meaning": "something that encourages an action",
+      "meaning_fr": "incitation",
+      "example": "Tax breaks are an incentive to invest.",
+      "anki_answer": "incitation",
+      "tags": [
+        "motivation"
+      ],
+      "key": "1caf3e81b13b5595b8ccfa23854fd754414803b9",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ɪnˈsɛntɪv/",
+        "definitions": [
+          "Something that motivates, rouses, or encourages.",
+          "A bonus or reward, often monetary, to work harder.",
+          "Inciting; encouraging or moving; rousing to action; stimulating.",
+          "Serving to kindle or set on fire."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/incentive-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Something that <a rel=\"mw:WikiLink\" href=\"/wiki/motivate\" title=\"motivate\">motivates</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/rouse\" title=\"rouse\">rouses</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/encourage\" title=\"encourage\">encourages</a>.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/bonus\" title=\"bonus\">bonus</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/reward\" title=\"reward\">reward</a>, often <a rel=\"mw:WikiLink\" href=\"/wiki/monetary\" title=\"monetary\">monetary</a>, to work harder.",
+          "Inciting; encouraging or moving; rousing to action; stimulating.",
+          "Serving to <a rel=\"mw:WikiLink\" href=\"/wiki/kindle\" title=\"kindle\">kindle</a> or set on fire."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "fall on deaf ears",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "be ignored by listeners",
+      "meaning_fr": "tomber dans l'oreille d'un sourd",
+      "example": "His warnings fell on deaf ears.",
+      "anki_answer": "oreille sourd",
+      "tags": [
+        "listening"
+      ],
+      "key": "50a8188bc548b0070abee013febabdeaaccd07af",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To be <a rel=\"mw:WikiLink\" href=\"/wiki/ignore\" title=\"ignore\">ignored</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "absolutist",
+      "aliases": [
+        "absolutist",
+        "absolutism"
+      ],
+      "level": "C1",
+      "meaning": "supporting rule by a monarch with unrestricted power",
+      "meaning_fr": "absolutiste",
+      "period": "Early modern",
+      "theme": "Politics",
+      "example": "The absolutist monarch resisted reform.",
+      "tags": [
+        "politics"
+      ],
+      "key": "65862e7d958be7c181fa68a24829835c6d715b61",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-22",
+    "level": "C2",
+    "word": {
+      "text": "proscribe",
+      "level": "C2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/proʊˈskraɪb/",
+      "meaning": "forbid something officially",
+      "meaning_fr": "proscrire",
+      "example": "The law proscribes public smoking.",
+      "anki_answer": "proscrire",
+      "tags": [
+        "rules"
+      ],
+      "key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈpɹəʊˌskɹaɪb/",
+        "definitions": [
+          "To forbid or prohibit.",
+          "To denounce.",
+          "To banish or exclude."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt15\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/forbid\" title=\"forbid\">forbid</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/prohibit\" title=\"prohibit\">prohibit</a>.",
+          "<span class=\"usage-label-sense\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/denounce\" title=\"denounce\">denounce</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/banish\" title=\"banish\">banish</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/exclude\" title=\"exclude\">exclude</a>.",
+          "<span class=\"form-of-definition use-with-mention\" about=\"#mwt108\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#second_person\" title=\"Appendix:Glossary\">second-person</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#singular_number\" title=\"Appendix:Glossary\">singular</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#present_tense\" title=\"Appendix:Glossary\">present</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#active_voice\" title=\"Appendix:Glossary\">active</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#imperative_mood\" title=\"Appendix:Glossary\">imperative</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"la\"><a rel=\"mw:WikiLink\" href=\"/wiki/proscribo#Latin\" title=\"proscribo\">prōscrībō</a></i></span></span>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "a fait accompli",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "something already done that cannot be changed",
+      "meaning_fr": "un fait accompli",
+      "example": "The decision was a fait accompli by morning.",
+      "anki_answer": "fait accompli",
+      "tags": [
+        "certainty"
+      ],
+      "key": "44a5acdb4ebfc0805e877de6e66f93e6b077b724",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "archival",
+      "aliases": [
+        "archival"
+      ],
+      "level": "C2",
+      "meaning": "relating to records kept in an archive",
+      "meaning_fr": "archivistique",
+      "period": "Contemporary",
+      "theme": "Culture",
+      "example": "The archival documents were digitised.",
+      "tags": [
+        "culture"
+      ],
+      "key": "e10a5c0ecbc5df6f8f398b939f93ce4e3bd058c0",
+      "kind": "history"
+    }
+  }
+}

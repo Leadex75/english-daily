@@ -1,0 +1,349 @@
+{
+  "A1": {
+    "date": "2026-12-22",
+    "level": "A1",
+    "word": {
+      "text": "caminar",
+      "level": "A1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/kamiˈnaɾ/",
+      "meaning": "moverse a pie",
+      "meaning_fr": "marcher",
+      "example": "Caminamos hasta la estación.",
+      "anki_answer": "caminar",
+      "tags": [
+        "movimiento"
+      ],
+      "key": "1cce6c9790fc89feff3218ee3f4a94cdc02543f8",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "de nada",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "respuesta a las gracias",
+      "meaning_fr": "de rien",
+      "example": "De nada, me alegra haber ayudado.",
+      "anki_answer": "de nada",
+      "tags": [
+        "cortesía"
+      ],
+      "key": "3df7c4daec9142ef06b1d480c13faa588cc0650f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "reina",
+      "aliases": [
+        "reina",
+        "reinas"
+      ],
+      "level": "A1",
+      "meaning": "una mujer que gobierna un reino",
+      "meaning_fr": "reine",
+      "period": "Edad Media",
+      "theme": "Política",
+      "example": "La reina mandó construir el puente.",
+      "tags": [
+        "política"
+      ],
+      "key": "854d7f1f4c4ed40db9bd1b8bfb6205eefa082f26",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-22",
+    "level": "A2",
+    "word": {
+      "text": "compartir",
+      "level": "A2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/kompaɾˈtiɾ/",
+      "meaning": "dar parte de algo a otras personas",
+      "meaning_fr": "partager",
+      "example": "Comparten el pastel.",
+      "anki_answer": "compartir",
+      "tags": [
+        "social"
+      ],
+      "key": "5d2466e401c90ab67e25f194a1426b0cc6f88a7b",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "estar cansado",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "necesitar descanso",
+      "meaning_fr": "être fatigué",
+      "example": "Estoy cansado después del viaje.",
+      "anki_answer": "estar cansado",
+      "tags": [
+        "sentimientos"
+      ],
+      "key": "50d732fa04c6f79aa5537be13600386fddb9ea2f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "artesanía",
+      "aliases": [
+        "artesanía",
+        "artesanías"
+      ],
+      "level": "A2",
+      "meaning": "una actividad manual especializada",
+      "meaning_fr": "artisanat",
+      "period": "Edad Media",
+      "theme": "Economía",
+      "example": "La artesanía floreció en el pueblo.",
+      "tags": [
+        "trabajo"
+      ],
+      "key": "88978f0d9173df981cb1432d27ae7a095e897067",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-22",
+    "level": "B1",
+    "word": {
+      "text": "coronación",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/koɾonaˈθjon/",
+      "meaning": "la ceremonia de coronar a un soberano",
+      "meaning_fr": "couronnement",
+      "example": "La coronación tuvo lugar en la catedral.",
+      "anki_answer": "coronación",
+      "tags": [
+        "historia"
+      ],
+      "key": "56d9bfdb51b8856618bd523a9b5236066c431306",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "perder terreno",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "retroceder en una posición",
+      "meaning_fr": "perdre du terrain",
+      "example": "El equipo perdió terreno en la segunda parte.",
+      "anki_answer": "perder terreno",
+      "tags": [
+        "competencia"
+      ],
+      "key": "782e937c556985b417aa0e44fe293b7c5b0a0de6",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "reforma",
+      "aliases": [
+        "reforma",
+        "reformas"
+      ],
+      "level": "B1",
+      "meaning": "un cambio para mejorar una institución",
+      "meaning_fr": "réforme",
+      "period": "Edad Moderna",
+      "theme": "Religión",
+      "example": "La reforma dividió a la cristiandad.",
+      "tags": [
+        "religión"
+      ],
+      "key": "72cb2ba30e5d9501ebeecfaea4549e8dfa868c8b",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-22",
+    "level": "B2",
+    "word": {
+      "text": "levantamiento",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/leβantaˈmjento/",
+      "meaning": "una revuelta repentina de un grupo",
+      "meaning_fr": "soulèvement",
+      "example": "El levantamiento se extendió a otros pueblos.",
+      "anki_answer": "levantamiento",
+      "tags": [
+        "política"
+      ],
+      "key": "ffece8386edd7fb59834ef68bd95f62c3a18e5f4",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "dar lugar a",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "producir o permitir algo",
+      "meaning_fr": "donner lieu à",
+      "example": "El error dio lugar a un debate.",
+      "anki_answer": "dar lugar a",
+      "tags": [
+        "causa"
+      ],
+      "key": "b3292a6aa03276037ad161f25119e1c9b2008938",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "canal",
+      "aliases": [
+        "canal",
+        "canales"
+      ],
+      "level": "B2",
+      "meaning": "una vía de agua artificial",
+      "meaning_fr": "canal",
+      "period": "Siglo XIX",
+      "theme": "Economía",
+      "example": "El canal unía dos ríos.",
+      "tags": [
+        "economía"
+      ],
+      "key": "e7a57aa3ce444e497518ac2975e855cd82ed02f2",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-22",
+    "level": "C1",
+    "word": {
+      "text": "historiografía",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/istoɾjoɣɾaˈfia/",
+      "meaning": "el estudio de cómo se escribe la historia",
+      "meaning_fr": "historiographie",
+      "example": "La historiografía marxista influyó en la escuela.",
+      "anki_answer": "historiografía",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "1ac469f6ba83575b96dd0958b95f826b4ab70353",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "establecer un vínculo",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "encontrar una relación",
+      "meaning_fr": "établir un lien",
+      "example": "Establecieron un vínculo entre reforma y guerra.",
+      "anki_answer": "establecer un vínculo",
+      "tags": [
+        "análisis"
+      ],
+      "key": "02169c1305b400d344aae90b91ef90b9ac654a18",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "anales",
+      "aliases": [
+        "anales"
+      ],
+      "level": "C1",
+      "meaning": "registros de sucesos año por año",
+      "meaning_fr": "annales",
+      "period": "Edad Media",
+      "theme": "Cultura",
+      "example": "Los anales citan una epidemia.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "a3ac2329845358b8d07c76dd9e3dd27826df258f",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-22",
+    "level": "C2",
+    "word": {
+      "text": "legitimismo",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/leχitiˈmismo/",
+      "meaning": "el apoyo al derecho tradicional de una dinastía a gobernar",
+      "meaning_fr": "légitimisme",
+      "example": "El legitimismo se opuso al nuevo régimen.",
+      "anki_answer": "legitimismo",
+      "tags": [
+        "política"
+      ],
+      "key": "13e2c6c2336da50336e5e63a1da21be3b9caaa21",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "desentrañar las causas",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "descubrir las causas profundas",
+      "meaning_fr": "démêler les causes",
+      "example": "Desentrañaron las causas del conflicto.",
+      "anki_answer": "desentrañar las causas",
+      "tags": [
+        "análisis"
+      ],
+      "key": "1a7cc87152f155164b9f63f3492d1fe8dc58e758",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "archivístico",
+      "aliases": [
+        "archivístico",
+        "archivistica"
+      ],
+      "level": "C2",
+      "meaning": "relativo a los documentos conservados en un archivo",
+      "meaning_fr": "archivistique",
+      "period": "Contemporáneo",
+      "theme": "Cultura",
+      "example": "El fondo archivístico se restauró.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "31c6c57ce1a1fb52a673e0fcd111c19ab7f1f917",
+      "kind": "history"
+    }
+  }
+}

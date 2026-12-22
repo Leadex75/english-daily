@@ -1,0 +1,965 @@
+{
+  "date": "2026-12-22",
+  "lang": "en",
+  "level": "B1",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 20,
+        "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+        "source": "BBC News - World",
+        "source_id": "bbc_news_world",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-22T06:00:17",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 1371,
+        "duration_sec": null,
+        "body_text": "A week after thousands of Iranian protesters were gunned down in January, Azar - not her real name - crept out of her house in the dead of night.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "77322f557bf10c0a700cd2c44fb82bebddc1b956",
+        "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "'They want to traumatise a generation': Iranians tell of escalating torture and executions — BBC News - World",
+        "duration_formatted": "",
+        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "reading_time_min": 7
+      },
+      "audio": {
+        "id": 6,
+        "title": "Christmas Storm, Eisenkot Meets With Trump, Subsidies For Stay-At-Home Parents",
+        "source": "NPR Up First",
+        "source_id": "npr_up_first",
+        "category": "news",
+        "url": "https://www.npr.org/2026/12/22/nx-s1-6088649/christmas-storm-eisenkot-meets-with-trump-subsidies-for-stay-at-home-parents",
+        "published_at": "2026-12-22T10:59:13",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 58,
+        "duration_sec": 793,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/9a007a18-d23a-42f5-8c1c-c4caf7dffc58/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_b67807a1001d0c46e0c39c9f45e41dca_14575103.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=9a007a18-d23a-42f5-8c1c-c4caf7dffc58&feed=HMwRVgVt&t=podcast&e=nx-s1-6088649&p=510318&d=793&size=12702660&hash_redirect=1&x-total-bytes=14575103&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_355__8c7a7cd97bf48b93399ab8b1849285615682b1ff",
+        "description": "A powerful storm threatens to disrupt Christmas travel across the country with heavy rain, snow and dramatic temperature drops. Israeli Prime Minister Gadi Eisenkot meets President Trump for the first time, with Gaza and Iran high on the agenda. The Trump administration proposes extending childcare subsidies to married, stay-at-home parents, despite concerns that the program is already underfunded.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "28eaf88dd13eef01046aaa14b33496fdfcb09d09",
+        "summary": "A powerful storm threatens to disrupt Christmas travel across the country with heavy rain, snow and dramatic temperature drops. Israeli Prime Minister Gadi Eisenkot meets President Trump for the first time, with Gaza and Iran high on the agenda. The Trump administration proposes extending childcare subsidies to married, stay-at-home parents, despite concerns that the program is already underfunded.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Christmas Storm, Eisenkot Meets With Trump, Subsidies For Stay-At-Home Parents — NPR Up First",
+        "duration_formatted": "13:13",
+        "source_url": "https://feeds.npr.org/510318/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": {
+        "id": 50,
+        "title": "Best of 2026: We’re reading less. And it’s making us stupid – podcast",
+        "source": "The Guardian - Science",
+        "source_id": "guardian_science",
+        "category": "culture",
+        "url": "https://www.theguardian.com/science/audio/2026/dec/22/best-of-2026-were-reading-less-and-its-making-us-stupid-podcast",
+        "published_at": "2026-12-22T05:00:55",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B1",
+        "word_count": 112,
+        "duration_sec": null,
+        "body_text": "- Support the Guardian: theguardian.com/sciencepod Best of 2026: We’re reading less. And it’s making us stupid – podcast Books have never been trendier, but studies show that as more and more things compete for our frazzled attention spans, we’re reading less and less.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "8451b4460a8b3bc87071b9172ea763ed41a4503c",
+        "summary": "Books have never been trendier , but studies show that as more and more things compete for our frazzled attention spans, we’re reading less and less. This is a problem because reading has a wealth of cognitive benefits that we are in danger of missing out on. To find out why declining literacy could affect everything from memory to IQ, Madeleine Finlay speaks to the Guardian’s science editor, Ian Sample. She also hears from Prof Falk Huettig, an experimental psychologist at the Max Planck Institute for Psycholinguistics and author of The Perks of Being a Bookworm Support the Guardian: theguardian.com/sciencepod",
+        "origin": "fresh",
+        "badges": [
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Best of 2026: We’re reading less. And it’s making us stupid – podcast — The Guardian - Science",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/science/rss",
+        "reading_time_min": 1
+      },
+      "audio": {
+        "id": 14,
+        "title": "Why NASA’s Roman telescope is a massive leap forward",
+        "source": "NPR Short Wave",
+        "source_id": "npr_short_wave",
+        "category": "culture",
+        "url": "https://www.npr.org/2026/12/22/nx-s1-6081642/hubble-roman-telescope-exoplanets",
+        "published_at": "2026-12-22T08:00:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 65,
+        "duration_sec": 540,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/8aa2dd62-39da-44c3-b99a-4dd9b4abed4c/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_ff1cd5c00fa2feeef1db202220b889a7_10968137.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=8aa2dd62-39da-44c3-b99a-4dd9b4abed4c&feed=F0qJcgXZ&t=podcast&e=nx-s1-6081642&p=510351&d=540&size=8645969&hash_redirect=1&x-total-bytes=10968137&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_355__1e969b961911f0ae5701dc2458847534bdda211c",
+        "description": "30 years ago, the Hubble space telescope changed the way astronomers saw and understood the universe. Today, the new Nancy Grace Roman Space Telescope will collect the equivalent of Hubble's 30-year archive in just a few weeks. We explore how it could discover exoplanets and even solve the mystery of dark energy. Interested in more space science archives? Email us your question at shortwave@npr.org .",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "a360fcf36720b4303d069ba38f3724dee61bc5e4",
+        "summary": "30 years ago, the Hubble space telescope changed the way astronomers saw and understood the universe. Today, the new Nancy Grace Roman Space Telescope will collect the equivalent of Hubble's 30-year archive in just a few weeks. We explore how it could discover exoplanets and even solve the mystery of dark energy. Interested in more space science archives? Email us your question at shortwave@npr.org .",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Why NASA’s Roman telescope is a massive leap forward — NPR Short Wave",
+        "duration_formatted": "9:00",
+        "source_url": "https://feeds.npr.org/510351/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": {
+        "id": 65,
+        "title": "On this day: 22 December",
+        "source": "Wikipedia On this day",
+        "source_id": "wikipedia_onthisday",
+        "category": "history",
+        "url": "https://en.wikipedia.org/wiki/December_22",
+        "published_at": "2026-12-22T00:00:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 99,
+        "duration_sec": null,
+        "body_text": "2018 — A tsunami caused by an eruption of Anak Krakatau in Indonesia kills at least 430 people and injures almost a thousand more.\n\n2018 — The 2018–2019 United States federal government shutdown, the second-longest shutdown of the U.S. federal government in history, begins.\n\n2017 — United Nations Security Council Resolution 2397 against North Korea is unanimously approved.\n\n2016 — A study finds the VSV-EBOV vaccine against the Ebola virus between 70 and 100% effective, making it the first proven vaccine against the disease.\n\n2012 — Bashir Ahmad Bilour of Awami National Party and eight others are killed in a Pakistan Taliban bomber suicide attack in Dhaki Nalbandi area near Qissa Khwani Bazaar.",
+        "audio_url": null,
+        "description": null,
+        "license": "cc_by_sa",
+        "attribution": "Wikipedia, CC BY-SA 4.0",
+        "truncated": false,
+        "guid_hash": "be8ff743d284b121c4576a612cb175897c373ab3",
+        "summary": "2018 — A tsunami caused by an eruption of Anak Krakatau in Indonesia kills at least 430 people and injures almost a thousand more.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [
+          "General",
+          "Middle Ages"
+        ],
+        "themes": [
+          "War",
+          "Politics"
+        ],
+        "history_terms": [
+          {
+            "text": "invasion",
+            "aliases": [
+              "invasion",
+              "attack"
+            ],
+            "level": "B1",
+            "meaning": "an attack by an army entering another land",
+            "meaning_fr": "invasion",
+            "period": "General",
+            "theme": "War",
+            "example": "The invasion began in spring.",
+            "tags": [
+              "conflict"
+            ]
+          },
+          {
+            "text": "council",
+            "aliases": [
+              "council",
+              "councils"
+            ],
+            "level": "A2",
+            "meaning": "a group that meets to make decisions",
+            "meaning_fr": "conseil",
+            "period": "Middle Ages",
+            "theme": "Politics",
+            "example": "The council advised the king.",
+            "tags": [
+              "politics"
+            ]
+          }
+        ],
+        "alt_text": "On this day: 22 December — Wikipedia On this day",
+        "duration_formatted": "",
+        "source_url": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/events/MM/DD",
+        "reading_time_min": 1
+      },
+      "audio": {
+        "id": 60,
+        "title": "Beatrix Potter's forgotten legacy",
+        "source": "HistoryExtra podcast",
+        "source_id": "historyextra",
+        "category": "history",
+        "url": "",
+        "published_at": "2026-12-22T00:00:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 226,
+        "duration_sec": 2816,
+        "body_text": null,
+        "audio_url": "https://dcs-cached.megaphone.fm/NSR2573163673.mp3?key=f11fcbe27687e1f269e0f2afb417d15e&request_event_id=bfc0ee6c-05d7-4cd3-ab32-5b62f9703fa8&session_id=bfc0ee6c-05d7-4cd3-ab32-5b62f9703fa8&timetoken=1797949601_D1584AC4C4DE80D3854F5C27DA29973D",
+        "description": "Beatrix Potter gave us Peter Rabbit and a whole host of other lively animal characters – from Jemima Puddle-Duck and Mrs Tiggy-Winkle to Tom Kitten and Squirrel Nutkin. But did you know she was also a scientist, entrepreneur and pioneering conservationist? So how did a wealthy Victorian woman escape the life planned for her and build a world of her own? Speaking to Emily Bradshaw, author Penny Bradshaw explores Potter's remarkable life and legacy. ----- GO BEYOND THE PODCAST Who captured the headlines in Edwardian Britain? Check out this article about the figures who inspired a generation – from HG Wells to Emmeline Pankhurst: https://bit.ly/3Wg74ys ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "a23eb8864dcb11732fcfc9e4ec8f626ed80fd09f",
+        "summary": "Beatrix Potter gave us Peter Rabbit and a whole host of other lively animal characters – from Jemima Puddle-Duck and Mrs Tiggy-Winkle to Tom Kitten and Squirrel Nutkin. But did you know she was also a scientist, entrepreneur and pioneering conservationist? So how did a wealthy Victorian woman escape the life planned for her and build a world of her own? Speaking to Emily Bradshaw, author Penny Bradshaw explores Potter's remarkable life and legacy. ----- GO BEYOND THE PODCAST Who captured the headlines in Edwardian Britain? Check out this article about the figures who inspired a generation – from HG Wells to Emmeline Pankhurst: https://bit.ly/3Wg74ys ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [
+          "General"
+        ],
+        "themes": [
+          "Culture",
+          "Society"
+        ],
+        "history_terms": [
+          {
+            "text": "story",
+            "aliases": [
+              "story",
+              "tales"
+            ],
+            "level": "A1",
+            "meaning": "an account of past events",
+            "meaning_fr": "histoire, récit",
+            "period": "General",
+            "theme": "Culture",
+            "example": "She told us a story about the past.",
+            "tags": [
+              "culture"
+            ]
+          },
+          {
+            "text": "home",
+            "aliases": [
+              "home",
+              "homes"
+            ],
+            "level": "A1",
+            "meaning": "the place where a person lives",
+            "meaning_fr": "foyer",
+            "period": "General",
+            "theme": "Society",
+            "example": "Families returned home after the war.",
+            "tags": [
+              "daily"
+            ]
+          }
+        ],
+        "alt_text": "Beatrix Potter's forgotten legacy — HistoryExtra podcast",
+        "duration_formatted": "46:56",
+        "source_url": "https://feeds.megaphone.fm/GLT5697813216",
+        "reading_time_min": 0
+      }
+    }
+  },
+  "phrase": {
+    "date": "2026-12-22",
+    "level": "B1",
+    "word": {
+      "text": "crowd",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/kraʊd/",
+      "meaning": "a large group of people together",
+      "meaning_fr": "foule",
+      "example": "A crowd gathered in the square.",
+      "anki_answer": "foule",
+      "tags": [
+        "people"
+      ],
+      "key": "be781f11417a9157eb6caa87cdc66214d6e6239a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/kɹaʊd/",
+        "definitions": [
+          "A group of people congregated or collected into a close body without order.",
+          "Several things collected or closely pressed together; also, some things adjacent to each other.",
+          "(with definite article) The so-called lower orders of people; the populace, vulgar.",
+          "A group of people united or at least characterised by a common interest."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/crowd-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt34\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/press\" title=\"press\">press</a> <a rel=\"mw:WikiLink\" href=\"/wiki/forward\" title=\"forward\">forward</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/advance\" title=\"advance\">advance</a> by <a rel=\"mw:WikiLink\" href=\"/wiki/push\" title=\"push\">pushing</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt37\" typeof=\"mw:Transclusion\"></span> To press together or <a rel=\"mw:WikiLink\" href=\"/wiki/collect\" title=\"collect\">collect</a> in numbers.",
+          "<span class=\"usage-label-sense\" about=\"#mwt42\" typeof=\"mw:Transclusion\"></span> To press or <a rel=\"mw:WikiLink\" href=\"/wiki/drive\" title=\"drive\">drive</a> together, especially into a small space; to <a rel=\"mw:WikiLink\" href=\"/wiki/cram\" title=\"cram\">cram</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt45\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/fill\" title=\"fill\">fill</a> by pressing or thronging together"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "deal with",
+      "level": "B1",
+      "type": "phrasal verb",
+      "meaning": "handle a problem or person",
+      "meaning_fr": "s'occuper de, gérer",
+      "example": "We need to deal with this issue.",
+      "anki_answer": "gérer",
+      "tags": [
+        "problems"
+      ],
+      "key": "28e24268b273fbbd95ba4904c6f8a0c40342585c",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To handle verbally or in some form of artistic expression; to <a rel=\"mw:WikiLink\" href=\"/wiki/address\" title=\"address\">address</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/discuss\" title=\"discuss\">discuss</a> as a <a rel=\"mw:WikiLink\" href=\"/wiki/subject\" title=\"subject\">subject</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt8\" typeof=\"mw:Transclusion\"></span> To take action with <a rel=\"mw:WikiLink\" href=\"/wiki/respect\" title=\"respect\">respect</a> to (someone or something).",
+          "<span class=\"usage-label-sense\" about=\"#mwt15\" typeof=\"mw:Transclusion\"></span> To consider, as an example.",
+          "<span class=\"usage-label-sense\" about=\"#mwt18\" typeof=\"mw:Transclusion\"></span> To confront or overcome any difficulties presented by."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "rebellion",
+      "aliases": [
+        "rebellion",
+        "uprising"
+      ],
+      "level": "B1",
+      "meaning": "a fight against a ruler or government",
+      "meaning_fr": "rébellion",
+      "period": "General",
+      "theme": "Revolution",
+      "example": "The rebellion lasted six months.",
+      "tags": [
+        "conflict"
+      ],
+      "key": "fa49edded74ce3e1306513ecf49724696d9ea8cd",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "4370339a3c1248b1f4475e97732ad4036f8acf39",
+      "kind": "word",
+      "level": "A1",
+      "text": "chair",
+      "meaning": "a seat for one person",
+      "meaning_fr": "chaise",
+      "example": "Please take a chair.",
+      "phonetic": "/tʃeər/",
+      "anki_answer": "chaise",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "760c9b8ec712547e3c7cb90a1c89b687f5c6a771",
+      "kind": "expression",
+      "level": "A1",
+      "text": "of course",
+      "meaning": "yes, naturally",
+      "meaning_fr": "bien sûr",
+      "example": "Of course you can come with us.",
+      "phonetic": "",
+      "anki_answer": "bien sûr",
+      "tags": [
+        "polite"
+      ]
+    },
+    {
+      "key": "51fde588a2f6794a804352b0b28d6ccf6b82e71d",
+      "kind": "history",
+      "level": "A1",
+      "text": "village",
+      "meaning": "a small community in the countryside",
+      "meaning_fr": "village",
+      "example": "The village grew around the abbey.",
+      "phonetic": "",
+      "anki_answer": "village",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "7755305373a281a2c91bfb28401bc158fb264590",
+      "kind": "word",
+      "level": "A2",
+      "text": "bridge",
+      "meaning": "a structure crossing a river or road",
+      "meaning_fr": "pont",
+      "example": "The bridge crosses the river.",
+      "phonetic": "/brɪdʒ/",
+      "anki_answer": "pont",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "3513f6c408320e6d94779e023fa404f075367587",
+      "kind": "expression",
+      "level": "A2",
+      "text": "be interested in",
+      "meaning": "want to know about something",
+      "meaning_fr": "être intéressé par",
+      "example": "I am interested in history.",
+      "phonetic": "",
+      "anki_answer": "intéressé",
+      "tags": [
+        "interests"
+      ]
+    },
+    {
+      "key": "8391409731bf858babbdef8315d9bd81155e390c",
+      "kind": "history",
+      "level": "A2",
+      "text": "castle",
+      "meaning": "a strong building from the Middle Ages",
+      "meaning_fr": "château",
+      "example": "The castle stands on a hill.",
+      "phonetic": "",
+      "anki_answer": "château",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "be781f11417a9157eb6caa87cdc66214d6e6239a",
+      "kind": "word",
+      "level": "B1",
+      "text": "crowd",
+      "meaning": "a large group of people together",
+      "meaning_fr": "foule",
+      "example": "A crowd gathered in the square.",
+      "phonetic": "/kraʊd/",
+      "anki_answer": "foule",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "key": "28e24268b273fbbd95ba4904c6f8a0c40342585c",
+      "kind": "expression",
+      "level": "B1",
+      "text": "deal with",
+      "meaning": "handle a problem or person",
+      "meaning_fr": "s'occuper de, gérer",
+      "example": "We need to deal with this issue.",
+      "phonetic": "",
+      "anki_answer": "gérer",
+      "tags": [
+        "problems"
+      ]
+    },
+    {
+      "key": "fa49edded74ce3e1306513ecf49724696d9ea8cd",
+      "kind": "history",
+      "level": "B1",
+      "text": "rebellion",
+      "meaning": "a fight against a ruler or government",
+      "meaning_fr": "rébellion",
+      "example": "The rebellion lasted six months.",
+      "phonetic": "",
+      "anki_answer": "rébellion",
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "key": "fd0270e2d64db44cab2c25a03a8757c15ff8f064",
+      "kind": "word",
+      "level": "B2",
+      "text": "relevant",
+      "meaning": "closely connected to the subject",
+      "meaning_fr": "pertinent",
+      "example": "Please include relevant details.",
+      "phonetic": "/ˈreləvənt/",
+      "anki_answer": "pertinent",
+      "tags": [
+        "communication"
+      ]
+    },
+    {
+      "key": "44553b66f1bf3bd6f619d5ddf21767396bd23ab6",
+      "kind": "expression",
+      "level": "B2",
+      "text": "bite the bullet",
+      "meaning": "do something difficult but necessary",
+      "meaning_fr": "prendre son courage à deux mains",
+      "example": "We bit the bullet and paid the bill.",
+      "phonetic": "",
+      "anki_answer": "courage, payer",
+      "tags": [
+        "difficulty"
+      ]
+    },
+    {
+      "key": "a7fb6fe8610a64d8f599c8d4eca4ff4cbe61736d",
+      "kind": "history",
+      "level": "B2",
+      "text": "census",
+      "meaning": "an official count of a population",
+      "meaning_fr": "recensement",
+      "example": "The census listed every household.",
+      "phonetic": "",
+      "anki_answer": "recensement",
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "key": "1caf3e81b13b5595b8ccfa23854fd754414803b9",
+      "kind": "word",
+      "level": "C1",
+      "text": "incentive",
+      "meaning": "something that encourages an action",
+      "meaning_fr": "incitation",
+      "example": "Tax breaks are an incentive to invest.",
+      "phonetic": "/ɪnˈsentɪv/",
+      "anki_answer": "incitation",
+      "tags": [
+        "motivation"
+      ]
+    },
+    {
+      "key": "50a8188bc548b0070abee013febabdeaaccd07af",
+      "kind": "expression",
+      "level": "C1",
+      "text": "fall on deaf ears",
+      "meaning": "be ignored by listeners",
+      "meaning_fr": "tomber dans l'oreille d'un sourd",
+      "example": "His warnings fell on deaf ears.",
+      "phonetic": "",
+      "anki_answer": "oreille sourd",
+      "tags": [
+        "listening"
+      ]
+    },
+    {
+      "key": "65862e7d958be7c181fa68a24829835c6d715b61",
+      "kind": "history",
+      "level": "C1",
+      "text": "absolutist",
+      "meaning": "supporting rule by a monarch with unrestricted power",
+      "meaning_fr": "absolutiste",
+      "example": "The absolutist monarch resisted reform.",
+      "phonetic": "",
+      "anki_answer": "absolutiste",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a",
+      "kind": "word",
+      "level": "C2",
+      "text": "proscribe",
+      "meaning": "forbid something officially",
+      "meaning_fr": "proscrire",
+      "example": "The law proscribes public smoking.",
+      "phonetic": "/proʊˈskraɪb/",
+      "anki_answer": "proscrire",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "key": "44a5acdb4ebfc0805e877de6e66f93e6b077b724",
+      "kind": "expression",
+      "level": "C2",
+      "text": "a fait accompli",
+      "meaning": "something already done that cannot be changed",
+      "meaning_fr": "un fait accompli",
+      "example": "The decision was a fait accompli by morning.",
+      "phonetic": "",
+      "anki_answer": "fait accompli",
+      "tags": [
+        "certainty"
+      ]
+    },
+    {
+      "key": "e10a5c0ecbc5df6f8f398b939f93ce4e3bd058c0",
+      "kind": "history",
+      "level": "C2",
+      "text": "archival",
+      "meaning": "relating to records kept in an archive",
+      "meaning_fr": "archivistique",
+      "example": "The archival documents were digitised.",
+      "phonetic": "",
+      "anki_answer": "archivistique",
+      "tags": [
+        "culture"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “chair” mean?",
+      "options": [
+        "chaise",
+        "foule",
+        "incitation",
+        "pertinent"
+      ],
+      "answer": "chaise",
+      "item_key": "4370339a3c1248b1f4475e97732ad4036f8acf39"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: of ____",
+      "options": [
+        "accompli",
+        "bite",
+        "bullet",
+        "course"
+      ],
+      "answer": "course",
+      "item_key": "760c9b8ec712547e3c7cb90a1c89b687f5c6a771"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “village” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "51fde588a2f6794a804352b0b28d6ccf6b82e71d"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “bridge” mean?",
+      "options": [
+        "chaise",
+        "foule",
+        "incitation",
+        "pertinent"
+      ],
+      "answer": "pont",
+      "item_key": "7755305373a281a2c91bfb28401bc158fb264590"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: be ____ in",
+      "options": [
+        "accompli",
+        "bite",
+        "bullet",
+        "course"
+      ],
+      "answer": "interested",
+      "item_key": "3513f6c408320e6d94779e023fa404f075367587"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “castle” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "8391409731bf858babbdef8315d9bd81155e390c"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “crowd” mean?",
+      "options": [
+        "chaise",
+        "foule",
+        "incitation",
+        "pertinent"
+      ],
+      "answer": "foule",
+      "item_key": "be781f11417a9157eb6caa87cdc66214d6e6239a"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: ____ with",
+      "options": [
+        "accompli",
+        "bite",
+        "bullet",
+        "course"
+      ],
+      "answer": "deal",
+      "item_key": "28e24268b273fbbd95ba4904c6f8a0c40342585c"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “rebellion” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "fa49edded74ce3e1306513ecf49724696d9ea8cd"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “relevant” mean?",
+      "options": [
+        "chaise",
+        "foule",
+        "incitation",
+        "pertinent"
+      ],
+      "answer": "pertinent",
+      "item_key": "fd0270e2d64db44cab2c25a03a8757c15ff8f064"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: bite the ____",
+      "options": [
+        "accompli",
+        "bite",
+        "bullet",
+        "course"
+      ],
+      "answer": "bullet",
+      "item_key": "44553b66f1bf3bd6f619d5ddf21767396bd23ab6"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “census” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "a7fb6fe8610a64d8f599c8d4eca4ff4cbe61736d"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “incentive” mean?",
+      "options": [
+        "chaise",
+        "foule",
+        "incitation",
+        "pertinent"
+      ],
+      "answer": "incitation",
+      "item_key": "1caf3e81b13b5595b8ccfa23854fd754414803b9"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: ____ on deaf ears",
+      "options": [
+        "accompli",
+        "bite",
+        "bullet",
+        "course"
+      ],
+      "answer": "fall",
+      "item_key": "50a8188bc548b0070abee013febabdeaaccd07af"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “absolutist” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Early modern",
+      "item_key": "65862e7d958be7c181fa68a24829835c6d715b61"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “proscribe” mean?",
+      "options": [
+        "chaise",
+        "foule",
+        "incitation",
+        "pertinent"
+      ],
+      "answer": "proscrire",
+      "item_key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: a fait ____",
+      "options": [
+        "accompli",
+        "bite",
+        "bullet",
+        "course"
+      ],
+      "answer": "accompli",
+      "item_key": "44a5acdb4ebfc0805e877de6e66f93e6b077b724"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “archival” belong to?",
+      "options": [
+        "Contemporary",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Contemporary",
+      "item_key": "e10a5c0ecbc5df6f8f398b939f93ce4e3bd058c0"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 6,
+    "total": 6,
+    "origins": {
+      "adjacent": 5,
+      "fresh": 1
+    },
+    "source_count": 6,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [
+      "General",
+      "Middle Ages"
+    ],
+    "history_themes": [
+      "Culture",
+      "Politics",
+      "Society",
+      "War"
+    ],
+    "search_path": "./data/en/search/2026-12-22.json"
+  }
+}
