@@ -1,0 +1,471 @@
+{
+  "A1": {
+    "date": "2026-12-23",
+    "level": "A1",
+    "word": {
+      "text": "read",
+      "level": "A1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/riːd/",
+      "meaning": "look at words and understand them",
+      "meaning_fr": "lire",
+      "example": "They read the sign together.",
+      "anki_answer": "lire",
+      "tags": [
+        "education"
+      ],
+      "key": "8ca97866342471105eb7fc003334d1448eef7f21",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ɹiːd/",
+        "definitions": [
+          "A reading or an act of reading, especially an actor's part of a play.",
+          "(in combination) Something to be read; a written work.",
+          "A person's interpretation or impression of something.",
+          "An instance of reading."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/read-1-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt36\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/look_at\" title=\"look at\">look at</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/interpret\" title=\"interpret\">interpret</a> letters or other information that is <a rel=\"mw:WikiLink\" href=\"/wiki/written\" title=\"written\">written</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt40\" typeof=\"mw:Transclusion\"></span> To be <a rel=\"mw:WikiLink\" href=\"/wiki/understood\" title=\"understood\">understood</a> or physically read in a specific way.",
+          "<span class=\"usage-label-sense\" about=\"#mwt44\" typeof=\"mw:Transclusion\"></span> To read a <a rel=\"mw:WikiLink\" href=\"/wiki/work\" title=\"work\">work</a> or works written by the named <a rel=\"mw:WikiLink\" href=\"/wiki/author\" title=\"author\">author</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt49\" typeof=\"mw:Transclusion\"></span> To speak <a rel=\"mw:WikiLink\" href=\"/wiki/aloud\" title=\"aloud\">aloud</a> words or other information that is written."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "no problem",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "it is not a problem",
+      "meaning_fr": "pas de problème",
+      "example": "Thanks! No problem.",
+      "anki_answer": "pas problème",
+      "tags": [
+        "polite"
+      ],
+      "key": "13b85a24fea480fc61eede4ab4e4c87f6d11c4f3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "Something <a rel=\"mw:WikiLink\" href=\"/wiki/easy\" title=\"easy\">easy</a>, not difficult, not posing <a rel=\"mw:WikiLink\" href=\"/wiki/problem\" title=\"problem\">problems</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/certainly\" title=\"certainly\">Certainly</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/sure\" title=\"sure\">sure</a> (<i>said when granting a request</i>).",
+          "No <a rel=\"mw:WikiLink\" href=\"/wiki/thanks\" title=\"thanks\">thanks</a> are <a rel=\"mw:WikiLink\" href=\"/wiki/necessary\" title=\"necessary\">necessary</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/you're_welcome\" title=\"you're welcome\">you're welcome</a>  (<i>said in response to an expression of gratitude</i>).",
+          "No <a rel=\"mw:WikiLink\" href=\"/wiki/apology\" title=\"apology\">apology</a> is <a rel=\"mw:WikiLink\" href=\"/wiki/necessary\" title=\"necessary\">necessary</a>; think nothing of it (<i>said in response to an expression of regret</i>)."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "ancient",
+      "aliases": [
+        "ancient",
+        "antiquity"
+      ],
+      "level": "A1",
+      "meaning": "from a very long time ago",
+      "meaning_fr": "ancien",
+      "period": "Antiquity",
+      "theme": "Culture",
+      "example": "We visited an ancient temple.",
+      "tags": [
+        "time"
+      ],
+      "key": "8ccd8fe7a59f1e044612114cc0e7c4bec34bca87",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-23",
+    "level": "A2",
+    "word": {
+      "text": "borrow",
+      "level": "A2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ˈbɑːroʊ/",
+      "meaning": "take something and return it later",
+      "meaning_fr": "emprunter",
+      "example": "Can I borrow your pen?",
+      "anki_answer": "emprunter",
+      "tags": [
+        "possession"
+      ],
+      "key": "2a9a10fe1460ca7beff24d5a18962b5f7487a08a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈbɔɹoʊ/",
+        "definitions": [
+          "Deviation of the path of a rolling ball from a straight line; slope; slant.",
+          "A borrow pit.",
+          "In the Rust programming language, the situation where the ownership of a value is temporarily transferred to another region of code.",
+          "To receive (something) from somebody temporarily, expecting to return it."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/borrow-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/receive\" title=\"receive\">receive</a> (something) from somebody temporarily, expecting to <a rel=\"mw:WikiLink\" href=\"/wiki/return\" title=\"return\">return</a> it.",
+          "To receive money from a bank or other lender under the agreement that the lender will be paid back over time.",
+          "To adopt (an idea) as one's own.",
+          "<span class=\"usage-label-sense\"></span> To adopt a word from another language."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "make a mistake",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "do something incorrectly",
+      "meaning_fr": "faire une erreur",
+      "example": "Everyone makes a mistake sometimes.",
+      "anki_answer": "erreur",
+      "tags": [
+        "mistakes"
+      ],
+      "key": "f874c6371010e3e68fba568dec69234ddd4aa3f2",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/err\" title=\"err\">err</a>, to be <a rel=\"mw:WikiLink\" href=\"/wiki/wrong\" title=\"wrong\">wrong</a>. <span class=\"use-with-mention\" about=\"#mwt6\" typeof=\"mw:Transclusion\">(This entry is a <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#translation_hub\" title=\"Appendix:Glossary\">translation hub</a>.)</span><link rel=\"mw:PageProp/Category\" href=\"./Category:English_translation_hubs\" about=\"#mwt6\">"
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "chronicler",
+      "aliases": [
+        "chronicler",
+        "chroniclers"
+      ],
+      "level": "A2",
+      "meaning": "a person who writes about past events",
+      "meaning_fr": "chroniqueur",
+      "period": "Middle Ages",
+      "theme": "Culture",
+      "example": "The chronicler recorded the battle.",
+      "tags": [
+        "culture"
+      ],
+      "key": "a04d587b87f0133e960e532bf36afb9e59540363",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-23",
+    "level": "B1",
+    "word": {
+      "text": "passenger",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈpæsɪndʒər/",
+      "meaning": "a person travelling in a vehicle",
+      "meaning_fr": "passager",
+      "example": "All passengers must fasten seat belts.",
+      "anki_answer": "passager",
+      "tags": [
+        "travel"
+      ],
+      "key": "f3e15411090bf8abd59586aa57d3cdf4a3b073cb",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈpæsənd͡ʒə/",
+        "definitions": [
+          "One who rides or travels in a vehicle, but who does not operate it and is not a member of the crew.",
+          "A young hunting bird that can fly and is taken while it is still in its first year.",
+          "A passer-by; a wayfarer.",
+          "To ride as a passenger in a vehicle."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/passenger-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "One who <a rel=\"mw:WikiLink\" href=\"/wiki/rides\" title=\"rides\">rides</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/travels\" title=\"travels\">travels</a> in a <a rel=\"mw:WikiLink\" href=\"/wiki/vehicle\" title=\"vehicle\">vehicle</a>, but who does not operate it and is not a member of the <a rel=\"mw:WikiLink\" href=\"/wiki/crew\" title=\"crew\">crew</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> Somebody in a <a rel=\"mw:WikiLink\" href=\"/wiki/team\" title=\"team\">team</a> who does not do their <a rel=\"mw:WikiLink\" href=\"/wiki/fair\" title=\"fair\">fair</a> <a rel=\"mw:WikiLink\" href=\"/wiki/share\" title=\"share\">share</a> of the <a rel=\"mw:WikiLink\" href=\"/wiki/work\" title=\"work\">work</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt11\" typeof=\"mw:Transclusion\"></span> A young <a rel=\"mw:WikiLink\" href=\"/wiki/hunting\" title=\"hunting\">hunting</a> <a rel=\"mw:WikiLink\" href=\"/wiki/bird\" title=\"bird\">bird</a> that can fly and is taken while it is still in its first year.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/migratory_bird\" title=\"migratory bird\">migratory bird</a>, a <a rel=\"mw:WikiLink\" href=\"/wiki/bird_of_passage\" title=\"bird of passage\">bird of passage</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "get used to",
+      "level": "B1",
+      "type": "phrasal verb",
+      "meaning": "become accustomed to something",
+      "meaning_fr": "s'habituer à",
+      "example": "I am getting used to the cold weather.",
+      "anki_answer": "s'habituer",
+      "tags": [
+        "change"
+      ],
+      "key": "40337d364e367cc09745f0663f82dad015e195ff",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/become\" title=\"become\">become</a> <a rel=\"mw:WikiLink\" href=\"/wiki/accustomed\" title=\"accustomed\">accustomed</a> to something; to <a rel=\"mw:WikiLink\" href=\"/wiki/acclimate\" title=\"acclimate\">acclimate</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/adjust\" title=\"adjust\">adjust</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt7\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/make\" title=\"make\">make</a> <a rel=\"mw:WikiLink\" href=\"/wiki/accustomed\" title=\"accustomed\">accustomed</a>, to <a rel=\"mw:WikiLink\" href=\"/wiki/accustom\" title=\"accustom\">accustom</a>, to <a rel=\"mw:WikiLink\" href=\"/wiki/habituate\" title=\"habituate\">habituate</a> .",
+          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> <span class=\"use-with-mention\" about=\"#mwt11\" typeof=\"mw:Transclusion\">Used other than figuratively or idiomatically<span typeof=\"mw:Entity\">:</span> <i>see</i> <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/get#English\" title=\"get\">get</a></span>,<span typeof=\"mw:Entity\">‎</span> <span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/used#English\" title=\"used\">used</a></span>.</span>"
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "coronation",
+      "aliases": [
+        "coronation",
+        "coronations"
+      ],
+      "level": "B1",
+      "meaning": "the ceremony of crowning a ruler",
+      "meaning_fr": "couronnement",
+      "period": "Middle Ages",
+      "theme": "Politics",
+      "example": "The coronation took place in the cathedral.",
+      "tags": [
+        "politics"
+      ],
+      "key": "e1d213ecb43ecd4f13828c452e10d6677945d614",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-23",
+    "level": "B2",
+    "word": {
+      "text": "maintain",
+      "level": "B2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/meɪnˈteɪn/",
+      "meaning": "keep something in good condition",
+      "meaning_fr": "entretenir, maintenir",
+      "example": "They maintain the old bridge.",
+      "anki_answer": "entretenir",
+      "tags": [
+        "work"
+      ],
+      "key": "0bebacf71f31eece1843faf68096298b142ca717",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/meɪnˈteɪn/",
+        "definitions": [
+          "To support (someone), to back up or assist (someone) in an action.",
+          "To keep up; to preserve; to uphold (a state, condition etc.).",
+          "To declare or affirm (a clause) to be true; to assert."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/maintain-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/keep_up\" title=\"keep up\">keep up</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/preserve\" title=\"preserve\">preserve</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/uphold\" title=\"uphold\">uphold</a> (a state, condition etc.). <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt13\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "<span class=\"usage-label-sense\" about=\"#mwt26\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/declare\" title=\"declare\">declare</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/affirm\" title=\"affirm\">affirm</a> (a clause) to be true; to <a rel=\"mw:WikiLink\" href=\"/wiki/assert\" title=\"assert\">assert</a>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt27\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "<span class=\"usage-label-sense\" about=\"#mwt33\" typeof=\"mw:Transclusion\"></span> To keep in good <a rel=\"mw:WikiLink\" href=\"/wiki/condition\" title=\"condition\">condition</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/working_order\" title=\"working order\">working order</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt35\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/support\" title=\"support\">support</a> (someone), to back up or assist (someone) in an action. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt36\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "throw in the towel",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "stop trying or give up",
+      "meaning_fr": "jeter l'éponge",
+      "example": "After three hours, we threw in the towel.",
+      "anki_answer": "jeter éponge",
+      "tags": [
+        "giving up"
+      ],
+      "key": "214fad96715625a27855a5c80ebc3c16e8a6d631",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/quit\" title=\"quit\">quit</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/give_up\" title=\"give up\">give up</a>."
+        ]
+      },
+      "audio": {
+        "title": "Throw in the towel",
+        "url": "http://www.bbc.co.uk/programmes/p06s9p6w",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p06s9mpz.mp3"
+      }
+    },
+    "history": {
+      "text": "monarchy",
+      "aliases": [
+        "monarchy",
+        "monarchies"
+      ],
+      "level": "B2",
+      "meaning": "a system ruled by a king or queen",
+      "meaning_fr": "monarchie",
+      "period": "Early modern",
+      "theme": "Politics",
+      "example": "The monarchy lost power in 1789.",
+      "tags": [
+        "politics"
+      ],
+      "key": "4c893cdb8140287415db99e854db85ab7233f9e0",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-23",
+    "level": "C1",
+    "word": {
+      "text": "inevitable",
+      "level": "C1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ɪnˈevɪtəbl/",
+      "meaning": "certain to happen",
+      "meaning_fr": "inévitable",
+      "example": "Some mistakes are inevitable.",
+      "anki_answer": "inévitable",
+      "tags": [
+        "certainty"
+      ],
+      "key": "20d43eff7db9a5430c4248683909836068a55ff2",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ɪnˈɛvɪtəbəl/",
+        "definitions": [
+          "Something that is predictable, necessary, or cannot be avoided.",
+          "Impossible to avoid or prevent.",
+          "Predictable, or always happening."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/inevitable-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt17\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/impossible#English\" title=\"impossible\">Impossible</a></span> to <a rel=\"mw:WikiLink\" href=\"/wiki/avoid\" title=\"avoid\">avoid</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/prevent\" title=\"prevent\">prevent</a>.",
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt21\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/predictable#English\" title=\"predictable\">Predictable</a></span> or <a rel=\"mw:WikiLink\" href=\"/wiki/always\" title=\"always\">always</a> <a rel=\"mw:WikiLink\" href=\"/wiki/happening\" title=\"happening\">happening</a>.",
+          "Something that is <a rel=\"mw:WikiLink\" href=\"/wiki/predictable\" title=\"predictable\">predictable</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/necessary\" title=\"necessary\">necessary</a>, or cannot be avoided.",
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt163\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/inevitable#English\" class=\"mw-selflink-fragment\">inevitable</a></span>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "on the cusp of",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "at the start of an important change",
+      "meaning_fr": "être au seuil de",
+      "example": "The company is on the cusp of a breakthrough.",
+      "anki_answer": "seuil, changement",
+      "tags": [
+        "change"
+      ],
+      "key": "bf9406d5b7745e1fc6db74332b1ece8e00398a0d",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "secularization",
+      "aliases": [
+        "secularization",
+        "secularisation"
+      ],
+      "level": "C1",
+      "meaning": "the process of reducing religious influence in public life",
+      "meaning_fr": "laïcisation",
+      "period": "19th century",
+      "theme": "Religion",
+      "example": "Secularization changed schools.",
+      "tags": [
+        "religion"
+      ],
+      "key": "123bdc7735ba60f1840d9d2fa3055a7c314183dc",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-23",
+    "level": "C2",
+    "word": {
+      "text": "hegemony",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/hɪˈɡeməni/",
+      "meaning": "leadership or dominance by one group",
+      "meaning_fr": "hégémonie",
+      "example": "The empire maintained its hegemony for centuries.",
+      "anki_answer": "hégémonie",
+      "tags": [
+        "politics"
+      ],
+      "key": "93a72bb0bf177d75e2f7875f462c587bb8430baa",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/hɪˈdʒɛm.ə.ni/",
+        "definitions": [
+          "Domination, influence, or authority over another, especially by one political group over a society or by one nation over others.",
+          "Dominance of one social group over another, such that the ruling group or hegemon acquires some degree of consent from the subordinate, as opposed to dominance purely by force."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/hegemony-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> Domination, influence, or authority over another, especially by one political group over a society or by one nation over others.",
+          "Dominance of one social group over another, such that the ruling group or <a rel=\"mw:WikiLink\" href=\"/wiki/hegemon\" title=\"hegemon\">hegemon</a> acquires some degree of consent from the subordinate, as opposed to dominance purely by force."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "put paid to",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "end or destroy something",
+      "meaning_fr": "mettre fin à",
+      "example": "The rain put paid to our plans.",
+      "anki_answer": "mettre fin",
+      "tags": [
+        "ending"
+      ],
+      "key": "8da56322f570a94e5ad4b9c2767dccb9adb612b0",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To mark a bill or a debt record as \"paid\".",
+          "<span class=\"usage-label-sense\" about=\"#mwt6\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/put_an_end_to\" title=\"put an end to\">put an end to</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt7\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "<span class=\"usage-label-sense\" about=\"#mwt13\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/terminate\" title=\"terminate\">terminate</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/cancel\" title=\"cancel\">cancel</a> (plans or expectations); to <a rel=\"mw:WikiLink\" href=\"/wiki/preclude\" title=\"preclude\">preclude</a> (possibilities); to <a rel=\"mw:WikiLink\" href=\"/wiki/stop\" title=\"stop\">stop</a> (something) <a rel=\"mw:WikiLink\" href=\"/wiki/once_and_for_all\" title=\"once and for all\">once and for all</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "anachronism",
+      "aliases": [
+        "anachronism",
+        "anachronisms"
+      ],
+      "level": "C2",
+      "meaning": "something belonging to a time other than its context",
+      "meaning_fr": "anachronisme",
+      "period": "General",
+      "theme": "Culture",
+      "example": "The film contained an obvious anachronism.",
+      "tags": [
+        "culture"
+      ],
+      "key": "a025d1c1e569850f6b05f74643ef9965b481f170",
+      "kind": "history"
+    }
+  }
+}

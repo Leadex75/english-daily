@@ -1,0 +1,349 @@
+{
+  "A1": {
+    "date": "2026-12-23",
+    "level": "A1",
+    "word": {
+      "text": "manzana",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/manˈθana/",
+      "meaning": "una fruta redonda de piel roja o verde",
+      "meaning_fr": "pomme",
+      "example": "Comió una manzana después de comer.",
+      "anki_answer": "manzana",
+      "tags": [
+        "comida"
+      ],
+      "key": "1566fba37f30117fee3733f92daffe358f62a59c",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "¿cómo estás?",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "una forma amable de preguntar por alguien",
+      "meaning_fr": "comment ça va",
+      "example": "Hola, ¿cómo estás hoy?",
+      "anki_answer": "¿cómo estás?",
+      "tags": [
+        "saludos"
+      ],
+      "key": "b09abeaafd95bdb5f90b403e88f0f1af90d650b0",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "agua",
+      "aliases": [
+        "agua",
+        "aguas"
+      ],
+      "level": "A1",
+      "meaning": "un líquido claro que se bebe",
+      "meaning_fr": "eau",
+      "period": "General",
+      "theme": "Sociedad",
+      "example": "El agua del pozo era limpia.",
+      "tags": [
+        "diario"
+      ],
+      "key": "eb9b1d8c2f75fae3c9fde09652f3d770b9215397",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-23",
+    "level": "A2",
+    "word": {
+      "text": "cocina",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/koˈθina/",
+      "meaning": "la habitación donde se prepara la comida",
+      "meaning_fr": "cuisine",
+      "example": "Está cocinando en la cocina.",
+      "anki_answer": "cocina",
+      "tags": [
+        "hogar"
+      ],
+      "key": "cbbb821401de65df0d0298080c51cff928fd8a6d",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "volver a",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "hacer de nuevo algo",
+      "meaning_fr": "recommencer",
+      "example": "Vuelve a leer la frase.",
+      "anki_answer": "volver a",
+      "tags": [
+        "repetición"
+      ],
+      "key": "c405d94e78f41b01d36ccc00ce39b8eaf7703ee2",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "capitán",
+      "aliases": [
+        "capitán",
+        "capitanes"
+      ],
+      "level": "A2",
+      "meaning": "un oficial que dirige a un grupo",
+      "meaning_fr": "capitaine",
+      "period": "Edad Moderna",
+      "theme": "Guerra",
+      "example": "El capitán dirigía el barco.",
+      "tags": [
+        "guerra"
+      ],
+      "key": "f1072e7c4ece116649cd206c8cf8cbc90498cf4b",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-23",
+    "level": "B1",
+    "word": {
+      "text": "vecino",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/beˈθino/",
+      "meaning": "una persona que vive cerca",
+      "meaning_fr": "voisin",
+      "example": "Mi vecino tiene un jardín pequeño.",
+      "anki_answer": "vecino",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "74165018824fa684a17e7a297f1adf331318ca81",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "quedar atrás",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "retrasarse respecto a otros",
+      "meaning_fr": "rester en arrière",
+      "example": "La región quedó atrás.",
+      "anki_answer": "quedar atrás",
+      "tags": [
+        "competencia"
+      ],
+      "key": "f212dfdad5ac5e1c1519fdcb99d946d5bbc814af",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "conquista",
+      "aliases": [
+        "conquista",
+        "conquistas"
+      ],
+      "level": "B1",
+      "meaning": "el acto de tomar un territorio por la fuerza",
+      "meaning_fr": "conquête",
+      "period": "Antigüedad",
+      "theme": "Guerra",
+      "example": "La conquista cambió la región.",
+      "tags": [
+        "guerra"
+      ],
+      "key": "950c0cc5d1df2fef68e78e266b0243c978702057",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-23",
+    "level": "B2",
+    "word": {
+      "text": "fábrica",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈfaβɾika/",
+      "meaning": "un edificio donde se fabrican productos",
+      "meaning_fr": "usine",
+      "example": "La fábrica empleaba a cientos de personas.",
+      "anki_answer": "fábrica",
+      "tags": [
+        "trabajo"
+      ],
+      "key": "3f5f6dc2292a8f5d84b05fd4b7d7fd423f910961",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "alterar el equilibrio",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "romper un equilibrio",
+      "meaning_fr": "rompre l'équilibre",
+      "example": "La subida alteró el equilibrio comercial.",
+      "anki_answer": "alterar el equilibrio",
+      "tags": [
+        "cambio"
+      ],
+      "key": "7d3f49551c8937e72cca2b7e346a4a010a38c356",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "monarquía",
+      "aliases": [
+        "monarquía",
+        "monarquías"
+      ],
+      "level": "B2",
+      "meaning": "un sistema gobernado por un rey o una reina",
+      "meaning_fr": "monarchie",
+      "period": "Edad Moderna",
+      "theme": "Política",
+      "example": "La monarquía perdió poder en 1789.",
+      "tags": [
+        "política"
+      ],
+      "key": "617125bdc3ccfa0bbad28e1ba51a0b581a40e8a2",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-23",
+    "level": "C1",
+    "word": {
+      "text": "igualitario",
+      "level": "C1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/iɣwaliˈtaɾjo/",
+      "meaning": "que defiende la igualdad de derechos",
+      "meaning_fr": "égalitaire",
+      "example": "El movimiento igualitario creció tras 1830.",
+      "anki_answer": "igualitario",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "6e8ed0c613cbec10a2d7e0586d2b91dbafda626d",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "someter a revisión",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "presentar algo para ser revisado",
+      "meaning_fr": "soumettre à révision",
+      "example": "Someteremos el texto a revisión.",
+      "anki_answer": "someter a revisión",
+      "tags": [
+        "revisión"
+      ],
+      "key": "3820820956ae6326d8a139d79cef42175a71fbc2",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "neutralidad",
+      "aliases": [
+        "neutralidad"
+      ],
+      "level": "C1",
+      "meaning": "la postura de no participar en un conflicto",
+      "meaning_fr": "neutralité",
+      "period": "Primera Guerra Mundial",
+      "theme": "Política",
+      "example": "El país declaró su neutralidad.",
+      "tags": [
+        "política"
+      ],
+      "key": "b911cf63aae2f13567e347527f1a39e963261bd0",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-23",
+    "level": "C2",
+    "word": {
+      "text": "confederación",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/konfeðeɾaˈθjon/",
+      "meaning": "una unión flexible de Estados o grupos",
+      "meaning_fr": "confédération",
+      "example": "La confederación se disolvió tras la guerra.",
+      "anki_answer": "confederación",
+      "tags": [
+        "política"
+      ],
+      "key": "fbe49ce2fdf9307f135447c9d5dfe778ae5c3e66",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "interrogar la fuente",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "examinar críticamente un documento",
+      "meaning_fr": "interroger la source",
+      "example": "Interrogaron la fuente antes de citarla.",
+      "anki_answer": "interrogar la fuente",
+      "tags": [
+        "historia"
+      ],
+      "key": "0753cafacb998e154ab358cfcacc06cb2fc468de",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "anacronismo",
+      "aliases": [
+        "anacronismo",
+        "anacronismos"
+      ],
+      "level": "C2",
+      "meaning": "algo que pertenece a una época distinta de su contexto",
+      "meaning_fr": "anachronisme",
+      "period": "General",
+      "theme": "Cultura",
+      "example": "El cuadro contenía un anacronismo.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "c58f1cc8f22da7103b74786fd8e7808868270f14",
+      "kind": "history"
+    }
+  }
+}
