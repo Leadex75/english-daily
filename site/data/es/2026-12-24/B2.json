@@ -1,0 +1,727 @@
+{
+  "date": "2026-12-24",
+  "lang": "es",
+  "level": "B2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 1859564340,
+        "title": "Escucha BBC Mundo | La familia que invitó a un extraño a su casa para Navidad y lo acogió por 45 años",
+        "source": "BBC Mundo (texto)",
+        "source_id": "es_bbc_mundo_text",
+        "category": "news",
+        "url": "https://www.bbc.com/mundo/watch/cwzdd1dzdlzjo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-24T09:13:33",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "C1",
+        "word_count": 229,
+        "duration_sec": null,
+        "body_text": "Escucha BBC Mundo | La familia que invitó a un extraño a su casa para Navidad y lo acogió por 45 años Este es el primer episodio de Escucha BBC Mundo, nuestro nuevo video podcast, en el que periodistas de la redacción dan voz a algunas de las historias más sorprendentes, inspiradoras y únicas publicadas por la BBC.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "2550b9952f1fee04a09639253747c48a32570965",
+        "summary": "¿Te imaginas invitar a un desconocido a pasar la Navidad en tu casa y que nunca más se vaya? Eso le pasó a una joven pareja británica. No te pierdas el primer episodio de nuestro video podcast Escucha BBC Mundo.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: C1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Escucha BBC Mundo | La familia que invitó a un extraño a su casa para Navidad y lo acogió por 45 años — BBC Mundo (texto)",
+        "duration_formatted": "",
+        "source_url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+        "reading_time_min": 2
+      },
+      "audio": {
+        "id": 1859564355,
+        "title": "24 Horas - Informativo - 23/12/26",
+        "source": "RNE 24 horas",
+        "source_id": "es_rne_24_horas",
+        "category": "news",
+        "url": "https://www.rtve.es/play/audios/24-horas/informativo-23-12-26/17372976/",
+        "published_at": "2026-12-23T19:00:00",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 1,
+        "duration_sec": 1800,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_S24HOR/mp3/0/2/1798054995220.mp3?idasset=17372976&download-token=1798114856_0xfd43b45260a67dcaa1a1363ce2fbaf857ea5519c",
+        "description": "null",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "939da36012e7c43c88743ae5e5516a4d7432fcaa",
+        "summary": "null",
+        "origin": "fresh",
+        "badges": [
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "24 Horas - Informativo - 23/12/26 — RNE 24 horas",
+        "duration_formatted": "30:00",
+        "source_url": "https://www.rtve.es/api/programas/1871/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": null,
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-24",
+    "level": "B2",
+    "word": {
+      "text": "colonia",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/koˈlonja/",
+      "meaning": "un territorio controlado por otro país",
+      "meaning_fr": "colonie",
+      "example": "La colonia exportaba azúcar.",
+      "anki_answer": "colonia",
+      "tags": [
+        "historia"
+      ],
+      "key": "3e2319086b62d338687bd3bd714ccb188d67344e",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "abrir un debate",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "iniciar una discusión pública",
+      "meaning_fr": "ouvrir un débat",
+      "example": "El libro abrió un debate.",
+      "anki_answer": "abrir un debate",
+      "tags": [
+        "debate"
+      ],
+      "key": "c46f0d4fb5025fd0f944d15ebd1c4d05f176001a",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "insurrección",
+      "aliases": [
+        "insurrección",
+        "insurrecciones"
+      ],
+      "level": "B2",
+      "meaning": "un levantamiento contra la autoridad",
+      "meaning_fr": "insurrection",
+      "period": "General",
+      "theme": "Revolución",
+      "example": "La insurrección estalló en la capital.",
+      "tags": [
+        "revolución"
+      ],
+      "key": "eff3720a50d9acea7ce949ebc6f35ce11aa315fb",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "fba366bdadedf332ab1bfe492671374c4fa49fcd",
+      "kind": "word",
+      "level": "A1",
+      "text": "negro",
+      "meaning": "del color más oscuro",
+      "meaning_fr": "noir",
+      "example": "Tiene un gato negro.",
+      "phonetic": "/ˈneɣɾo/",
+      "anki_answer": "negro",
+      "tags": [
+        "colores"
+      ]
+    },
+    {
+      "key": "3ae271b92cafb2d445d31d42f28d8c799bab94a9",
+      "kind": "expression",
+      "level": "A1",
+      "text": "por la mañana",
+      "meaning": "en las primeras horas del día",
+      "meaning_fr": "le matin",
+      "example": "Estudio por la mañana.",
+      "phonetic": "",
+      "anki_answer": "por la mañana",
+      "tags": [
+        "tiempo"
+      ]
+    },
+    {
+      "key": "d2a857a4f311b646b6b1cb8b85f4c7fefc8db2e7",
+      "kind": "history",
+      "level": "A1",
+      "text": "pan",
+      "meaning": "un alimento hecho con harina",
+      "meaning_fr": "pain",
+      "example": "El pan escaseó durante el sitio.",
+      "phonetic": "",
+      "anki_answer": "pain",
+      "tags": [
+        "comida"
+      ]
+    },
+    {
+      "key": "34e4b10355d006623b2fa367e92a18b654dbc57d",
+      "kind": "word",
+      "level": "A2",
+      "text": "decidir",
+      "meaning": "elegir después de pensar",
+      "meaning_fr": "décider",
+      "example": "Debes decidir hoy.",
+      "phonetic": "/deθiˈdiɾ/",
+      "anki_answer": "decidir",
+      "tags": [
+        "decisiones"
+      ]
+    },
+    {
+      "key": "8579b49f6a2b83086690754cb470ffa640011b03",
+      "kind": "expression",
+      "level": "A2",
+      "text": "ser bueno en",
+      "meaning": "hacer algo bien",
+      "meaning_fr": "être doué pour",
+      "example": "Es buena en matemáticas.",
+      "phonetic": "",
+      "anki_answer": "ser bueno en",
+      "tags": [
+        "habilidades"
+      ]
+    },
+    {
+      "key": "1d141e83710895b20a0f34115fff803d6de62fda",
+      "kind": "history",
+      "level": "A2",
+      "text": "campesino",
+      "meaning": "una persona que trabaja la tierra",
+      "meaning_fr": "paysan",
+      "example": "El campesino pagaba impuestos por la cosecha.",
+      "phonetic": "",
+      "anki_answer": "paysan",
+      "tags": [
+        "trabajo"
+      ]
+    },
+    {
+      "key": "deb5567aa8ee8421417f9612f75118fcec434555",
+      "kind": "word",
+      "level": "B1",
+      "text": "parlamento",
+      "meaning": "un grupo que hace las leyes de un país",
+      "meaning_fr": "parlement",
+      "example": "El parlamento debatió el nuevo impuesto.",
+      "phonetic": "/paɾlaˈmento/",
+      "anki_answer": "parlamento",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "ea86fd6ad303fef94325c8f096c4926d112ea094",
+      "kind": "expression",
+      "level": "B1",
+      "text": "hacer frente a",
+      "meaning": "afrontar una dificultad",
+      "meaning_fr": "faire face à",
+      "example": "Hicieron frente a la sequía.",
+      "phonetic": "",
+      "anki_answer": "hacer frente a",
+      "tags": [
+        "problemas"
+      ]
+    },
+    {
+      "key": "297fda6b4b680c74be63fcbbf4855685aa4e590f",
+      "kind": "history",
+      "level": "B1",
+      "text": "medieval",
+      "meaning": "relativo a la Edad Media",
+      "meaning_fr": "médiéval",
+      "example": "El museo guarda armaduras medievales.",
+      "phonetic": "",
+      "anki_answer": "médiéval",
+      "tags": [
+        "tiempo"
+      ]
+    },
+    {
+      "key": "3e2319086b62d338687bd3bd714ccb188d67344e",
+      "kind": "word",
+      "level": "B2",
+      "text": "colonia",
+      "meaning": "un territorio controlado por otro país",
+      "meaning_fr": "colonie",
+      "example": "La colonia exportaba azúcar.",
+      "phonetic": "/koˈlonja/",
+      "anki_answer": "colonia",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "c46f0d4fb5025fd0f944d15ebd1c4d05f176001a",
+      "kind": "expression",
+      "level": "B2",
+      "text": "abrir un debate",
+      "meaning": "iniciar una discusión pública",
+      "meaning_fr": "ouvrir un débat",
+      "example": "El libro abrió un debate.",
+      "phonetic": "",
+      "anki_answer": "abrir un debate",
+      "tags": [
+        "debate"
+      ]
+    },
+    {
+      "key": "eff3720a50d9acea7ce949ebc6f35ce11aa315fb",
+      "kind": "history",
+      "level": "B2",
+      "text": "insurrección",
+      "meaning": "un levantamiento contra la autoridad",
+      "meaning_fr": "insurrection",
+      "example": "La insurrección estalló en la capital.",
+      "phonetic": "",
+      "anki_answer": "insurrection",
+      "tags": [
+        "revolución"
+      ]
+    },
+    {
+      "key": "5ae033d53f85aa6d26ecc728858b4c5b513ff7a7",
+      "kind": "word",
+      "level": "C1",
+      "text": "mercantilismo",
+      "meaning": "una teoría económica basada en el comercio y la riqueza",
+      "meaning_fr": "mercantilisme",
+      "example": "El mercantilismo orientó la política colonial.",
+      "phonetic": "/meɾkantiˈlismo/",
+      "anki_answer": "mercantilismo",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "0de124a4ce34371301ee16cb15dda35bb2b98372",
+      "kind": "expression",
+      "level": "C1",
+      "text": "matizar una afirmación",
+      "meaning": "suavizar o precisar lo dicho",
+      "meaning_fr": "nuancer une affirmation",
+      "example": "Matizó su afirmación posteriormente.",
+      "phonetic": "",
+      "anki_answer": "matizar una afirmación",
+      "tags": [
+        "precisión"
+      ]
+    },
+    {
+      "key": "a7575613f0cf1336c11714439b228c4a9945837e",
+      "kind": "history",
+      "level": "C1",
+      "text": "mandato",
+      "meaning": "la autoridad para administrar un territorio concedida por un organismo internacional",
+      "meaning_fr": "mandat",
+      "example": "El mandato duró hasta 1946.",
+      "phonetic": "",
+      "anki_answer": "mandat",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "ba6275ea6d926358822050ea139ef4b860872029",
+      "kind": "word",
+      "level": "C2",
+      "text": "cartografía",
+      "meaning": "el arte y la ciencia de hacer mapas",
+      "meaning_fr": "cartographie",
+      "example": "La cartografía portuguesa mejoró rápidamente.",
+      "phonetic": "/kaɾtoɣɾaˈfia/",
+      "anki_answer": "cartografía",
+      "tags": [
+        "ciencia"
+      ]
+    },
+    {
+      "key": "385f2001dd9a752772dd0477a1323dcdfbad8bc8",
+      "kind": "expression",
+      "level": "C2",
+      "text": "desvelar una continuidad",
+      "meaning": "revelar una continuidad oculta",
+      "meaning_fr": "révéler une continuité",
+      "example": "Desvelaron una continuidad institucional.",
+      "phonetic": "",
+      "anki_answer": "desvelar una continuidad",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "f9256af6f4c21beeba211e78a73c386f37353dff",
+      "kind": "history",
+      "level": "C2",
+      "text": "confederación",
+      "meaning": "una unión flexible de Estados o grupos",
+      "meaning_fr": "confédération",
+      "example": "La confederación se deshizo tras la guerra.",
+      "phonetic": "",
+      "anki_answer": "confédération",
+      "tags": [
+        "política"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “negro”?",
+      "options": [
+        "cartographie",
+        "colonie",
+        "décider",
+        "mercantilisme"
+      ],
+      "answer": "noir",
+      "item_key": "fba366bdadedf332ab1bfe492671374c4fa49fcd"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: por la ____",
+      "options": [
+        "abrir",
+        "afirmación",
+        "bueno",
+        "continuidad"
+      ],
+      "answer": "mañana",
+      "item_key": "3ae271b92cafb2d445d31d42f28d8c799bab94a9"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “pan”?",
+      "options": [
+        "Edad Media",
+        "Entreguerras",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "d2a857a4f311b646b6b1cb8b85f4c7fefc8db2e7"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “decidir”?",
+      "options": [
+        "cartographie",
+        "colonie",
+        "décider",
+        "mercantilisme"
+      ],
+      "answer": "décider",
+      "item_key": "34e4b10355d006623b2fa367e92a18b654dbc57d"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: ser ____ en",
+      "options": [
+        "abrir",
+        "afirmación",
+        "bueno",
+        "continuidad"
+      ],
+      "answer": "bueno",
+      "item_key": "8579b49f6a2b83086690754cb470ffa640011b03"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “campesino”?",
+      "options": [
+        "Edad Media",
+        "Entreguerras",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Edad Media",
+      "item_key": "1d141e83710895b20a0f34115fff803d6de62fda"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “parlamento”?",
+      "options": [
+        "cartographie",
+        "colonie",
+        "décider",
+        "mercantilisme"
+      ],
+      "answer": "parlement",
+      "item_key": "deb5567aa8ee8421417f9612f75118fcec434555"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: hacer ____ a",
+      "options": [
+        "abrir",
+        "afirmación",
+        "bueno",
+        "continuidad"
+      ],
+      "answer": "frente",
+      "item_key": "ea86fd6ad303fef94325c8f096c4926d112ea094"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “medieval”?",
+      "options": [
+        "Edad Media",
+        "Entreguerras",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Edad Media",
+      "item_key": "297fda6b4b680c74be63fcbbf4855685aa4e590f"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “colonia”?",
+      "options": [
+        "cartographie",
+        "colonie",
+        "décider",
+        "mercantilisme"
+      ],
+      "answer": "colonie",
+      "item_key": "3e2319086b62d338687bd3bd714ccb188d67344e"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: abrir un ____",
+      "options": [
+        "abrir",
+        "afirmación",
+        "bueno",
+        "continuidad"
+      ],
+      "answer": "debate",
+      "item_key": "c46f0d4fb5025fd0f944d15ebd1c4d05f176001a"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “insurrección”?",
+      "options": [
+        "Edad Media",
+        "Entreguerras",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "eff3720a50d9acea7ce949ebc6f35ce11aa315fb"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “mercantilismo”?",
+      "options": [
+        "cartographie",
+        "colonie",
+        "décider",
+        "mercantilisme"
+      ],
+      "answer": "mercantilisme",
+      "item_key": "5ae033d53f85aa6d26ecc728858b4c5b513ff7a7"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: matizar una ____",
+      "options": [
+        "abrir",
+        "afirmación",
+        "bueno",
+        "continuidad"
+      ],
+      "answer": "afirmación",
+      "item_key": "0de124a4ce34371301ee16cb15dda35bb2b98372"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “mandato”?",
+      "options": [
+        "Edad Media",
+        "Entreguerras",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Entreguerras",
+      "item_key": "a7575613f0cf1336c11714439b228c4a9945837e"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “cartografía”?",
+      "options": [
+        "cartographie",
+        "colonie",
+        "décider",
+        "mercantilisme"
+      ],
+      "answer": "cartographie",
+      "item_key": "ba6275ea6d926358822050ea139ef4b860872029"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: desvelar una ____",
+      "options": [
+        "abrir",
+        "afirmación",
+        "bueno",
+        "continuidad"
+      ],
+      "answer": "continuidad",
+      "item_key": "385f2001dd9a752772dd0477a1323dcdfbad8bc8"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “confederación”?",
+      "options": [
+        "Edad Media",
+        "Entreguerras",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "f9256af6f4c21beeba211e78a73c386f37353dff"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "fresh": 1,
+      "adjacent": 1
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-24.json"
+  }
+}

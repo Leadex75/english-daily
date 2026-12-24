@@ -1,0 +1,476 @@
+{
+  "A1": {
+    "date": "2026-12-24",
+    "level": "A1",
+    "word": {
+      "text": "river",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈrɪvər/",
+      "meaning": "a long natural flow of water",
+      "meaning_fr": "rivière",
+      "example": "The river is very wide here.",
+      "anki_answer": "rivière",
+      "tags": [
+        "nature"
+      ],
+      "key": "13a2df96ad90eaeab49beca35ae2026f317f7091",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈɹɪvə/",
+        "definitions": [
+          "A large and often winding stream which drains a land mass, carrying water down from higher areas to a lower point, oftentimes ending in another body of water, such as an ocean or in an inland sea.",
+          "Any large flow of a liquid in a single body.",
+          "The last card dealt in a hand.",
+          "A visually undesirable effect of white space running down a page, caused by spaces between words on consecutive lines happening to coincide."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/river-1-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A large and often winding <a rel=\"mw:WikiLink\" href=\"/wiki/stream\" title=\"stream\">stream</a> which drains a land mass, carrying water down from higher areas to a lower point, oftentimes ending in another body of water, such as an ocean or in an inland sea.",
+          "Any large flow of a <a rel=\"mw:WikiLink\" href=\"/wiki/liquid\" title=\"liquid\">liquid</a> in a single body.",
+          "<span class=\"usage-label-sense\"></span> The last card <a rel=\"mw:WikiLink\" href=\"/wiki/deal\" title=\"deal\">dealt</a> in a <a rel=\"mw:WikiLink\" href=\"/wiki/hand\" title=\"hand\">hand</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt36\" typeof=\"mw:Transclusion\"></span> A visually undesirable effect of white space running down a page, caused by spaces between words on consecutive lines happening to coincide."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "how are you",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "a friendly way to ask about someone",
+      "meaning_fr": "comment ça va",
+      "example": "Hello, how are you today?",
+      "anki_answer": "comment ça va",
+      "tags": [
+        "greeting"
+      ],
+      "key": "41bbbc6aa4eb1d387ed43b3d4f4e035048c8c21e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> An informal greeting, not requiring a literal response. In form a question, and thus followed by a question mark. Typical responses include:",
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> (Following a noun phrase; stress on <i>are</i>) An expression of derision, that the preceding referent is unworthy of the name. In form of an exclamation, and thus often followed by an exclamation mark."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "temple",
+      "aliases": [
+        "temple",
+        "shrine"
+      ],
+      "level": "A1",
+      "meaning": "a building used for religious worship",
+      "meaning_fr": "temple",
+      "period": "Antiquity",
+      "theme": "Religion",
+      "example": "The temple is very old.",
+      "tags": [
+        "religion"
+      ],
+      "key": "a314f0d5af713e1d8d95aa46ebe80e19bfefdc4a",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-24",
+    "level": "A2",
+    "word": {
+      "text": "decide",
+      "level": "A2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/dɪˈsaɪd/",
+      "meaning": "choose after thinking",
+      "meaning_fr": "décider",
+      "example": "You must decide today.",
+      "anki_answer": "décider",
+      "tags": [
+        "choices"
+      ],
+      "key": "b485ce198f530968a37d680dc3c3ec283873f3f9",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/dɪˈsaɪd/",
+        "definitions": [
+          "To resolve (a contest, problem, dispute, etc.); to choose, determine, or settle",
+          "To make a judgment, especially after deliberation",
+          "To cause someone to come to a decision",
+          "To cut off; to separate"
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/decide-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt16\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/resolve\" title=\"resolve\">resolve</a> (a <a rel=\"mw:WikiLink\" href=\"/wiki/contest\" title=\"contest\">contest</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/problem\" title=\"problem\">problem</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/dispute\" title=\"dispute\">dispute</a>, etc.); to <a rel=\"mw:WikiLink\" href=\"/wiki/choose\" title=\"choose\">choose</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/determine\" title=\"determine\">determine</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/settle\" title=\"settle\">settle</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt23\" typeof=\"mw:Transclusion\"></span> To make a <a rel=\"mw:WikiLink\" href=\"/wiki/judgment\" title=\"judgment\">judgment</a>, especially after <a rel=\"mw:WikiLink\" href=\"/wiki/deliberation\" title=\"deliberation\">deliberation</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt29\" typeof=\"mw:Transclusion\"></span> To cause someone to come to a <a rel=\"mw:WikiLink\" href=\"/wiki/decision\" title=\"decision\">decision</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt32\" typeof=\"mw:Transclusion\"></span> Of a <a rel=\"mw:WikiLink\" href=\"/wiki/Turing_machine#Noun\" title=\"Turing machine\">Turing machine</a>: to return a correct answer (for some yes-or-no problem) on every possible <a rel=\"mw:WikiLink\" href=\"/wiki/input#Noun\" title=\"input\">input</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "wake up",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "stop sleeping",
+      "meaning_fr": "se réveiller",
+      "example": "I wake up early on Monday.",
+      "anki_answer": "se réveiller",
+      "tags": [
+        "daily"
+      ],
+      "key": "969b75687d7249ed5a90f3f31bf1826170ef5885",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> To stop sleeping; to <a rel=\"mw:WikiLink\" href=\"/wiki/awake\" title=\"awake\">awake</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/awaken\" title=\"awaken\">awaken</a> somebody.",
+          "<span class=\"usage-label-sense\" about=\"#mwt17\" typeof=\"mw:Transclusion\"></span> To become more aware of a real-life <a rel=\"mw:WikiLink\" href=\"/wiki/situation\" title=\"situation\">situation</a>; to concentrate on the matter in hand."
+        ]
+      },
+      "audio": {
+        "title": "Wake up and smell the coffee!",
+        "url": "http://www.bbc.co.uk/programmes/p02rry2h",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p02rry2m.mp3"
+      }
+    },
+    "history": {
+      "text": "century",
+      "aliases": [
+        "century",
+        "centuries"
+      ],
+      "level": "A2",
+      "meaning": "a period of one hundred years",
+      "meaning_fr": "siècle",
+      "period": "General",
+      "theme": "Society",
+      "example": "This bridge is from the nineteenth century.",
+      "tags": [
+        "time"
+      ],
+      "key": "6b00fe470acbc616eb65bf1d5ea92ab35ad1c69d",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-24",
+    "level": "B1",
+    "word": {
+      "text": "fuel",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈfjuːəl/",
+      "meaning": "a substance used to produce energy",
+      "meaning_fr": "carburant",
+      "example": "The price of fuel has risen.",
+      "anki_answer": "carburant",
+      "tags": [
+        "energy"
+      ],
+      "key": "003e781e17e4336f16fa0e8262eacda29eff4ece",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈfjuːl/",
+        "definitions": [
+          "Substance consumed to provide energy through combustion, or through chemical or nuclear reaction.",
+          "Substance that provides nourishment for a living organism; food.",
+          "Something that stimulates, encourages or maintains an action.",
+          "To provide with fuel."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/fuel-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/substance\" title=\"substance\">Substance</a> consumed to provide <a rel=\"mw:WikiLink\" href=\"/wiki/energy\" title=\"energy\">energy</a> through <a rel=\"mw:WikiLink\" href=\"/wiki/combustion\" title=\"combustion\">combustion</a>, or through <a rel=\"mw:WikiLink\" href=\"/wiki/chemical\" title=\"chemical\">chemical</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/nuclear_reaction\" title=\"nuclear reaction\">nuclear reaction</a>.",
+          "Substance that provides nourishment for a living organism; <a rel=\"mw:WikiLink\" href=\"/wiki/food\" title=\"food\">food</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt23\" typeof=\"mw:Transclusion\"></span> Something that stimulates, encourages or maintains an action.",
+          "<span class=\"usage-label-sense\" about=\"#mwt178\" typeof=\"mw:Transclusion\"></span> To provide with fuel."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "call it a day",
+      "level": "B1",
+      "type": "idiom",
+      "meaning": "stop working on something",
+      "meaning_fr": "arrêter pour la journée",
+      "example": "We are tired, let us call it a day.",
+      "anki_answer": "arrêter journée",
+      "tags": [
+        "work"
+      ],
+      "key": "f18f597152ed4e21e1a87833e2d63bec58148d05",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/cease\" title=\"cease\">cease</a> an <a rel=\"mw:WikiLink\" href=\"/wiki/activity\" title=\"activity\">activity</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt6\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/retire\" title=\"retire\">retire</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> To end a period of activity, either because it is unsuccessful or because enough has been done."
+        ]
+      },
+      "audio": {
+        "title": "Call it a day",
+        "url": "http://www.bbc.co.uk/programmes/p0dv3d21",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0dv3byj.mp3"
+      }
+    },
+    "history": {
+      "text": "migration",
+      "aliases": [
+        "migration",
+        "migrations"
+      ],
+      "level": "B1",
+      "meaning": "movement of people to another place",
+      "meaning_fr": "migration",
+      "period": "General",
+      "theme": "Society",
+      "example": "Migration changed the cities.",
+      "tags": [
+        "society"
+      ],
+      "key": "805b14216c9e92517697bc8453c108f325ffd5da",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-24",
+    "level": "B2",
+    "word": {
+      "text": "evidence",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈevɪdəns/",
+      "meaning": "facts showing whether something is true",
+      "meaning_fr": "preuve",
+      "example": "There is little evidence for that claim.",
+      "anki_answer": "preuve",
+      "tags": [
+        "reasoning"
+      ],
+      "key": "ec1905290779e0d9a268c468836c53ebf16e8450",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "[ˈɛvəɾəns]",
+        "definitions": [
+          "Facts or observations presented in support of an assertion.",
+          "Anything admitted by a court to prove or disprove alleged matters of fact in a trial.",
+          "One who bears witness.",
+          "A body of objectively verifiable facts that are positively indicative of, and/or exclusively concordant with, that one conclusion over any other."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/evidence-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/fact\" title=\"fact\">Facts</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/observation\" title=\"observation\">observations</a> presented in support of an <a rel=\"mw:WikiLink\" href=\"/wiki/assertion\" title=\"assertion\">assertion</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt25\" typeof=\"mw:Transclusion\"></span> Anything admitted by a <a rel=\"mw:WikiLink\" href=\"/wiki/court\" title=\"court\">court</a> to prove or disprove alleged matters of fact in a <a rel=\"mw:WikiLink\" href=\"/wiki/trial\" title=\"trial\">trial</a>.",
+          "One who bears witness.",
+          "A body of objectively verifiable facts that are positively indicative of, and/or exclusively <a rel=\"mw:WikiLink\" href=\"/wiki/concordant\" title=\"concordant\">concordant</a> with, that one <a rel=\"mw:WikiLink\" href=\"/wiki/conclusion\" title=\"conclusion\">conclusion</a> over any other."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be at a crossroads",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "face an important choice",
+      "meaning_fr": "être à un carrefour",
+      "example": "Her career is at a crossroads.",
+      "anki_answer": "carrefour choix",
+      "tags": [
+        "choices"
+      ],
+      "key": "6a71166afe29e1167de7364eef91c06aeeaf9217",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "industrialization",
+      "aliases": [
+        "industrialization",
+        "industrialisation"
+      ],
+      "level": "B2",
+      "meaning": "the change from farming and crafts to factory production",
+      "meaning_fr": "industrialisation",
+      "period": "19th century",
+      "theme": "Economy",
+      "example": "Industrialization transformed cities.",
+      "tags": [
+        "economy"
+      ],
+      "key": "bfd72b7ff0022b35e0df86d566ed3ceca9d834c1",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-24",
+    "level": "C1",
+    "word": {
+      "text": "perspective",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/pərˈspektɪv/",
+      "meaning": "a particular way of seeing something",
+      "meaning_fr": "perspective",
+      "example": "Travel changes your perspective.",
+      "anki_answer": "perspective",
+      "tags": [
+        "thinking"
+      ],
+      "key": "f48dd117651574ced75304e680038a6e316483bd",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/pɚˈspɛktɪv/",
+        "definitions": [
+          "A view, vista or outlook.",
+          "The appearance of depth in objects, especially as perceived using binocular vision.",
+          "The technique of representing three-dimensional objects on a two-dimensional surface.",
+          "An artwork that represents three-dimensional objects in this way."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/perspective-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/view\" title=\"view\">view</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/vista\" title=\"vista\">vista</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/outlook\" title=\"outlook\">outlook</a>.",
+          "The <a rel=\"mw:WikiLink\" href=\"/wiki/appearance\" title=\"appearance\">appearance</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/depth\" title=\"depth\">depth</a> in <a rel=\"mw:WikiLink\" href=\"/wiki/object\" title=\"object\">objects</a>, especially as <a rel=\"mw:WikiLink\" href=\"/wiki/perceive\" title=\"perceive\">perceived</a> using <a rel=\"mw:WikiLink\" href=\"/wiki/binocular\" title=\"binocular\">binocular</a> vision.",
+          "The <a rel=\"mw:WikiLink\" href=\"/wiki/technique\" title=\"technique\">technique</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/representing\" title=\"representing\">representing</a> <a rel=\"mw:WikiLink\" href=\"/wiki/three-dimensional\" title=\"three-dimensional\">three-dimensional</a> objects on a <a rel=\"mw:WikiLink\" href=\"/wiki/two-dimensional\" title=\"two-dimensional\">two-dimensional</a> <a rel=\"mw:WikiLink\" href=\"/wiki/surface\" title=\"surface\">surface</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt18\" typeof=\"mw:Transclusion\"></span> An <a rel=\"mw:WikiLink\" href=\"/wiki/artwork\" title=\"artwork\">artwork</a> that represents three-dimensional objects in this way."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "on the same wavelength",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "thinking in the same way as someone",
+      "meaning_fr": "sur la même longueur d'onde",
+      "example": "We are on the same wavelength about the plan.",
+      "anki_answer": "même longueur onde",
+      "tags": [
+        "agreement"
+      ],
+      "key": "f609a2e57cbb53655ff832306556090b2c382d87",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "Thinking in the same <a rel=\"mw:WikiLink\" href=\"/wiki/way\" title=\"way\">way</a>; having similar <a rel=\"mw:WikiLink\" href=\"/wiki/thought_process\" title=\"thought process\">thought processes</a> (in general).",
+          "In complete <a rel=\"mw:WikiLink\" href=\"/wiki/agreement\" title=\"agreement\">agreement</a>; having the same <a rel=\"mw:WikiLink\" href=\"/wiki/perspective\" title=\"perspective\">perspective</a> (on a particular issue)."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "mandate",
+      "aliases": [
+        "mandate",
+        "mandates"
+      ],
+      "level": "C1",
+      "meaning": "authority to govern a territory granted by an international body",
+      "meaning_fr": "mandat",
+      "period": "Interwar",
+      "theme": "Politics",
+      "example": "The League of Nations issued a mandate.",
+      "tags": [
+        "politics"
+      ],
+      "key": "573248b29fdd78dbfa084e7885c5c17724671a9f",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-24",
+    "level": "C2",
+    "word": {
+      "text": "dichotomy",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/daɪˈkɑːtəmi/",
+      "meaning": "a division into two opposing parts",
+      "meaning_fr": "dichotomie",
+      "example": "The article sets up a false dichotomy.",
+      "anki_answer": "dichotomie",
+      "tags": [
+        "reasoning"
+      ],
+      "key": "a905d39f82eea18d60a94986c51498cb588201a9",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/daɪˈkɒt.ə.mi/",
+        "definitions": [
+          "A separation or division into two; a distinction that results in such a division.",
+          "Such a division involving apparently incompatible or opposite principles; a duality.",
+          "The division of a class into two disjoint subclasses that are together comprehensive, as the division of man into white and not white.",
+          "The division of a genus into two species; a division into two subordinate parts."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/dichotomy-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A separation or <a rel=\"mw:WikiLink\" href=\"/wiki/division\" title=\"division\">division</a> into two; a <a rel=\"mw:WikiLink\" href=\"/wiki/distinction\" title=\"distinction\">distinction</a> that results in such a division.",
+          "Such a division involving apparently <a rel=\"mw:WikiLink\" href=\"/wiki/incompatible\" title=\"incompatible\">incompatible</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/opposite\" title=\"opposite\">opposite</a> principles; a <a rel=\"mw:WikiLink\" href=\"/wiki/duality\" title=\"duality\">duality</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt24\" typeof=\"mw:Transclusion\"></span> The division of a <a rel=\"mw:WikiLink\" href=\"/wiki/class\" title=\"class\">class</a> into two <a rel=\"mw:WikiLink\" href=\"/wiki/disjoint\" title=\"disjoint\">disjoint</a> <a rel=\"mw:WikiLink\" href=\"/wiki/subclass\" title=\"subclass\">subclasses</a> that are together <a rel=\"mw:WikiLink\" href=\"/wiki/comprehensive\" title=\"comprehensive\">comprehensive</a>, as the division of <i><a rel=\"mw:WikiLink\" href=\"/wiki/human\" title=\"human\">human</a></i> into <i><a rel=\"mw:WikiLink\" href=\"/wiki/female\" title=\"female\">female</a></i> and <i><a rel=\"mw:WikiLink\" href=\"/wiki/male\" title=\"male\">male</a></i>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt26\" typeof=\"mw:Transclusion\"></span> The division of a <a rel=\"mw:WikiLink\" href=\"/wiki/genus\" title=\"genus\">genus</a> into two <a rel=\"mw:WikiLink\" href=\"/wiki/species\" title=\"species\">species</a>; a division into two subordinate parts."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "paint yourself into a corner",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "put yourself in a situation with no easy way out",
+      "meaning_fr": "se mettre dans une impasse",
+      "example": "The minister painted herself into a corner.",
+      "anki_answer": "impasse",
+      "tags": [
+        "difficulty"
+      ],
+      "key": "f7177e0be49110b380f644951d0a01dde5e31850",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "confederation",
+      "aliases": [
+        "confederation",
+        "confederations"
+      ],
+      "level": "C2",
+      "meaning": "a loose union of states or groups",
+      "meaning_fr": "confédération",
+      "period": "19th century",
+      "theme": "Politics",
+      "example": "The confederation dissolved after the war.",
+      "tags": [
+        "politics"
+      ],
+      "key": "0a263c07dcdb722d6dd72b0c6cf40a45fa2edcaa",
+      "kind": "history"
+    }
+  }
+}

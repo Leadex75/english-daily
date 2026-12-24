@@ -1,0 +1,350 @@
+{
+  "A1": {
+    "date": "2026-12-24",
+    "level": "A1",
+    "word": {
+      "text": "negro",
+      "level": "A1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈneɣɾo/",
+      "meaning": "del color más oscuro",
+      "meaning_fr": "noir",
+      "example": "Tiene un gato negro.",
+      "anki_answer": "negro",
+      "tags": [
+        "colores"
+      ],
+      "key": "fba366bdadedf332ab1bfe492671374c4fa49fcd",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "por la mañana",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "en las primeras horas del día",
+      "meaning_fr": "le matin",
+      "example": "Estudio por la mañana.",
+      "anki_answer": "por la mañana",
+      "tags": [
+        "tiempo"
+      ],
+      "key": "3ae271b92cafb2d445d31d42f28d8c799bab94a9",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "pan",
+      "aliases": [
+        "pan",
+        "panes"
+      ],
+      "level": "A1",
+      "meaning": "un alimento hecho con harina",
+      "meaning_fr": "pain",
+      "period": "General",
+      "theme": "Economía",
+      "example": "El pan escaseó durante el sitio.",
+      "tags": [
+        "comida"
+      ],
+      "key": "d2a857a4f311b646b6b1cb8b85f4c7fefc8db2e7",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-24",
+    "level": "A2",
+    "word": {
+      "text": "decidir",
+      "level": "A2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/deθiˈdiɾ/",
+      "meaning": "elegir después de pensar",
+      "meaning_fr": "décider",
+      "example": "Debes decidir hoy.",
+      "anki_answer": "decidir",
+      "tags": [
+        "decisiones"
+      ],
+      "key": "34e4b10355d006623b2fa367e92a18b654dbc57d",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "ser bueno en",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "hacer algo bien",
+      "meaning_fr": "être doué pour",
+      "example": "Es buena en matemáticas.",
+      "anki_answer": "ser bueno en",
+      "tags": [
+        "habilidades"
+      ],
+      "key": "8579b49f6a2b83086690754cb470ffa640011b03",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "campesino",
+      "aliases": [
+        "campesino",
+        "campesinos"
+      ],
+      "level": "A2",
+      "meaning": "una persona que trabaja la tierra",
+      "meaning_fr": "paysan",
+      "period": "Edad Media",
+      "theme": "Economía",
+      "example": "El campesino pagaba impuestos por la cosecha.",
+      "tags": [
+        "trabajo"
+      ],
+      "key": "1d141e83710895b20a0f34115fff803d6de62fda",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-24",
+    "level": "B1",
+    "word": {
+      "text": "parlamento",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/paɾlaˈmento/",
+      "meaning": "un grupo que hace las leyes de un país",
+      "meaning_fr": "parlement",
+      "example": "El parlamento debatió el nuevo impuesto.",
+      "anki_answer": "parlamento",
+      "tags": [
+        "política"
+      ],
+      "key": "deb5567aa8ee8421417f9612f75118fcec434555",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "hacer frente a",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "afrontar una dificultad",
+      "meaning_fr": "faire face à",
+      "example": "Hicieron frente a la sequía.",
+      "anki_answer": "hacer frente a",
+      "tags": [
+        "problemas"
+      ],
+      "key": "ea86fd6ad303fef94325c8f096c4926d112ea094",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "medieval",
+      "aliases": [
+        "medieval",
+        "mediaeval"
+      ],
+      "level": "B1",
+      "meaning": "relativo a la Edad Media",
+      "meaning_fr": "médiéval",
+      "period": "Edad Media",
+      "theme": "Cultura",
+      "example": "El museo guarda armaduras medievales.",
+      "tags": [
+        "tiempo"
+      ],
+      "key": "297fda6b4b680c74be63fcbbf4855685aa4e590f",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-24",
+    "level": "B2",
+    "word": {
+      "text": "colonia",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/koˈlonja/",
+      "meaning": "un territorio controlado por otro país",
+      "meaning_fr": "colonie",
+      "example": "La colonia exportaba azúcar.",
+      "anki_answer": "colonia",
+      "tags": [
+        "historia"
+      ],
+      "key": "3e2319086b62d338687bd3bd714ccb188d67344e",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "abrir un debate",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "iniciar una discusión pública",
+      "meaning_fr": "ouvrir un débat",
+      "example": "El libro abrió un debate.",
+      "anki_answer": "abrir un debate",
+      "tags": [
+        "debate"
+      ],
+      "key": "c46f0d4fb5025fd0f944d15ebd1c4d05f176001a",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "insurrección",
+      "aliases": [
+        "insurrección",
+        "insurrecciones"
+      ],
+      "level": "B2",
+      "meaning": "un levantamiento contra la autoridad",
+      "meaning_fr": "insurrection",
+      "period": "General",
+      "theme": "Revolución",
+      "example": "La insurrección estalló en la capital.",
+      "tags": [
+        "revolución"
+      ],
+      "key": "eff3720a50d9acea7ce949ebc6f35ce11aa315fb",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-24",
+    "level": "C1",
+    "word": {
+      "text": "mercantilismo",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/meɾkantiˈlismo/",
+      "meaning": "una teoría económica basada en el comercio y la riqueza",
+      "meaning_fr": "mercantilisme",
+      "example": "El mercantilismo orientó la política colonial.",
+      "anki_answer": "mercantilismo",
+      "tags": [
+        "economía"
+      ],
+      "key": "5ae033d53f85aa6d26ecc728858b4c5b513ff7a7",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "matizar una afirmación",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "suavizar o precisar lo dicho",
+      "meaning_fr": "nuancer une affirmation",
+      "example": "Matizó su afirmación posteriormente.",
+      "anki_answer": "matizar una afirmación",
+      "tags": [
+        "precisión"
+      ],
+      "key": "0de124a4ce34371301ee16cb15dda35bb2b98372",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "mandato",
+      "aliases": [
+        "mandato",
+        "mandatos"
+      ],
+      "level": "C1",
+      "meaning": "la autoridad para administrar un territorio concedida por un organismo internacional",
+      "meaning_fr": "mandat",
+      "period": "Entreguerras",
+      "theme": "Política",
+      "example": "El mandato duró hasta 1946.",
+      "tags": [
+        "política"
+      ],
+      "key": "a7575613f0cf1336c11714439b228c4a9945837e",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-24",
+    "level": "C2",
+    "word": {
+      "text": "cartografía",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/kaɾtoɣɾaˈfia/",
+      "meaning": "el arte y la ciencia de hacer mapas",
+      "meaning_fr": "cartographie",
+      "example": "La cartografía portuguesa mejoró rápidamente.",
+      "anki_answer": "cartografía",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "ba6275ea6d926358822050ea139ef4b860872029",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "desvelar una continuidad",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "revelar una continuidad oculta",
+      "meaning_fr": "révéler une continuité",
+      "example": "Desvelaron una continuidad institucional.",
+      "anki_answer": "desvelar una continuidad",
+      "tags": [
+        "historia"
+      ],
+      "key": "385f2001dd9a752772dd0477a1323dcdfbad8bc8",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "confederación",
+      "aliases": [
+        "confederación",
+        "confederacion"
+      ],
+      "level": "C2",
+      "meaning": "una unión flexible de Estados o grupos",
+      "meaning_fr": "confédération",
+      "period": "Siglo XIX",
+      "theme": "Política",
+      "example": "La confederación se deshizo tras la guerra.",
+      "tags": [
+        "política"
+      ],
+      "key": "f9256af6f4c21beeba211e78a73c386f37353dff",
+      "kind": "history"
+    }
+  }
+}
