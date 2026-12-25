@@ -1,0 +1,741 @@
+{
+  "date": "2026-12-25",
+  "lang": "en",
+  "level": "C2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 26,
+        "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+        "source": "BBC News - World",
+        "source_id": "bbc_news_world",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-24T20:54:43",
+        "level": "C2",
+        "slot_level": "C2",
+        "source_level": "C2",
+        "word_count": 332,
+        "duration_sec": null,
+        "body_text": "A Christmas Eve spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says. Two astronauts floated outside the ISS for the urgent mission on Thursday but could not disconnect one of four ammonia lines on the failing coolant pump, despite using a variety of tools to dislodge it.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "0a7e08e6973efb00ebfa3be42fc8fa8dd459d380",
+        "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station — BBC News - World",
+        "duration_formatted": "",
+        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "reading_time_min": 2
+      },
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 42,
+        "title": "The 10 best global albums of 2026",
+        "source": "The Guardian - Culture",
+        "source_id": "guardian_culture",
+        "category": "culture",
+        "url": "https://www.theguardian.com/music/2026/dec/23/the-10-best-global-albums-of-2026",
+        "published_at": "2026-12-23T14:00:35",
+        "level": "C2",
+        "slot_level": "C2",
+        "source_level": "C2",
+        "word_count": 838,
+        "duration_sec": null,
+        "body_text": "10. Ali Sethi and Gregory Rogove – Room Jhoom Pakistani American vocalist Ali Sethi embodies an aching sense of yearning in this collaboration with drummer and producer Gregory Rogove.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "b44e3dd4fc5f1e5ea197851e4470220a01338d74",
+        "summary": "Gaia Wilmer reworks Gilberto Gil, Serokolo 7 provides a dancefloor barrage and Brazilian Joyce Moreno makes a late-career gem • More on the best music of 2026 • More on the best culture of 2026 Pakistani American vocalist Ali Sethi embodies an aching sense of yearning in this collaboration with drummer and producer Gregory Rogove . Blending the Hindustani classical vocal method of meend – where singers imperceptibly glide between chromatic notes – with Rogove’s subtle electronic scoring, Room Jhoom moves from the whispered intimacy and undulating synth melody of I Wait to the ambient scoring of Embrace and the layered, soaring harmonics of Flying. Rogove’s productions leave ample space throughout for the warm timbre of Sethi’s voice to tug at the heartstrings.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "The 10 best global albums of 2026 — The Guardian - Culture",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/culture/rss",
+        "reading_time_min": 5
+      },
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-25",
+    "level": "C2",
+    "word": {
+      "text": "capitulate",
+      "level": "C2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/kəˈpɪtʃuleɪt/",
+      "meaning": "stop resisting and surrender",
+      "meaning_fr": "capituler",
+      "example": "The rebels eventually capitulated.",
+      "anki_answer": "capituler",
+      "tags": [
+        "conflict"
+      ],
+      "key": "0ba7249bf7b212e05afa57c50735b98ca1846cfa",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/kəˈpɪ.tjʊ.leɪt/",
+        "definitions": [
+          "To surrender; to end all resistance, to give up; to go along with or comply.",
+          "To draw up in chapters; to enumerate.",
+          "To draw up the articles of treaty with; to treat, bargain, parley."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/capitulate-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt25\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/surrender\" title=\"surrender\">surrender</a> on <a rel=\"mw:WikiLink\" href=\"/wiki/stipulate\" title=\"stipulate\">stipulated</a> terms, end all <a rel=\"mw:WikiLink\" href=\"/wiki/resistance\" title=\"resistance\">resistance</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/give_up\" title=\"give up\">give up</a>, go along with or <a rel=\"mw:WikiLink\" href=\"/wiki/comply\" title=\"comply\">comply</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt26\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "<span class=\"usage-label-sense\" about=\"#mwt34\" typeof=\"mw:Transclusion\"></span> To draw up in <a rel=\"mw:WikiLink\" href=\"/wiki/chapter\" title=\"chapter\">chapters</a>, heads or articles; to <a rel=\"mw:WikiLink\" href=\"/wiki/enumerate\" title=\"enumerate\">enumerate</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/specify\" title=\"specify\">specify</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt37\" typeof=\"mw:Transclusion\"></span> To draw up articles of <a rel=\"mw:WikiLink\" href=\"/wiki/agreement\" title=\"agreement\">agreement</a> with; to propose <span class=\"Latn\" lang=\"en\" about=\"#mwt38\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/term#English:_condition,_legally,_in_general\" title=\"term\">term</a></span>s, <a rel=\"mw:WikiLink\" href=\"/wiki/treat\" title=\"treat\">treat</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/bargain\" title=\"bargain\">bargain</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/parley\" title=\"parley\">parley</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt40\" typeof=\"mw:Transclusion\"></span> To make conditions, <a rel=\"mw:WikiLink\" href=\"/wiki/stipulate\" title=\"stipulate\">stipulate</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/agree\" title=\"agree\">agree</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/formulate\" title=\"formulate\">formulate</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/conclude\" title=\"conclude\">conclude</a> (upon something)."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "plough a lonely furrow",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "work alone without support",
+      "meaning_fr": "travailler seul",
+      "example": "The researcher ploughed a lonely furrow for years.",
+      "anki_answer": "travailler seul",
+      "tags": [
+        "solitude"
+      ],
+      "key": "be583840d6edd68a5088214619d5d386e4bafa06",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt2\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/carry_out\" title=\"carry out\">carry out</a> an <a rel=\"mw:WikiLink\" href=\"/wiki/action\" title=\"action\">action</a> in <a rel=\"mw:WikiLink\" href=\"/wiki/isolation\" title=\"isolation\">isolation</a>, or in an <a rel=\"mw:WikiLink\" href=\"/wiki/original\" title=\"original\">original</a> <a rel=\"mw:WikiLink\" href=\"/wiki/way\" title=\"way\">way</a>, without any <a rel=\"mw:WikiLink\" href=\"/wiki/help\" title=\"help\">help</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/support\" title=\"support\">support</a> from others."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "totalitarianism",
+      "aliases": [
+        "totalitarianism",
+        "totalitarian"
+      ],
+      "level": "C2",
+      "meaning": "a system where the state controls almost all aspects of life",
+      "meaning_fr": "totalitarisme",
+      "period": "World War II",
+      "theme": "Politics",
+      "example": "Totalitarianism emerged in the 1930s.",
+      "tags": [
+        "government"
+      ],
+      "key": "78d59e300f758097279ec9e2052d80d42135e651",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "a4475b615077f5322c1d2a747f872dca5448f984",
+      "kind": "word",
+      "level": "A1",
+      "text": "small",
+      "meaning": "not large in size",
+      "meaning_fr": "petit",
+      "example": "They live in a small flat.",
+      "phonetic": "/smɔːl/",
+      "anki_answer": "petit",
+      "tags": [
+        "size"
+      ]
+    },
+    {
+      "key": "f60a4d563e559a66da71d2b26478e1c9761e1fd2",
+      "kind": "expression",
+      "level": "A1",
+      "text": "play football",
+      "meaning": "take part in a football game",
+      "meaning_fr": "jouer au football",
+      "example": "The boys play football on Saturday.",
+      "phonetic": "",
+      "anki_answer": "jouer football",
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "key": "391dedbf8d30f038add5c617dfc3e764ce00fd02",
+      "kind": "history",
+      "level": "A1",
+      "text": "market",
+      "meaning": "a place where goods are bought and sold",
+      "meaning_fr": "marché",
+      "example": "The market opened at dawn.",
+      "phonetic": "",
+      "anki_answer": "marché",
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "key": "4dc9d3512ebaa08d7e4d16e13611ecb91259b756",
+      "kind": "word",
+      "level": "A2",
+      "text": "weather",
+      "meaning": "the conditions outside such as rain or sun",
+      "meaning_fr": "temps, météo",
+      "example": "The weather is nice today.",
+      "phonetic": "/ˈweðər/",
+      "anki_answer": "météo",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "key": "8a8db391b308a397e4e937a1f8b41acbe181d93c",
+      "kind": "expression",
+      "level": "A2",
+      "text": "take off",
+      "meaning": "remove clothing",
+      "meaning_fr": "enlever",
+      "example": "He took off his hat indoors.",
+      "phonetic": "",
+      "anki_answer": "enlever",
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "key": "7023032008f71f895461956e4150800b0de4ba0d",
+      "kind": "history",
+      "level": "A2",
+      "text": "harbor",
+      "meaning": "a safe place for ships to stop",
+      "meaning_fr": "port",
+      "example": "Ships waited in the harbor.",
+      "phonetic": "",
+      "anki_answer": "port",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "key": "12fea5c0338025c7b364963081cf14f7b90fb015",
+      "kind": "word",
+      "level": "B1",
+      "text": "explain",
+      "meaning": "make something clear to someone",
+      "meaning_fr": "expliquer",
+      "example": "Can you explain this word?",
+      "phonetic": "/ɪkˈspleɪn/",
+      "anki_answer": "expliquer",
+      "tags": [
+        "communication"
+      ]
+    },
+    {
+      "key": "56e5536c3190fd001e316ec62ef606aeb471979a",
+      "kind": "expression",
+      "level": "B1",
+      "text": "be under the weather",
+      "meaning": "feel slightly ill",
+      "meaning_fr": "ne pas être en forme",
+      "example": "I am a bit under the weather today.",
+      "phonetic": "",
+      "anki_answer": "pas en forme",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "key": "154bd5c281c5bbdcccc04fe4ed83708497fc3373",
+      "kind": "history",
+      "level": "B1",
+      "text": "conquest",
+      "meaning": "the act of taking land by force",
+      "meaning_fr": "conquête",
+      "example": "The conquest changed the region.",
+      "phonetic": "",
+      "anki_answer": "conquête",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "3da74e842ad37afdf32b5892dc609275660f2be6",
+      "kind": "word",
+      "level": "B2",
+      "text": "suggest",
+      "meaning": "put forward an idea",
+      "meaning_fr": "suggérer",
+      "example": "I suggest we leave early.",
+      "phonetic": "/səˈdʒest/",
+      "anki_answer": "suggérer",
+      "tags": [
+        "ideas"
+      ]
+    },
+    {
+      "key": "581c31ac92552c6d9a349566c4c44d4f81b3d25e",
+      "kind": "expression",
+      "level": "B2",
+      "text": "get out of hand",
+      "meaning": "become uncontrolled",
+      "meaning_fr": "dégénérer, échapper de contrôle",
+      "example": "The argument got out of hand.",
+      "phonetic": "",
+      "anki_answer": "dégénérer",
+      "tags": [
+        "problems"
+      ]
+    },
+    {
+      "key": "bfd72b7ff0022b35e0df86d566ed3ceca9d834c1",
+      "kind": "history",
+      "level": "B2",
+      "text": "industrialization",
+      "meaning": "the change from farming and crafts to factory production",
+      "meaning_fr": "industrialisation",
+      "example": "Industrialization transformed cities.",
+      "phonetic": "",
+      "anki_answer": "industrialisation",
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "key": "20d43eff7db9a5430c4248683909836068a55ff2",
+      "kind": "word",
+      "level": "C1",
+      "text": "inevitable",
+      "meaning": "certain to happen",
+      "meaning_fr": "inévitable",
+      "example": "Some mistakes are inevitable.",
+      "phonetic": "/ɪnˈevɪtəbl/",
+      "anki_answer": "inévitable",
+      "tags": [
+        "certainty"
+      ]
+    },
+    {
+      "key": "c4273064d140fc10de1aa702eddd60e156410c3c",
+      "kind": "expression",
+      "level": "C1",
+      "text": "call a spade a spade",
+      "meaning": "speak plainly about something unpleasant",
+      "meaning_fr": "appeler un chat un chat",
+      "example": "He calls a spade a spade in meetings.",
+      "phonetic": "",
+      "anki_answer": "appeler chat chat",
+      "tags": [
+        "speech"
+      ]
+    },
+    {
+      "key": "776382ac457c5efec9adb101de0d56ce5a0220aa",
+      "kind": "history",
+      "level": "C1",
+      "text": "trench",
+      "meaning": "a long ditch used as a defensive position",
+      "meaning_fr": "tranchée",
+      "example": "Soldiers lived in muddy trenches.",
+      "phonetic": "",
+      "anki_answer": "tranchée",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "0ba7249bf7b212e05afa57c50735b98ca1846cfa",
+      "kind": "word",
+      "level": "C2",
+      "text": "capitulate",
+      "meaning": "stop resisting and surrender",
+      "meaning_fr": "capituler",
+      "example": "The rebels eventually capitulated.",
+      "phonetic": "/kəˈpɪtʃuleɪt/",
+      "anki_answer": "capituler",
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "key": "be583840d6edd68a5088214619d5d386e4bafa06",
+      "kind": "expression",
+      "level": "C2",
+      "text": "plough a lonely furrow",
+      "meaning": "work alone without support",
+      "meaning_fr": "travailler seul",
+      "example": "The researcher ploughed a lonely furrow for years.",
+      "phonetic": "",
+      "anki_answer": "travailler seul",
+      "tags": [
+        "solitude"
+      ]
+    },
+    {
+      "key": "78d59e300f758097279ec9e2052d80d42135e651",
+      "kind": "history",
+      "level": "C2",
+      "text": "totalitarianism",
+      "meaning": "a system where the state controls almost all aspects of life",
+      "meaning_fr": "totalitarisme",
+      "example": "Totalitarianism emerged in the 1930s.",
+      "phonetic": "",
+      "anki_answer": "totalitarisme",
+      "tags": [
+        "government"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “small” mean?",
+      "options": [
+        "capituler",
+        "expliquer",
+        "inévitable",
+        "petit"
+      ],
+      "answer": "petit",
+      "item_key": "a4475b615077f5322c1d2a747f872dca5448f984"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: play ____",
+      "options": [
+        "call",
+        "football",
+        "furrow",
+        "get"
+      ],
+      "answer": "football",
+      "item_key": "f60a4d563e559a66da71d2b26478e1c9761e1fd2"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “market” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "General",
+        "World War I"
+      ],
+      "answer": "General",
+      "item_key": "391dedbf8d30f038add5c617dfc3e764ce00fd02"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “weather” mean?",
+      "options": [
+        "capituler",
+        "expliquer",
+        "inévitable",
+        "petit"
+      ],
+      "answer": "temps, météo",
+      "item_key": "4dc9d3512ebaa08d7e4d16e13611ecb91259b756"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: ____ off",
+      "options": [
+        "call",
+        "football",
+        "furrow",
+        "get"
+      ],
+      "answer": "take",
+      "item_key": "8a8db391b308a397e4e937a1f8b41acbe181d93c"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “harbor” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "General",
+        "World War I"
+      ],
+      "answer": "General",
+      "item_key": "7023032008f71f895461956e4150800b0de4ba0d"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “explain” mean?",
+      "options": [
+        "capituler",
+        "expliquer",
+        "inévitable",
+        "petit"
+      ],
+      "answer": "expliquer",
+      "item_key": "12fea5c0338025c7b364963081cf14f7b90fb015"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: be under the ____",
+      "options": [
+        "call",
+        "football",
+        "furrow",
+        "get"
+      ],
+      "answer": "weather",
+      "item_key": "56e5536c3190fd001e316ec62ef606aeb471979a"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “conquest” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "General",
+        "World War I"
+      ],
+      "answer": "Antiquity",
+      "item_key": "154bd5c281c5bbdcccc04fe4ed83708497fc3373"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “suggest” mean?",
+      "options": [
+        "capituler",
+        "expliquer",
+        "inévitable",
+        "petit"
+      ],
+      "answer": "suggérer",
+      "item_key": "3da74e842ad37afdf32b5892dc609275660f2be6"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: get out of ____",
+      "options": [
+        "call",
+        "football",
+        "furrow",
+        "get"
+      ],
+      "answer": "hand",
+      "item_key": "581c31ac92552c6d9a349566c4c44d4f81b3d25e"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “industrialization” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "General",
+        "World War I"
+      ],
+      "answer": "19th century",
+      "item_key": "bfd72b7ff0022b35e0df86d566ed3ceca9d834c1"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “inevitable” mean?",
+      "options": [
+        "capituler",
+        "expliquer",
+        "inévitable",
+        "petit"
+      ],
+      "answer": "inévitable",
+      "item_key": "20d43eff7db9a5430c4248683909836068a55ff2"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: call a ____ a spade",
+      "options": [
+        "call",
+        "football",
+        "furrow",
+        "get"
+      ],
+      "answer": "spade",
+      "item_key": "c4273064d140fc10de1aa702eddd60e156410c3c"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “trench” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "General",
+        "World War I"
+      ],
+      "answer": "World War I",
+      "item_key": "776382ac457c5efec9adb101de0d56ce5a0220aa"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “capitulate” mean?",
+      "options": [
+        "capituler",
+        "expliquer",
+        "inévitable",
+        "petit"
+      ],
+      "answer": "capituler",
+      "item_key": "0ba7249bf7b212e05afa57c50735b98ca1846cfa"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: ____ a lonely furrow",
+      "options": [
+        "call",
+        "football",
+        "furrow",
+        "get"
+      ],
+      "answer": "plough",
+      "item_key": "be583840d6edd68a5088214619d5d386e4bafa06"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “totalitarianism” belong to?",
+      "options": [
+        "19th century",
+        "Antiquity",
+        "General",
+        "World War I"
+      ],
+      "answer": "World War II",
+      "item_key": "78d59e300f758097279ec9e2052d80d42135e651"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "fresh": 2
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-25.json"
+  }
+}

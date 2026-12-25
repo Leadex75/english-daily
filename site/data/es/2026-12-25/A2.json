@@ -1,0 +1,660 @@
+{
+  "date": "2026-12-25",
+  "lang": "es",
+  "level": "A2",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": null
+    },
+    "culture": {
+      "text": null,
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-25",
+    "level": "A2",
+    "word": {
+      "text": "viaje",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈbjaχe/",
+      "meaning": "el acto de viajar a otro lugar",
+      "meaning_fr": "voyage",
+      "example": "El viaje duró tres horas.",
+      "anki_answer": "viaje",
+      "tags": [
+        "viajes"
+      ],
+      "key": "46795912b3ee42f36cf5fd776870b1026852abcd",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "tener hambre",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "querer comer",
+      "meaning_fr": "avoir faim",
+      "example": "Los niños tienen hambre.",
+      "anki_answer": "tener hambre",
+      "tags": [
+        "comida"
+      ],
+      "key": "f4657549fd148225398194c52e825061efa12f3b",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "cronista",
+      "aliases": [
+        "cronista",
+        "cronistas"
+      ],
+      "level": "A2",
+      "meaning": "una persona que escribe sobre el pasado",
+      "meaning_fr": "chroniqueur",
+      "period": "Edad Media",
+      "theme": "Cultura",
+      "example": "El cronista registró la batalla.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "edb009a13d33908f5cd419955eac08080db8a644",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "7e33016591e237aba95df7159df23175446ede6b",
+      "kind": "word",
+      "level": "A1",
+      "text": "profesor",
+      "meaning": "una persona que enseña",
+      "meaning_fr": "professeur",
+      "example": "Nuestro profesor es muy amable.",
+      "phonetic": "/pɾofeˈsoɾ/",
+      "anki_answer": "profesor",
+      "tags": [
+        "educación"
+      ]
+    },
+    {
+      "key": "b09abeaafd95bdb5f90b403e88f0f1af90d650b0",
+      "kind": "expression",
+      "level": "A1",
+      "text": "¿cómo estás?",
+      "meaning": "una forma amable de preguntar por alguien",
+      "meaning_fr": "comment ça va",
+      "example": "Hola, ¿cómo estás hoy?",
+      "phonetic": "",
+      "anki_answer": "¿cómo estás?",
+      "tags": [
+        "saludos"
+      ]
+    },
+    {
+      "key": "34487fd55f7b006dea24a54a39afb0746fff3281",
+      "kind": "history",
+      "level": "A1",
+      "text": "libro",
+      "meaning": "una obra escrita con páginas",
+      "meaning_fr": "livre",
+      "example": "El libro describe la Roma antigua.",
+      "phonetic": "",
+      "anki_answer": "livre",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "46795912b3ee42f36cf5fd776870b1026852abcd",
+      "kind": "word",
+      "level": "A2",
+      "text": "viaje",
+      "meaning": "el acto de viajar a otro lugar",
+      "meaning_fr": "voyage",
+      "example": "El viaje duró tres horas.",
+      "phonetic": "/ˈbjaχe/",
+      "anki_answer": "viaje",
+      "tags": [
+        "viajes"
+      ]
+    },
+    {
+      "key": "f4657549fd148225398194c52e825061efa12f3b",
+      "kind": "expression",
+      "level": "A2",
+      "text": "tener hambre",
+      "meaning": "querer comer",
+      "meaning_fr": "avoir faim",
+      "example": "Los niños tienen hambre.",
+      "phonetic": "",
+      "anki_answer": "tener hambre",
+      "tags": [
+        "comida"
+      ]
+    },
+    {
+      "key": "edb009a13d33908f5cd419955eac08080db8a644",
+      "kind": "history",
+      "level": "A2",
+      "text": "cronista",
+      "meaning": "una persona que escribe sobre el pasado",
+      "meaning_fr": "chroniqueur",
+      "example": "El cronista registró la batalla.",
+      "phonetic": "",
+      "anki_answer": "chroniqueur",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "6867ad6688e19c630369f5ed2d5aaa36a6729ca3",
+      "kind": "word",
+      "level": "B1",
+      "text": "medieval",
+      "meaning": "relativo a la Edad Media",
+      "meaning_fr": "médiéval",
+      "example": "El museo tiene armaduras medievales.",
+      "phonetic": "/meðiˈeβal/",
+      "anki_answer": "medieval",
+      "tags": [
+        "tiempo"
+      ]
+    },
+    {
+      "key": "49e404fd11673ffbceff0fdd004c99288337da3a",
+      "kind": "expression",
+      "level": "B1",
+      "text": "dejar constancia",
+      "meaning": "registrar algo por escrito",
+      "meaning_fr": "laisser une trace",
+      "example": "El acta deja constancia del acuerdo.",
+      "phonetic": "",
+      "anki_answer": "dejar constancia",
+      "tags": [
+        "registro"
+      ]
+    },
+    {
+      "key": "579105cb6487909caee03df8eb9a0640c242e250",
+      "kind": "history",
+      "level": "B1",
+      "text": "colono",
+      "meaning": "una persona que se establece en una tierra nueva",
+      "meaning_fr": "colon",
+      "example": "El colono construyó una casa pequeña.",
+      "phonetic": "",
+      "anki_answer": "colon",
+      "tags": [
+        "imperio"
+      ]
+    },
+    {
+      "key": "e227dc3976f05780285613978f384bc52a3eaa0f",
+      "kind": "word",
+      "level": "B2",
+      "text": "sociedad",
+      "meaning": "un grupo de personas que viven juntas",
+      "meaning_fr": "société",
+      "example": "La sociedad cambió con la industria.",
+      "phonetic": "/soθjeˈðað/",
+      "anki_answer": "sociedad",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "642d73d7e808ebf212804f5eea912fe62d086fa3",
+      "kind": "expression",
+      "level": "B2",
+      "text": "ejercer presión",
+      "meaning": "presionar para lograr algo",
+      "meaning_fr": "exercer une pression",
+      "example": "Los vecinos ejercieron presión.",
+      "phonetic": "",
+      "anki_answer": "ejercer presión",
+      "tags": [
+        "influencia"
+      ]
+    },
+    {
+      "key": "eff3720a50d9acea7ce949ebc6f35ce11aa315fb",
+      "kind": "history",
+      "level": "B2",
+      "text": "insurrección",
+      "meaning": "un levantamiento contra la autoridad",
+      "meaning_fr": "insurrection",
+      "example": "La insurrección estalló en la capital.",
+      "phonetic": "",
+      "anki_answer": "insurrection",
+      "tags": [
+        "revolución"
+      ]
+    },
+    {
+      "key": "6e8ed0c613cbec10a2d7e0586d2b91dbafda626d",
+      "kind": "word",
+      "level": "C1",
+      "text": "igualitario",
+      "meaning": "que defiende la igualdad de derechos",
+      "meaning_fr": "égalitaire",
+      "example": "El movimiento igualitario creció tras 1830.",
+      "phonetic": "/iɣwaliˈtaɾjo/",
+      "anki_answer": "igualitario",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "7b74e3b3531f27059a8bfe06f4cf2a3e132d28f8",
+      "kind": "expression",
+      "level": "C1",
+      "text": "contrastar hipótesis",
+      "meaning": "comparar hipótesis entre sí",
+      "meaning_fr": "confronter des hypothèses",
+      "example": "Contrastaron dos hipótesis.",
+      "phonetic": "",
+      "anki_answer": "contrastar hipótesis",
+      "tags": [
+        "ciencia"
+      ]
+    },
+    {
+      "key": "b412675b3f48803b5c7b0f4bf165cfd35773b9d9",
+      "kind": "history",
+      "level": "C1",
+      "text": "trinchera",
+      "meaning": "una zanja larga usada como defensa",
+      "meaning_fr": "tranchée",
+      "example": "Los soldados ocupaban las trincheras.",
+      "phonetic": "",
+      "anki_answer": "tranchée",
+      "tags": [
+        "guerra"
+      ]
+    },
+    {
+      "key": "d5b1238f4fa43c73f827de9d30bf0e5381b5eb73",
+      "kind": "word",
+      "level": "C2",
+      "text": "archivístico",
+      "meaning": "relativo a los documentos conservados en un archivo",
+      "meaning_fr": "archivistique",
+      "example": "Los documentos archivísticos se digitalizaron.",
+      "phonetic": "/aɾtʃiˈβistiko/",
+      "anki_answer": "archivístico",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "d18b710b196d2e2928dced7c3bcdce242f55f3cf",
+      "kind": "expression",
+      "level": "C2",
+      "text": "diseccionar un argumento",
+      "meaning": "analizar un argumento con detalle",
+      "meaning_fr": "disséquer un argument",
+      "example": "Diseccionaron el argumento del ensayo.",
+      "phonetic": "",
+      "anki_answer": "diseccionar un argumento",
+      "tags": [
+        "análisis"
+      ]
+    },
+    {
+      "key": "9131d0f351f7c2a8c003e4a0ddbaac1977764325",
+      "kind": "history",
+      "level": "C2",
+      "text": "teleología",
+      "meaning": "la explicación de los hechos por su finalidad",
+      "meaning_fr": "téléologie",
+      "example": "La teleología veía el imperio como un destino.",
+      "phonetic": "",
+      "anki_answer": "téléologie",
+      "tags": [
+        "cultura"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “profesor”?",
+      "options": [
+        "archivistique",
+        "médiéval",
+        "professeur",
+        "société"
+      ],
+      "answer": "professeur",
+      "item_key": "7e33016591e237aba95df7159df23175446ede6b"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: ¿cómo ____?",
+      "options": [
+        "argumento",
+        "constancia",
+        "contrastar",
+        "cómo"
+      ],
+      "answer": "estás",
+      "item_key": "b09abeaafd95bdb5f90b403e88f0f1af90d650b0"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “libro”?",
+      "options": [
+        "Edad Media",
+        "General",
+        "Primera Guerra Mundial",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "34487fd55f7b006dea24a54a39afb0746fff3281"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “viaje”?",
+      "options": [
+        "archivistique",
+        "médiéval",
+        "professeur",
+        "société"
+      ],
+      "answer": "voyage",
+      "item_key": "46795912b3ee42f36cf5fd776870b1026852abcd"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: tener ____",
+      "options": [
+        "argumento",
+        "constancia",
+        "contrastar",
+        "cómo"
+      ],
+      "answer": "hambre",
+      "item_key": "f4657549fd148225398194c52e825061efa12f3b"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “cronista”?",
+      "options": [
+        "Edad Media",
+        "General",
+        "Primera Guerra Mundial",
+        "Siglo XIX"
+      ],
+      "answer": "Edad Media",
+      "item_key": "edb009a13d33908f5cd419955eac08080db8a644"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “medieval”?",
+      "options": [
+        "archivistique",
+        "médiéval",
+        "professeur",
+        "société"
+      ],
+      "answer": "médiéval",
+      "item_key": "6867ad6688e19c630369f5ed2d5aaa36a6729ca3"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: dejar ____",
+      "options": [
+        "argumento",
+        "constancia",
+        "contrastar",
+        "cómo"
+      ],
+      "answer": "constancia",
+      "item_key": "49e404fd11673ffbceff0fdd004c99288337da3a"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “colono”?",
+      "options": [
+        "Edad Media",
+        "General",
+        "Primera Guerra Mundial",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "579105cb6487909caee03df8eb9a0640c242e250"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “sociedad”?",
+      "options": [
+        "archivistique",
+        "médiéval",
+        "professeur",
+        "société"
+      ],
+      "answer": "société",
+      "item_key": "e227dc3976f05780285613978f384bc52a3eaa0f"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: ejercer ____",
+      "options": [
+        "argumento",
+        "constancia",
+        "contrastar",
+        "cómo"
+      ],
+      "answer": "presión",
+      "item_key": "642d73d7e808ebf212804f5eea912fe62d086fa3"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “insurrección”?",
+      "options": [
+        "Edad Media",
+        "General",
+        "Primera Guerra Mundial",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "eff3720a50d9acea7ce949ebc6f35ce11aa315fb"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “igualitario”?",
+      "options": [
+        "archivistique",
+        "médiéval",
+        "professeur",
+        "société"
+      ],
+      "answer": "égalitaire",
+      "item_key": "6e8ed0c613cbec10a2d7e0586d2b91dbafda626d"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ hipótesis",
+      "options": [
+        "argumento",
+        "constancia",
+        "contrastar",
+        "cómo"
+      ],
+      "answer": "contrastar",
+      "item_key": "7b74e3b3531f27059a8bfe06f4cf2a3e132d28f8"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “trinchera”?",
+      "options": [
+        "Edad Media",
+        "General",
+        "Primera Guerra Mundial",
+        "Siglo XIX"
+      ],
+      "answer": "Primera Guerra Mundial",
+      "item_key": "b412675b3f48803b5c7b0f4bf165cfd35773b9d9"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “archivístico”?",
+      "options": [
+        "archivistique",
+        "médiéval",
+        "professeur",
+        "société"
+      ],
+      "answer": "archivistique",
+      "item_key": "d5b1238f4fa43c73f827de9d30bf0e5381b5eb73"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: ____ un argumento",
+      "options": [
+        "argumento",
+        "constancia",
+        "contrastar",
+        "cómo"
+      ],
+      "answer": "diseccionar",
+      "item_key": "d18b710b196d2e2928dced7c3bcdce242f55f3cf"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “teleología”?",
+      "options": [
+        "Edad Media",
+        "General",
+        "Primera Guerra Mundial",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "9131d0f351f7c2a8c003e4a0ddbaac1977764325"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 0,
+    "total": 6,
+    "origins": {},
+    "source_count": 0,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-25.json"
+  }
+}

@@ -1,4 +1,4 @@
-var CACHE_NAME = 'english-daily-20261224121236';
+var CACHE_NAME = 'english-daily-20261225120012';
 var APP_SHELL = [
   './',
   './index.html',

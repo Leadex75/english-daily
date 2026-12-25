@@ -1,0 +1,350 @@
+{
+  "A1": {
+    "date": "2026-12-25",
+    "level": "A1",
+    "word": {
+      "text": "profesor",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/pɾofeˈsoɾ/",
+      "meaning": "una persona que enseña",
+      "meaning_fr": "professeur",
+      "example": "Nuestro profesor es muy amable.",
+      "anki_answer": "profesor",
+      "tags": [
+        "educación"
+      ],
+      "key": "7e33016591e237aba95df7159df23175446ede6b",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "¿cómo estás?",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "una forma amable de preguntar por alguien",
+      "meaning_fr": "comment ça va",
+      "example": "Hola, ¿cómo estás hoy?",
+      "anki_answer": "¿cómo estás?",
+      "tags": [
+        "saludos"
+      ],
+      "key": "b09abeaafd95bdb5f90b403e88f0f1af90d650b0",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "libro",
+      "aliases": [
+        "libro",
+        "libros"
+      ],
+      "level": "A1",
+      "meaning": "una obra escrita con páginas",
+      "meaning_fr": "livre",
+      "period": "General",
+      "theme": "Cultura",
+      "example": "El libro describe la Roma antigua.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "34487fd55f7b006dea24a54a39afb0746fff3281",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-25",
+    "level": "A2",
+    "word": {
+      "text": "viaje",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈbjaχe/",
+      "meaning": "el acto de viajar a otro lugar",
+      "meaning_fr": "voyage",
+      "example": "El viaje duró tres horas.",
+      "anki_answer": "viaje",
+      "tags": [
+        "viajes"
+      ],
+      "key": "46795912b3ee42f36cf5fd776870b1026852abcd",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "tener hambre",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "querer comer",
+      "meaning_fr": "avoir faim",
+      "example": "Los niños tienen hambre.",
+      "anki_answer": "tener hambre",
+      "tags": [
+        "comida"
+      ],
+      "key": "f4657549fd148225398194c52e825061efa12f3b",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "cronista",
+      "aliases": [
+        "cronista",
+        "cronistas"
+      ],
+      "level": "A2",
+      "meaning": "una persona que escribe sobre el pasado",
+      "meaning_fr": "chroniqueur",
+      "period": "Edad Media",
+      "theme": "Cultura",
+      "example": "El cronista registró la batalla.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "edb009a13d33908f5cd419955eac08080db8a644",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-25",
+    "level": "B1",
+    "word": {
+      "text": "medieval",
+      "level": "B1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/meðiˈeβal/",
+      "meaning": "relativo a la Edad Media",
+      "meaning_fr": "médiéval",
+      "example": "El museo tiene armaduras medievales.",
+      "anki_answer": "medieval",
+      "tags": [
+        "tiempo"
+      ],
+      "key": "6867ad6688e19c630369f5ed2d5aaa36a6729ca3",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "dejar constancia",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "registrar algo por escrito",
+      "meaning_fr": "laisser une trace",
+      "example": "El acta deja constancia del acuerdo.",
+      "anki_answer": "dejar constancia",
+      "tags": [
+        "registro"
+      ],
+      "key": "49e404fd11673ffbceff0fdd004c99288337da3a",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "colono",
+      "aliases": [
+        "colono",
+        "colonos"
+      ],
+      "level": "B1",
+      "meaning": "una persona que se establece en una tierra nueva",
+      "meaning_fr": "colon",
+      "period": "Siglo XIX",
+      "theme": "Imperio",
+      "example": "El colono construyó una casa pequeña.",
+      "tags": [
+        "imperio"
+      ],
+      "key": "579105cb6487909caee03df8eb9a0640c242e250",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-25",
+    "level": "B2",
+    "word": {
+      "text": "sociedad",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/soθjeˈðað/",
+      "meaning": "un grupo de personas que viven juntas",
+      "meaning_fr": "société",
+      "example": "La sociedad cambió con la industria.",
+      "anki_answer": "sociedad",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "e227dc3976f05780285613978f384bc52a3eaa0f",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "ejercer presión",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "presionar para lograr algo",
+      "meaning_fr": "exercer une pression",
+      "example": "Los vecinos ejercieron presión.",
+      "anki_answer": "ejercer presión",
+      "tags": [
+        "influencia"
+      ],
+      "key": "642d73d7e808ebf212804f5eea912fe62d086fa3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "insurrección",
+      "aliases": [
+        "insurrección",
+        "insurrecciones"
+      ],
+      "level": "B2",
+      "meaning": "un levantamiento contra la autoridad",
+      "meaning_fr": "insurrection",
+      "period": "General",
+      "theme": "Revolución",
+      "example": "La insurrección estalló en la capital.",
+      "tags": [
+        "revolución"
+      ],
+      "key": "eff3720a50d9acea7ce949ebc6f35ce11aa315fb",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-25",
+    "level": "C1",
+    "word": {
+      "text": "igualitario",
+      "level": "C1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/iɣwaliˈtaɾjo/",
+      "meaning": "que defiende la igualdad de derechos",
+      "meaning_fr": "égalitaire",
+      "example": "El movimiento igualitario creció tras 1830.",
+      "anki_answer": "igualitario",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "6e8ed0c613cbec10a2d7e0586d2b91dbafda626d",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "contrastar hipótesis",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "comparar hipótesis entre sí",
+      "meaning_fr": "confronter des hypothèses",
+      "example": "Contrastaron dos hipótesis.",
+      "anki_answer": "contrastar hipótesis",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "7b74e3b3531f27059a8bfe06f4cf2a3e132d28f8",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "trinchera",
+      "aliases": [
+        "trinchera",
+        "trincheras"
+      ],
+      "level": "C1",
+      "meaning": "una zanja larga usada como defensa",
+      "meaning_fr": "tranchée",
+      "period": "Primera Guerra Mundial",
+      "theme": "Guerra",
+      "example": "Los soldados ocupaban las trincheras.",
+      "tags": [
+        "guerra"
+      ],
+      "key": "b412675b3f48803b5c7b0f4bf165cfd35773b9d9",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-25",
+    "level": "C2",
+    "word": {
+      "text": "archivístico",
+      "level": "C2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/aɾtʃiˈβistiko/",
+      "meaning": "relativo a los documentos conservados en un archivo",
+      "meaning_fr": "archivistique",
+      "example": "Los documentos archivísticos se digitalizaron.",
+      "anki_answer": "archivístico",
+      "tags": [
+        "cultura"
+      ],
+      "key": "d5b1238f4fa43c73f827de9d30bf0e5381b5eb73",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "diseccionar un argumento",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "analizar un argumento con detalle",
+      "meaning_fr": "disséquer un argument",
+      "example": "Diseccionaron el argumento del ensayo.",
+      "anki_answer": "diseccionar un argumento",
+      "tags": [
+        "análisis"
+      ],
+      "key": "d18b710b196d2e2928dced7c3bcdce242f55f3cf",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "teleología",
+      "aliases": [
+        "teleología",
+        "teleologia"
+      ],
+      "level": "C2",
+      "meaning": "la explicación de los hechos por su finalidad",
+      "meaning_fr": "téléologie",
+      "period": "General",
+      "theme": "Cultura",
+      "example": "La teleología veía el imperio como un destino.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "9131d0f351f7c2a8c003e4a0ddbaac1977764325",
+      "kind": "history"
+    }
+  }
+}

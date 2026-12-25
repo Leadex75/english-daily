@@ -1,0 +1,466 @@
+{
+  "A1": {
+    "date": "2026-12-25",
+    "level": "A1",
+    "word": {
+      "text": "small",
+      "level": "A1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/smɔːl/",
+      "meaning": "not large in size",
+      "meaning_fr": "petit",
+      "example": "They live in a small flat.",
+      "anki_answer": "petit",
+      "tags": [
+        "size"
+      ],
+      "key": "a4475b615077f5322c1d2a747f872dca5448f984",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/smoːl/",
+        "definitions": [
+          "Any part of something that is smaller or slimmer than the rest, now usually with anatomical reference to the back.",
+          "To make little or less.",
+          "To become small; to dwindle.",
+          "Not large or big; insignificant; few in number."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/small-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Not <a rel=\"mw:WikiLink\" href=\"/wiki/large\" title=\"large\">large</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/big\" title=\"big\">big</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/insignificant\" title=\"insignificant\">insignificant</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/few\" title=\"few\">few</a> in <a rel=\"mw:WikiLink\" href=\"/wiki/number\" title=\"number\">number</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/humiliated\" title=\"humiliated\">Humiliated</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/insignificant\" title=\"insignificant\">insignificant</a>.",
+          "Having a small <a rel=\"mw:WikiLink\" href=\"/wiki/penis\" title=\"penis\">penis</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/muscles\" title=\"muscles\">muscles</a>, or other important body parts, regardless of overall body size.",
+          "<span class=\"usage-label-sense\" about=\"#mwt75\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/young\" title=\"young\">Young</a>, as a <a rel=\"mw:WikiLink\" href=\"/wiki/child\" title=\"child\">child</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "play football",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "take part in a football game",
+      "meaning_fr": "jouer au football",
+      "example": "The boys play football on Saturday.",
+      "anki_answer": "jouer football",
+      "tags": [
+        "sport"
+      ],
+      "key": "f60a4d563e559a66da71d2b26478e1c9761e1fd2",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "market",
+      "aliases": [
+        "market",
+        "markets"
+      ],
+      "level": "A1",
+      "meaning": "a place where goods are bought and sold",
+      "meaning_fr": "marché",
+      "period": "General",
+      "theme": "Economy",
+      "example": "The market opened at dawn.",
+      "tags": [
+        "economy"
+      ],
+      "key": "391dedbf8d30f038add5c617dfc3e764ce00fd02",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-25",
+    "level": "A2",
+    "word": {
+      "text": "weather",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈweðər/",
+      "meaning": "the conditions outside such as rain or sun",
+      "meaning_fr": "temps, météo",
+      "example": "The weather is nice today.",
+      "anki_answer": "météo",
+      "tags": [
+        "nature"
+      ],
+      "key": "4dc9d3512ebaa08d7e4d16e13611ecb91259b756",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈwɛðə/",
+        "definitions": [
+          "The short term state of the atmosphere at a specific time and place, including the temperature, relative humidity, cloud cover, precipitation, wind, etc.",
+          "Unpleasant or destructive atmospheric conditions, and their effects.",
+          "The direction from which the wind is blowing; used attributively to indicate the windward side.",
+          "A situation."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/weather-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "The short-term state of the <a rel=\"mw:WikiLink\" href=\"/wiki/atmosphere\" title=\"atmosphere\">atmosphere</a> at a <a rel=\"mw:WikiLink\" href=\"/wiki/specific\" title=\"specific\">specific</a> <a rel=\"mw:WikiLink\" href=\"/wiki/time\" title=\"time\">time</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/place\" title=\"place\">place</a>, including the <a rel=\"mw:WikiLink\" href=\"/wiki/temperature\" title=\"temperature\">temperature</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/relative_humidity\" title=\"relative humidity\">relative humidity</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/cloud_cover\" title=\"cloud cover\">cloud cover</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/precipitation\" title=\"precipitation\">precipitation</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/wind\" title=\"wind\">wind</a>, etc.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/unpleasant\" title=\"unpleasant\">Unpleasant</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/destructive\" title=\"destructive\">destructive</a> <a rel=\"mw:WikiLink\" href=\"/wiki/atmospheric\" title=\"atmospheric\">atmospheric</a> <a rel=\"mw:WikiLink\" href=\"/wiki/condition\" title=\"condition\">conditions</a>, and their <a rel=\"mw:WikiLink\" href=\"/wiki/effect\" title=\"effect\">effects</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt51\" typeof=\"mw:Transclusion\"></span> The direction from which the <a rel=\"mw:WikiLink\" href=\"/wiki/wind\" title=\"wind\">wind</a> is blowing; <span class=\"use-with-mention\" about=\"#mwt52\" typeof=\"mw:Transclusion\">used attributively to indicate the <a rel=\"mw:WikiLink\" href=\"/wiki/windward#English\" title=\"windward\">windward</a> side</span>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt54\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/situation\" title=\"situation\">situation</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "take off",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "remove clothing",
+      "meaning_fr": "enlever",
+      "example": "He took off his hat indoors.",
+      "anki_answer": "enlever",
+      "tags": [
+        "clothes"
+      ],
+      "key": "8a8db391b308a397e4e937a1f8b41acbe181d93c",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/remove\" title=\"remove\">remove</a>.",
+          "<span class=\"usage-label-sense\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/leave\" title=\"leave\">leave</a> the <a rel=\"mw:WikiLink\" href=\"/wiki/ground\" title=\"ground\">ground</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/ascend\" title=\"ascend\">ascend</a> into the <a rel=\"mw:WikiLink\" href=\"/wiki/air\" title=\"air\">air</a> or into <a rel=\"mw:WikiLink\" href=\"/wiki/flight\" title=\"flight\">flight</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt17\" typeof=\"mw:Transclusion\"></span> To stand up on a <a rel=\"mw:WikiLink\" href=\"/wiki/surfboard\" title=\"surfboard\">surfboard</a> and begin to surf a breaking <a rel=\"mw:WikiLink\" href=\"/wiki/wave\" title=\"wave\">wave</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt19\" typeof=\"mw:Transclusion\"></span> To become <a rel=\"mw:WikiLink\" href=\"/wiki/successful\" title=\"successful\">successful</a>, to <a rel=\"mw:WikiLink\" href=\"/wiki/flourish\" title=\"flourish\">flourish</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "harbor",
+      "aliases": [
+        "harbor",
+        "harbours",
+        "harbour"
+      ],
+      "level": "A2",
+      "meaning": "a safe place for ships to stop",
+      "meaning_fr": "port",
+      "period": "General",
+      "theme": "Economy",
+      "example": "Ships waited in the harbor.",
+      "tags": [
+        "travel"
+      ],
+      "key": "7023032008f71f895461956e4150800b0de4ba0d",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-25",
+    "level": "B1",
+    "word": {
+      "text": "explain",
+      "level": "B1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ɪkˈspleɪn/",
+      "meaning": "make something clear to someone",
+      "meaning_fr": "expliquer",
+      "example": "Can you explain this word?",
+      "anki_answer": "expliquer",
+      "tags": [
+        "communication"
+      ],
+      "key": "12fea5c0338025c7b364963081cf14f7b90fb015",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ɛkˈspleɪn/",
+        "definitions": [
+          "To make plain, manifest, or intelligible; to clear of obscurity; to illustrate the meaning of.",
+          "To give a valid excuse for past behavior.",
+          "To make flat, smooth out.",
+          "To unfold or make visible."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/explain-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt16\" typeof=\"mw:Transclusion\"></span> To make <a rel=\"mw:WikiLink\" href=\"/wiki/plain\" title=\"plain\">plain</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/manifest\" title=\"manifest\">manifest</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/intelligible\" title=\"intelligible\">intelligible</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/clear\" title=\"clear\">clear</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/obscurity\" title=\"obscurity\">obscurity</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/illustrate\" title=\"illustrate\">illustrate</a> the <a rel=\"mw:WikiLink\" href=\"/wiki/meaning\" title=\"meaning\">meaning</a> of.",
+          "<span class=\"usage-label-sense\" about=\"#mwt21\" typeof=\"mw:Transclusion\"></span> To give the reason for, justification for, or cause of.",
+          "<span class=\"usage-label-sense\" about=\"#mwt23\" typeof=\"mw:Transclusion\"></span> To make <a rel=\"mw:WikiLink\" href=\"/wiki/flat\" title=\"flat\">flat</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/smooth_out\" title=\"smooth out\">smooth out</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt24\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/unfold\" title=\"unfold\">unfold</a> or make <a rel=\"mw:WikiLink\" href=\"/wiki/visible\" title=\"visible\">visible</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be under the weather",
+      "level": "B1",
+      "type": "idiom",
+      "meaning": "feel slightly ill",
+      "meaning_fr": "ne pas être en forme",
+      "example": "I am a bit under the weather today.",
+      "anki_answer": "pas en forme",
+      "tags": [
+        "health"
+      ],
+      "key": "56e5536c3190fd001e316ec62ef606aeb471979a",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "conquest",
+      "aliases": [
+        "conquest",
+        "conquests"
+      ],
+      "level": "B1",
+      "meaning": "the act of taking land by force",
+      "meaning_fr": "conquête",
+      "period": "Antiquity",
+      "theme": "War",
+      "example": "The conquest changed the region.",
+      "tags": [
+        "war"
+      ],
+      "key": "154bd5c281c5bbdcccc04fe4ed83708497fc3373",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-25",
+    "level": "B2",
+    "word": {
+      "text": "suggest",
+      "level": "B2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/səˈdʒest/",
+      "meaning": "put forward an idea",
+      "meaning_fr": "suggérer",
+      "example": "I suggest we leave early.",
+      "anki_answer": "suggérer",
+      "tags": [
+        "ideas"
+      ],
+      "key": "3da74e842ad37afdf32b5892dc609275660f2be6",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/səˈdʒɛst/",
+        "definitions": [
+          "To imply but stop short of saying explicitly.",
+          "To make one suppose; cause one to suppose (something).",
+          "To mention something as an idea, typically in order to recommend it",
+          "To seduce; to prompt to evil; to tempt."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/suggest-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/imply\" title=\"imply\">imply</a> but stop short of <a rel=\"mw:WikiLink\" href=\"/wiki/explicitly\" title=\"explicitly\">explicitly</a> stating (something).",
+          "<span class=\"usage-label-sense\" about=\"#mwt17\" typeof=\"mw:Transclusion\"></span> To cause one to <a rel=\"mw:WikiLink\" href=\"/wiki/suppose\" title=\"suppose\">suppose</a> (something); to bring to one's mind the idea (of something).",
+          "<span class=\"usage-label-sense\" about=\"#mwt23\" typeof=\"mw:Transclusion\"></span> To explicitly <a rel=\"mw:WikiLink\" href=\"/wiki/mention\" title=\"mention\">mention</a> (something) as a possibility for consideration, often to <a rel=\"mw:WikiLink\" href=\"/wiki/recommend\" title=\"recommend\">recommend</a> it.",
+          "<span class=\"usage-label-sense\" about=\"#mwt30\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/seduce\" title=\"seduce\">seduce</a>; to prompt to evil; to <a rel=\"mw:WikiLink\" href=\"/wiki/tempt\" title=\"tempt\">tempt</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "get out of hand",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "become uncontrolled",
+      "meaning_fr": "dégénérer, échapper de contrôle",
+      "example": "The argument got out of hand.",
+      "anki_answer": "dégénérer",
+      "tags": [
+        "problems"
+      ],
+      "key": "581c31ac92552c6d9a349566c4c44d4f81b3d25e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "Without (further) <a rel=\"mw:WikiLink\" href=\"/wiki/thought\" title=\"thought\">thought</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/consideration\" title=\"consideration\">consideration</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt7\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/immediately\" title=\"immediately\">Immediately</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/forthwith\" title=\"forthwith\">forthwith</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/incontinently\" title=\"incontinently\">incontinently</a>.",
+          "Barely <a rel=\"mw:WikiLink\" href=\"/wiki/under_control\" title=\"under control\">under control</a>; not under control."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "industrialization",
+      "aliases": [
+        "industrialization",
+        "industrialisation"
+      ],
+      "level": "B2",
+      "meaning": "the change from farming and crafts to factory production",
+      "meaning_fr": "industrialisation",
+      "period": "19th century",
+      "theme": "Economy",
+      "example": "Industrialization transformed cities.",
+      "tags": [
+        "economy"
+      ],
+      "key": "bfd72b7ff0022b35e0df86d566ed3ceca9d834c1",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-25",
+    "level": "C1",
+    "word": {
+      "text": "inevitable",
+      "level": "C1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ɪnˈevɪtəbl/",
+      "meaning": "certain to happen",
+      "meaning_fr": "inévitable",
+      "example": "Some mistakes are inevitable.",
+      "anki_answer": "inévitable",
+      "tags": [
+        "certainty"
+      ],
+      "key": "20d43eff7db9a5430c4248683909836068a55ff2",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ɪnˈɛvɪtəbəl/",
+        "definitions": [
+          "Something that is predictable, necessary, or cannot be avoided.",
+          "Impossible to avoid or prevent.",
+          "Predictable, or always happening."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/inevitable-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt17\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/impossible#English\" title=\"impossible\">Impossible</a></span> to <a rel=\"mw:WikiLink\" href=\"/wiki/avoid\" title=\"avoid\">avoid</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/prevent\" title=\"prevent\">prevent</a>.",
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt21\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/predictable#English\" title=\"predictable\">Predictable</a></span> or <a rel=\"mw:WikiLink\" href=\"/wiki/always\" title=\"always\">always</a> <a rel=\"mw:WikiLink\" href=\"/wiki/happening\" title=\"happening\">happening</a>.",
+          "Something that is <a rel=\"mw:WikiLink\" href=\"/wiki/predictable\" title=\"predictable\">predictable</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/necessary\" title=\"necessary\">necessary</a>, or cannot be avoided.",
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt163\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/inevitable#English\" class=\"mw-selflink-fragment\">inevitable</a></span>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "call a spade a spade",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "speak plainly about something unpleasant",
+      "meaning_fr": "appeler un chat un chat",
+      "example": "He calls a spade a spade in meetings.",
+      "anki_answer": "appeler chat chat",
+      "tags": [
+        "speech"
+      ],
+      "key": "c4273064d140fc10de1aa702eddd60e156410c3c",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/put\" title=\"put\">put</a> it <a rel=\"mw:WikiLink\" href=\"/wiki/bluntly\" title=\"bluntly\">bluntly</a>, to be <a rel=\"mw:WikiLink\" href=\"/wiki/outspoken\" title=\"outspoken\">outspoken</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/speak\" title=\"speak\">speak</a> the truth, to describe things as they really are."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "trench",
+      "aliases": [
+        "trench",
+        "trenches"
+      ],
+      "level": "C1",
+      "meaning": "a long ditch used as a defensive position",
+      "meaning_fr": "tranchée",
+      "period": "World War I",
+      "theme": "War",
+      "example": "Soldiers lived in muddy trenches.",
+      "tags": [
+        "war"
+      ],
+      "key": "776382ac457c5efec9adb101de0d56ce5a0220aa",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-25",
+    "level": "C2",
+    "word": {
+      "text": "capitulate",
+      "level": "C2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/kəˈpɪtʃuleɪt/",
+      "meaning": "stop resisting and surrender",
+      "meaning_fr": "capituler",
+      "example": "The rebels eventually capitulated.",
+      "anki_answer": "capituler",
+      "tags": [
+        "conflict"
+      ],
+      "key": "0ba7249bf7b212e05afa57c50735b98ca1846cfa",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/kəˈpɪ.tjʊ.leɪt/",
+        "definitions": [
+          "To surrender; to end all resistance, to give up; to go along with or comply.",
+          "To draw up in chapters; to enumerate.",
+          "To draw up the articles of treaty with; to treat, bargain, parley."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/capitulate-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt25\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/surrender\" title=\"surrender\">surrender</a> on <a rel=\"mw:WikiLink\" href=\"/wiki/stipulate\" title=\"stipulate\">stipulated</a> terms, end all <a rel=\"mw:WikiLink\" href=\"/wiki/resistance\" title=\"resistance\">resistance</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/give_up\" title=\"give up\">give up</a>, go along with or <a rel=\"mw:WikiLink\" href=\"/wiki/comply\" title=\"comply\">comply</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt26\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "<span class=\"usage-label-sense\" about=\"#mwt34\" typeof=\"mw:Transclusion\"></span> To draw up in <a rel=\"mw:WikiLink\" href=\"/wiki/chapter\" title=\"chapter\">chapters</a>, heads or articles; to <a rel=\"mw:WikiLink\" href=\"/wiki/enumerate\" title=\"enumerate\">enumerate</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/specify\" title=\"specify\">specify</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt37\" typeof=\"mw:Transclusion\"></span> To draw up articles of <a rel=\"mw:WikiLink\" href=\"/wiki/agreement\" title=\"agreement\">agreement</a> with; to propose <span class=\"Latn\" lang=\"en\" about=\"#mwt38\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/term#English:_condition,_legally,_in_general\" title=\"term\">term</a></span>s, <a rel=\"mw:WikiLink\" href=\"/wiki/treat\" title=\"treat\">treat</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/bargain\" title=\"bargain\">bargain</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/parley\" title=\"parley\">parley</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt40\" typeof=\"mw:Transclusion\"></span> To make conditions, <a rel=\"mw:WikiLink\" href=\"/wiki/stipulate\" title=\"stipulate\">stipulate</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/agree\" title=\"agree\">agree</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/formulate\" title=\"formulate\">formulate</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/conclude\" title=\"conclude\">conclude</a> (upon something)."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "plough a lonely furrow",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "work alone without support",
+      "meaning_fr": "travailler seul",
+      "example": "The researcher ploughed a lonely furrow for years.",
+      "anki_answer": "travailler seul",
+      "tags": [
+        "solitude"
+      ],
+      "key": "be583840d6edd68a5088214619d5d386e4bafa06",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt2\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/carry_out\" title=\"carry out\">carry out</a> an <a rel=\"mw:WikiLink\" href=\"/wiki/action\" title=\"action\">action</a> in <a rel=\"mw:WikiLink\" href=\"/wiki/isolation\" title=\"isolation\">isolation</a>, or in an <a rel=\"mw:WikiLink\" href=\"/wiki/original\" title=\"original\">original</a> <a rel=\"mw:WikiLink\" href=\"/wiki/way\" title=\"way\">way</a>, without any <a rel=\"mw:WikiLink\" href=\"/wiki/help\" title=\"help\">help</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/support\" title=\"support\">support</a> from others."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "totalitarianism",
+      "aliases": [
+        "totalitarianism",
+        "totalitarian"
+      ],
+      "level": "C2",
+      "meaning": "a system where the state controls almost all aspects of life",
+      "meaning_fr": "totalitarisme",
+      "period": "World War II",
+      "theme": "Politics",
+      "example": "Totalitarianism emerged in the 1930s.",
+      "tags": [
+        "government"
+      ],
+      "key": "78d59e300f758097279ec9e2052d80d42135e651",
+      "kind": "history"
+    }
+  }
+}

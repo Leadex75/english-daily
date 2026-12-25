@@ -40,10 +40,6 @@
     "date": "2026-12-09"
   },
   {
-    "guid_hash": "05e6daf28dcddb43764422b8c47e75acaeb3d053",
-    "date": "2026-11-24"
-  },
-  {
     "guid_hash": "0709737aa1633d2d27f673d8cbc6be2faa01d6dd",
     "date": "2026-11-30"
   },
@@ -64,6 +60,10 @@
     "date": "2026-12-23"
   },
   {
+    "guid_hash": "09181dbe4a685d795c4e68cc46d467537ad6ddd4",
+    "date": "2026-12-25"
+  },
+  {
     "guid_hash": "0953b71099d2fc6d2d98f3ebd6b3ceb22c0df009",
     "date": "2026-12-12"
   },
@@ -78,6 +78,10 @@
   {
     "guid_hash": "09e11fe6a430966b4a7bdbe161e350dfec5c2a44",
     "date": "2026-12-03"
+  },
+  {
+    "guid_hash": "0a7e08e6973efb00ebfa3be42fc8fa8dd459d380",
+    "date": "2026-12-25"
   },
   {
     "guid_hash": "0b5014509ec4c167bff010bc9e2b44ae551d006a",
@@ -240,8 +244,8 @@
     "date": "2026-12-18"
   },
   {
-    "guid_hash": "19d9ea727c7fb784e5e7b377775162897dc491d7",
-    "date": "2026-11-24"
+    "guid_hash": "1a7af34567d27526af0e7c55f86cf85c5b2e569c",
+    "date": "2026-12-25"
   },
   {
     "guid_hash": "1b2b993bb10bfcfbc3934727352af04cb27a6416",
@@ -396,10 +400,6 @@
     "date": "2026-12-19"
   },
   {
-    "guid_hash": "28aa09550e18a1d390e87f92ea06fc1d9adf6c90",
-    "date": "2026-11-24"
-  },
-  {
     "guid_hash": "28aaa168825fd603accd60346e4d7947cd9b0a83",
     "date": "2026-12-02"
   },
@@ -410,6 +410,10 @@
   {
     "guid_hash": "290dfdd4e43ffd22bb5bd4b15f47b68cbc25b171",
     "date": "2026-11-26"
+  },
+  {
+    "guid_hash": "29541e7658efe6224e8d70e168b81a7519194775",
+    "date": "2026-12-25"
   },
   {
     "guid_hash": "2972b325308448753dbd369ca9bc9b92e3a89e71",
@@ -450,6 +454,10 @@
   {
     "guid_hash": "2cfa646dabafcc9fb8f494d5ad8b7214541f575c",
     "date": "2026-11-28"
+  },
+  {
+    "guid_hash": "2d14a77c31d9ea87a92e2897205b3fc5119e8d94",
+    "date": "2026-12-25"
   },
   {
     "guid_hash": "2d2c6350046d6b9579e10d0bb8e75403899f35d1",
@@ -612,10 +620,6 @@
     "date": "2026-11-30"
   },
   {
-    "guid_hash": "3d75880ad8cb4158351cdb98cef026ea494e8191",
-    "date": "2026-11-24"
-  },
-  {
     "guid_hash": "3db8eab7b6cc55b7493191dc0b850b765b9334ca",
     "date": "2026-12-18"
   },
@@ -764,10 +768,6 @@
     "date": "2026-12-12"
   },
   {
-    "guid_hash": "4bbddbb1ff3595980b37f4109c0b9786c1085e01",
-    "date": "2026-11-24"
-  },
-  {
     "guid_hash": "4c3ee1ba1a45d14af22d79c85aec3954f9d0ada5",
     "date": "2026-12-02"
   },
@@ -794,10 +794,6 @@
   {
     "guid_hash": "4fef6b112b07e3ef65c8a63596e16e5f62dac4d2",
     "date": "2026-12-02"
-  },
-  {
-    "guid_hash": "502923b600c9cfb1c191b36ebdacfc39a7caf4b0",
-    "date": "2026-11-24"
   },
   {
     "guid_hash": "50fe8bc236ce5a6e1254f9274ba3c458ddf50391",
@@ -1096,10 +1092,6 @@
     "date": "2026-12-04"
   },
   {
-    "guid_hash": "6da6ff3c01b1c547c8f361d706eb32d0693ae5a9",
-    "date": "2026-11-24"
-  },
-  {
     "guid_hash": "6df217f1c0c68c62ec83cb3fb88b1de60d2f53ce",
     "date": "2026-11-25"
   },
@@ -1114,6 +1106,10 @@
   {
     "guid_hash": "6ec84f5e20809ece7833e6c168bc77ab30572893",
     "date": "2026-12-16"
+  },
+  {
+    "guid_hash": "6f357b6e45ef8d56f75ece3efde03e0b008a2880",
+    "date": "2026-12-25"
   },
   {
     "guid_hash": "6fa6d7f8d40dee05657806caeeb1ac4b1cf40290",
@@ -1200,10 +1196,6 @@
     "date": "2026-12-18"
   },
   {
-    "guid_hash": "76c326fcfa0274821dea0c1ccfb1c581e02a830f",
-    "date": "2026-11-24"
-  },
-  {
     "guid_hash": "76f1dee190a9bfda3aecb911aacb5fb77760dbdc",
     "date": "2026-12-18"
   },
@@ -1240,10 +1232,6 @@
     "date": "2026-12-24"
   },
   {
-    "guid_hash": "79b5efb515da3f08f1cc18b4bf5bb5dcf9c47627",
-    "date": "2026-11-24"
-  },
-  {
     "guid_hash": "7ab574a53972262f66e359326d4b596940dadef8",
     "date": "2026-12-06"
   },
@@ -1254,10 +1242,6 @@
   {
     "guid_hash": "7ac6a74aa4f8f2fcfcd347ca775170b855a582a0",
     "date": "2026-11-25"
-  },
-  {
-    "guid_hash": "7b3adc000f5cdb52c5d21363a2459d67a7b9a87e",
-    "date": "2026-11-24"
   },
   {
     "guid_hash": "7d670dd93c7d10f971f779e8e95032c5031d949a",
@@ -1332,10 +1316,6 @@
     "date": "2026-12-16"
   },
   {
-    "guid_hash": "877c3f3eeec02435dea4b532d4de673735c4b863",
-    "date": "2026-11-24"
-  },
-  {
     "guid_hash": "8794275b3c096041fedbf415f735d5ae58a9bee3",
     "date": "2026-12-16"
   },
@@ -1350,10 +1330,6 @@
   {
     "guid_hash": "884564ddd5cd9324843dc74240e904c0e074342a",
     "date": "2026-12-03"
-  },
-  {
-    "guid_hash": "88792b6f27e868a3ca1d315a890064fb50539852",
-    "date": "2026-11-24"
   },
   {
     "guid_hash": "894525dc661fdeb49636d646e08795fab2486d4b",
@@ -1392,16 +1368,8 @@
     "date": "2026-12-23"
   },
   {
-    "guid_hash": "8d4fe37dc99dde17ce58fe4ebf09dbee8a7af229",
-    "date": "2026-11-24"
-  },
-  {
     "guid_hash": "8de49dfd2cb337a9b91edc044d16451ce9a0384a",
     "date": "2026-11-27"
-  },
-  {
-    "guid_hash": "8e2c3069feaecee292f68c6a57a6a4881101e44c",
-    "date": "2026-11-24"
   },
   {
     "guid_hash": "8e4faa82fb0cc6b71629ca3bdf411d77bce74529",
@@ -1552,20 +1520,12 @@
     "date": "2026-12-24"
   },
   {
-    "guid_hash": "9d6b557f066ad380181174ac0be58e19d51a3a5b",
-    "date": "2026-11-24"
-  },
-  {
     "guid_hash": "9d75d0dd122799f71380125b3751a428fbc4b12a",
     "date": "2026-12-07"
   },
   {
     "guid_hash": "9daecabd3dfe15de6d747771e8737d358e6a3882",
     "date": "2026-12-05"
-  },
-  {
-    "guid_hash": "9dafe6c129ddbd3183bb8b0a205cce5816430985",
-    "date": "2026-11-24"
   },
   {
     "guid_hash": "9dcbe88ce86236182be3ad3b751a62f0d0333e29",
@@ -1594,10 +1554,6 @@
   {
     "guid_hash": "a05151e2dd4d26a0d105cdab000eefb519b4486e",
     "date": "2026-12-07"
-  },
-  {
-    "guid_hash": "a076ef7b1aa4df8002c6ae8dc4805e7ede4a482a",
-    "date": "2026-11-24"
   },
   {
     "guid_hash": "a14a2964af3d21620543c2eca06986eecb561daf",
@@ -1634,6 +1590,10 @@
   {
     "guid_hash": "a360fcf36720b4303d069ba38f3724dee61bc5e4",
     "date": "2026-12-22"
+  },
+  {
+    "guid_hash": "a361b05eacc1a04c6e3b4acdca0e02f7a9d1be28",
+    "date": "2026-12-25"
   },
   {
     "guid_hash": "a3ef0ca11df4f515008a087c5eb9e8cd98e9facb",
@@ -1756,12 +1716,20 @@
     "date": "2026-12-10"
   },
   {
+    "guid_hash": "b44e3dd4fc5f1e5ea197851e4470220a01338d74",
+    "date": "2026-12-25"
+  },
+  {
     "guid_hash": "b575a177865d5e62110bae237249a43e27f6f35f",
     "date": "2026-12-04"
   },
   {
     "guid_hash": "b57c673481bc91f008bb62aa5fd9b9cf1b58f438",
     "date": "2026-12-10"
+  },
+  {
+    "guid_hash": "b5a8beb3760c9f436159899b62f103697bafdb64",
+    "date": "2026-12-25"
   },
   {
     "guid_hash": "b5d81ef777af86662389f54a88f58a44ed784c6e",
@@ -1812,10 +1780,6 @@
     "date": "2026-12-14"
   },
   {
-    "guid_hash": "bbb58acf49be355800a52946a5eb8d949c4e3fc6",
-    "date": "2026-11-24"
-  },
-  {
     "guid_hash": "bcfa1f69422ad57edcdce4a94b575422960cf452",
     "date": "2026-12-17"
   },
@@ -1848,6 +1812,10 @@
     "date": "2026-12-14"
   },
   {
+    "guid_hash": "bf7964ec7ab4a1c4bcb3ff54f82f9015c3634789",
+    "date": "2026-12-25"
+  },
+  {
     "guid_hash": "bfb51ea454b9174e3d772697b452437307abdcf9",
     "date": "2026-12-10"
   },
@@ -1860,16 +1828,8 @@
     "date": "2026-11-29"
   },
   {
-    "guid_hash": "c20aec4e472f03c72aa60244b7f98af93557777c",
-    "date": "2026-11-24"
-  },
-  {
     "guid_hash": "c23719f22c7737905435231523a58f126c26009a",
     "date": "2026-12-02"
-  },
-  {
-    "guid_hash": "c2ad830862f33dc43f1fdf4799085d43a2bec103",
-    "date": "2026-11-24"
   },
   {
     "guid_hash": "c2bdf62443d748254f2903b70bc005a3c5973c73",
@@ -2024,10 +1984,6 @@
     "date": "2026-12-16"
   },
   {
-    "guid_hash": "d2f14b6fcae2f99c464b2a85eace1764004c8e00",
-    "date": "2026-11-24"
-  },
-  {
     "guid_hash": "d2fa39204c5d5c5d4b1fa267edda41586ad887d9",
     "date": "2026-12-08"
   },
@@ -2064,10 +2020,6 @@
     "date": "2026-12-09"
   },
   {
-    "guid_hash": "d756fddab5e2a152fe959c06b6db602b8983fda0",
-    "date": "2026-11-24"
-  },
-  {
     "guid_hash": "d892383af90088d23ad627448aba7c17701963ca",
     "date": "2026-12-12"
   },
@@ -2098,10 +2050,6 @@
   {
     "guid_hash": "dada9b531624ad840e38d58309f5b375825ab930",
     "date": "2026-11-25"
-  },
-  {
-    "guid_hash": "dae41f187d49238c56cb0522bb94aa7e54ac2f15",
-    "date": "2026-11-24"
   },
   {
     "guid_hash": "dafb2d1a5ca8217979888e3067baad7f10c52f39",
@@ -2144,6 +2092,10 @@
     "date": "2026-11-25"
   },
   {
+    "guid_hash": "e2d23016684c2dc29179338d7ab2abdb985bf836",
+    "date": "2026-12-25"
+  },
+  {
     "guid_hash": "e48a8b05223596f1dd4fde7abf5dbcb4f3222ffa",
     "date": "2026-11-25"
   },
@@ -2154,6 +2106,10 @@
   {
     "guid_hash": "e746570b49868b290f48bbfa8cb6f0bcd2efa4e3",
     "date": "2026-11-27"
+  },
+  {
+    "guid_hash": "e79190f2c87284b093078dbc5a29527a301eeecd",
+    "date": "2026-12-25"
   },
   {
     "guid_hash": "e79d104f9ba17f769a52a229e94eb45a34660561",
@@ -2178,10 +2134,6 @@
   {
     "guid_hash": "e8a67dc16d433f6ff769362191b80e5b0666c559",
     "date": "2026-12-16"
-  },
-  {
-    "guid_hash": "e8e9d606983f9f4bd458da1117894f427457b750",
-    "date": "2026-11-24"
   },
   {
     "guid_hash": "e90c891d0626370688491ac3fc5660913fc5253e",
@@ -2214,6 +2166,10 @@
   {
     "guid_hash": "ec42ee415258fb97bc75b91d2a5448960027ff31",
     "date": "2026-12-17"
+  },
+  {
+    "guid_hash": "ed152a136b8f804fedcd2e67a178ebf39f164a6f",
+    "date": "2026-12-25"
   },
   {
     "guid_hash": "edad3d6c82f07d89c2a8691e90772cc2c7f5f97e",
@@ -2264,6 +2220,10 @@
     "date": "2026-12-10"
   },
   {
+    "guid_hash": "f537da807ea82df956d6d6267879d575a16eec41",
+    "date": "2026-12-25"
+  },
+  {
     "guid_hash": "f61f7b85a545dfa70242d81b0688f2cb02ea7c3a",
     "date": "2026-12-05"
   },
@@ -2302,6 +2262,10 @@
   {
     "guid_hash": "fad1302a67b89b56bf01b5d3ff03696ad6f2de91",
     "date": "2026-12-02"
+  },
+  {
+    "guid_hash": "fc59af40918c55bf97e0e611e9f529f1ac6ae117",
+    "date": "2026-12-25"
   },
   {
     "guid_hash": "fc638ede3ce2b5dd3a99ac2f0a100ff8b8bfbb42",
