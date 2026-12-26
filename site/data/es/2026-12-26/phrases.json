@@ -1,0 +1,349 @@
+{
+  "A1": {
+    "date": "2026-12-26",
+    "level": "A1",
+    "word": {
+      "text": "limpio",
+      "level": "A1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈlimpjo/",
+      "meaning": "que no está sucio",
+      "meaning_fr": "propre",
+      "example": "La habitación ya está limpia.",
+      "anki_answer": "limpio",
+      "tags": [
+        "hogar"
+      ],
+      "key": "bb06de0a73f5a5ce3e53e47109008c6cae89bb7e",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "un montón de",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "una gran cantidad de algo",
+      "meaning_fr": "beaucoup de",
+      "example": "Hay un montón de libros aquí.",
+      "anki_answer": "un montón de",
+      "tags": [
+        "cantidad"
+      ],
+      "key": "fa8060ae7ad129a497e0ae82916b7e5fbceb635e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "mercado",
+      "aliases": [
+        "mercado",
+        "mercados"
+      ],
+      "level": "A1",
+      "meaning": "un lugar donde se compra y vende",
+      "meaning_fr": "marché",
+      "period": "General",
+      "theme": "Economía",
+      "example": "El mercado abría al amanecer.",
+      "tags": [
+        "economía"
+      ],
+      "key": "a41a2540df1ea944ab78c56eedc4bb48fc2235c0",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-26",
+    "level": "A2",
+    "word": {
+      "text": "tarde",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈtaɾðe/",
+      "meaning": "la parte final del día",
+      "meaning_fr": "soir",
+      "example": "Vemos una película por la tarde.",
+      "anki_answer": "tarde",
+      "tags": [
+        "tiempo"
+      ],
+      "key": "7fe85fcc7160ad0ff0e83dd739a0f172e191a8a2",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "despertarse",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "dejar de dormir",
+      "meaning_fr": "se réveiller",
+      "example": "Me despierto temprano los lunes.",
+      "anki_answer": "despertarse",
+      "tags": [
+        "diario"
+      ],
+      "key": "59fb8bc8302c53d48641d3365995ac18b10d667b",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "ley",
+      "aliases": [
+        "ley",
+        "leyes"
+      ],
+      "level": "A2",
+      "meaning": "una norma creada por un gobierno",
+      "meaning_fr": "loi",
+      "period": "General",
+      "theme": "Política",
+      "example": "La nueva ley protegía a los trabajadores.",
+      "tags": [
+        "política"
+      ],
+      "key": "90fa6666c365d1fe5775f393ae53ad4efbcbec92",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-26",
+    "level": "B1",
+    "word": {
+      "text": "sitio",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈsitio/",
+      "meaning": "un bloqueo militar de una ciudad",
+      "meaning_fr": "siège",
+      "example": "El sitio duró tres meses.",
+      "anki_answer": "sitio",
+      "tags": [
+        "historia"
+      ],
+      "key": "26c7920271b4c12f07a211093db6250f99d09887",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "seguir adelante",
+      "level": "B1",
+      "type": "phrasal verb",
+      "meaning": "continuar con una acción",
+      "meaning_fr": "continuer",
+      "example": "Seguimos adelante pese al frío.",
+      "anki_answer": "seguir adelante",
+      "tags": [
+        "continuidad"
+      ],
+      "key": "88887f8f01253df46499f8e03733b28f0c52b18c",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "conquista",
+      "aliases": [
+        "conquista",
+        "conquistas"
+      ],
+      "level": "B1",
+      "meaning": "el acto de tomar un territorio por la fuerza",
+      "meaning_fr": "conquête",
+      "period": "Antigüedad",
+      "theme": "Guerra",
+      "example": "La conquista cambió la región.",
+      "tags": [
+        "guerra"
+      ],
+      "key": "950c0cc5d1df2fef68e78e266b0243c978702057",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-26",
+    "level": "B2",
+    "word": {
+      "text": "reforma",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/reˈfoɾma/",
+      "meaning": "un cambio que mejora una institución",
+      "meaning_fr": "réforme",
+      "example": "La reforma electoral fue polémica.",
+      "anki_answer": "reforma",
+      "tags": [
+        "política"
+      ],
+      "key": "f1a9d5c2e5de0e785eebaff71194ea8f1d7e203c",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "ejercer presión",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "presionar para lograr algo",
+      "meaning_fr": "exercer une pression",
+      "example": "Los vecinos ejercieron presión.",
+      "anki_answer": "ejercer presión",
+      "tags": [
+        "influencia"
+      ],
+      "key": "642d73d7e808ebf212804f5eea912fe62d086fa3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "fábrica",
+      "aliases": [
+        "fábrica",
+        "fábricas"
+      ],
+      "level": "B2",
+      "meaning": "un edificio donde se producen bienes",
+      "meaning_fr": "usine",
+      "period": "Siglo XIX",
+      "theme": "Economía",
+      "example": "La fábrica daba trabajo a cientos de personas.",
+      "tags": [
+        "trabajo"
+      ],
+      "key": "29a4ef7778e45befc721812745b34c9c595f77b7",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-26",
+    "level": "C1",
+    "word": {
+      "text": "anales",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/aˈnales/",
+      "meaning": "registros de hechos año por año",
+      "meaning_fr": "annales",
+      "example": "Los anales mencionan un invierno severo.",
+      "anki_answer": "anales",
+      "tags": [
+        "cultura"
+      ],
+      "key": "5f78e8f8040e21cb0ea22dfcfce5ef60486708cd",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "desencadenar una crisis",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "provocar una crisis",
+      "meaning_fr": "déclencher une crise",
+      "example": "La deuda desencadenó una crisis.",
+      "anki_answer": "desencadenar una crisis",
+      "tags": [
+        "crisis"
+      ],
+      "key": "b8b3326233ed925298ff8602875f8e999709c0a5",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "secularización",
+      "aliases": [
+        "secularización",
+        "secularizacion"
+      ],
+      "level": "C1",
+      "meaning": "el proceso de separar una institución de la religión",
+      "meaning_fr": "laïcisation",
+      "period": "Siglo XIX",
+      "theme": "Religión",
+      "example": "La secularización de la escuela fue lenta.",
+      "tags": [
+        "religión"
+      ],
+      "key": "0442b99f899d1bd70964280791bfc10ddcca595f",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-26",
+    "level": "C2",
+    "word": {
+      "text": "legitimismo",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/leχitiˈmismo/",
+      "meaning": "el apoyo al derecho tradicional de una dinastía a gobernar",
+      "meaning_fr": "légitimisme",
+      "example": "El legitimismo se opuso al nuevo régimen.",
+      "anki_answer": "legitimismo",
+      "tags": [
+        "política"
+      ],
+      "key": "13e2c6c2336da50336e5e63a1da21be3b9caaa21",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "desmenuzar el discurso",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "analizar un discurso pieza por pieza",
+      "meaning_fr": "décortiquer le discours",
+      "example": "Desmenuzaron el discurso real.",
+      "anki_answer": "desmenuzar el discurso",
+      "tags": [
+        "análisis"
+      ],
+      "key": "bc57473a8b9484cc9e689dfa0b4fa4a22b0caba0",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "discontinuidad",
+      "aliases": [
+        "discontinuidad"
+      ],
+      "level": "C2",
+      "meaning": "una ruptura en la continuidad de un proceso",
+      "meaning_fr": "discontinuité",
+      "period": "Contemporáneo",
+      "theme": "Cultura",
+      "example": "La obra subrayó la discontinuidad.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "8fc8ac9176b1a7a98a1ce06e6d61fbaea13c35da",
+      "kind": "history"
+    }
+  }
+}

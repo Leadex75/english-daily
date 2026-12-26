@@ -1,0 +1,471 @@
+{
+  "A1": {
+    "date": "2026-12-26",
+    "level": "A1",
+    "word": {
+      "text": "quick",
+      "level": "A1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/kwɪk/",
+      "meaning": "moving or happening fast",
+      "meaning_fr": "rapide",
+      "example": "We took a quick walk.",
+      "anki_answer": "rapide",
+      "tags": [
+        "speed"
+      ],
+      "key": "434a87ac8832f3e2ee093fa85a3797722301dd0f",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/kwɪk/",
+        "definitions": [
+          "Raw or sensitive flesh, especially that underneath finger and toe nails.",
+          "Plants used in making a quickset hedge",
+          "The life; the mortal point; a vital part; a part susceptible to serious injury or keen feeling.",
+          "Quitchgrass."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/quick-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Moving with <a rel=\"mw:WikiLink\" href=\"/wiki/speed\" title=\"speed\">speed</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/rapidity\" title=\"rapidity\">rapidity</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/swiftness\" title=\"swiftness\">swiftness</a>, or capable of doing so; <a rel=\"mw:WikiLink\" href=\"/wiki/rapid\" title=\"rapid\">rapid</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/fast\" title=\"fast\">fast</a>.",
+          "Occurring in a short time; happening or done rapidly.",
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt59\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/lively#English\" title=\"lively\">Lively</a></span>, fast-thinking, <a rel=\"mw:WikiLink\" href=\"/wiki/witty\" title=\"witty\">witty</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/intelligent\" title=\"intelligent\">intelligent</a>.",
+          "Mentally <a rel=\"mw:WikiLink\" href=\"/wiki/agile\" title=\"agile\">agile</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/alert\" title=\"alert\">alert</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/perceptive\" title=\"perceptive\">perceptive</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "look for",
+      "level": "A1",
+      "type": "phrasal verb",
+      "meaning": "try to find something",
+      "meaning_fr": "chercher",
+      "example": "I am looking for my keys.",
+      "anki_answer": "chercher",
+      "tags": [
+        "daily"
+      ],
+      "key": "a70eded93fdff121e8fe1ea1f77624701fb1ac14",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/seek\" title=\"seek\">seek</a>, to <a rel=\"mw:WikiLink\" href=\"/wiki/try\" title=\"try\">try</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/find\" title=\"find\">find</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/expect\" title=\"expect\">expect</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "name",
+      "aliases": [
+        "name",
+        "names"
+      ],
+      "level": "A1",
+      "meaning": "what a person or place is called",
+      "meaning_fr": "nom",
+      "period": "General",
+      "theme": "Society",
+      "example": "The city changed its name.",
+      "tags": [
+        "language"
+      ],
+      "key": "763b3ad193bc922655753057398e1ea35c45d9fb",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-26",
+    "level": "A2",
+    "word": {
+      "text": "remember",
+      "level": "A2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/rɪˈmembər/",
+      "meaning": "keep something in your mind",
+      "meaning_fr": "se souvenir",
+      "example": "I remember the first day clearly.",
+      "anki_answer": "se souvenir",
+      "tags": [
+        "memory"
+      ],
+      "key": "ad0a7fc8e6dcdac94e65fdea69db6be41de2b62d",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ɹɪˈmɛmbə/",
+        "definitions": [
+          "To recall from one's memory; to have an image in one's memory.",
+          "To memorize; to put something into memory.",
+          "To keep in mind, be mindful of",
+          "To not forget (to do something required)"
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/remember-1-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/recall\" title=\"recall\">recall</a> from one's <a rel=\"mw:WikiLink\" href=\"/wiki/memory\" title=\"memory\">memory</a>; to have an image in one's memory.",
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/memorize\" title=\"memorize\">memorize</a>; to put something into memory.",
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/keep_in_mind\" title=\"keep in mind\">keep in mind</a>; to be <a rel=\"mw:WikiLink\" href=\"/wiki/mindful\" title=\"mindful\">mindful</a> <a rel=\"mw:WikiLink\" href=\"/wiki/of\" title=\"of\">of</a>.",
+          "To not forget (to do something required)"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "try on",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "test clothing by wearing it",
+      "meaning_fr": "essayer",
+      "example": "Can I try on this jacket?",
+      "anki_answer": "essayer",
+      "tags": [
+        "shopping"
+      ],
+      "key": "035b029f15071b7695405d3d77bb361988cb3d77",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/test\" title=\"test\">test</a> the <a rel=\"mw:WikiLink\" href=\"/wiki/look\" title=\"look\">look</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/fit\" title=\"fit\">fit</a> of (a <a rel=\"mw:WikiLink\" href=\"/wiki/garment\" title=\"garment\">garment</a>) by <a rel=\"mw:WikiLink\" href=\"/wiki/wearing\" title=\"wearing\">wearing</a> it.",
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> To attempt; to undertake."
+        ]
+      },
+      "audio": {
+        "title": "The English We Speak: Try one's patience",
+        "url": "http://www.bbc.co.uk/programmes/p0pgdrwh",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pgdrn8.mp3"
+      }
+    },
+    "history": {
+      "text": "map",
+      "aliases": [
+        "map",
+        "maps"
+      ],
+      "level": "A2",
+      "meaning": "a drawing of an area of land",
+      "meaning_fr": "carte",
+      "period": "Early modern",
+      "theme": "Science",
+      "example": "The map showed the new colonies.",
+      "tags": [
+        "science"
+      ],
+      "key": "554b7747d7f9155dc3f90acfe4feef6db5103dd9",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-26",
+    "level": "B1",
+    "word": {
+      "text": "mountain",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈmaʊntn/",
+      "meaning": "a large natural height of land",
+      "meaning_fr": "montagne",
+      "example": "We climbed the mountain at dawn.",
+      "anki_answer": "montagne",
+      "tags": [
+        "nature"
+      ],
+      "key": "010b402be6cca03f692bf3c3899e6445ef77c820",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈmaʊntɪn/",
+        "definitions": [
+          "An elevation of land of considerable dimensions rising more or less abruptly, forming a conspicuous figure in the landscape, usually having a small extent of surface at its summit.",
+          "Something very large in size or quantity; a huge amount; a great heap.",
+          "Of, belonging to, relating to, or found on a mountain; like a mountain in size; (of living things) growing or living on a mountain.",
+          "A difficult task or challenge."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/mountain-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\"></span> An <a rel=\"mw:WikiLink\" href=\"/wiki/elevation\" title=\"elevation\">elevation</a> of land of considerable dimensions rising more or less <a rel=\"mw:WikiLink\" href=\"/wiki/abruptly\" title=\"abruptly\">abruptly</a>, forming a <a rel=\"mw:WikiLink\" href=\"/wiki/conspicuous\" title=\"conspicuous\">conspicuous</a> figure in the landscape, usually having a small extent of surface at its <a rel=\"mw:WikiLink\" href=\"/wiki/summit\" title=\"summit\">summit</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles\" about=\"#mwt47\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "<span class=\"usage-label-sense\" about=\"#mwt55\" typeof=\"mw:Transclusion\"></span> Something very large in size or quantity; a huge <a rel=\"mw:WikiLink\" href=\"/wiki/amount\" title=\"amount\">amount</a>; a great <a rel=\"mw:WikiLink\" href=\"/wiki/heap\" title=\"heap\">heap</a>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt56\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "<span class=\"usage-label-sense\" about=\"#mwt61\" typeof=\"mw:Transclusion\"></span> A difficult <a rel=\"mw:WikiLink\" href=\"/wiki/task\" title=\"task\">task</a> or challenge.",
+          "<span class=\"usage-label-sense\" about=\"#mwt63\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/wine\" title=\"wine\">Wine</a> from <a rel=\"mw:WikiLink\" href=\"/wiki/Malaga\" title=\"Malaga\">Malaga</a> made from <a rel=\"mw:WikiLink\" href=\"/wiki/grape\" title=\"grape\">grapes</a> that grow on a mountain. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt64\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "keep in touch",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "continue to communicate",
+      "meaning_fr": "garder le contact",
+      "example": "We keep in touch by email.",
+      "anki_answer": "garder contact",
+      "tags": [
+        "social"
+      ],
+      "key": "598aede1e2ce418da1be149c6edf82b67944ce44",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> In <a rel=\"mw:WikiLink\" href=\"/wiki/contact\" title=\"contact\">contact</a>, or in <a rel=\"mw:WikiLink\" href=\"/wiki/communication\" title=\"communication\">communication</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> outside the playing area or touching the <a rel=\"mw:WikiLink\" href=\"/wiki/touchline\" title=\"touchline\">touchlines</a> of the playing area."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "coronation",
+      "aliases": [
+        "coronation",
+        "coronations"
+      ],
+      "level": "B1",
+      "meaning": "the ceremony of crowning a ruler",
+      "meaning_fr": "couronnement",
+      "period": "Middle Ages",
+      "theme": "Politics",
+      "example": "The coronation took place in the cathedral.",
+      "tags": [
+        "politics"
+      ],
+      "key": "e1d213ecb43ecd4f13828c452e10d6677945d614",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-26",
+    "level": "B2",
+    "word": {
+      "text": "strategy",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈstrætədʒi/",
+      "meaning": "a plan for achieving a goal",
+      "meaning_fr": "stratégie",
+      "example": "The company changed its strategy.",
+      "anki_answer": "stratégie",
+      "tags": [
+        "planning"
+      ],
+      "key": "abb7081b5a63d07a1915fdaf0e96e394ac387429",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈstɹætədʒi/",
+        "definitions": [
+          "The science and art of military command as applied to the overall planning and conduct of warfare.",
+          "A plan of action intended to accomplish a specific goal.",
+          "The use of advance planning to succeed in politics or business."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt17\" typeof=\"mw:Transclusion\"></span> The <a rel=\"mw:WikiLink\" href=\"/wiki/science\" title=\"science\">science</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/art\" title=\"art\">art</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/military\" title=\"military\">military</a> <a rel=\"mw:WikiLink\" href=\"/wiki/command\" title=\"command\">command</a> as <a rel=\"mw:WikiLink\" href=\"/wiki/applied\" title=\"applied\">applied</a> to the <a rel=\"mw:WikiLink\" href=\"/wiki/overall\" title=\"overall\">overall</a> <a rel=\"mw:WikiLink\" href=\"/wiki/planning\" title=\"planning\">planning</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/conduct\" title=\"conduct\">conduct</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/warfare\" title=\"warfare\">warfare</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt19\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/plan\" title=\"plan\">plan</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/action\" title=\"action\">action</a> <a rel=\"mw:WikiLink\" href=\"/wiki/intend\" title=\"intend\">intended</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/accomplish\" title=\"accomplish\">accomplish</a> a <a rel=\"mw:WikiLink\" href=\"/wiki/specific\" title=\"specific\">specific</a> <a rel=\"mw:WikiLink\" href=\"/wiki/goal\" title=\"goal\">goal</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> The act of <a rel=\"mw:WikiLink\" href=\"/wiki/strategize\" title=\"strategize\">strategizing</a>; the development of effective strategies."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "get out of hand",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "become uncontrolled",
+      "meaning_fr": "dégénérer, échapper de contrôle",
+      "example": "The argument got out of hand.",
+      "anki_answer": "dégénérer",
+      "tags": [
+        "problems"
+      ],
+      "key": "581c31ac92552c6d9a349566c4c44d4f81b3d25e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "Without (further) <a rel=\"mw:WikiLink\" href=\"/wiki/thought\" title=\"thought\">thought</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/consideration\" title=\"consideration\">consideration</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt7\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/immediately\" title=\"immediately\">Immediately</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/forthwith\" title=\"forthwith\">forthwith</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/incontinently\" title=\"incontinently\">incontinently</a>.",
+          "Barely <a rel=\"mw:WikiLink\" href=\"/wiki/under_control\" title=\"under control\">under control</a>; not under control."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "factory",
+      "aliases": [
+        "factory",
+        "factories"
+      ],
+      "level": "B2",
+      "meaning": "a building where goods are made",
+      "meaning_fr": "usine",
+      "period": "19th century",
+      "theme": "Economy",
+      "example": "The factory employed hundreds of people.",
+      "tags": [
+        "work"
+      ],
+      "key": "9634d6c7047039631c2b2f7ede5e1c1c53befe73",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-26",
+    "level": "C1",
+    "word": {
+      "text": "allocate",
+      "level": "C1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ˈæləkeɪt/",
+      "meaning": "distribute resources for a purpose",
+      "meaning_fr": "allouer",
+      "example": "The council allocated funds to schools.",
+      "anki_answer": "allouer",
+      "tags": [
+        "resources"
+      ],
+      "key": "c2393cffab3833829eab60e14e9be94bf94ad372",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈæl.ə.keɪt/",
+        "definitions": [
+          "To set aside for a purpose.",
+          "To distribute according to a plan, generally followed by the adposition to.",
+          "To reserve a portion of memory for use by a computer program."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/set_aside\" title=\"set aside\">set aside</a> for a <a rel=\"mw:WikiLink\" href=\"/wiki/purpose\" title=\"purpose\">purpose</a>.",
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/distribute\" title=\"distribute\">distribute</a> according to a <a rel=\"mw:WikiLink\" href=\"/wiki/plan\" title=\"plan\">plan</a>, generally followed by the <a rel=\"mw:WikiLink\" href=\"/wiki/adposition\" title=\"adposition\">adposition</a> <i class=\"Latn mention\" lang=\"en\" about=\"#mwt24\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/to#English\" title=\"to\">to</a></i>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt26\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/reserve\" title=\"reserve\">reserve</a> a portion of <a rel=\"mw:WikiLink\" href=\"/wiki/memory\" title=\"memory\">memory</a> for use by a computer program.",
+          "<span class=\"usage-label-sense\" about=\"#mwt137\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/allocated\" title=\"allocated\">allocated</a>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "the tip of the iceberg",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "a small visible part of a larger problem",
+      "meaning_fr": "la pointe de l'iceberg",
+      "example": "These complaints are just the tip of the iceberg.",
+      "anki_answer": "pointe iceberg",
+      "tags": [
+        "problems"
+      ],
+      "key": "30632aa42f5ae8c81b5952a3b9e4df2aa04e1adc",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "suffrage",
+      "aliases": [
+        "suffrage",
+        "voting rights"
+      ],
+      "level": "C1",
+      "meaning": "the right to vote in elections",
+      "meaning_fr": "suffrage",
+      "period": "19th century",
+      "theme": "Society",
+      "example": "Women's suffrage expanded democracy.",
+      "tags": [
+        "rights"
+      ],
+      "key": "fe85c4e8aeb6fa212e9ee6f384ce41b296e950ff",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-26",
+    "level": "C2",
+    "word": {
+      "text": "proscribe",
+      "level": "C2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/proʊˈskraɪb/",
+      "meaning": "forbid something officially",
+      "meaning_fr": "proscrire",
+      "example": "The law proscribes public smoking.",
+      "anki_answer": "proscrire",
+      "tags": [
+        "rules"
+      ],
+      "key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈpɹəʊˌskɹaɪb/",
+        "definitions": [
+          "To forbid or prohibit.",
+          "To denounce.",
+          "To banish or exclude."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt15\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/forbid\" title=\"forbid\">forbid</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/prohibit\" title=\"prohibit\">prohibit</a>.",
+          "<span class=\"usage-label-sense\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/denounce\" title=\"denounce\">denounce</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/banish\" title=\"banish\">banish</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/exclude\" title=\"exclude\">exclude</a>.",
+          "<span class=\"form-of-definition use-with-mention\" about=\"#mwt108\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#second_person\" title=\"Appendix:Glossary\">second-person</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#singular_number\" title=\"Appendix:Glossary\">singular</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#present_tense\" title=\"Appendix:Glossary\">present</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#active_voice\" title=\"Appendix:Glossary\">active</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#imperative_mood\" title=\"Appendix:Glossary\">imperative</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"la\"><a rel=\"mw:WikiLink\" href=\"/wiki/proscribo#Latin\" title=\"proscribo\">prōscrībō</a></i></span></span>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "plough a lonely furrow",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "work alone without support",
+      "meaning_fr": "travailler seul",
+      "example": "The researcher ploughed a lonely furrow for years.",
+      "anki_answer": "travailler seul",
+      "tags": [
+        "solitude"
+      ],
+      "key": "be583840d6edd68a5088214619d5d386e4bafa06",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt2\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/carry_out\" title=\"carry out\">carry out</a> an <a rel=\"mw:WikiLink\" href=\"/wiki/action\" title=\"action\">action</a> in <a rel=\"mw:WikiLink\" href=\"/wiki/isolation\" title=\"isolation\">isolation</a>, or in an <a rel=\"mw:WikiLink\" href=\"/wiki/original\" title=\"original\">original</a> <a rel=\"mw:WikiLink\" href=\"/wiki/way\" title=\"way\">way</a>, without any <a rel=\"mw:WikiLink\" href=\"/wiki/help\" title=\"help\">help</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/support\" title=\"support\">support</a> from others."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "discontinuity",
+      "aliases": [
+        "discontinuity",
+        "discontinuities"
+      ],
+      "level": "C2",
+      "meaning": "a break in the continuity of a process",
+      "meaning_fr": "discontinuité",
+      "period": "Contemporary",
+      "theme": "Culture",
+      "example": "The novel emphasised historical discontinuity.",
+      "tags": [
+        "culture"
+      ],
+      "key": "84bbe10e5d397ace37cc5ea22f6c5e1c2d9108cf",
+      "kind": "history"
+    }
+  }
+}

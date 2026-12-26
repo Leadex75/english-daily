@@ -1,0 +1,694 @@
+{
+  "date": "2026-12-26",
+  "lang": "es",
+  "level": "A2",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": {
+        "id": 1860997409,
+        "title": "1823. ¡Feliz Navidad!, con Sigrid",
+        "source": "Charlas Hispanas",
+        "source_id": "es_charlas_hispanas",
+        "category": "news",
+        "url": "https://charlashispanas.com/1823-feliz-navidad-con-sigrid/?utm_source=rss&utm_medium=rss&utm_campaign=1823-feliz-navidad-con-sigrid",
+        "published_at": "2026-12-25T09:57:29",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 16,
+        "duration_sec": 1146,
+        "body_text": null,
+        "audio_url": "https://content.blubrry.com/charlashispanas/Episodio_1823-Feliz_Navidad_mezcla.mp3",
+        "description": "El día de hoy Fredo y Sigrid charlan sobre cómo se celebra la Navidad en México.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "e2a283a15a56934c0ce77fa92adfa5bd35451570",
+        "summary": "El día de hoy Fredo y Sigrid charlan sobre cómo se celebra la Navidad en México.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "1823. ¡Feliz Navidad!, con Sigrid — Charlas Hispanas",
+        "duration_formatted": "19:06",
+        "source_url": "https://charlashispanas.com/feed/podcast/",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": null,
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-26",
+    "level": "A2",
+    "word": {
+      "text": "tarde",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈtaɾðe/",
+      "meaning": "la parte final del día",
+      "meaning_fr": "soir",
+      "example": "Vemos una película por la tarde.",
+      "anki_answer": "tarde",
+      "tags": [
+        "tiempo"
+      ],
+      "key": "7fe85fcc7160ad0ff0e83dd739a0f172e191a8a2",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "despertarse",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "dejar de dormir",
+      "meaning_fr": "se réveiller",
+      "example": "Me despierto temprano los lunes.",
+      "anki_answer": "despertarse",
+      "tags": [
+        "diario"
+      ],
+      "key": "59fb8bc8302c53d48641d3365995ac18b10d667b",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "ley",
+      "aliases": [
+        "ley",
+        "leyes"
+      ],
+      "level": "A2",
+      "meaning": "una norma creada por un gobierno",
+      "meaning_fr": "loi",
+      "period": "General",
+      "theme": "Política",
+      "example": "La nueva ley protegía a los trabajadores.",
+      "tags": [
+        "política"
+      ],
+      "key": "90fa6666c365d1fe5775f393ae53ad4efbcbec92",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "bb06de0a73f5a5ce3e53e47109008c6cae89bb7e",
+      "kind": "word",
+      "level": "A1",
+      "text": "limpio",
+      "meaning": "que no está sucio",
+      "meaning_fr": "propre",
+      "example": "La habitación ya está limpia.",
+      "phonetic": "/ˈlimpjo/",
+      "anki_answer": "limpio",
+      "tags": [
+        "hogar"
+      ]
+    },
+    {
+      "key": "fa8060ae7ad129a497e0ae82916b7e5fbceb635e",
+      "kind": "expression",
+      "level": "A1",
+      "text": "un montón de",
+      "meaning": "una gran cantidad de algo",
+      "meaning_fr": "beaucoup de",
+      "example": "Hay un montón de libros aquí.",
+      "phonetic": "",
+      "anki_answer": "un montón de",
+      "tags": [
+        "cantidad"
+      ]
+    },
+    {
+      "key": "a41a2540df1ea944ab78c56eedc4bb48fc2235c0",
+      "kind": "history",
+      "level": "A1",
+      "text": "mercado",
+      "meaning": "un lugar donde se compra y vende",
+      "meaning_fr": "marché",
+      "example": "El mercado abría al amanecer.",
+      "phonetic": "",
+      "anki_answer": "marché",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "7fe85fcc7160ad0ff0e83dd739a0f172e191a8a2",
+      "kind": "word",
+      "level": "A2",
+      "text": "tarde",
+      "meaning": "la parte final del día",
+      "meaning_fr": "soir",
+      "example": "Vemos una película por la tarde.",
+      "phonetic": "/ˈtaɾðe/",
+      "anki_answer": "tarde",
+      "tags": [
+        "tiempo"
+      ]
+    },
+    {
+      "key": "59fb8bc8302c53d48641d3365995ac18b10d667b",
+      "kind": "expression",
+      "level": "A2",
+      "text": "despertarse",
+      "meaning": "dejar de dormir",
+      "meaning_fr": "se réveiller",
+      "example": "Me despierto temprano los lunes.",
+      "phonetic": "",
+      "anki_answer": "despertarse",
+      "tags": [
+        "diario"
+      ]
+    },
+    {
+      "key": "90fa6666c365d1fe5775f393ae53ad4efbcbec92",
+      "kind": "history",
+      "level": "A2",
+      "text": "ley",
+      "meaning": "una norma creada por un gobierno",
+      "meaning_fr": "loi",
+      "example": "La nueva ley protegía a los trabajadores.",
+      "phonetic": "",
+      "anki_answer": "loi",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "26c7920271b4c12f07a211093db6250f99d09887",
+      "kind": "word",
+      "level": "B1",
+      "text": "sitio",
+      "meaning": "un bloqueo militar de una ciudad",
+      "meaning_fr": "siège",
+      "example": "El sitio duró tres meses.",
+      "phonetic": "/ˈsitio/",
+      "anki_answer": "sitio",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "88887f8f01253df46499f8e03733b28f0c52b18c",
+      "kind": "expression",
+      "level": "B1",
+      "text": "seguir adelante",
+      "meaning": "continuar con una acción",
+      "meaning_fr": "continuer",
+      "example": "Seguimos adelante pese al frío.",
+      "phonetic": "",
+      "anki_answer": "seguir adelante",
+      "tags": [
+        "continuidad"
+      ]
+    },
+    {
+      "key": "950c0cc5d1df2fef68e78e266b0243c978702057",
+      "kind": "history",
+      "level": "B1",
+      "text": "conquista",
+      "meaning": "el acto de tomar un territorio por la fuerza",
+      "meaning_fr": "conquête",
+      "example": "La conquista cambió la región.",
+      "phonetic": "",
+      "anki_answer": "conquête",
+      "tags": [
+        "guerra"
+      ]
+    },
+    {
+      "key": "f1a9d5c2e5de0e785eebaff71194ea8f1d7e203c",
+      "kind": "word",
+      "level": "B2",
+      "text": "reforma",
+      "meaning": "un cambio que mejora una institución",
+      "meaning_fr": "réforme",
+      "example": "La reforma electoral fue polémica.",
+      "phonetic": "/reˈfoɾma/",
+      "anki_answer": "reforma",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "642d73d7e808ebf212804f5eea912fe62d086fa3",
+      "kind": "expression",
+      "level": "B2",
+      "text": "ejercer presión",
+      "meaning": "presionar para lograr algo",
+      "meaning_fr": "exercer une pression",
+      "example": "Los vecinos ejercieron presión.",
+      "phonetic": "",
+      "anki_answer": "ejercer presión",
+      "tags": [
+        "influencia"
+      ]
+    },
+    {
+      "key": "29a4ef7778e45befc721812745b34c9c595f77b7",
+      "kind": "history",
+      "level": "B2",
+      "text": "fábrica",
+      "meaning": "un edificio donde se producen bienes",
+      "meaning_fr": "usine",
+      "example": "La fábrica daba trabajo a cientos de personas.",
+      "phonetic": "",
+      "anki_answer": "usine",
+      "tags": [
+        "trabajo"
+      ]
+    },
+    {
+      "key": "5f78e8f8040e21cb0ea22dfcfce5ef60486708cd",
+      "kind": "word",
+      "level": "C1",
+      "text": "anales",
+      "meaning": "registros de hechos año por año",
+      "meaning_fr": "annales",
+      "example": "Los anales mencionan un invierno severo.",
+      "phonetic": "/aˈnales/",
+      "anki_answer": "anales",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "b8b3326233ed925298ff8602875f8e999709c0a5",
+      "kind": "expression",
+      "level": "C1",
+      "text": "desencadenar una crisis",
+      "meaning": "provocar una crisis",
+      "meaning_fr": "déclencher une crise",
+      "example": "La deuda desencadenó una crisis.",
+      "phonetic": "",
+      "anki_answer": "desencadenar una crisis",
+      "tags": [
+        "crisis"
+      ]
+    },
+    {
+      "key": "0442b99f899d1bd70964280791bfc10ddcca595f",
+      "kind": "history",
+      "level": "C1",
+      "text": "secularización",
+      "meaning": "el proceso de separar una institución de la religión",
+      "meaning_fr": "laïcisation",
+      "example": "La secularización de la escuela fue lenta.",
+      "phonetic": "",
+      "anki_answer": "laïcisation",
+      "tags": [
+        "religión"
+      ]
+    },
+    {
+      "key": "13e2c6c2336da50336e5e63a1da21be3b9caaa21",
+      "kind": "word",
+      "level": "C2",
+      "text": "legitimismo",
+      "meaning": "el apoyo al derecho tradicional de una dinastía a gobernar",
+      "meaning_fr": "légitimisme",
+      "example": "El legitimismo se opuso al nuevo régimen.",
+      "phonetic": "/leχitiˈmismo/",
+      "anki_answer": "legitimismo",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "bc57473a8b9484cc9e689dfa0b4fa4a22b0caba0",
+      "kind": "expression",
+      "level": "C2",
+      "text": "desmenuzar el discurso",
+      "meaning": "analizar un discurso pieza por pieza",
+      "meaning_fr": "décortiquer le discours",
+      "example": "Desmenuzaron el discurso real.",
+      "phonetic": "",
+      "anki_answer": "desmenuzar el discurso",
+      "tags": [
+        "análisis"
+      ]
+    },
+    {
+      "key": "8fc8ac9176b1a7a98a1ce06e6d61fbaea13c35da",
+      "kind": "history",
+      "level": "C2",
+      "text": "discontinuidad",
+      "meaning": "una ruptura en la continuidad de un proceso",
+      "meaning_fr": "discontinuité",
+      "example": "La obra subrayó la discontinuidad.",
+      "phonetic": "",
+      "anki_answer": "discontinuité",
+      "tags": [
+        "cultura"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “limpio”?",
+      "options": [
+        "annales",
+        "légitimisme",
+        "propre",
+        "réforme"
+      ],
+      "answer": "propre",
+      "item_key": "bb06de0a73f5a5ce3e53e47109008c6cae89bb7e"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: un ____ de",
+      "options": [
+        "adelante",
+        "crisis",
+        "desencadenar",
+        "desmenuzar"
+      ],
+      "answer": "montón",
+      "item_key": "fa8060ae7ad129a497e0ae82916b7e5fbceb635e"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “mercado”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "a41a2540df1ea944ab78c56eedc4bb48fc2235c0"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “tarde”?",
+      "options": [
+        "annales",
+        "légitimisme",
+        "propre",
+        "réforme"
+      ],
+      "answer": "soir",
+      "item_key": "7fe85fcc7160ad0ff0e83dd739a0f172e191a8a2"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: ____",
+      "options": [
+        "adelante",
+        "crisis",
+        "desencadenar",
+        "desmenuzar"
+      ],
+      "answer": "despertarse",
+      "item_key": "59fb8bc8302c53d48641d3365995ac18b10d667b"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “ley”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "General",
+      "item_key": "90fa6666c365d1fe5775f393ae53ad4efbcbec92"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “sitio”?",
+      "options": [
+        "annales",
+        "légitimisme",
+        "propre",
+        "réforme"
+      ],
+      "answer": "siège",
+      "item_key": "26c7920271b4c12f07a211093db6250f99d09887"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: seguir ____",
+      "options": [
+        "adelante",
+        "crisis",
+        "desencadenar",
+        "desmenuzar"
+      ],
+      "answer": "adelante",
+      "item_key": "88887f8f01253df46499f8e03733b28f0c52b18c"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “conquista”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Antigüedad",
+      "item_key": "950c0cc5d1df2fef68e78e266b0243c978702057"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “reforma”?",
+      "options": [
+        "annales",
+        "légitimisme",
+        "propre",
+        "réforme"
+      ],
+      "answer": "réforme",
+      "item_key": "f1a9d5c2e5de0e785eebaff71194ea8f1d7e203c"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: ejercer ____",
+      "options": [
+        "adelante",
+        "crisis",
+        "desencadenar",
+        "desmenuzar"
+      ],
+      "answer": "presión",
+      "item_key": "642d73d7e808ebf212804f5eea912fe62d086fa3"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “fábrica”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "29a4ef7778e45befc721812745b34c9c595f77b7"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “anales”?",
+      "options": [
+        "annales",
+        "légitimisme",
+        "propre",
+        "réforme"
+      ],
+      "answer": "annales",
+      "item_key": "5f78e8f8040e21cb0ea22dfcfce5ef60486708cd"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ una crisis",
+      "options": [
+        "adelante",
+        "crisis",
+        "desencadenar",
+        "desmenuzar"
+      ],
+      "answer": "desencadenar",
+      "item_key": "b8b3326233ed925298ff8602875f8e999709c0a5"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “secularización”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "0442b99f899d1bd70964280791bfc10ddcca595f"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “legitimismo”?",
+      "options": [
+        "annales",
+        "légitimisme",
+        "propre",
+        "réforme"
+      ],
+      "answer": "légitimisme",
+      "item_key": "13e2c6c2336da50336e5e63a1da21be3b9caaa21"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: ____ el discurso",
+      "options": [
+        "adelante",
+        "crisis",
+        "desencadenar",
+        "desmenuzar"
+      ],
+      "answer": "desmenuzar",
+      "item_key": "bc57473a8b9484cc9e689dfa0b4fa4a22b0caba0"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “discontinuidad”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "General",
+        "Siglo XIX"
+      ],
+      "answer": "Contemporáneo",
+      "item_key": "8fc8ac9176b1a7a98a1ce06e6d61fbaea13c35da"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 1,
+    "total": 6,
+    "origins": {
+      "adjacent": 1
+    },
+    "source_count": 1,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-26.json"
+  }
+}
