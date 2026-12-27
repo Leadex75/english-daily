@@ -1,0 +1,463 @@
+{
+  "A1": {
+    "date": "2026-12-27",
+    "level": "A1",
+    "word": {
+      "text": "school",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/skuːl/",
+      "meaning": "a place where children learn",
+      "meaning_fr": "école",
+      "example": "The school opens at eight.",
+      "anki_answer": "école",
+      "tags": [
+        "education"
+      ],
+      "key": "45ec82195c5bc0379f855bfa44b17f87f9939f48",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/skuːl/",
+        "definitions": [
+          "(collective) A group of fish or a group of marine mammals such as porpoises, dolphins, or whales.",
+          "A multitude.",
+          "(of fish) To form into, or travel in a school."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/school-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt40\" typeof=\"mw:Transclusion\"></span> An <a rel=\"mw:WikiLink\" href=\"/wiki/institution\" title=\"institution\">institution</a> dedicated to <a rel=\"mw:WikiLink\" href=\"/wiki/teaching\" title=\"teaching\">teaching</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/learning\" title=\"learning\">learning</a>; an <a rel=\"mw:WikiLink\" href=\"/wiki/educational\" title=\"educational\">educational</a> institution.",
+          "<span class=\"usage-label-sense\" about=\"#mwt45\" typeof=\"mw:Transclusion\"></span> An <a rel=\"mw:WikiLink\" href=\"/wiki/educational_institution\" title=\"educational institution\">educational institution</a> providing <a rel=\"mw:WikiLink\" href=\"/wiki/primary_education\" title=\"primary education\">primary</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/secondary_education\" title=\"secondary education\">secondary education</a>, prior to <a rel=\"mw:WikiLink\" href=\"/wiki/tertiary_education\" title=\"tertiary education\">tertiary education</a> (<a rel=\"mw:WikiLink\" href=\"/wiki/college\" title=\"college\">college</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/university\" title=\"university\">university</a>).",
+          "<span class=\"usage-label-sense\" about=\"#mwt47\" typeof=\"mw:Transclusion\"></span> At <a rel=\"mw:WikiLink/Interwiki\" href=\"https://en.wikipedia.org/wiki/Eton%20College\" title=\"w:Eton College\" about=\"#mwt48\" typeof=\"mw:Transclusion\" class=\"extiw\">Eton College</a>, a <a rel=\"mw:WikiLink\" href=\"/wiki/period\" title=\"period\">period</a> or session of teaching.",
+          "Within a larger educational institution, an organizational unit, such as a <a rel=\"mw:WikiLink\" href=\"/wiki/department\" title=\"department\">department</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/institute\" title=\"institute\">institute</a>, which is dedicated to a specific subject area."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "wait for",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "stay until someone or something arrives",
+      "meaning_fr": "attendre",
+      "example": "I wait for the bus here.",
+      "anki_answer": "attendre",
+      "tags": [
+        "daily"
+      ],
+      "key": "170b1a0e680e80a71c2dbf310718c305019619e0",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/wait\" title=\"wait\">wait</a> until the specified event occurs.",
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/await\" title=\"await\">await</a> the arrival of."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "gold",
+      "aliases": [
+        "gold",
+        "golden"
+      ],
+      "level": "A1",
+      "meaning": "a precious yellow metal",
+      "meaning_fr": "or",
+      "period": "Antiquity",
+      "theme": "Economy",
+      "example": "Gold was found in the river.",
+      "tags": [
+        "economy"
+      ],
+      "key": "417e77ef5a5d6a8d17ef306d364ecd3d76d11c83",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-27",
+    "level": "A2",
+    "word": {
+      "text": "bridge",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/brɪdʒ/",
+      "meaning": "a structure crossing a river or road",
+      "meaning_fr": "pont",
+      "example": "The bridge crosses the river.",
+      "anki_answer": "pont",
+      "tags": [
+        "places"
+      ],
+      "key": "7755305373a281a2c91bfb28401bc158fb264590",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/bɹɪd͡ʒ/",
+        "definitions": [
+          "A construction or natural feature that spans a divide.",
+          "An arch or superstructure.",
+          "A connection, real or abstract.",
+          "Any of several electrical devices that measure characteristics such as impedance and inductance by balancing different parts of a circuit"
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/bridge-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/construction\" title=\"construction\">construction</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/natural\" title=\"natural\">natural</a> <a rel=\"mw:WikiLink\" href=\"/wiki/feature\" title=\"feature\">feature</a> that <a rel=\"mw:WikiLink\" href=\"/wiki/span\" title=\"span\">spans</a> a <a rel=\"mw:WikiLink\" href=\"/wiki/divide\" title=\"divide\">divide</a>.\n<ol><li class=\"senseid\" id=\"English:_Q12280\" data-lang=\"en\" data-id=\"Q12280\"> A construction spanning a <a rel=\"mw:WikiLink\" href=\"/wiki/waterway\" title=\"waterway\">waterway</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/ravine\" title=\"ravine\">ravine</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/valley\" title=\"valley\">valley</a> from a <a rel=\"mw:WikiLink\" href=\"/wiki/height\" title=\"height\">height</a>, allowing for the passage of <a rel=\"mw:WikiLink\" href=\"/wiki/vehicle\" title=\"vehicle\">vehicles</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/pedestrian\" title=\"pedestrian\">pedestrians</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/train\" title=\"train\">trains</a>, etc.",
+          "A construction spanning a <a rel=\"mw:WikiLink\" href=\"/wiki/waterway\" title=\"waterway\">waterway</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/ravine\" title=\"ravine\">ravine</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/valley\" title=\"valley\">valley</a> from a <a rel=\"mw:WikiLink\" href=\"/wiki/height\" title=\"height\">height</a>, allowing for the passage of <a rel=\"mw:WikiLink\" href=\"/wiki/vehicle\" title=\"vehicle\">vehicles</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/pedestrian\" title=\"pedestrian\">pedestrians</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/train\" title=\"train\">trains</a>, etc.",
+          "<span class=\"usage-label-sense\"></span> The <a rel=\"mw:WikiLink\" href=\"/wiki/upper\" title=\"upper\">upper</a> <a rel=\"mw:WikiLink\" href=\"/wiki/bony\" title=\"bony\">bony</a> <a rel=\"mw:WikiLink\" href=\"/wiki/ridge\" title=\"ridge\">ridge</a> of the <a rel=\"mw:WikiLink\" href=\"/wiki/human\" title=\"human\">human</a> <a rel=\"mw:WikiLink\" href=\"/wiki/nose\" title=\"nose\">nose</a>.",
+          "<span class=\"usage-label-sense\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/prosthesis\" title=\"prosthesis\">prosthesis</a> replacing one or several adjacent <a rel=\"mw:WikiLink\" href=\"/wiki/tooth\" title=\"tooth\">teeth</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "have a look",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "look briefly at something",
+      "meaning_fr": "jeter un coup d'œil",
+      "example": "Can I have a look at your photo?",
+      "anki_answer": "coup d'œil",
+      "tags": [
+        "seeing"
+      ],
+      "key": "3f8c517834d0892139823c8ba9a8f5a37b0c8fad",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/examine\" title=\"examine\">examine</a>, to <a rel=\"mw:WikiLink\" href=\"/wiki/observe\" title=\"observe\">observe</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144471\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt4\">.mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}</style><span about=\"#mwt4\">[</span><i about=\"#mwt4\">with</i><span about=\"#mwt4\"> </span><b class=\"Latn\" lang=\"en\" about=\"#mwt4\"><a rel=\"mw:WikiLink\" href=\"/wiki/at#English\" title=\"at\">at</a></b><span about=\"#mwt4\">]</span>",
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/search\" title=\"search\">search</a> for <span class=\"mention-gloss-paren\" about=\"#mwt7\" typeof=\"mw:Transclusion\">(</span><span class=\"mention-gloss\" about=\"#mwt7\">something</span><span class=\"mention-gloss-paren\" about=\"#mwt7\">)</span>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144471\" about=\"#mwt8\" typeof=\"mw:Extension/templatestyles mw:Transclusion\"><span about=\"#mwt8\">[</span><i about=\"#mwt8\">with</i><span about=\"#mwt8\"> </span><b class=\"Latn\" lang=\"en\" about=\"#mwt8\"><a rel=\"mw:WikiLink\" href=\"/wiki/for#English\" title=\"for\">for</a></b><span about=\"#mwt8\">]</span>"
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "monastery",
+      "aliases": [
+        "monastery",
+        "monasteries"
+      ],
+      "level": "A2",
+      "meaning": "a place where monks live and work",
+      "meaning_fr": "monastère",
+      "period": "Middle Ages",
+      "theme": "Religion",
+      "example": "Monks copied books in the monastery.",
+      "tags": [
+        "religion"
+      ],
+      "key": "e6c60d6943c7346044bdd367c0431897bada9374",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-27",
+    "level": "B1",
+    "word": {
+      "text": "curious",
+      "level": "B1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈkjʊriəs/",
+      "meaning": "wanting to know or learn",
+      "meaning_fr": "curieux",
+      "example": "She is curious about other cultures.",
+      "anki_answer": "curieux",
+      "tags": [
+        "learning"
+      ],
+      "key": "1dafc70bd9cccc9bd89bb652900a91a28d10b8a2",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈkjɔː-/",
+        "definitions": [
+          "Tending to ask questions, or to want to explore or investigate; inquisitive; (with a negative connotation) nosy, prying.",
+          "Caused by curiosity.",
+          "Leading one to ask questions about; somewhat odd, out of the ordinary, or unusual.",
+          "Careful, fastidious, particular; (specifically) demanding a high standard of excellence, difficult to satisfy."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/curious-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/tend#Verb\" title=\"tend\">Tending</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/ask#Verb\" title=\"ask\">ask</a> <a rel=\"mw:WikiLink\" href=\"/wiki/question#Noun\" title=\"question\">questions</a>, or to <a rel=\"mw:WikiLink\" href=\"/wiki/want#Verb\" title=\"want\">want</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/explore\" title=\"explore\">explore</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/investigate\" title=\"investigate\">investigate</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/inquisitive\" title=\"inquisitive\">inquisitive</a>; <span class=\"usage-label-sense\" about=\"#mwt25\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/nosy\" title=\"nosy\">nosy</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/prying#Adjective\" title=\"prying\">prying</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/cause#Verb\" title=\"cause\">Caused</a> by <a rel=\"mw:WikiLink\" href=\"/wiki/curiosity\" title=\"curiosity\">curiosity</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/lead#Verb\" title=\"lead\">Leading</a> one to ask questions about; somewhat <a rel=\"mw:WikiLink\" href=\"/wiki/odd\" title=\"odd\">odd</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/out_of_the_ordinary\" title=\"out of the ordinary\">out of the ordinary</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/unusual\" title=\"unusual\">unusual</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt47\" typeof=\"mw:Transclusion\"></span> <span class=\"form-of-definition use-with-mention\" about=\"#mwt48\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#clipping\" title=\"Appendix:Glossary\">Clipping</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/bi-curious#English\" title=\"bi-curious\">bi-curious</a></i></span></span><link rel=\"mw:PageProp/Category\" href=\"./Category:English_clippings#CURIOUS\" about=\"#mwt48\">."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be worth doing",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "deserve the effort",
+      "meaning_fr": "valoir la peine",
+      "example": "The museum is worth visiting.",
+      "anki_answer": "valoir peine",
+      "tags": [
+        "value"
+      ],
+      "key": "6cacd392bded71fa580be33d9e2526c588a8f6a3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "harvest",
+      "aliases": [
+        "harvest",
+        "harvests"
+      ],
+      "level": "B1",
+      "meaning": "the gathering of crops",
+      "meaning_fr": "récolte",
+      "period": "General",
+      "theme": "Economy",
+      "example": "The harvest failed after the drought.",
+      "tags": [
+        "economy"
+      ],
+      "key": "b1c9dab9dd1f873a13e5dad4f304d987b24cb78d",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-27",
+    "level": "B2",
+    "word": {
+      "text": "prevent",
+      "level": "B2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/prɪˈvent/",
+      "meaning": "stop something from happening",
+      "meaning_fr": "empêcher",
+      "example": "Vaccines prevent disease.",
+      "anki_answer": "empêcher",
+      "tags": [
+        "prevention"
+      ],
+      "key": "b6e963d7227b68f4b22b78db34842cfae32f6dff",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/pɹəˈvɛnt/",
+        "definitions": [
+          "To stop (an outcome); to keep from (doing something).",
+          "To take preventative measures.",
+          "To come before; to precede.",
+          "To outdo, surpass."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/prevent-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt16\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/stop\" title=\"stop\">stop</a> (an outcome); to <a rel=\"mw:WikiLink\" href=\"/wiki/keep_from\" title=\"keep from\">keep from</a> (doing something). <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt17\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "<span class=\"usage-label-sense\" about=\"#mwt23\" typeof=\"mw:Transclusion\"></span> To take <a rel=\"mw:WikiLink\" href=\"/wiki/preventative\" title=\"preventative\">preventative</a> measures. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt24\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "<span class=\"usage-label-sense\" about=\"#mwt27\" typeof=\"mw:Transclusion\"></span> To come before; to <a rel=\"mw:WikiLink\" href=\"/wiki/precede\" title=\"precede\">precede</a>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt28\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "<span class=\"usage-label-sense\" about=\"#mwt33\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/outdo\" title=\"outdo\">outdo</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/surpass\" title=\"surpass\">surpass</a>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt34\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "get the hang of",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "learn how to do something",
+      "meaning_fr": "prendre le coup de main",
+      "example": "I am getting the hang of driving.",
+      "anki_answer": "coup de main",
+      "tags": [
+        "learning"
+      ],
+      "key": "0603a9a714217e9848f0698aa815004a521d3fef",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt7\" typeof=\"mw:Transclusion\"></span> To begin to <a rel=\"mw:WikiLink\" href=\"/wiki/understand\" title=\"understand\">understand</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/manage\" title=\"manage\">manage</a> at a basic level; to learn to handle with some skill."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "artifact",
+      "aliases": [
+        "artifact",
+        "artefact"
+      ],
+      "level": "B2",
+      "meaning": "an object made by a human being",
+      "meaning_fr": "artefact",
+      "period": "Antiquity",
+      "theme": "Culture",
+      "example": "The artifact dates from 300 BCE.",
+      "tags": [
+        "culture"
+      ],
+      "key": "f314a4a9ae848e080f85ce32744cb7bb731915f8",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-27",
+    "level": "C1",
+    "word": {
+      "text": "rigorous",
+      "level": "C1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈrɪɡərəs/",
+      "meaning": "extremely thorough and careful",
+      "meaning_fr": "rigoureux",
+      "example": "The study followed a rigorous method.",
+      "anki_answer": "rigoureux",
+      "tags": [
+        "science"
+      ],
+      "key": "9a6360a8ba432595ccc3a29125dbd6e6209b5a71",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈɹɪɡəɹəs/",
+        "definitions": [
+          "Showing, causing, or favoring rigour; scrupulously accurate or strict; thorough.",
+          "Severe; intense."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/rigorous-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Showing, causing, or favoring <a rel=\"mw:WikiLink\" href=\"/wiki/rigour\" title=\"rigour\">rigour</a>/<a rel=\"mw:WikiLink\" href=\"/wiki/rigor\" title=\"rigor\">rigor</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/scrupulous\" title=\"scrupulous\">scrupulously</a> <a rel=\"mw:WikiLink\" href=\"/wiki/accurate\" title=\"accurate\">accurate</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/strict\" title=\"strict\">strict</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/thorough\" title=\"thorough\">thorough</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/severe\" title=\"severe\">Severe</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/intense\" title=\"intense\">intense</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "put the cart before the horse",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "do things in the wrong order",
+      "meaning_fr": "mettre la charrue avant les bœufs",
+      "example": "Marketing before research puts the cart before the horse.",
+      "anki_answer": "charrue bœufs",
+      "tags": [
+        "order"
+      ],
+      "key": "f62382b6f564a5d55b9c1b8a183f99197e03c087",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To put things in the <a rel=\"mw:WikiLink\" href=\"/wiki/wrong\" title=\"wrong\">wrong</a> <a rel=\"mw:WikiLink\" href=\"/wiki/order\" title=\"order\">order</a> or with the wrong <a rel=\"mw:WikiLink\" href=\"/wiki/priorities\" title=\"priorities\">priorities</a>; to put something <a rel=\"mw:WikiLink\" href=\"/wiki/inconsequential\" title=\"inconsequential\">inconsequential</a> as more important than something more <a rel=\"mw:WikiLink\" href=\"/wiki/essential\" title=\"essential\">essential</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "chronology",
+      "aliases": [
+        "chronology",
+        "chronologies"
+      ],
+      "level": "C1",
+      "meaning": "the arrangement of events in time order",
+      "meaning_fr": "chronologie",
+      "period": "General",
+      "theme": "Science",
+      "example": "The chronology was based on inscriptions.",
+      "tags": [
+        "time"
+      ],
+      "key": "9e044e374b3bdceb18ded6222e3e5c7bd30f16f7",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-27",
+    "level": "C2",
+    "word": {
+      "text": "recondite",
+      "level": "C2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈrekəndaɪt/",
+      "meaning": "dealing with difficult or obscure subjects",
+      "meaning_fr": "ésotérique",
+      "example": "He has recondite knowledge of manuscripts.",
+      "anki_answer": "ésotérique",
+      "tags": [
+        "knowledge"
+      ],
+      "key": "dcc793febccd1ed91b7eaaaac6fc5dea5ad62da6",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ɹɪˈkɒndaɪt/",
+        "definitions": [
+          "A recondite (hidden or obscure) person or thing.",
+          "A scholar or other person who is recondite, that is, who has mastery over his or her field, including its esoteric minutiae.",
+          "To conceal, cover up, hide.",
+          "Of areas of discussion or research: difficult, obscure."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/recondite-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt36\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/difficult\" title=\"difficult\">Difficult</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/obscure\" title=\"obscure\">obscure</a>.\n<ol><li>Difficult to <a rel=\"mw:WikiLink\" href=\"/wiki/grasp#Verb\" title=\"grasp\">grasp</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/understand\" title=\"understand\">understand</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/abstruse\" title=\"abstruse\">abstruse</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/profound\" title=\"profound\">profound</a>.",
+          "Difficult to <a rel=\"mw:WikiLink\" href=\"/wiki/grasp#Verb\" title=\"grasp\">grasp</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/understand\" title=\"understand\">understand</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/abstruse\" title=\"abstruse\">abstruse</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/profound\" title=\"profound\">profound</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/little\" title=\"little\">Little</a> <a rel=\"mw:WikiLink\" href=\"/wiki/know\" title=\"know\">known</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/esoteric\" title=\"esoteric\">esoteric</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/secret#Adjective\" title=\"secret\">secret</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt52\" typeof=\"mw:Transclusion\"></span> Having <a rel=\"mw:WikiLink\" href=\"/wiki/mastery\" title=\"mastery\">mastery</a> over one's <a rel=\"mw:WikiLink\" href=\"/wiki/field#Noun\" title=\"field\">field</a>, including its esoteric <a rel=\"mw:WikiLink\" href=\"/wiki/minutia\" title=\"minutia\">minutiae</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/learned#Adjective\" title=\"learned\">learned</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "make a virtue of necessity",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "present something unavoidable as a choice",
+      "meaning_fr": "faire une vertu de la nécessité",
+      "example": "They made a virtue of necessity and cancelled the trip.",
+      "anki_answer": "vertu nécessité",
+      "tags": [
+        "attitude"
+      ],
+      "key": "e06ca292effced01cfdc66ef7955c82c2424ed27",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To make the best of a <a rel=\"mw:WikiLink\" href=\"/wiki/difficult\" title=\"difficult\">difficult</a> situation; to <a rel=\"mw:WikiLink\" href=\"/wiki/recast\" title=\"recast\">recast</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/portray\" title=\"portray\">portray</a> an <a rel=\"mw:WikiLink\" href=\"/wiki/action\" title=\"action\">action</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/situation\" title=\"situation\">situation</a> in which one has no <a rel=\"mw:WikiLink\" href=\"/wiki/alternative\" title=\"alternative\">alternatives</a> as an action or situation which was <a rel=\"mw:WikiLink\" href=\"/wiki/deliberately\" title=\"deliberately\">deliberately</a> <a rel=\"mw:WikiLink\" href=\"/wiki/chosen\" title=\"chosen\">chosen</a> on its <a rel=\"mw:WikiLink\" href=\"/wiki/merit\" title=\"merit\">merits</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "palimpsest",
+      "aliases": [
+        "palimpsest",
+        "palimpsests"
+      ],
+      "level": "C2",
+      "meaning": "a manuscript whose writing has been scraped and reused",
+      "meaning_fr": "palimpseste",
+      "period": "General",
+      "theme": "Culture",
+      "example": "The palimpsest held an older legal text.",
+      "tags": [
+        "culture"
+      ],
+      "key": "521d1080b85bf61ccb2c694aa6a05a7fe2385c55",
+      "kind": "history"
+    }
+  }
+}

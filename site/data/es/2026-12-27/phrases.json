@@ -1,0 +1,349 @@
+{
+  "A1": {
+    "date": "2026-12-27",
+    "level": "A1",
+    "word": {
+      "text": "pan",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/pan/",
+      "meaning": "un alimento común hecho con harina",
+      "meaning_fr": "pain",
+      "example": "Compramos pan y queso.",
+      "anki_answer": "pan",
+      "tags": [
+        "comida"
+      ],
+      "key": "4bd4dae8d29fa09894ed94be8532349f5c3a13ea",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "levantarse",
+      "level": "A1",
+      "type": "phrasal verb",
+      "meaning": "salir de la cama",
+      "meaning_fr": "se lever",
+      "example": "Me levanto a las siete.",
+      "anki_answer": "levantarse",
+      "tags": [
+        "diario"
+      ],
+      "key": "46524555d0668e45c16f64019488719a5c2819f7",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "casa",
+      "aliases": [
+        "casa",
+        "casas"
+      ],
+      "level": "A1",
+      "meaning": "un edificio donde vive la gente",
+      "meaning_fr": "maison",
+      "period": "General",
+      "theme": "Sociedad",
+      "example": "La familia volvió a casa tras la guerra.",
+      "tags": [
+        "hogar"
+      ],
+      "key": "e175371ac475c0fa2dbd67e739264344f91c6c76",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-27",
+    "level": "A2",
+    "word": {
+      "text": "compartir",
+      "level": "A2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/kompaɾˈtiɾ/",
+      "meaning": "dar parte de algo a otras personas",
+      "meaning_fr": "partager",
+      "example": "Comparten el pastel.",
+      "anki_answer": "compartir",
+      "tags": [
+        "social"
+      ],
+      "key": "5d2466e401c90ab67e25f194a1426b0cc6f88a7b",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "tener hambre",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "querer comer",
+      "meaning_fr": "avoir faim",
+      "example": "Los niños tienen hambre.",
+      "anki_answer": "tener hambre",
+      "tags": [
+        "comida"
+      ],
+      "key": "f4657549fd148225398194c52e825061efa12f3b",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "mapa",
+      "aliases": [
+        "mapa",
+        "mapas"
+      ],
+      "level": "A2",
+      "meaning": "un dibujo de una zona de tierra",
+      "meaning_fr": "carte",
+      "period": "Edad Moderna",
+      "theme": "Ciencia",
+      "example": "El mapa mostraba las nuevas colonias.",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "358e1c0087cc872f08043c24da5712741f4e0112",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-27",
+    "level": "B1",
+    "word": {
+      "text": "costa",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈkosta/",
+      "meaning": "la tierra junto al mar",
+      "meaning_fr": "côte",
+      "example": "El ejército marchó por la costa.",
+      "anki_answer": "costa",
+      "tags": [
+        "naturaleza"
+      ],
+      "key": "fc8cd13d4b239206ed7ad0acce1e70a1728b8fad",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "echar un vistazo",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "mirar algo rápidamente",
+      "meaning_fr": "jeter un œil",
+      "example": "Echa un vistazo al mapa.",
+      "anki_answer": "echar un vistazo",
+      "tags": [
+        "observación"
+      ],
+      "key": "169c51afd3ec85ccfcb54b60324a0b7a1c88d10e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "emperador",
+      "aliases": [
+        "emperador",
+        "emperadores"
+      ],
+      "level": "B1",
+      "meaning": "un gobernante de un imperio",
+      "meaning_fr": "empereur",
+      "period": "Antigüedad",
+      "theme": "Política",
+      "example": "El emperador promulgó una ley.",
+      "tags": [
+        "política"
+      ],
+      "key": "9de819583ef7d98fce0f921fd723b349f7017dbb",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-27",
+    "level": "B2",
+    "word": {
+      "text": "industria",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/indusˈtɾja/",
+      "meaning": "la actividad de fabricar bienes a gran escala",
+      "meaning_fr": "industrie",
+      "example": "La industria textil creció deprisa.",
+      "anki_answer": "industria",
+      "tags": [
+        "economía"
+      ],
+      "key": "879f8be55f177153a930d661897dbc7ea575a7f6",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "estar a la altura",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "cumplir las expectativas",
+      "meaning_fr": "être à la hauteur",
+      "example": "El equipo estuvo a la altura.",
+      "anki_answer": "estar a la altura",
+      "tags": [
+        "expectativas"
+      ],
+      "key": "28de7e75e9d075c9fa5a62622aca8bdd5e832e0c",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "arancel",
+      "aliases": [
+        "arancel",
+        "aranceles"
+      ],
+      "level": "B2",
+      "meaning": "un impuesto sobre bienes importados",
+      "meaning_fr": "tarif",
+      "period": "Siglo XIX",
+      "theme": "Economía",
+      "example": "El arancel protegía a los productores.",
+      "tags": [
+        "economía"
+      ],
+      "key": "a8b96966b1499e3426acbd0856d7af2508e978d5",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-27",
+    "level": "C1",
+    "word": {
+      "text": "soberanía",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/sobeɾaˈnia/",
+      "meaning": "el poder supremo de un Estado",
+      "meaning_fr": "souveraineté",
+      "example": "El tratado reconoció la soberanía del reino.",
+      "anki_answer": "soberanía",
+      "tags": [
+        "política"
+      ],
+      "key": "d52bb88e823972e5fc900d8b5424ba7294ffe194",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "cuestionar el consenso",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "dudar de la opinión general",
+      "meaning_fr": "remettre en cause le consensus",
+      "example": "Cuestionaron el consenso historiográfico.",
+      "anki_answer": "cuestionar el consenso",
+      "tags": [
+        "debate"
+      ],
+      "key": "c587b8597fb0f5a973aa2bb2cceacc4aca98ce83",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "diplomacia",
+      "aliases": [
+        "diplomacia"
+      ],
+      "level": "C1",
+      "meaning": "la gestión de relaciones entre Estados",
+      "meaning_fr": "diplomatie",
+      "period": "General",
+      "theme": "Política",
+      "example": "La diplomacia evitó un nuevo conflicto.",
+      "tags": [
+        "política"
+      ],
+      "key": "66c84be226754dbb82f024a8b94913fec89ad426",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-27",
+    "level": "C2",
+    "word": {
+      "text": "ontología",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ontoɾoˈχia/",
+      "meaning": "la rama de la filosofía que estudia la existencia",
+      "meaning_fr": "ontologie",
+      "example": "La ontología del pasado cambió con la modernidad.",
+      "anki_answer": "ontología",
+      "tags": [
+        "cultura"
+      ],
+      "key": "6541e95d8dc2b3b6dc6be892486d6dee86183e5d",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "someter a escrutinio",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "examinar algo con rigor",
+      "meaning_fr": "soumettre au scrutin",
+      "example": "Someteremos la fuente a escrutinio.",
+      "anki_answer": "someter a escrutinio",
+      "tags": [
+        "análisis"
+      ],
+      "key": "b3b79c6c8232ee3acc996b31ac8becaf135cab6e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "palimpsesto",
+      "aliases": [
+        "palimpsesto",
+        "palimpsestos"
+      ],
+      "level": "C2",
+      "meaning": "un manuscrito raspado y escrito de nuevo",
+      "meaning_fr": "palimpseste",
+      "period": "General",
+      "theme": "Cultura",
+      "example": "El palimpsesto escondía un texto antiguo.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "202c10dbda54967de529cf2b5156f8445a4f4ef0",
+      "kind": "history"
+    }
+  }
+}
