@@ -1,0 +1,711 @@
+{
+  "date": "2026-12-28",
+  "lang": "en",
+  "level": "A2",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 1690944261,
+        "title": "Project Gutenberg #3477",
+        "source": "Project Gutenberg",
+        "source_id": "gutenberg_text",
+        "category": "culture",
+        "url": "https://www.gutenberg.org/ebooks/3477",
+        "published_at": "2026-12-28T13:57:08",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 876,
+        "duration_sec": null,
+        "body_text": "When a great hope came to you, long ago? \"Ah, me! How you used to watch the door Where a latch-key turned on the stroke of four. And you made the tea, and you poured it out From an old brown pot with a broken spout \"Now, times have changed. And your footman waits With the silver urn, and the fluted plates. But the little blind Love with the wings, has flown, Who used to sit by your warm hearth- stone.\" The little ghost paused. Then \"Away!\" I said. \"Back to your place with the quiet dead. Back to your place, lest my servants see, That the ghost of a Little House calls to me.\" The House-Mother Across the town the evening bell is ringing; Clear comes the call, through kitchen windows winging! Lord, knowing Thou art kind, I heed Thy call to prayer. I have a soul to save; A heart which needs, I think, a double share Of sweetnesses which noble ladies crave. Hope, faith and diligence, and patient care, With meekness, grace, and lowliness of mind. Lord, wilt Thou grant all these To one who prays, but cannot sit at ease? They do not know, The passers-by, who go Up to Thy house, with saintly faces set; Who throng about Thy seat, And sing Thy praises sweet, Till vials full of odours cloud Thy feet; They do not know . . . And, if they knew, then would they greatly care That Thy tired handmaid washed the children's hair; Or, with red roughened hands, scoured dishes well, While through the window called the evening bell? And that her seeking soul looks upward yet, THEY do not know . . . but THOU wilt not forget A Woman in Hospital I know it all . . . I know. For I am God. I am Jehovah, He Who made you what you are; and I can see The tears that wet your pillow night by night, When nurse has lowered that too-brilliant light; When the talk ceases, and the ward grows still, And you have doffed your will: I know the anguish and the helplessness. I know the fears that toss you to and fro. And how you wrestle, weariful, With hosts of little strings that pull About your heart, and tear it so. I know. Lord, do You know I had no time to put clean curtains up; No time to finish darning all the socks; Nor sew clean frilling in the children's frocks? And do You know about my Baby's cold? And how things are with my sweet three- year-old? Will Jane remember right Their cough mixture at night? And will she ever think To brush the kitchen flues, or scrub the sink? And then, there's John! Poor tired lonely John! No one will run to put his slippers on. And not a soul but me Knows just exactly how he likes his tea. It rends my heart to think I cannot go And minister to him. . . . I know. I know. Then, there are other things, Dear Lord . . . more little strings That pull my heart. Now Baby feels her feet She loves to run outside into the street And Jane's hands are so full, she'll never see. . . . And I'm quite sure the clean clothes won't be aired-- At least, not properly. And, oh, I can't, I really can't be spared-- My little house calls so! I know. And I am waiting here to help and bless. Lay down your head. Lay down your hope- lessness And let Me speak. You are so weary, child, you are so weak. But let us reason out The darkness and the doubt; This torturing fear that tosses you about. I hold the universe. I count the stars. And out of shortened lives I build the ages. . . . But, Lord, while such high things Thy thought engages, I fear--forgive me--lest Amid those limitless eternal spaces Thou shouldest, in the high and heavenly places, Pass over my affairs as things of nought. There are so many houses just like mine. And I so earth-bound, and Thyself Divine. It seems impossible that Thou shouldst care Just what my babies wear; And what John gets to eat; . . . and can it be A circumstance of great concern to Thee Whether I live or die? Have you forgotten then, My child, that I, The Infinite, the Limitless, laid down The method of existence that I knew, And took on Me a nature just like you? I laboured day by day In the same dogged way That you have tackled household tasks. And then, Remember, child, remember once again Your own beloveds . . . did you really think-- (Those days you toiled to get their meat and drink, And made their clothes, and tried to under- stand Their little ailments)--did you think your hand, Your feeble hand, was keeping them from ill? I gave them life, and life is more than meat; Those little limbs, so comely and so sweet. You can make raiment for them, and are glad, But can you add One cubit to their stature? Yet they grow! Oh, child, hands off! Hands off! And leave them so. I guarded hitherto, I guard them still. I have let go at last. I have let go. And, oh, the rest",
+        "audio_url": null,
+        "description": null,
+        "license": "public_domain",
+        "attribution": "Project Gutenberg",
+        "truncated": false,
+        "guid_hash": "02535f87cff239c8a728af57f469310067f3c6bb",
+        "summary": "When a great hope came to you, long ago? \"Ah, me! How you used to watch the door Where a latch-key turned on the stroke of four. And you made the tea, and you poured it out From an old brown pot with a broken spout \"Now, times have changed. And your footman waits With the silver urn, and the fluted plates. But the little blind Love with the wings, has flown, Who used to sit by your warm hearth- st",
+        "origin": "adjacent",
+        "badges": [
+          "Reserve · Project Gutenberg",
+          "Closest level: B1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Project Gutenberg #3477 — Project Gutenberg",
+        "duration_formatted": "",
+        "source_url": "https://www.gutenberg.org/cache/epub/",
+        "reading_time_min": 5
+      },
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-28",
+    "level": "A2",
+    "word": {
+      "text": "pocket",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈpɑːkɪt/",
+      "meaning": "a small bag in clothing",
+      "meaning_fr": "poche",
+      "example": "The key is in my pocket.",
+      "anki_answer": "poche",
+      "tags": [
+        "clothes"
+      ],
+      "key": "b869bba7829cd29ceca1f2a778b59853799bbcea",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈpɒkɪt/",
+        "definitions": [
+          "A bag stitched to an item of clothing, used for carrying small items.",
+          "Such a receptacle seen as housing someone's money; hence, financial resources.",
+          "An indention and cavity with a net sack or similar structure (into which the balls are to be struck) at each corner and one centered on each side of a pool or snooker table.",
+          "An enclosed volume of one substance surrounded by another."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/pocket-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/bag\" title=\"bag\">bag</a> stitched to an item of clothing, used for carrying small items.",
+          "<span class=\"usage-label-sense\" about=\"#mwt43\" typeof=\"mw:Transclusion\"></span> A person's financial resources.",
+          "<span class=\"usage-label-sense\"></span> An indention and cavity with a <a rel=\"mw:WikiLink\" href=\"/wiki/net\" title=\"net\">net</a> sack or similar structure (into which the balls are to be struck) at each <a rel=\"mw:WikiLink\" href=\"/wiki/corner\" title=\"corner\">corner</a> and one centered on each side of a <a rel=\"mw:WikiLink\" href=\"/wiki/pool\" title=\"pool\">pool</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/snooker\" title=\"snooker\">snooker</a> table.",
+          "An enclosed <a rel=\"mw:WikiLink\" href=\"/wiki/volume\" title=\"volume\">volume</a> of one substance surrounded by another."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "do the shopping",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "buy food and goods",
+      "meaning_fr": "faire les courses",
+      "example": "I do the shopping on Saturday.",
+      "anki_answer": "courses",
+      "tags": [
+        "shopping"
+      ],
+      "key": "e80e0e16b69934382ae1b077a267080c5ab34585",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "craft",
+      "aliases": [
+        "craft",
+        "crafts"
+      ],
+      "level": "A2",
+      "meaning": "a skilled manual activity",
+      "meaning_fr": "artisanat",
+      "period": "Middle Ages",
+      "theme": "Economy",
+      "example": "Local craft flourished in the town.",
+      "tags": [
+        "work"
+      ],
+      "key": "d22b620f9ed3f8cdfc97ef6f3448b23ce8c02eeb",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "ae34bcee08e0dc85d0e1373cd6e5b8d23b4b844d",
+      "kind": "word",
+      "level": "A1",
+      "text": "teacher",
+      "meaning": "a person whose job is to teach",
+      "meaning_fr": "professeur",
+      "example": "Our teacher is very kind.",
+      "phonetic": "/ˈtiːtʃər/",
+      "anki_answer": "professeur",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "key": "a70eded93fdff121e8fe1ea1f77624701fb1ac14",
+      "kind": "expression",
+      "level": "A1",
+      "text": "look for",
+      "meaning": "try to find something",
+      "meaning_fr": "chercher",
+      "example": "I am looking for my keys.",
+      "phonetic": "",
+      "anki_answer": "chercher",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "ad6bbcb76e01dc675f36e6b781461890c05dd31b",
+      "kind": "history",
+      "level": "A1",
+      "text": "home",
+      "meaning": "the place where a person lives",
+      "meaning_fr": "foyer",
+      "example": "Families returned home after the war.",
+      "phonetic": "",
+      "anki_answer": "foyer",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "b869bba7829cd29ceca1f2a778b59853799bbcea",
+      "kind": "word",
+      "level": "A2",
+      "text": "pocket",
+      "meaning": "a small bag in clothing",
+      "meaning_fr": "poche",
+      "example": "The key is in my pocket.",
+      "phonetic": "/ˈpɑːkɪt/",
+      "anki_answer": "poche",
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "key": "e80e0e16b69934382ae1b077a267080c5ab34585",
+      "kind": "expression",
+      "level": "A2",
+      "text": "do the shopping",
+      "meaning": "buy food and goods",
+      "meaning_fr": "faire les courses",
+      "example": "I do the shopping on Saturday.",
+      "phonetic": "",
+      "anki_answer": "courses",
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "key": "d22b620f9ed3f8cdfc97ef6f3448b23ce8c02eeb",
+      "kind": "history",
+      "level": "A2",
+      "text": "craft",
+      "meaning": "a skilled manual activity",
+      "meaning_fr": "artisanat",
+      "example": "Local craft flourished in the town.",
+      "phonetic": "",
+      "anki_answer": "artisanat",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "c0c1410346064262457872955e7dd1338ac02c4a",
+      "kind": "word",
+      "level": "B1",
+      "text": "sensible",
+      "meaning": "showing good practical judgement",
+      "meaning_fr": "raisonnable",
+      "example": "That is a sensible decision.",
+      "phonetic": "/ˈsensəbl/",
+      "anki_answer": "raisonnable",
+      "tags": [
+        "judgement"
+      ]
+    },
+    {
+      "key": "6cacd392bded71fa580be33d9e2526c588a8f6a3",
+      "kind": "expression",
+      "level": "B1",
+      "text": "be worth doing",
+      "meaning": "deserve the effort",
+      "meaning_fr": "valoir la peine",
+      "example": "The museum is worth visiting.",
+      "phonetic": "",
+      "anki_answer": "valoir peine",
+      "tags": [
+        "value"
+      ]
+    },
+    {
+      "key": "3097446c6f75b7d5327e489c1235fcb876ff185d",
+      "kind": "history",
+      "level": "B1",
+      "text": "pilgrimage",
+      "meaning": "a journey to a holy place",
+      "meaning_fr": "pèlerinage",
+      "example": "The pilgrimage took many weeks.",
+      "phonetic": "",
+      "anki_answer": "pèlerinage",
+      "tags": [
+        "religion"
+      ]
+    },
+    {
+      "key": "996e38eff776cbb5a6df9f74fa6b58ad41e3429c",
+      "kind": "word",
+      "level": "B2",
+      "text": "implement",
+      "meaning": "put a plan or decision into effect",
+      "meaning_fr": "mettre en œuvre",
+      "example": "The school will implement the new policy.",
+      "phonetic": "/ˈɪmplɪment/",
+      "anki_answer": "mettre en œuvre",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "3536ea5c358b9213b9cb646e5bd2351152a9d634",
+      "kind": "expression",
+      "level": "B2",
+      "text": "look on the bright side",
+      "meaning": "think about the positive part",
+      "meaning_fr": "voir le bon côté",
+      "example": "Look on the bright side: the train was late, not cancelled.",
+      "phonetic": "",
+      "anki_answer": "bon côté",
+      "tags": [
+        "optimism"
+      ]
+    },
+    {
+      "key": "3ddb7708a56287d80c6f5de21c87fab19196b67b",
+      "kind": "history",
+      "level": "B2",
+      "text": "civilisation",
+      "meaning": "an advanced human society",
+      "meaning_fr": "civilisation",
+      "example": "The civilisation left great monuments.",
+      "phonetic": "",
+      "anki_answer": "civilisation",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "key": "29e68837011084c08a050afb8a6f11e32f51ddea",
+      "kind": "word",
+      "level": "C1",
+      "text": "advocate",
+      "meaning": "publicly support a policy or idea",
+      "meaning_fr": "préconiser",
+      "example": "She advocates shorter working hours.",
+      "phonetic": "/ˈædvəkeɪt/",
+      "anki_answer": "préconiser",
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "key": "8511ec457140fe706ee7b72079183d46790c971d",
+      "kind": "expression",
+      "level": "C1",
+      "text": "in the limelight",
+      "meaning": "receiving a lot of public attention",
+      "meaning_fr": "sous les feux de la rampe",
+      "example": "The actor has been in the limelight lately.",
+      "phonetic": "",
+      "anki_answer": "feux rampe",
+      "tags": [
+        "fame"
+      ]
+    },
+    {
+      "key": "776382ac457c5efec9adb101de0d56ce5a0220aa",
+      "kind": "history",
+      "level": "C1",
+      "text": "trench",
+      "meaning": "a long ditch used as a defensive position",
+      "meaning_fr": "tranchée",
+      "example": "Soldiers lived in muddy trenches.",
+      "phonetic": "",
+      "anki_answer": "tranchée",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a",
+      "kind": "word",
+      "level": "C2",
+      "text": "proscribe",
+      "meaning": "forbid something officially",
+      "meaning_fr": "proscrire",
+      "example": "The law proscribes public smoking.",
+      "phonetic": "/proʊˈskraɪb/",
+      "anki_answer": "proscrire",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "key": "d1b812cfc14533fdfc92f4765879850ace86620d",
+      "kind": "expression",
+      "level": "C2",
+      "text": "be at loggerheads",
+      "meaning": "be in strong disagreement",
+      "meaning_fr": "être en désaccord total",
+      "example": "The two ministers are at loggerheads.",
+      "phonetic": "",
+      "anki_answer": "désaccord",
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "key": "8ad64df3f0f210e4c30cf568162b25f851e4eb47",
+      "kind": "history",
+      "level": "C2",
+      "text": "contextualization",
+      "meaning": "placing a source within its historical setting",
+      "meaning_fr": "contextualisation",
+      "example": "Careful contextualization changed the interpretation.",
+      "phonetic": "",
+      "anki_answer": "contextualisation",
+      "tags": [
+        "culture"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “teacher” mean?",
+      "options": [
+        "mettre en œuvre",
+        "poche",
+        "professeur",
+        "proscrire"
+      ],
+      "answer": "professeur",
+      "item_key": "ae34bcee08e0dc85d0e1373cd6e5b8d23b4b844d"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ for",
+      "options": [
+        "bright",
+        "doing",
+        "limelight",
+        "loggerheads"
+      ],
+      "answer": "look",
+      "item_key": "a70eded93fdff121e8fe1ea1f77624701fb1ac14"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “home” belong to?",
+      "options": [
+        "Antiquity",
+        "Contemporary",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "ad6bbcb76e01dc675f36e6b781461890c05dd31b"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “pocket” mean?",
+      "options": [
+        "mettre en œuvre",
+        "poche",
+        "professeur",
+        "proscrire"
+      ],
+      "answer": "poche",
+      "item_key": "b869bba7829cd29ceca1f2a778b59853799bbcea"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: do the ____",
+      "options": [
+        "bright",
+        "doing",
+        "limelight",
+        "loggerheads"
+      ],
+      "answer": "shopping",
+      "item_key": "e80e0e16b69934382ae1b077a267080c5ab34585"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “craft” belong to?",
+      "options": [
+        "Antiquity",
+        "Contemporary",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "d22b620f9ed3f8cdfc97ef6f3448b23ce8c02eeb"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “sensible” mean?",
+      "options": [
+        "mettre en œuvre",
+        "poche",
+        "professeur",
+        "proscrire"
+      ],
+      "answer": "raisonnable",
+      "item_key": "c0c1410346064262457872955e7dd1338ac02c4a"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: be ____ doing",
+      "options": [
+        "bright",
+        "doing",
+        "limelight",
+        "loggerheads"
+      ],
+      "answer": "worth",
+      "item_key": "6cacd392bded71fa580be33d9e2526c588a8f6a3"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “pilgrimage” belong to?",
+      "options": [
+        "Antiquity",
+        "Contemporary",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "3097446c6f75b7d5327e489c1235fcb876ff185d"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “implement” mean?",
+      "options": [
+        "mettre en œuvre",
+        "poche",
+        "professeur",
+        "proscrire"
+      ],
+      "answer": "mettre en œuvre",
+      "item_key": "996e38eff776cbb5a6df9f74fa6b58ad41e3429c"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: look on the ____ side",
+      "options": [
+        "bright",
+        "doing",
+        "limelight",
+        "loggerheads"
+      ],
+      "answer": "bright",
+      "item_key": "3536ea5c358b9213b9cb646e5bd2351152a9d634"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “civilisation” belong to?",
+      "options": [
+        "Antiquity",
+        "Contemporary",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Antiquity",
+      "item_key": "3ddb7708a56287d80c6f5de21c87fab19196b67b"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “advocate” mean?",
+      "options": [
+        "mettre en œuvre",
+        "poche",
+        "professeur",
+        "proscrire"
+      ],
+      "answer": "préconiser",
+      "item_key": "29e68837011084c08a050afb8a6f11e32f51ddea"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: in the ____",
+      "options": [
+        "bright",
+        "doing",
+        "limelight",
+        "loggerheads"
+      ],
+      "answer": "limelight",
+      "item_key": "8511ec457140fe706ee7b72079183d46790c971d"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “trench” belong to?",
+      "options": [
+        "Antiquity",
+        "Contemporary",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "World War I",
+      "item_key": "776382ac457c5efec9adb101de0d56ce5a0220aa"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “proscribe” mean?",
+      "options": [
+        "mettre en œuvre",
+        "poche",
+        "professeur",
+        "proscrire"
+      ],
+      "answer": "proscrire",
+      "item_key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: be at ____",
+      "options": [
+        "bright",
+        "doing",
+        "limelight",
+        "loggerheads"
+      ],
+      "answer": "loggerheads",
+      "item_key": "d1b812cfc14533fdfc92f4765879850ace86620d"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “contextualization” belong to?",
+      "options": [
+        "Antiquity",
+        "Contemporary",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Contemporary",
+      "item_key": "8ad64df3f0f210e4c30cf568162b25f851e4eb47"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 1,
+    "total": 6,
+    "origins": {
+      "adjacent": 1
+    },
+    "source_count": 1,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-28.json"
+  }
+}

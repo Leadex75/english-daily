@@ -1,0 +1,725 @@
+{
+  "date": "2026-12-28",
+  "lang": "es",
+  "level": "B1",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": {
+        "id": 1887566459,
+        "title": "1820. Ciudades costeras argentinas",
+        "source": "Charlas Hispanas",
+        "source_id": "es_charlas_hispanas",
+        "category": "news",
+        "url": "https://charlashispanas.com/1820-ciudades-costeras-argentinas/",
+        "published_at": "2026-12-22T10:46:44",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B1",
+        "word_count": 14,
+        "duration_sec": 661,
+        "body_text": null,
+        "audio_url": "https://content.blubrry.com/charlashispanas/Episodio_1820-Ciudades_costeras_mezcla.mp3",
+        "description": "El día de hoy charlaremos sobre algunas ciudades ubicadas en la costa de Argentina.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "d16da3dc23be57caf75c145a106db2441286fee9",
+        "summary": "El día de hoy charlaremos sobre algunas ciudades ubicadas en la costa de Argentina.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "1820. Ciudades costeras argentinas — Charlas Hispanas",
+        "duration_formatted": "11:01",
+        "source_url": "https://charlashispanas.com/feed/podcast/",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": null,
+      "audio": {
+        "id": 1887566474,
+        "title": "No es un día cualquiera - Caramelitus: con Litus y Nunu García",
+        "source": "RNE No es un día cualquiera",
+        "source_id": "es_rne_no_es_un_dia_cualquiera",
+        "category": "culture",
+        "url": "https://www.rtve.es/play/audios/no-es-un-dia-cualquiera/no-dia-cualquiera-caramelitus-litus-nunu-garcia/17375278/",
+        "published_at": "2026-12-27T12:39:03",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 66,
+        "duration_sec": 1017,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_SNOESU/mp3/5/9/1798373996995.mp3?idasset=17375278&download-token=1798466877_0xfe10aff1f4de0d48e5eef3838d63492de1f706ab",
+        "description": "En Caramelitus , Litus y Nunu García nos llevan hasta los años sesenta para descubrir la historia de California Dreamin’ de The Mamas & the Papas. Una canción nacida en una Nueva York fría y llena de dificultades, justo antes de que el grupo pusiera rumbo a California en busca del éxito. Y, para terminar, Litus y Nunu nos regalan su propia versión de este clásico. Escuchar audio",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "2e37de58fd33cbe5fb258ecf84890a2be1ae3614",
+        "summary": "En Caramelitus , Litus y Nunu García nos llevan hasta los años sesenta para descubrir la historia de California Dreamin’ de The Mamas & the Papas. Una canción nacida en una Nueva York fría y llena de dificultades, justo antes de que el grupo pusiera rumbo a California en busca del éxito. Y, para terminar, Litus y Nunu nos regalan su propia versión de este clásico. Escuchar audio",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "No es un día cualquiera - Caramelitus: con Litus y Nunu García — RNE No es un día cualquiera",
+        "duration_formatted": "16:57",
+        "source_url": "https://www.rtve.es/api/programas/2054/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-28",
+    "level": "B1",
+    "word": {
+      "text": "comerciante",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/komeɾˈθjante/",
+      "meaning": "una persona que compra y vende productos",
+      "meaning_fr": "marchand",
+      "example": "El comerciante viajaba con seda.",
+      "anki_answer": "comerciante",
+      "tags": [
+        "economía"
+      ],
+      "key": "77dc445459a720fe7aaf023da760c01f9b48c997",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "echar un vistazo",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "mirar algo rápidamente",
+      "meaning_fr": "jeter un œil",
+      "example": "Echa un vistazo al mapa.",
+      "anki_answer": "echar un vistazo",
+      "tags": [
+        "observación"
+      ],
+      "key": "169c51afd3ec85ccfcb54b60324a0b7a1c88d10e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "parlamento",
+      "aliases": [
+        "parlamento",
+        "parlamentos"
+      ],
+      "level": "B1",
+      "meaning": "un grupo que elabora las leyes de un país",
+      "meaning_fr": "parlement",
+      "period": "Edad Moderna",
+      "theme": "Política",
+      "example": "El parlamento debatió el impuesto.",
+      "tags": [
+        "política"
+      ],
+      "key": "5ce5649df240e232b39b38229a6675cd136dadad",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "f336097c1ec6033accdb1d5a5080759ec99fa0f3",
+      "kind": "word",
+      "level": "A1",
+      "text": "rápido",
+      "meaning": "que se mueve o ocurre deprisa",
+      "meaning_fr": "rapide",
+      "example": "Dimos un paseo rápido.",
+      "phonetic": "/ˈrapido/",
+      "anki_answer": "rápido",
+      "tags": [
+        "velocidad"
+      ]
+    },
+    {
+      "key": "fa8060ae7ad129a497e0ae82916b7e5fbceb635e",
+      "kind": "expression",
+      "level": "A1",
+      "text": "un montón de",
+      "meaning": "una gran cantidad de algo",
+      "meaning_fr": "beaucoup de",
+      "example": "Hay un montón de libros aquí.",
+      "phonetic": "",
+      "anki_answer": "un montón de",
+      "tags": [
+        "cantidad"
+      ]
+    },
+    {
+      "key": "f5f13ccc6bc5828f17977c1ae3476f1e338b7493",
+      "kind": "history",
+      "level": "A1",
+      "text": "escudo",
+      "meaning": "un objeto para protegerse de un ataque",
+      "meaning_fr": "bouclier",
+      "example": "El caballero llevaba un escudo.",
+      "phonetic": "",
+      "anki_answer": "bouclier",
+      "tags": [
+        "armas"
+      ]
+    },
+    {
+      "key": "74567133c3bb6d8fa8b0466ed7c0f260f60cc7d4",
+      "kind": "word",
+      "level": "A2",
+      "text": "puente",
+      "meaning": "una estructura que cruza un río o una carretera",
+      "meaning_fr": "pont",
+      "example": "El puente cruza el río.",
+      "phonetic": "/ˈpweɲte/",
+      "anki_answer": "puente",
+      "tags": [
+        "lugares"
+      ]
+    },
+    {
+      "key": "f4a7327ae9cfb721722f6f2ca7a4de613564f0a3",
+      "kind": "expression",
+      "level": "A2",
+      "text": "ponerse la ropa",
+      "meaning": "vestirse",
+      "meaning_fr": "s'habiller",
+      "example": "Me pongo la ropa antes de desayunar.",
+      "phonetic": "",
+      "anki_answer": "ponerse la ropa",
+      "tags": [
+        "diario"
+      ]
+    },
+    {
+      "key": "9a6e0bce370ab22ad814f62b9594f5d5c48033d2",
+      "kind": "history",
+      "level": "A2",
+      "text": "concejo",
+      "meaning": "un grupo que se reúne para decidir",
+      "meaning_fr": "conseil",
+      "example": "El concejo aconsejaba al rey.",
+      "phonetic": "",
+      "anki_answer": "conseil",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "77dc445459a720fe7aaf023da760c01f9b48c997",
+      "kind": "word",
+      "level": "B1",
+      "text": "comerciante",
+      "meaning": "una persona que compra y vende productos",
+      "meaning_fr": "marchand",
+      "example": "El comerciante viajaba con seda.",
+      "phonetic": "/komeɾˈθjante/",
+      "anki_answer": "comerciante",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "169c51afd3ec85ccfcb54b60324a0b7a1c88d10e",
+      "kind": "expression",
+      "level": "B1",
+      "text": "echar un vistazo",
+      "meaning": "mirar algo rápidamente",
+      "meaning_fr": "jeter un œil",
+      "example": "Echa un vistazo al mapa.",
+      "phonetic": "",
+      "anki_answer": "echar un vistazo",
+      "tags": [
+        "observación"
+      ]
+    },
+    {
+      "key": "5ce5649df240e232b39b38229a6675cd136dadad",
+      "kind": "history",
+      "level": "B1",
+      "text": "parlamento",
+      "meaning": "un grupo que elabora las leyes de un país",
+      "meaning_fr": "parlement",
+      "example": "El parlamento debatió el impuesto.",
+      "phonetic": "",
+      "anki_answer": "parlement",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "3715f2940f4267e1081ba697f9bb1da0c6ba155f",
+      "kind": "word",
+      "level": "B2",
+      "text": "ferrocarril",
+      "meaning": "una vía para trenes",
+      "meaning_fr": "chemin de fer",
+      "example": "El ferrocarril llegó a la costa.",
+      "phonetic": "/feɾokaˈril/",
+      "anki_answer": "ferrocarril",
+      "tags": [
+        "transporte"
+      ]
+    },
+    {
+      "key": "567cc7bb8448ef439ad981a077c6b89b259b8dcb",
+      "kind": "expression",
+      "level": "B2",
+      "text": "recuperar el terreno perdido",
+      "meaning": "volver a la posición anterior",
+      "meaning_fr": "regagner le terrain perdu",
+      "example": "La moneda recuperó el terreno perdido.",
+      "phonetic": "",
+      "anki_answer": "recuperar el terreno perdido",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "f642547069fe5a4d4c3ce1e8d0e945c3117a846a",
+      "kind": "history",
+      "level": "B2",
+      "text": "censo",
+      "meaning": "un recuento oficial de la población",
+      "meaning_fr": "recensement",
+      "example": "El censo registró cada hogar.",
+      "phonetic": "",
+      "anki_answer": "recensement",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "1c1e40473a611b3ca762243a03f1ad51342b20b2",
+      "kind": "word",
+      "level": "C1",
+      "text": "absolutista",
+      "meaning": "que defiende el poder sin límites del monarca",
+      "meaning_fr": "absolutiste",
+      "example": "El monarca absolutista rechazó la reforma.",
+      "phonetic": "/absoluˈtista/",
+      "anki_answer": "absolutista",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "cf7f2262d2713f8fe0e749a8a6d36254a27c29da",
+      "kind": "expression",
+      "level": "C1",
+      "text": "polarizar la opinión pública",
+      "meaning": "dividir a la sociedad en dos posturas",
+      "meaning_fr": "polariser l'opinion publique",
+      "example": "El discurso polarizó la opinión pública.",
+      "phonetic": "",
+      "anki_answer": "polarizar la opinión pública",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "b412675b3f48803b5c7b0f4bf165cfd35773b9d9",
+      "kind": "history",
+      "level": "C1",
+      "text": "trinchera",
+      "meaning": "una zanja larga usada como defensa",
+      "meaning_fr": "tranchée",
+      "example": "Los soldados ocupaban las trincheras.",
+      "phonetic": "",
+      "anki_answer": "tranchée",
+      "tags": [
+        "guerra"
+      ]
+    },
+    {
+      "key": "13e2c6c2336da50336e5e63a1da21be3b9caaa21",
+      "kind": "word",
+      "level": "C2",
+      "text": "legitimismo",
+      "meaning": "el apoyo al derecho tradicional de una dinastía a gobernar",
+      "meaning_fr": "légitimisme",
+      "example": "El legitimismo se opuso al nuevo régimen.",
+      "phonetic": "/leχitiˈmismo/",
+      "anki_answer": "legitimismo",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "d59010587dd87edd1065baeb657c36c707fb78f5",
+      "kind": "expression",
+      "level": "C2",
+      "text": "desmitificar un episodio",
+      "meaning": "quitar el carácter mítico a un hecho",
+      "meaning_fr": "démythifier un épisode",
+      "example": "Desmitificaron el episodio.",
+      "phonetic": "",
+      "anki_answer": "desmitificar un episodio",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "23aa2df74bb52ba1739ce8c52df8fee045b5a3d1",
+      "kind": "history",
+      "level": "C2",
+      "text": "contextualización",
+      "meaning": "la colocación de una fuente en su contexto histórico",
+      "meaning_fr": "contextualisation",
+      "example": "La contextualización cambió la lectura.",
+      "phonetic": "",
+      "anki_answer": "contextualisation",
+      "tags": [
+        "cultura"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “rápido”?",
+      "options": [
+        "absolutiste",
+        "chemin de fer",
+        "légitimisme",
+        "marchand"
+      ],
+      "answer": "rapide",
+      "item_key": "f336097c1ec6033accdb1d5a5080759ec99fa0f3"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: un ____ de",
+      "options": [
+        "desmitificar",
+        "echar",
+        "episodio",
+        "montón"
+      ],
+      "answer": "montón",
+      "item_key": "fa8060ae7ad129a497e0ae82916b7e5fbceb635e"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “escudo”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "Edad Media",
+      "item_key": "f5f13ccc6bc5828f17977c1ae3476f1e338b7493"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “puente”?",
+      "options": [
+        "absolutiste",
+        "chemin de fer",
+        "légitimisme",
+        "marchand"
+      ],
+      "answer": "pont",
+      "item_key": "74567133c3bb6d8fa8b0466ed7c0f260f60cc7d4"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: ____ la ropa",
+      "options": [
+        "desmitificar",
+        "echar",
+        "episodio",
+        "montón"
+      ],
+      "answer": "ponerse",
+      "item_key": "f4a7327ae9cfb721722f6f2ca7a4de613564f0a3"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “concejo”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "Edad Media",
+      "item_key": "9a6e0bce370ab22ad814f62b9594f5d5c48033d2"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “comerciante”?",
+      "options": [
+        "absolutiste",
+        "chemin de fer",
+        "légitimisme",
+        "marchand"
+      ],
+      "answer": "marchand",
+      "item_key": "77dc445459a720fe7aaf023da760c01f9b48c997"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: echar un ____",
+      "options": [
+        "desmitificar",
+        "echar",
+        "episodio",
+        "montón"
+      ],
+      "answer": "vistazo",
+      "item_key": "169c51afd3ec85ccfcb54b60324a0b7a1c88d10e"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “parlamento”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "Edad Moderna",
+      "item_key": "5ce5649df240e232b39b38229a6675cd136dadad"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “ferrocarril”?",
+      "options": [
+        "absolutiste",
+        "chemin de fer",
+        "légitimisme",
+        "marchand"
+      ],
+      "answer": "chemin de fer",
+      "item_key": "3715f2940f4267e1081ba697f9bb1da0c6ba155f"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: ____ el terreno perdido",
+      "options": [
+        "desmitificar",
+        "echar",
+        "episodio",
+        "montón"
+      ],
+      "answer": "recuperar",
+      "item_key": "567cc7bb8448ef439ad981a077c6b89b259b8dcb"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “censo”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "f642547069fe5a4d4c3ce1e8d0e945c3117a846a"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “absolutista”?",
+      "options": [
+        "absolutiste",
+        "chemin de fer",
+        "légitimisme",
+        "marchand"
+      ],
+      "answer": "absolutiste",
+      "item_key": "1c1e40473a611b3ca762243a03f1ad51342b20b2"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ la opinión pública",
+      "options": [
+        "desmitificar",
+        "echar",
+        "episodio",
+        "montón"
+      ],
+      "answer": "polarizar",
+      "item_key": "cf7f2262d2713f8fe0e749a8a6d36254a27c29da"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “trinchera”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "Primera Guerra Mundial",
+      "item_key": "b412675b3f48803b5c7b0f4bf165cfd35773b9d9"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “legitimismo”?",
+      "options": [
+        "absolutiste",
+        "chemin de fer",
+        "légitimisme",
+        "marchand"
+      ],
+      "answer": "légitimisme",
+      "item_key": "13e2c6c2336da50336e5e63a1da21be3b9caaa21"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: ____ un episodio",
+      "options": [
+        "desmitificar",
+        "echar",
+        "episodio",
+        "montón"
+      ],
+      "answer": "desmitificar",
+      "item_key": "d59010587dd87edd1065baeb657c36c707fb78f5"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “contextualización”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "Contemporáneo",
+      "item_key": "23aa2df74bb52ba1739ce8c52df8fee045b5a3d1"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "adjacent": 1,
+      "fresh": 1
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-28.json"
+  }
+}

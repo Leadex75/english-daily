@@ -1,0 +1,681 @@
+{
+  "date": "2026-12-28",
+  "lang": "en",
+  "level": "A1",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": null
+    },
+    "culture": {
+      "text": null,
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-28",
+    "level": "A1",
+    "word": {
+      "text": "teacher",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈtiːtʃər/",
+      "meaning": "a person whose job is to teach",
+      "meaning_fr": "professeur",
+      "example": "Our teacher is very kind.",
+      "anki_answer": "professeur",
+      "tags": [
+        "education"
+      ],
+      "key": "ae34bcee08e0dc85d0e1373cd6e5b8d23b4b844d",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈtiːt͡ʃə/",
+        "definitions": [
+          "A person who teaches, especially one employed in a school.",
+          "The index finger; the forefinger.",
+          "An indication; a lesson.",
+          "The second highest office in the Aaronic priesthood, held by priesthood holders of at least the age of 14."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/teacher-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A person who <a rel=\"mw:WikiLink\" href=\"/wiki/teach\" title=\"teach\">teaches</a>, especially one employed in a <a rel=\"mw:WikiLink\" href=\"/wiki/school\" title=\"school\">school</a>; a <a rel=\"mw:WikiLink\" href=\"/wiki/preceptor\" title=\"preceptor\">preceptor</a>.",
+          "The <a rel=\"mw:WikiLink\" href=\"/wiki/index_finger\" title=\"index finger\">index finger</a>; the <a rel=\"mw:WikiLink\" href=\"/wiki/forefinger\" title=\"forefinger\">forefinger</a>.",
+          "An <a rel=\"mw:WikiLink\" href=\"/wiki/indication\" title=\"indication\">indication</a>; a <a rel=\"mw:WikiLink\" href=\"/wiki/lesson\" title=\"lesson\">lesson</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt21\" typeof=\"mw:Transclusion\"></span> The second highest office in the <a rel=\"mw:WikiLink/Interwiki\" href=\"https://en.wikipedia.org/wiki/Aaronic%20priesthood\" title=\"w:Aaronic priesthood\" class=\"extiw\">Aaronic priesthood</a>, held by priesthood holders of at least the age of 14."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "look for",
+      "level": "A1",
+      "type": "phrasal verb",
+      "meaning": "try to find something",
+      "meaning_fr": "chercher",
+      "example": "I am looking for my keys.",
+      "anki_answer": "chercher",
+      "tags": [
+        "daily"
+      ],
+      "key": "a70eded93fdff121e8fe1ea1f77624701fb1ac14",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/seek\" title=\"seek\">seek</a>, to <a rel=\"mw:WikiLink\" href=\"/wiki/try\" title=\"try\">try</a> to <a rel=\"mw:WikiLink\" href=\"/wiki/find\" title=\"find\">find</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/expect\" title=\"expect\">expect</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "home",
+      "aliases": [
+        "home",
+        "homes"
+      ],
+      "level": "A1",
+      "meaning": "the place where a person lives",
+      "meaning_fr": "foyer",
+      "period": "General",
+      "theme": "Society",
+      "example": "Families returned home after the war.",
+      "tags": [
+        "daily"
+      ],
+      "key": "ad6bbcb76e01dc675f36e6b781461890c05dd31b",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "ae34bcee08e0dc85d0e1373cd6e5b8d23b4b844d",
+      "kind": "word",
+      "level": "A1",
+      "text": "teacher",
+      "meaning": "a person whose job is to teach",
+      "meaning_fr": "professeur",
+      "example": "Our teacher is very kind.",
+      "phonetic": "/ˈtiːtʃər/",
+      "anki_answer": "professeur",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "key": "a70eded93fdff121e8fe1ea1f77624701fb1ac14",
+      "kind": "expression",
+      "level": "A1",
+      "text": "look for",
+      "meaning": "try to find something",
+      "meaning_fr": "chercher",
+      "example": "I am looking for my keys.",
+      "phonetic": "",
+      "anki_answer": "chercher",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "ad6bbcb76e01dc675f36e6b781461890c05dd31b",
+      "kind": "history",
+      "level": "A1",
+      "text": "home",
+      "meaning": "the place where a person lives",
+      "meaning_fr": "foyer",
+      "example": "Families returned home after the war.",
+      "phonetic": "",
+      "anki_answer": "foyer",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "b869bba7829cd29ceca1f2a778b59853799bbcea",
+      "kind": "word",
+      "level": "A2",
+      "text": "pocket",
+      "meaning": "a small bag in clothing",
+      "meaning_fr": "poche",
+      "example": "The key is in my pocket.",
+      "phonetic": "/ˈpɑːkɪt/",
+      "anki_answer": "poche",
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "key": "e80e0e16b69934382ae1b077a267080c5ab34585",
+      "kind": "expression",
+      "level": "A2",
+      "text": "do the shopping",
+      "meaning": "buy food and goods",
+      "meaning_fr": "faire les courses",
+      "example": "I do the shopping on Saturday.",
+      "phonetic": "",
+      "anki_answer": "courses",
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "key": "d22b620f9ed3f8cdfc97ef6f3448b23ce8c02eeb",
+      "kind": "history",
+      "level": "A2",
+      "text": "craft",
+      "meaning": "a skilled manual activity",
+      "meaning_fr": "artisanat",
+      "example": "Local craft flourished in the town.",
+      "phonetic": "",
+      "anki_answer": "artisanat",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "c0c1410346064262457872955e7dd1338ac02c4a",
+      "kind": "word",
+      "level": "B1",
+      "text": "sensible",
+      "meaning": "showing good practical judgement",
+      "meaning_fr": "raisonnable",
+      "example": "That is a sensible decision.",
+      "phonetic": "/ˈsensəbl/",
+      "anki_answer": "raisonnable",
+      "tags": [
+        "judgement"
+      ]
+    },
+    {
+      "key": "6cacd392bded71fa580be33d9e2526c588a8f6a3",
+      "kind": "expression",
+      "level": "B1",
+      "text": "be worth doing",
+      "meaning": "deserve the effort",
+      "meaning_fr": "valoir la peine",
+      "example": "The museum is worth visiting.",
+      "phonetic": "",
+      "anki_answer": "valoir peine",
+      "tags": [
+        "value"
+      ]
+    },
+    {
+      "key": "3097446c6f75b7d5327e489c1235fcb876ff185d",
+      "kind": "history",
+      "level": "B1",
+      "text": "pilgrimage",
+      "meaning": "a journey to a holy place",
+      "meaning_fr": "pèlerinage",
+      "example": "The pilgrimage took many weeks.",
+      "phonetic": "",
+      "anki_answer": "pèlerinage",
+      "tags": [
+        "religion"
+      ]
+    },
+    {
+      "key": "996e38eff776cbb5a6df9f74fa6b58ad41e3429c",
+      "kind": "word",
+      "level": "B2",
+      "text": "implement",
+      "meaning": "put a plan or decision into effect",
+      "meaning_fr": "mettre en œuvre",
+      "example": "The school will implement the new policy.",
+      "phonetic": "/ˈɪmplɪment/",
+      "anki_answer": "mettre en œuvre",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "3536ea5c358b9213b9cb646e5bd2351152a9d634",
+      "kind": "expression",
+      "level": "B2",
+      "text": "look on the bright side",
+      "meaning": "think about the positive part",
+      "meaning_fr": "voir le bon côté",
+      "example": "Look on the bright side: the train was late, not cancelled.",
+      "phonetic": "",
+      "anki_answer": "bon côté",
+      "tags": [
+        "optimism"
+      ]
+    },
+    {
+      "key": "3ddb7708a56287d80c6f5de21c87fab19196b67b",
+      "kind": "history",
+      "level": "B2",
+      "text": "civilisation",
+      "meaning": "an advanced human society",
+      "meaning_fr": "civilisation",
+      "example": "The civilisation left great monuments.",
+      "phonetic": "",
+      "anki_answer": "civilisation",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "key": "29e68837011084c08a050afb8a6f11e32f51ddea",
+      "kind": "word",
+      "level": "C1",
+      "text": "advocate",
+      "meaning": "publicly support a policy or idea",
+      "meaning_fr": "préconiser",
+      "example": "She advocates shorter working hours.",
+      "phonetic": "/ˈædvəkeɪt/",
+      "anki_answer": "préconiser",
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "key": "8511ec457140fe706ee7b72079183d46790c971d",
+      "kind": "expression",
+      "level": "C1",
+      "text": "in the limelight",
+      "meaning": "receiving a lot of public attention",
+      "meaning_fr": "sous les feux de la rampe",
+      "example": "The actor has been in the limelight lately.",
+      "phonetic": "",
+      "anki_answer": "feux rampe",
+      "tags": [
+        "fame"
+      ]
+    },
+    {
+      "key": "776382ac457c5efec9adb101de0d56ce5a0220aa",
+      "kind": "history",
+      "level": "C1",
+      "text": "trench",
+      "meaning": "a long ditch used as a defensive position",
+      "meaning_fr": "tranchée",
+      "example": "Soldiers lived in muddy trenches.",
+      "phonetic": "",
+      "anki_answer": "tranchée",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a",
+      "kind": "word",
+      "level": "C2",
+      "text": "proscribe",
+      "meaning": "forbid something officially",
+      "meaning_fr": "proscrire",
+      "example": "The law proscribes public smoking.",
+      "phonetic": "/proʊˈskraɪb/",
+      "anki_answer": "proscrire",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "key": "d1b812cfc14533fdfc92f4765879850ace86620d",
+      "kind": "expression",
+      "level": "C2",
+      "text": "be at loggerheads",
+      "meaning": "be in strong disagreement",
+      "meaning_fr": "être en désaccord total",
+      "example": "The two ministers are at loggerheads.",
+      "phonetic": "",
+      "anki_answer": "désaccord",
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "key": "8ad64df3f0f210e4c30cf568162b25f851e4eb47",
+      "kind": "history",
+      "level": "C2",
+      "text": "contextualization",
+      "meaning": "placing a source within its historical setting",
+      "meaning_fr": "contextualisation",
+      "example": "Careful contextualization changed the interpretation.",
+      "phonetic": "",
+      "anki_answer": "contextualisation",
+      "tags": [
+        "culture"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “teacher” mean?",
+      "options": [
+        "mettre en œuvre",
+        "poche",
+        "professeur",
+        "proscrire"
+      ],
+      "answer": "professeur",
+      "item_key": "ae34bcee08e0dc85d0e1373cd6e5b8d23b4b844d"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ for",
+      "options": [
+        "bright",
+        "doing",
+        "limelight",
+        "loggerheads"
+      ],
+      "answer": "look",
+      "item_key": "a70eded93fdff121e8fe1ea1f77624701fb1ac14"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “home” belong to?",
+      "options": [
+        "Antiquity",
+        "Contemporary",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "ad6bbcb76e01dc675f36e6b781461890c05dd31b"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “pocket” mean?",
+      "options": [
+        "mettre en œuvre",
+        "poche",
+        "professeur",
+        "proscrire"
+      ],
+      "answer": "poche",
+      "item_key": "b869bba7829cd29ceca1f2a778b59853799bbcea"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: do the ____",
+      "options": [
+        "bright",
+        "doing",
+        "limelight",
+        "loggerheads"
+      ],
+      "answer": "shopping",
+      "item_key": "e80e0e16b69934382ae1b077a267080c5ab34585"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “craft” belong to?",
+      "options": [
+        "Antiquity",
+        "Contemporary",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "d22b620f9ed3f8cdfc97ef6f3448b23ce8c02eeb"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “sensible” mean?",
+      "options": [
+        "mettre en œuvre",
+        "poche",
+        "professeur",
+        "proscrire"
+      ],
+      "answer": "raisonnable",
+      "item_key": "c0c1410346064262457872955e7dd1338ac02c4a"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: be ____ doing",
+      "options": [
+        "bright",
+        "doing",
+        "limelight",
+        "loggerheads"
+      ],
+      "answer": "worth",
+      "item_key": "6cacd392bded71fa580be33d9e2526c588a8f6a3"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “pilgrimage” belong to?",
+      "options": [
+        "Antiquity",
+        "Contemporary",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "3097446c6f75b7d5327e489c1235fcb876ff185d"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “implement” mean?",
+      "options": [
+        "mettre en œuvre",
+        "poche",
+        "professeur",
+        "proscrire"
+      ],
+      "answer": "mettre en œuvre",
+      "item_key": "996e38eff776cbb5a6df9f74fa6b58ad41e3429c"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: look on the ____ side",
+      "options": [
+        "bright",
+        "doing",
+        "limelight",
+        "loggerheads"
+      ],
+      "answer": "bright",
+      "item_key": "3536ea5c358b9213b9cb646e5bd2351152a9d634"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “civilisation” belong to?",
+      "options": [
+        "Antiquity",
+        "Contemporary",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Antiquity",
+      "item_key": "3ddb7708a56287d80c6f5de21c87fab19196b67b"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “advocate” mean?",
+      "options": [
+        "mettre en œuvre",
+        "poche",
+        "professeur",
+        "proscrire"
+      ],
+      "answer": "préconiser",
+      "item_key": "29e68837011084c08a050afb8a6f11e32f51ddea"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: in the ____",
+      "options": [
+        "bright",
+        "doing",
+        "limelight",
+        "loggerheads"
+      ],
+      "answer": "limelight",
+      "item_key": "8511ec457140fe706ee7b72079183d46790c971d"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “trench” belong to?",
+      "options": [
+        "Antiquity",
+        "Contemporary",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "World War I",
+      "item_key": "776382ac457c5efec9adb101de0d56ce5a0220aa"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “proscribe” mean?",
+      "options": [
+        "mettre en œuvre",
+        "poche",
+        "professeur",
+        "proscrire"
+      ],
+      "answer": "proscrire",
+      "item_key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: be at ____",
+      "options": [
+        "bright",
+        "doing",
+        "limelight",
+        "loggerheads"
+      ],
+      "answer": "loggerheads",
+      "item_key": "d1b812cfc14533fdfc92f4765879850ace86620d"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “contextualization” belong to?",
+      "options": [
+        "Antiquity",
+        "Contemporary",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Contemporary",
+      "item_key": "8ad64df3f0f210e4c30cf568162b25f851e4eb47"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 0,
+    "total": 6,
+    "origins": {},
+    "source_count": 0,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-28.json"
+  }
+}

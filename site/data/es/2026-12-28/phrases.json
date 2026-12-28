@@ -1,0 +1,350 @@
+{
+  "A1": {
+    "date": "2026-12-28",
+    "level": "A1",
+    "word": {
+      "text": "rápido",
+      "level": "A1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈrapido/",
+      "meaning": "que se mueve o ocurre deprisa",
+      "meaning_fr": "rapide",
+      "example": "Dimos un paseo rápido.",
+      "anki_answer": "rápido",
+      "tags": [
+        "velocidad"
+      ],
+      "key": "f336097c1ec6033accdb1d5a5080759ec99fa0f3",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "un montón de",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "una gran cantidad de algo",
+      "meaning_fr": "beaucoup de",
+      "example": "Hay un montón de libros aquí.",
+      "anki_answer": "un montón de",
+      "tags": [
+        "cantidad"
+      ],
+      "key": "fa8060ae7ad129a497e0ae82916b7e5fbceb635e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "escudo",
+      "aliases": [
+        "escudo",
+        "escudos"
+      ],
+      "level": "A1",
+      "meaning": "un objeto para protegerse de un ataque",
+      "meaning_fr": "bouclier",
+      "period": "Edad Media",
+      "theme": "Guerra",
+      "example": "El caballero llevaba un escudo.",
+      "tags": [
+        "armas"
+      ],
+      "key": "f5f13ccc6bc5828f17977c1ae3476f1e338b7493",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-28",
+    "level": "A2",
+    "word": {
+      "text": "puente",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈpweɲte/",
+      "meaning": "una estructura que cruza un río o una carretera",
+      "meaning_fr": "pont",
+      "example": "El puente cruza el río.",
+      "anki_answer": "puente",
+      "tags": [
+        "lugares"
+      ],
+      "key": "74567133c3bb6d8fa8b0466ed7c0f260f60cc7d4",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "ponerse la ropa",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "vestirse",
+      "meaning_fr": "s'habiller",
+      "example": "Me pongo la ropa antes de desayunar.",
+      "anki_answer": "ponerse la ropa",
+      "tags": [
+        "diario"
+      ],
+      "key": "f4a7327ae9cfb721722f6f2ca7a4de613564f0a3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "concejo",
+      "aliases": [
+        "concejo",
+        "concejos"
+      ],
+      "level": "A2",
+      "meaning": "un grupo que se reúne para decidir",
+      "meaning_fr": "conseil",
+      "period": "Edad Media",
+      "theme": "Política",
+      "example": "El concejo aconsejaba al rey.",
+      "tags": [
+        "política"
+      ],
+      "key": "9a6e0bce370ab22ad814f62b9594f5d5c48033d2",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-28",
+    "level": "B1",
+    "word": {
+      "text": "comerciante",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/komeɾˈθjante/",
+      "meaning": "una persona que compra y vende productos",
+      "meaning_fr": "marchand",
+      "example": "El comerciante viajaba con seda.",
+      "anki_answer": "comerciante",
+      "tags": [
+        "economía"
+      ],
+      "key": "77dc445459a720fe7aaf023da760c01f9b48c997",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "echar un vistazo",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "mirar algo rápidamente",
+      "meaning_fr": "jeter un œil",
+      "example": "Echa un vistazo al mapa.",
+      "anki_answer": "echar un vistazo",
+      "tags": [
+        "observación"
+      ],
+      "key": "169c51afd3ec85ccfcb54b60324a0b7a1c88d10e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "parlamento",
+      "aliases": [
+        "parlamento",
+        "parlamentos"
+      ],
+      "level": "B1",
+      "meaning": "un grupo que elabora las leyes de un país",
+      "meaning_fr": "parlement",
+      "period": "Edad Moderna",
+      "theme": "Política",
+      "example": "El parlamento debatió el impuesto.",
+      "tags": [
+        "política"
+      ],
+      "key": "5ce5649df240e232b39b38229a6675cd136dadad",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-28",
+    "level": "B2",
+    "word": {
+      "text": "ferrocarril",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/feɾokaˈril/",
+      "meaning": "una vía para trenes",
+      "meaning_fr": "chemin de fer",
+      "example": "El ferrocarril llegó a la costa.",
+      "anki_answer": "ferrocarril",
+      "tags": [
+        "transporte"
+      ],
+      "key": "3715f2940f4267e1081ba697f9bb1da0c6ba155f",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "recuperar el terreno perdido",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "volver a la posición anterior",
+      "meaning_fr": "regagner le terrain perdu",
+      "example": "La moneda recuperó el terreno perdido.",
+      "anki_answer": "recuperar el terreno perdido",
+      "tags": [
+        "economía"
+      ],
+      "key": "567cc7bb8448ef439ad981a077c6b89b259b8dcb",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "censo",
+      "aliases": [
+        "censo",
+        "censos"
+      ],
+      "level": "B2",
+      "meaning": "un recuento oficial de la población",
+      "meaning_fr": "recensement",
+      "period": "General",
+      "theme": "Sociedad",
+      "example": "El censo registró cada hogar.",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "f642547069fe5a4d4c3ce1e8d0e945c3117a846a",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-28",
+    "level": "C1",
+    "word": {
+      "text": "absolutista",
+      "level": "C1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/absoluˈtista/",
+      "meaning": "que defiende el poder sin límites del monarca",
+      "meaning_fr": "absolutiste",
+      "example": "El monarca absolutista rechazó la reforma.",
+      "anki_answer": "absolutista",
+      "tags": [
+        "política"
+      ],
+      "key": "1c1e40473a611b3ca762243a03f1ad51342b20b2",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "polarizar la opinión pública",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "dividir a la sociedad en dos posturas",
+      "meaning_fr": "polariser l'opinion publique",
+      "example": "El discurso polarizó la opinión pública.",
+      "anki_answer": "polarizar la opinión pública",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "cf7f2262d2713f8fe0e749a8a6d36254a27c29da",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "trinchera",
+      "aliases": [
+        "trinchera",
+        "trincheras"
+      ],
+      "level": "C1",
+      "meaning": "una zanja larga usada como defensa",
+      "meaning_fr": "tranchée",
+      "period": "Primera Guerra Mundial",
+      "theme": "Guerra",
+      "example": "Los soldados ocupaban las trincheras.",
+      "tags": [
+        "guerra"
+      ],
+      "key": "b412675b3f48803b5c7b0f4bf165cfd35773b9d9",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-28",
+    "level": "C2",
+    "word": {
+      "text": "legitimismo",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/leχitiˈmismo/",
+      "meaning": "el apoyo al derecho tradicional de una dinastía a gobernar",
+      "meaning_fr": "légitimisme",
+      "example": "El legitimismo se opuso al nuevo régimen.",
+      "anki_answer": "legitimismo",
+      "tags": [
+        "política"
+      ],
+      "key": "13e2c6c2336da50336e5e63a1da21be3b9caaa21",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "desmitificar un episodio",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "quitar el carácter mítico a un hecho",
+      "meaning_fr": "démythifier un épisode",
+      "example": "Desmitificaron el episodio.",
+      "anki_answer": "desmitificar un episodio",
+      "tags": [
+        "cultura"
+      ],
+      "key": "d59010587dd87edd1065baeb657c36c707fb78f5",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "contextualización",
+      "aliases": [
+        "contextualización",
+        "contextualizacion"
+      ],
+      "level": "C2",
+      "meaning": "la colocación de una fuente en su contexto histórico",
+      "meaning_fr": "contextualisation",
+      "period": "Contemporáneo",
+      "theme": "Cultura",
+      "example": "La contextualización cambió la lectura.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "23aa2df74bb52ba1739ce8c52df8fee045b5a3d1",
+      "kind": "history"
+    }
+  }
+}

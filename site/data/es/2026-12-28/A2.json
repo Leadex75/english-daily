@@ -1,0 +1,759 @@
+{
+  "date": "2026-12-28",
+  "lang": "es",
+  "level": "A2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 1887566445,
+        "title": "EE.UU. lanza un \"ataque de precisión\" contra Cuba y destruye una instalación militar en La Habana; hay 1 herido",
+        "source": "BBC Mundo (texto)",
+        "source_id": "es_bbc_mundo_text",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-28T13:57:28",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 205,
+        "duration_sec": null,
+        "body_text": "Juan (nombre ficticio) vive en el barrio de La Ceiba, en La Habana. \"Me desperté casi a la misma hora del bombardeo, me desvelé y estoy en mi casa todavía, no hemos salido de aquí\", dijo esta mañana a BBC Mundo. \"De momento, está todo tranquilo, no se sienten sirenas. Se mantiene la calma.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "8393c2c184000df0da639a8d7b318618de190be6",
+        "summary": "Tras meses de tensión, Donald Trump atacó La Habana en la madrugada del lunes. Miguel Díaz-Canel lo catalogó como un \"golpe limitado\" e informó que dejó un herido. Gobiernos de la región y el mundo comienzan a reaccionar a la noticia, y hay celebraciones de la comunidad cubana en Miami.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "EE.UU. lanza un \"ataque de precisión\" contra Cuba y destruye una instalación militar en La Habana; hay 1 herido — BBC Mundo (texto)",
+        "duration_formatted": "",
+        "source_url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+        "reading_time_min": 2
+      },
+      "audio": {
+        "id": 1887566455,
+        "title": "1824. El Día de los Inocentes",
+        "source": "Charlas Hispanas",
+        "source_id": "es_charlas_hispanas",
+        "category": "news",
+        "url": "https://charlashispanas.com/1824-el-dia-de-los-inocentes/",
+        "published_at": "2026-12-28T12:09:03",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 25,
+        "duration_sec": 650,
+        "body_text": null,
+        "audio_url": "https://content.blubrry.com/charlashispanas/Episodio_1824-Di_a_de_inocentes.mp3",
+        "description": "El día de hoy charlaremos sobre el Día de los Santos Inocentes, una celebración en la que más de uno termina cayendo en una broma.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "32b8d1a28860190f56c678639c8fdc30189e36b2",
+        "summary": "El día de hoy charlaremos sobre el Día de los Santos Inocentes, una celebración en la que más de uno termina cayendo en una broma.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "1824. El Día de los Inocentes — Charlas Hispanas",
+        "duration_formatted": "10:50",
+        "source_url": "https://charlashispanas.com/feed/podcast/",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": null,
+      "audio": {
+        "id": 1887566461,
+        "title": "¿Cuántas frases mexicanas te sabes? Juega con nosotros - Ep436",
+        "source": "How to Spanish",
+        "source_id": "es_how_to_spanish",
+        "category": "culture",
+        "url": "https://podcasters.spotify.com/pod/show/david-gugolastico/episodes/Cuntas-frases-mexicanas-te-sabes--Juega-con-nosotros---Ep436-e3v6rpq",
+        "published_at": "2026-12-28T11:25:00",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 195,
+        "duration_sec": 1419,
+        "body_text": null,
+        "audio_url": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-11-28/440750785-44100-2-ea3b712aa8bfa8.mp3",
+        "description": "Cerramos el año con uno de los episodios que más les gustan: adivina la frase. Ana y David se describen frases mexicanas muy comunes, sin decir la frase, y el otro tiene que adivinarla. Tú puedes jugar al mismo tiempo, pausar antes de cada respuesta y ver cuántas te sabes.Si no adivinas, no importa, vas a aprenderlas de todas formas. Además es práctica real de hablar: describir una palabra que no recuerdas en español, sin regresar a tu idioma. Y al final, gana la mejor, que como siempre es Ana. Join 🌮La Taquería 🌮 https://community.howtospanishpodcast.com the community we built for Spanish learners. Practice speaking almost every day of the week, meet like-minded people and make Spanish truly part of your life! + the transcript and vocab guide for each episode are there too! 😎 We have an app (personalized Spanish plans + access to all our courses) https://studio.com/howtospanishpodcast🔸ABOUT US🔸 Our purpose is to SERVE others by teaching them REAL-LIFE and clean SPANISH that they can actually use. As Christians, we try to honor God in everything we do and say and in the way we treat others. Welcome to our community!",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "33bbbf2acc04ba5f1d7421f01c0cd5a856e04bf2",
+        "summary": "Cerramos el año con uno de los episodios que más les gustan: adivina la frase. Ana y David se describen frases mexicanas muy comunes, sin decir la frase, y el otro tiene que adivinarla. Tú puedes jugar al mismo tiempo, pausar antes de cada respuesta y ver cuántas te sabes.Si no adivinas, no importa, vas a aprenderlas de todas formas. Además es práctica real de hablar: describir una palabra que no recuerdas en español, sin regresar a tu idioma. Y al final, gana la mejor, que como siempre es Ana. Join 🌮La Taquería 🌮 https://community.howtospanishpodcast.com the community we built for Spanish learners. Practice speaking almost every day of the week, meet like-minded people and make Spanish truly part of your life! + the transcript and vocab guide for each episode are there too! 😎 We have an app (personalized Spanish plans + access to all our courses) https://studio.com/howtospanishpodcast🔸ABOUT US🔸 Our purpose is to SERVE others by teaching them REAL-LIFE and clean SPANISH that they can actually use. As Christians, we try to honor God in everything we do and say and in the way we treat others. Welcome to our community!",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "¿Cuántas frases mexicanas te sabes? Juega con nosotros - Ep436 — How to Spanish",
+        "duration_formatted": "23:39",
+        "source_url": "https://anchor.fm/s/10594f934/podcast/rss",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-28",
+    "level": "A2",
+    "word": {
+      "text": "puente",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈpweɲte/",
+      "meaning": "una estructura que cruza un río o una carretera",
+      "meaning_fr": "pont",
+      "example": "El puente cruza el río.",
+      "anki_answer": "puente",
+      "tags": [
+        "lugares"
+      ],
+      "key": "74567133c3bb6d8fa8b0466ed7c0f260f60cc7d4",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "ponerse la ropa",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "vestirse",
+      "meaning_fr": "s'habiller",
+      "example": "Me pongo la ropa antes de desayunar.",
+      "anki_answer": "ponerse la ropa",
+      "tags": [
+        "diario"
+      ],
+      "key": "f4a7327ae9cfb721722f6f2ca7a4de613564f0a3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "concejo",
+      "aliases": [
+        "concejo",
+        "concejos"
+      ],
+      "level": "A2",
+      "meaning": "un grupo que se reúne para decidir",
+      "meaning_fr": "conseil",
+      "period": "Edad Media",
+      "theme": "Política",
+      "example": "El concejo aconsejaba al rey.",
+      "tags": [
+        "política"
+      ],
+      "key": "9a6e0bce370ab22ad814f62b9594f5d5c48033d2",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "f336097c1ec6033accdb1d5a5080759ec99fa0f3",
+      "kind": "word",
+      "level": "A1",
+      "text": "rápido",
+      "meaning": "que se mueve o ocurre deprisa",
+      "meaning_fr": "rapide",
+      "example": "Dimos un paseo rápido.",
+      "phonetic": "/ˈrapido/",
+      "anki_answer": "rápido",
+      "tags": [
+        "velocidad"
+      ]
+    },
+    {
+      "key": "fa8060ae7ad129a497e0ae82916b7e5fbceb635e",
+      "kind": "expression",
+      "level": "A1",
+      "text": "un montón de",
+      "meaning": "una gran cantidad de algo",
+      "meaning_fr": "beaucoup de",
+      "example": "Hay un montón de libros aquí.",
+      "phonetic": "",
+      "anki_answer": "un montón de",
+      "tags": [
+        "cantidad"
+      ]
+    },
+    {
+      "key": "f5f13ccc6bc5828f17977c1ae3476f1e338b7493",
+      "kind": "history",
+      "level": "A1",
+      "text": "escudo",
+      "meaning": "un objeto para protegerse de un ataque",
+      "meaning_fr": "bouclier",
+      "example": "El caballero llevaba un escudo.",
+      "phonetic": "",
+      "anki_answer": "bouclier",
+      "tags": [
+        "armas"
+      ]
+    },
+    {
+      "key": "74567133c3bb6d8fa8b0466ed7c0f260f60cc7d4",
+      "kind": "word",
+      "level": "A2",
+      "text": "puente",
+      "meaning": "una estructura que cruza un río o una carretera",
+      "meaning_fr": "pont",
+      "example": "El puente cruza el río.",
+      "phonetic": "/ˈpweɲte/",
+      "anki_answer": "puente",
+      "tags": [
+        "lugares"
+      ]
+    },
+    {
+      "key": "f4a7327ae9cfb721722f6f2ca7a4de613564f0a3",
+      "kind": "expression",
+      "level": "A2",
+      "text": "ponerse la ropa",
+      "meaning": "vestirse",
+      "meaning_fr": "s'habiller",
+      "example": "Me pongo la ropa antes de desayunar.",
+      "phonetic": "",
+      "anki_answer": "ponerse la ropa",
+      "tags": [
+        "diario"
+      ]
+    },
+    {
+      "key": "9a6e0bce370ab22ad814f62b9594f5d5c48033d2",
+      "kind": "history",
+      "level": "A2",
+      "text": "concejo",
+      "meaning": "un grupo que se reúne para decidir",
+      "meaning_fr": "conseil",
+      "example": "El concejo aconsejaba al rey.",
+      "phonetic": "",
+      "anki_answer": "conseil",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "77dc445459a720fe7aaf023da760c01f9b48c997",
+      "kind": "word",
+      "level": "B1",
+      "text": "comerciante",
+      "meaning": "una persona que compra y vende productos",
+      "meaning_fr": "marchand",
+      "example": "El comerciante viajaba con seda.",
+      "phonetic": "/komeɾˈθjante/",
+      "anki_answer": "comerciante",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "169c51afd3ec85ccfcb54b60324a0b7a1c88d10e",
+      "kind": "expression",
+      "level": "B1",
+      "text": "echar un vistazo",
+      "meaning": "mirar algo rápidamente",
+      "meaning_fr": "jeter un œil",
+      "example": "Echa un vistazo al mapa.",
+      "phonetic": "",
+      "anki_answer": "echar un vistazo",
+      "tags": [
+        "observación"
+      ]
+    },
+    {
+      "key": "5ce5649df240e232b39b38229a6675cd136dadad",
+      "kind": "history",
+      "level": "B1",
+      "text": "parlamento",
+      "meaning": "un grupo que elabora las leyes de un país",
+      "meaning_fr": "parlement",
+      "example": "El parlamento debatió el impuesto.",
+      "phonetic": "",
+      "anki_answer": "parlement",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "3715f2940f4267e1081ba697f9bb1da0c6ba155f",
+      "kind": "word",
+      "level": "B2",
+      "text": "ferrocarril",
+      "meaning": "una vía para trenes",
+      "meaning_fr": "chemin de fer",
+      "example": "El ferrocarril llegó a la costa.",
+      "phonetic": "/feɾokaˈril/",
+      "anki_answer": "ferrocarril",
+      "tags": [
+        "transporte"
+      ]
+    },
+    {
+      "key": "567cc7bb8448ef439ad981a077c6b89b259b8dcb",
+      "kind": "expression",
+      "level": "B2",
+      "text": "recuperar el terreno perdido",
+      "meaning": "volver a la posición anterior",
+      "meaning_fr": "regagner le terrain perdu",
+      "example": "La moneda recuperó el terreno perdido.",
+      "phonetic": "",
+      "anki_answer": "recuperar el terreno perdido",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "f642547069fe5a4d4c3ce1e8d0e945c3117a846a",
+      "kind": "history",
+      "level": "B2",
+      "text": "censo",
+      "meaning": "un recuento oficial de la población",
+      "meaning_fr": "recensement",
+      "example": "El censo registró cada hogar.",
+      "phonetic": "",
+      "anki_answer": "recensement",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "1c1e40473a611b3ca762243a03f1ad51342b20b2",
+      "kind": "word",
+      "level": "C1",
+      "text": "absolutista",
+      "meaning": "que defiende el poder sin límites del monarca",
+      "meaning_fr": "absolutiste",
+      "example": "El monarca absolutista rechazó la reforma.",
+      "phonetic": "/absoluˈtista/",
+      "anki_answer": "absolutista",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "cf7f2262d2713f8fe0e749a8a6d36254a27c29da",
+      "kind": "expression",
+      "level": "C1",
+      "text": "polarizar la opinión pública",
+      "meaning": "dividir a la sociedad en dos posturas",
+      "meaning_fr": "polariser l'opinion publique",
+      "example": "El discurso polarizó la opinión pública.",
+      "phonetic": "",
+      "anki_answer": "polarizar la opinión pública",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "b412675b3f48803b5c7b0f4bf165cfd35773b9d9",
+      "kind": "history",
+      "level": "C1",
+      "text": "trinchera",
+      "meaning": "una zanja larga usada como defensa",
+      "meaning_fr": "tranchée",
+      "example": "Los soldados ocupaban las trincheras.",
+      "phonetic": "",
+      "anki_answer": "tranchée",
+      "tags": [
+        "guerra"
+      ]
+    },
+    {
+      "key": "13e2c6c2336da50336e5e63a1da21be3b9caaa21",
+      "kind": "word",
+      "level": "C2",
+      "text": "legitimismo",
+      "meaning": "el apoyo al derecho tradicional de una dinastía a gobernar",
+      "meaning_fr": "légitimisme",
+      "example": "El legitimismo se opuso al nuevo régimen.",
+      "phonetic": "/leχitiˈmismo/",
+      "anki_answer": "legitimismo",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "d59010587dd87edd1065baeb657c36c707fb78f5",
+      "kind": "expression",
+      "level": "C2",
+      "text": "desmitificar un episodio",
+      "meaning": "quitar el carácter mítico a un hecho",
+      "meaning_fr": "démythifier un épisode",
+      "example": "Desmitificaron el episodio.",
+      "phonetic": "",
+      "anki_answer": "desmitificar un episodio",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "23aa2df74bb52ba1739ce8c52df8fee045b5a3d1",
+      "kind": "history",
+      "level": "C2",
+      "text": "contextualización",
+      "meaning": "la colocación de una fuente en su contexto histórico",
+      "meaning_fr": "contextualisation",
+      "example": "La contextualización cambió la lectura.",
+      "phonetic": "",
+      "anki_answer": "contextualisation",
+      "tags": [
+        "cultura"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “rápido”?",
+      "options": [
+        "absolutiste",
+        "chemin de fer",
+        "légitimisme",
+        "marchand"
+      ],
+      "answer": "rapide",
+      "item_key": "f336097c1ec6033accdb1d5a5080759ec99fa0f3"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: un ____ de",
+      "options": [
+        "desmitificar",
+        "echar",
+        "episodio",
+        "montón"
+      ],
+      "answer": "montón",
+      "item_key": "fa8060ae7ad129a497e0ae82916b7e5fbceb635e"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “escudo”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "Edad Media",
+      "item_key": "f5f13ccc6bc5828f17977c1ae3476f1e338b7493"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “puente”?",
+      "options": [
+        "absolutiste",
+        "chemin de fer",
+        "légitimisme",
+        "marchand"
+      ],
+      "answer": "pont",
+      "item_key": "74567133c3bb6d8fa8b0466ed7c0f260f60cc7d4"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: ____ la ropa",
+      "options": [
+        "desmitificar",
+        "echar",
+        "episodio",
+        "montón"
+      ],
+      "answer": "ponerse",
+      "item_key": "f4a7327ae9cfb721722f6f2ca7a4de613564f0a3"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “concejo”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "Edad Media",
+      "item_key": "9a6e0bce370ab22ad814f62b9594f5d5c48033d2"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “comerciante”?",
+      "options": [
+        "absolutiste",
+        "chemin de fer",
+        "légitimisme",
+        "marchand"
+      ],
+      "answer": "marchand",
+      "item_key": "77dc445459a720fe7aaf023da760c01f9b48c997"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: echar un ____",
+      "options": [
+        "desmitificar",
+        "echar",
+        "episodio",
+        "montón"
+      ],
+      "answer": "vistazo",
+      "item_key": "169c51afd3ec85ccfcb54b60324a0b7a1c88d10e"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “parlamento”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "Edad Moderna",
+      "item_key": "5ce5649df240e232b39b38229a6675cd136dadad"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “ferrocarril”?",
+      "options": [
+        "absolutiste",
+        "chemin de fer",
+        "légitimisme",
+        "marchand"
+      ],
+      "answer": "chemin de fer",
+      "item_key": "3715f2940f4267e1081ba697f9bb1da0c6ba155f"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: ____ el terreno perdido",
+      "options": [
+        "desmitificar",
+        "echar",
+        "episodio",
+        "montón"
+      ],
+      "answer": "recuperar",
+      "item_key": "567cc7bb8448ef439ad981a077c6b89b259b8dcb"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “censo”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "f642547069fe5a4d4c3ce1e8d0e945c3117a846a"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “absolutista”?",
+      "options": [
+        "absolutiste",
+        "chemin de fer",
+        "légitimisme",
+        "marchand"
+      ],
+      "answer": "absolutiste",
+      "item_key": "1c1e40473a611b3ca762243a03f1ad51342b20b2"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ la opinión pública",
+      "options": [
+        "desmitificar",
+        "echar",
+        "episodio",
+        "montón"
+      ],
+      "answer": "polarizar",
+      "item_key": "cf7f2262d2713f8fe0e749a8a6d36254a27c29da"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “trinchera”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "Primera Guerra Mundial",
+      "item_key": "b412675b3f48803b5c7b0f4bf165cfd35773b9d9"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “legitimismo”?",
+      "options": [
+        "absolutiste",
+        "chemin de fer",
+        "légitimisme",
+        "marchand"
+      ],
+      "answer": "légitimisme",
+      "item_key": "13e2c6c2336da50336e5e63a1da21be3b9caaa21"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: ____ un episodio",
+      "options": [
+        "desmitificar",
+        "echar",
+        "episodio",
+        "montón"
+      ],
+      "answer": "desmitificar",
+      "item_key": "d59010587dd87edd1065baeb657c36c707fb78f5"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “contextualización”?",
+      "options": [
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "Contemporáneo",
+      "item_key": "23aa2df74bb52ba1739ce8c52df8fee045b5a3d1"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 3,
+    "total": 6,
+    "origins": {
+      "adjacent": 3
+    },
+    "source_count": 3,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-28.json"
+  }
+}
