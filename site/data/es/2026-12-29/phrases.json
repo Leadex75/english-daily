@@ -1,0 +1,350 @@
+{
+  "A1": {
+    "date": "2026-12-29",
+    "level": "A1",
+    "word": {
+      "text": "dormir",
+      "level": "A1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/doɾˈmiɾ/",
+      "meaning": "descansar con los ojos cerrados por la noche",
+      "meaning_fr": "dormir",
+      "example": "Los bebés duermen mucho.",
+      "anki_answer": "dormir",
+      "tags": [
+        "diario"
+      ],
+      "key": "bc7e4a42968efb6d3c0b525eb48ecfffe0c61862",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "ir a casa",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "volver al lugar donde se vive",
+      "meaning_fr": "rentrer à la maison",
+      "example": "Vamos a casa a las cinco.",
+      "anki_answer": "ir a casa",
+      "tags": [
+        "hogar"
+      ],
+      "key": "9628cc003e681b3772276c9914aa0084c1114dde",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "barco",
+      "aliases": [
+        "barco",
+        "barcos"
+      ],
+      "level": "A1",
+      "meaning": "un vehículo que navega por el agua",
+      "meaning_fr": "bateau",
+      "period": "Edad Moderna",
+      "theme": "Guerra",
+      "example": "El barco zarpó al amanecer.",
+      "tags": [
+        "viajes"
+      ],
+      "key": "791783ba8853bf9df3fcff967ba0a630c9c79162",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-29",
+    "level": "A2",
+    "word": {
+      "text": "recordar",
+      "level": "A2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/rekoɾˈdaɾ/",
+      "meaning": "tener algo presente en la memoria",
+      "meaning_fr": "se souvenir",
+      "example": "Recuerdo bien el primer día.",
+      "anki_answer": "recordar",
+      "tags": [
+        "memoria"
+      ],
+      "key": "c0e15d148f66bfa6a8aef64aaab3d8b0e97df17c",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "averiguar",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "descubrir un dato",
+      "meaning_fr": "découvrir",
+      "example": "Quiero averiguar el precio.",
+      "anki_answer": "averiguar",
+      "tags": [
+        "conocimiento"
+      ],
+      "key": "5afa99aabc66d8d363a5d9ce1c2830c634271e75",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "campesino",
+      "aliases": [
+        "campesino",
+        "campesinos"
+      ],
+      "level": "A2",
+      "meaning": "una persona que trabaja la tierra",
+      "meaning_fr": "paysan",
+      "period": "Edad Media",
+      "theme": "Economía",
+      "example": "El campesino pagaba impuestos por la cosecha.",
+      "tags": [
+        "trabajo"
+      ],
+      "key": "1d141e83710895b20a0f34115fff803d6de62fda",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-29",
+    "level": "B1",
+    "word": {
+      "text": "artesanía",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/aɾtesaˈnia/",
+      "meaning": "una actividad manual especializada",
+      "meaning_fr": "artisanat",
+      "example": "La artesanía floreció en el pueblo.",
+      "anki_answer": "artesanía",
+      "tags": [
+        "economía"
+      ],
+      "key": "3d928d9f3780a0687dc7da5c15c34fbd8a4d7586",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "poner en marcha",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "iniciar una actividad",
+      "meaning_fr": "mettre en route",
+      "example": "Pusieron en marcha un taller.",
+      "anki_answer": "poner en marcha",
+      "tags": [
+        "inicio"
+      ],
+      "key": "7291bfdf4d9af83525ef14847d4e477965f9e426",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "sitio",
+      "aliases": [
+        "sitio",
+        "sitios"
+      ],
+      "level": "B1",
+      "meaning": "un bloqueo militar de una ciudad",
+      "meaning_fr": "siège",
+      "period": "Edad Media",
+      "theme": "Guerra",
+      "example": "El sitio duró tres meses.",
+      "tags": [
+        "guerra"
+      ],
+      "key": "24312f0556713d1e94cd4e1b3dfd3113c796cc3a",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-29",
+    "level": "B2",
+    "word": {
+      "text": "levantamiento",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/leβantaˈmjento/",
+      "meaning": "una revuelta repentina de un grupo",
+      "meaning_fr": "soulèvement",
+      "example": "El levantamiento se extendió a otros pueblos.",
+      "anki_answer": "levantamiento",
+      "tags": [
+        "política"
+      ],
+      "key": "ffece8386edd7fb59834ef68bd95f62c3a18e5f4",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "hacer balance",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "resumir resultados",
+      "meaning_fr": "faire le bilan",
+      "example": "Hicieron balance del año.",
+      "anki_answer": "hacer balance",
+      "tags": [
+        "evaluación"
+      ],
+      "key": "20b5be911e696631802f36dab5e10d70676d230b",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "civilización",
+      "aliases": [
+        "civilización",
+        "civilizaciones"
+      ],
+      "level": "B2",
+      "meaning": "una sociedad humana avanzada",
+      "meaning_fr": "civilisation",
+      "period": "Antigüedad",
+      "theme": "Cultura",
+      "example": "La civilización dejó grandes monumentos.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "5286c476c737af93cf9b017f1c116af98eda1482",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-29",
+    "level": "C1",
+    "word": {
+      "text": "modernización",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/moðeɾniθaˈθjon/",
+      "meaning": "el proceso de adaptar algo a la época moderna",
+      "meaning_fr": "modernisation",
+      "example": "La modernización del ejército fue costosa.",
+      "anki_answer": "modernización",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "891634f2bec28bf34add705d3a28a37d3bc0b94b",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "polarizar la opinión pública",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "dividir a la sociedad en dos posturas",
+      "meaning_fr": "polariser l'opinion publique",
+      "example": "El discurso polarizó la opinión pública.",
+      "anki_answer": "polarizar la opinión pública",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "cf7f2262d2713f8fe0e749a8a6d36254a27c29da",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "sufragista",
+      "aliases": [
+        "sufragista",
+        "sufragistas"
+      ],
+      "level": "C1",
+      "meaning": "una persona que luchaba por el sufragio femenino",
+      "meaning_fr": "suffragette",
+      "period": "Siglo XIX",
+      "theme": "Sociedad",
+      "example": "La sufragista fue detenida en la manifestación.",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "2ad216683a4842c70ca97a1c49af1f660bffb269",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-29",
+    "level": "C2",
+    "word": {
+      "text": "legitimismo",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/leχitiˈmismo/",
+      "meaning": "el apoyo al derecho tradicional de una dinastía a gobernar",
+      "meaning_fr": "légitimisme",
+      "example": "El legitimismo se opuso al nuevo régimen.",
+      "anki_answer": "legitimismo",
+      "tags": [
+        "política"
+      ],
+      "key": "13e2c6c2336da50336e5e63a1da21be3b9caaa21",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "resituar en su contexto",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "volver a colocar algo en su contexto",
+      "meaning_fr": "replacer dans son contexte",
+      "example": "Resituaron la carta en su contexto.",
+      "anki_answer": "resituar en su contexto",
+      "tags": [
+        "historia"
+      ],
+      "key": "e67ef9ddc25b625441fef0c847c5ed0cbbaa700a",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "epistemología",
+      "aliases": [
+        "epistemología",
+        "epistemologia"
+      ],
+      "level": "C2",
+      "meaning": "la rama de la filosofía que estudia el conocimiento",
+      "meaning_fr": "épistémologie",
+      "period": "Contemporáneo",
+      "theme": "Ciencia",
+      "example": "La epistemología histórica examina las fuentes.",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "8f88d72b531febe132811fe164d11391448a7649",
+      "kind": "history"
+    }
+  }
+}

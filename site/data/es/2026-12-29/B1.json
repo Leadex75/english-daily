@@ -1,0 +1,728 @@
+{
+  "date": "2026-12-29",
+  "lang": "es",
+  "level": "B1",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": {
+        "id": 1887566466,
+        "title": "24 Horas - La entrevista del día - 28/12/26",
+        "source": "RNE 24 horas",
+        "source_id": "es_rne_24_horas",
+        "category": "news",
+        "url": "https://www.rtve.es/play/audios/24-horas/entrevista-del-dia-28-12-26/17377095/",
+        "published_at": "2026-12-28T19:30:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 1,
+        "duration_sec": 1793,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_S24HOR/mp3/2/8/1798497038682.mp3?idasset=17377095&download-token=1798551070_0xbca1a7c9b70f8cb385503701e21a2c42ce0d6bf5",
+        "description": "null",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "2e955a6ca19c91ad90f88934c6e21fa706447b8a",
+        "summary": "null",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "24 Horas - La entrevista del día - 28/12/26 — RNE 24 horas",
+        "duration_formatted": "29:53",
+        "source_url": "https://www.rtve.es/api/programas/1871/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": null,
+      "audio": {
+        "id": 1887566485,
+        "title": "El ojo crítico - Introducción a la filosofía con Javier Gomá",
+        "source": "RNE El ojo crítico",
+        "source_id": "es_rne_el_ojo_critico",
+        "category": "culture",
+        "url": "https://www.rtve.es/play/audios/el-ojo-critico/introduccion-filosofia-javier-goma/17376724/",
+        "published_at": "2026-12-28T16:20:05",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 65,
+        "duration_sec": 2881,
+        "body_text": null,
+        "audio_url": "https://rtve-mediavod-lote3.rtve.es/resources/TE_SELOJO/mp3/7/3/1798469058337.mp3?idasset=17376724&download-token=1798551104_0x0ba2ced7a509cd5d7bce7f16603f138969568fc6",
+        "description": "Celebrmaos el día de Navidad junto al filósofo Javier Gomá, quien nos acerca a su último ensayo, Introducción a la filosofía editado por Debate . Además hacemos un recorrido por las mejores películas del año con Conxtia Casanovas y Carlos García Fernández nos propne los que para él han sido los mejores discos del 2026. Cerramos celebrando con Elena Rosillo la navidad en el underground. Escuchar audio",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "4eb67c7f44d2c7390e81024c867532a779fbbbbb",
+        "summary": "Celebrmaos el día de Navidad junto al filósofo Javier Gomá, quien nos acerca a su último ensayo, Introducción a la filosofía editado por Debate . Además hacemos un recorrido por las mejores películas del año con Conxtia Casanovas y Carlos García Fernández nos propne los que para él han sido los mejores discos del 2026. Cerramos celebrando con Elena Rosillo la navidad en el underground. Escuchar audio",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "El ojo crítico - Introducción a la filosofía con Javier Gomá — RNE El ojo crítico",
+        "duration_formatted": "48:01",
+        "source_url": "https://www.rtve.es/api/programas/1957/audios.rss",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-29",
+    "level": "B1",
+    "word": {
+      "text": "artesanía",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/aɾtesaˈnia/",
+      "meaning": "una actividad manual especializada",
+      "meaning_fr": "artisanat",
+      "example": "La artesanía floreció en el pueblo.",
+      "anki_answer": "artesanía",
+      "tags": [
+        "economía"
+      ],
+      "key": "3d928d9f3780a0687dc7da5c15c34fbd8a4d7586",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "poner en marcha",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "iniciar una actividad",
+      "meaning_fr": "mettre en route",
+      "example": "Pusieron en marcha un taller.",
+      "anki_answer": "poner en marcha",
+      "tags": [
+        "inicio"
+      ],
+      "key": "7291bfdf4d9af83525ef14847d4e477965f9e426",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "sitio",
+      "aliases": [
+        "sitio",
+        "sitios"
+      ],
+      "level": "B1",
+      "meaning": "un bloqueo militar de una ciudad",
+      "meaning_fr": "siège",
+      "period": "Edad Media",
+      "theme": "Guerra",
+      "example": "El sitio duró tres meses.",
+      "tags": [
+        "guerra"
+      ],
+      "key": "24312f0556713d1e94cd4e1b3dfd3113c796cc3a",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "bc7e4a42968efb6d3c0b525eb48ecfffe0c61862",
+      "kind": "word",
+      "level": "A1",
+      "text": "dormir",
+      "meaning": "descansar con los ojos cerrados por la noche",
+      "meaning_fr": "dormir",
+      "example": "Los bebés duermen mucho.",
+      "phonetic": "/doɾˈmiɾ/",
+      "anki_answer": "dormir",
+      "tags": [
+        "diario"
+      ]
+    },
+    {
+      "key": "9628cc003e681b3772276c9914aa0084c1114dde",
+      "kind": "expression",
+      "level": "A1",
+      "text": "ir a casa",
+      "meaning": "volver al lugar donde se vive",
+      "meaning_fr": "rentrer à la maison",
+      "example": "Vamos a casa a las cinco.",
+      "phonetic": "",
+      "anki_answer": "ir a casa",
+      "tags": [
+        "hogar"
+      ]
+    },
+    {
+      "key": "791783ba8853bf9df3fcff967ba0a630c9c79162",
+      "kind": "history",
+      "level": "A1",
+      "text": "barco",
+      "meaning": "un vehículo que navega por el agua",
+      "meaning_fr": "bateau",
+      "example": "El barco zarpó al amanecer.",
+      "phonetic": "",
+      "anki_answer": "bateau",
+      "tags": [
+        "viajes"
+      ]
+    },
+    {
+      "key": "c0e15d148f66bfa6a8aef64aaab3d8b0e97df17c",
+      "kind": "word",
+      "level": "A2",
+      "text": "recordar",
+      "meaning": "tener algo presente en la memoria",
+      "meaning_fr": "se souvenir",
+      "example": "Recuerdo bien el primer día.",
+      "phonetic": "/rekoɾˈdaɾ/",
+      "anki_answer": "recordar",
+      "tags": [
+        "memoria"
+      ]
+    },
+    {
+      "key": "5afa99aabc66d8d363a5d9ce1c2830c634271e75",
+      "kind": "expression",
+      "level": "A2",
+      "text": "averiguar",
+      "meaning": "descubrir un dato",
+      "meaning_fr": "découvrir",
+      "example": "Quiero averiguar el precio.",
+      "phonetic": "",
+      "anki_answer": "averiguar",
+      "tags": [
+        "conocimiento"
+      ]
+    },
+    {
+      "key": "1d141e83710895b20a0f34115fff803d6de62fda",
+      "kind": "history",
+      "level": "A2",
+      "text": "campesino",
+      "meaning": "una persona que trabaja la tierra",
+      "meaning_fr": "paysan",
+      "example": "El campesino pagaba impuestos por la cosecha.",
+      "phonetic": "",
+      "anki_answer": "paysan",
+      "tags": [
+        "trabajo"
+      ]
+    },
+    {
+      "key": "3d928d9f3780a0687dc7da5c15c34fbd8a4d7586",
+      "kind": "word",
+      "level": "B1",
+      "text": "artesanía",
+      "meaning": "una actividad manual especializada",
+      "meaning_fr": "artisanat",
+      "example": "La artesanía floreció en el pueblo.",
+      "phonetic": "/aɾtesaˈnia/",
+      "anki_answer": "artesanía",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "7291bfdf4d9af83525ef14847d4e477965f9e426",
+      "kind": "expression",
+      "level": "B1",
+      "text": "poner en marcha",
+      "meaning": "iniciar una actividad",
+      "meaning_fr": "mettre en route",
+      "example": "Pusieron en marcha un taller.",
+      "phonetic": "",
+      "anki_answer": "poner en marcha",
+      "tags": [
+        "inicio"
+      ]
+    },
+    {
+      "key": "24312f0556713d1e94cd4e1b3dfd3113c796cc3a",
+      "kind": "history",
+      "level": "B1",
+      "text": "sitio",
+      "meaning": "un bloqueo militar de una ciudad",
+      "meaning_fr": "siège",
+      "example": "El sitio duró tres meses.",
+      "phonetic": "",
+      "anki_answer": "siège",
+      "tags": [
+        "guerra"
+      ]
+    },
+    {
+      "key": "ffece8386edd7fb59834ef68bd95f62c3a18e5f4",
+      "kind": "word",
+      "level": "B2",
+      "text": "levantamiento",
+      "meaning": "una revuelta repentina de un grupo",
+      "meaning_fr": "soulèvement",
+      "example": "El levantamiento se extendió a otros pueblos.",
+      "phonetic": "/leβantaˈmjento/",
+      "anki_answer": "levantamiento",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "20b5be911e696631802f36dab5e10d70676d230b",
+      "kind": "expression",
+      "level": "B2",
+      "text": "hacer balance",
+      "meaning": "resumir resultados",
+      "meaning_fr": "faire le bilan",
+      "example": "Hicieron balance del año.",
+      "phonetic": "",
+      "anki_answer": "hacer balance",
+      "tags": [
+        "evaluación"
+      ]
+    },
+    {
+      "key": "5286c476c737af93cf9b017f1c116af98eda1482",
+      "kind": "history",
+      "level": "B2",
+      "text": "civilización",
+      "meaning": "una sociedad humana avanzada",
+      "meaning_fr": "civilisation",
+      "example": "La civilización dejó grandes monumentos.",
+      "phonetic": "",
+      "anki_answer": "civilisation",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "891634f2bec28bf34add705d3a28a37d3bc0b94b",
+      "kind": "word",
+      "level": "C1",
+      "text": "modernización",
+      "meaning": "el proceso de adaptar algo a la época moderna",
+      "meaning_fr": "modernisation",
+      "example": "La modernización del ejército fue costosa.",
+      "phonetic": "/moðeɾniθaˈθjon/",
+      "anki_answer": "modernización",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "cf7f2262d2713f8fe0e749a8a6d36254a27c29da",
+      "kind": "expression",
+      "level": "C1",
+      "text": "polarizar la opinión pública",
+      "meaning": "dividir a la sociedad en dos posturas",
+      "meaning_fr": "polariser l'opinion publique",
+      "example": "El discurso polarizó la opinión pública.",
+      "phonetic": "",
+      "anki_answer": "polarizar la opinión pública",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "2ad216683a4842c70ca97a1c49af1f660bffb269",
+      "kind": "history",
+      "level": "C1",
+      "text": "sufragista",
+      "meaning": "una persona que luchaba por el sufragio femenino",
+      "meaning_fr": "suffragette",
+      "example": "La sufragista fue detenida en la manifestación.",
+      "phonetic": "",
+      "anki_answer": "suffragette",
+      "tags": [
+        "sociedad"
+      ]
+    },
+    {
+      "key": "13e2c6c2336da50336e5e63a1da21be3b9caaa21",
+      "kind": "word",
+      "level": "C2",
+      "text": "legitimismo",
+      "meaning": "el apoyo al derecho tradicional de una dinastía a gobernar",
+      "meaning_fr": "légitimisme",
+      "example": "El legitimismo se opuso al nuevo régimen.",
+      "phonetic": "/leχitiˈmismo/",
+      "anki_answer": "legitimismo",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "e67ef9ddc25b625441fef0c847c5ed0cbbaa700a",
+      "kind": "expression",
+      "level": "C2",
+      "text": "resituar en su contexto",
+      "meaning": "volver a colocar algo en su contexto",
+      "meaning_fr": "replacer dans son contexte",
+      "example": "Resituaron la carta en su contexto.",
+      "phonetic": "",
+      "anki_answer": "resituar en su contexto",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "8f88d72b531febe132811fe164d11391448a7649",
+      "kind": "history",
+      "level": "C2",
+      "text": "epistemología",
+      "meaning": "la rama de la filosofía que estudia el conocimiento",
+      "meaning_fr": "épistémologie",
+      "example": "La epistemología histórica examina las fuentes.",
+      "phonetic": "",
+      "anki_answer": "épistémologie",
+      "tags": [
+        "ciencia"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “dormir”?",
+      "options": [
+        "artisanat",
+        "dormir",
+        "légitimisme",
+        "modernisation"
+      ],
+      "answer": "dormir",
+      "item_key": "bc7e4a42968efb6d3c0b525eb48ecfffe0c61862"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: ir a ____",
+      "options": [
+        "averiguar",
+        "balance",
+        "casa",
+        "contexto"
+      ],
+      "answer": "casa",
+      "item_key": "9628cc003e681b3772276c9914aa0084c1114dde"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “barco”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna"
+      ],
+      "answer": "Edad Moderna",
+      "item_key": "791783ba8853bf9df3fcff967ba0a630c9c79162"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “recordar”?",
+      "options": [
+        "artisanat",
+        "dormir",
+        "légitimisme",
+        "modernisation"
+      ],
+      "answer": "se souvenir",
+      "item_key": "c0e15d148f66bfa6a8aef64aaab3d8b0e97df17c"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: ____",
+      "options": [
+        "averiguar",
+        "balance",
+        "casa",
+        "contexto"
+      ],
+      "answer": "averiguar",
+      "item_key": "5afa99aabc66d8d363a5d9ce1c2830c634271e75"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “campesino”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna"
+      ],
+      "answer": "Edad Media",
+      "item_key": "1d141e83710895b20a0f34115fff803d6de62fda"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “artesanía”?",
+      "options": [
+        "artisanat",
+        "dormir",
+        "légitimisme",
+        "modernisation"
+      ],
+      "answer": "artisanat",
+      "item_key": "3d928d9f3780a0687dc7da5c15c34fbd8a4d7586"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: poner en ____",
+      "options": [
+        "averiguar",
+        "balance",
+        "casa",
+        "contexto"
+      ],
+      "answer": "marcha",
+      "item_key": "7291bfdf4d9af83525ef14847d4e477965f9e426"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “sitio”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna"
+      ],
+      "answer": "Edad Media",
+      "item_key": "24312f0556713d1e94cd4e1b3dfd3113c796cc3a"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “levantamiento”?",
+      "options": [
+        "artisanat",
+        "dormir",
+        "légitimisme",
+        "modernisation"
+      ],
+      "answer": "soulèvement",
+      "item_key": "ffece8386edd7fb59834ef68bd95f62c3a18e5f4"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: hacer ____",
+      "options": [
+        "averiguar",
+        "balance",
+        "casa",
+        "contexto"
+      ],
+      "answer": "balance",
+      "item_key": "20b5be911e696631802f36dab5e10d70676d230b"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “civilización”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna"
+      ],
+      "answer": "Antigüedad",
+      "item_key": "5286c476c737af93cf9b017f1c116af98eda1482"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “modernización”?",
+      "options": [
+        "artisanat",
+        "dormir",
+        "légitimisme",
+        "modernisation"
+      ],
+      "answer": "modernisation",
+      "item_key": "891634f2bec28bf34add705d3a28a37d3bc0b94b"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ la opinión pública",
+      "options": [
+        "averiguar",
+        "balance",
+        "casa",
+        "contexto"
+      ],
+      "answer": "polarizar",
+      "item_key": "cf7f2262d2713f8fe0e749a8a6d36254a27c29da"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “sufragista”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna"
+      ],
+      "answer": "Siglo XIX",
+      "item_key": "2ad216683a4842c70ca97a1c49af1f660bffb269"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “legitimismo”?",
+      "options": [
+        "artisanat",
+        "dormir",
+        "légitimisme",
+        "modernisation"
+      ],
+      "answer": "légitimisme",
+      "item_key": "13e2c6c2336da50336e5e63a1da21be3b9caaa21"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: ____ en su contexto",
+      "options": [
+        "averiguar",
+        "balance",
+        "casa",
+        "contexto"
+      ],
+      "answer": "resituar",
+      "item_key": "e67ef9ddc25b625441fef0c847c5ed0cbbaa700a"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “epistemología”?",
+      "options": [
+        "Antigüedad",
+        "Contemporáneo",
+        "Edad Media",
+        "Edad Moderna"
+      ],
+      "answer": "Contemporáneo",
+      "item_key": "8f88d72b531febe132811fe164d11391448a7649"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "adjacent": 2
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-29.json"
+  }
+}

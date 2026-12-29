@@ -1,0 +1,677 @@
+{
+  "date": "2026-12-29",
+  "lang": "en",
+  "level": "A1",
+  "slots": {
+    "news": {
+      "text": null,
+      "audio": null
+    },
+    "culture": {
+      "text": null,
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-29",
+    "level": "A1",
+    "word": {
+      "text": "friend",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/frend/",
+      "meaning": "a person you like and know well",
+      "meaning_fr": "ami",
+      "example": "He is my best friend.",
+      "anki_answer": "ami",
+      "tags": [
+        "people"
+      ],
+      "key": "ce2b99f9b28ab92ba52f1f63a4ac61729253a7c1",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/fɹɛnd/",
+        "definitions": [
+          "A person other than a family member, spouse or lover whose company one enjoys and towards whom one feels affection.",
+          "An associate who provides assistance.",
+          "A person with whom one is vaguely or indirectly acquainted.",
+          "A person who backs or supports something."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/friend-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A person, typically someone other than a <a rel=\"mw:WikiLink\" href=\"/wiki/family\" title=\"family\">family</a> <a rel=\"mw:WikiLink\" href=\"/wiki/member\" title=\"member\">member</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/spouse\" title=\"spouse\">spouse</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/lover\" title=\"lover\">lover</a>, whose company one enjoys and towards whom one feels <a rel=\"mw:WikiLink\" href=\"/wiki/affection\" title=\"affection\">affection</a>.",
+          "An <a rel=\"mw:WikiLink\" href=\"/wiki/associate\" title=\"associate\">associate</a> who provides <a rel=\"mw:WikiLink\" href=\"/wiki/assistance\" title=\"assistance\">assistance</a>; patron, mentor.",
+          "A person with whom one is <a rel=\"mw:WikiLink\" href=\"/wiki/vaguely\" title=\"vaguely\">vaguely</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/indirectly\" title=\"indirectly\">indirectly</a> <a rel=\"mw:WikiLink\" href=\"/wiki/acquainted\" title=\"acquainted\">acquainted</a>.",
+          "A person who backs or supports something."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "come back",
+      "level": "A1",
+      "type": "phrasal verb",
+      "meaning": "return to a place",
+      "meaning_fr": "revenir",
+      "example": "Please come back tomorrow.",
+      "anki_answer": "revenir",
+      "tags": [
+        "movement"
+      ],
+      "key": "da54f7f224abe062797d08a80f76586ca53cfc11",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/return\" title=\"return\">return</a> to a <a rel=\"mw:WikiLink\" href=\"/wiki/place\" title=\"place\">place</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt7\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/return\" title=\"return\">return</a> to one's <a rel=\"mw:WikiLink\" href=\"/wiki/possession\" title=\"possession\">possession</a>, especially of <a rel=\"mw:WikiLink\" href=\"/wiki/memory\" title=\"memory\">memories</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt9\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/return\" title=\"return\">return</a> to a <a rel=\"mw:WikiLink\" href=\"/wiki/relationship\" title=\"relationship\">relationship</a> with a <a rel=\"mw:WikiLink\" href=\"/wiki/former\" title=\"former\">former</a> <a rel=\"mw:WikiLink\" href=\"/wiki/romantic\" title=\"romantic\">romantic</a> <a rel=\"mw:WikiLink\" href=\"/wiki/partner\" title=\"partner\">partner</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt11\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/return\" title=\"return\">return</a> to a <a rel=\"mw:WikiLink\" href=\"/wiki/former\" title=\"former\">former</a> <a rel=\"mw:WikiLink\" href=\"/wiki/state\" title=\"state\">state</a>, usually a <a rel=\"mw:WikiLink\" href=\"/wiki/desirable\" title=\"desirable\">desirable</a> one; to become <a rel=\"mw:WikiLink\" href=\"/wiki/fashionable\" title=\"fashionable\">fashionable</a> once more."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "field",
+      "aliases": [
+        "field",
+        "fields"
+      ],
+      "level": "A1",
+      "meaning": "an open area of land",
+      "meaning_fr": "champ",
+      "period": "General",
+      "theme": "Economy",
+      "example": "The farmers worked in the field.",
+      "tags": [
+        "nature"
+      ],
+      "key": "50d0d4049963964d1a7783cb9396549ff6fddf13",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "ce2b99f9b28ab92ba52f1f63a4ac61729253a7c1",
+      "kind": "word",
+      "level": "A1",
+      "text": "friend",
+      "meaning": "a person you like and know well",
+      "meaning_fr": "ami",
+      "example": "He is my best friend.",
+      "phonetic": "/frend/",
+      "anki_answer": "ami",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "key": "da54f7f224abe062797d08a80f76586ca53cfc11",
+      "kind": "expression",
+      "level": "A1",
+      "text": "come back",
+      "meaning": "return to a place",
+      "meaning_fr": "revenir",
+      "example": "Please come back tomorrow.",
+      "phonetic": "",
+      "anki_answer": "revenir",
+      "tags": [
+        "movement"
+      ]
+    },
+    {
+      "key": "50d0d4049963964d1a7783cb9396549ff6fddf13",
+      "kind": "history",
+      "level": "A1",
+      "text": "field",
+      "meaning": "an open area of land",
+      "meaning_fr": "champ",
+      "example": "The farmers worked in the field.",
+      "phonetic": "",
+      "anki_answer": "champ",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "key": "a014430d21e79b307572019b578a2ada596e7e48",
+      "kind": "word",
+      "level": "A2",
+      "text": "problem",
+      "meaning": "a difficulty that needs attention",
+      "meaning_fr": "problème",
+      "example": "We can solve this problem.",
+      "phonetic": "/ˈprɑːbləm/",
+      "anki_answer": "problème",
+      "tags": [
+        "problems"
+      ]
+    },
+    {
+      "key": "ed39de237e76fa71603f675ecb42d1735547f32e",
+      "kind": "expression",
+      "level": "A2",
+      "text": "run out of",
+      "meaning": "have none left",
+      "meaning_fr": "n'avoir plus de",
+      "example": "We have run out of milk.",
+      "phonetic": "",
+      "anki_answer": "plus de",
+      "tags": [
+        "quantity"
+      ]
+    },
+    {
+      "key": "6b00fe470acbc616eb65bf1d5ea92ab35ad1c69d",
+      "kind": "history",
+      "level": "A2",
+      "text": "century",
+      "meaning": "a period of one hundred years",
+      "meaning_fr": "siècle",
+      "example": "This bridge is from the nineteenth century.",
+      "phonetic": "",
+      "anki_answer": "siècle",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "191fe366db6fe1cc0379e370142159a3f5c922b6",
+      "kind": "word",
+      "level": "B1",
+      "text": "advice",
+      "meaning": "a suggestion about what to do",
+      "meaning_fr": "conseil",
+      "example": "Can I give you some advice?",
+      "phonetic": "/ədˈvaɪs/",
+      "anki_answer": "conseil",
+      "tags": [
+        "communication"
+      ]
+    },
+    {
+      "key": "1ccf70aed46d418e69384001ed321f484fcbec8a",
+      "kind": "expression",
+      "level": "B1",
+      "text": "once in a while",
+      "meaning": "occasionally",
+      "meaning_fr": "de temps en temps",
+      "example": "I eat cake once in a while.",
+      "phonetic": "",
+      "anki_answer": "de temps en temps",
+      "tags": [
+        "frequency"
+      ]
+    },
+    {
+      "key": "cc77550905a0ab2e5ef8342c193f1863116d7089",
+      "kind": "history",
+      "level": "B1",
+      "text": "settler",
+      "meaning": "a person who goes to live in a new land",
+      "meaning_fr": "colon",
+      "example": "The settler built a small house.",
+      "phonetic": "",
+      "anki_answer": "colon",
+      "tags": [
+        "empire"
+      ]
+    },
+    {
+      "key": "fd0270e2d64db44cab2c25a03a8757c15ff8f064",
+      "kind": "word",
+      "level": "B2",
+      "text": "relevant",
+      "meaning": "closely connected to the subject",
+      "meaning_fr": "pertinent",
+      "example": "Please include relevant details.",
+      "phonetic": "/ˈreləvənt/",
+      "anki_answer": "pertinent",
+      "tags": [
+        "communication"
+      ]
+    },
+    {
+      "key": "272afaaf0249aa1275073f8cae647d4653be0949",
+      "kind": "expression",
+      "level": "B2",
+      "text": "go the extra mile",
+      "meaning": "make more effort than expected",
+      "meaning_fr": "aller plus loin que prévu",
+      "example": "She always goes the extra mile for clients.",
+      "phonetic": "",
+      "anki_answer": "effort supplémentaire",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "afb9d9d408755936927a09c7e58fc59ee6de4e91",
+      "kind": "history",
+      "level": "B2",
+      "text": "colonialism",
+      "meaning": "a system in which a powerful country controls other territories",
+      "meaning_fr": "colonialisme",
+      "example": "Colonialism transformed the African map.",
+      "phonetic": "",
+      "anki_answer": "colonialisme",
+      "tags": [
+        "empire"
+      ]
+    },
+    {
+      "key": "25f23928768d2591aeb09b43cf1105a528c6ce18",
+      "kind": "word",
+      "level": "C1",
+      "text": "phenomenon",
+      "meaning": "an observable event or fact",
+      "meaning_fr": "phénomène",
+      "example": "Migration is a global phenomenon.",
+      "phonetic": "/fəˈnɑːmɪnən/",
+      "anki_answer": "phénomène",
+      "tags": [
+        "science"
+      ]
+    },
+    {
+      "key": "8511ec457140fe706ee7b72079183d46790c971d",
+      "kind": "expression",
+      "level": "C1",
+      "text": "in the limelight",
+      "meaning": "receiving a lot of public attention",
+      "meaning_fr": "sous les feux de la rampe",
+      "example": "The actor has been in the limelight lately.",
+      "phonetic": "",
+      "anki_answer": "feux rampe",
+      "tags": [
+        "fame"
+      ]
+    },
+    {
+      "key": "395b41ad358b9db3e13cc35e15aea1a1fb4c7be1",
+      "kind": "history",
+      "level": "C1",
+      "text": "suffragette",
+      "meaning": "a woman campaigning for the right to vote",
+      "meaning_fr": "suffragette",
+      "example": "The suffragette marched through London.",
+      "phonetic": "",
+      "anki_answer": "suffragette",
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a",
+      "kind": "word",
+      "level": "C2",
+      "text": "proscribe",
+      "meaning": "forbid something officially",
+      "meaning_fr": "proscrire",
+      "example": "The law proscribes public smoking.",
+      "phonetic": "/proʊˈskraɪb/",
+      "anki_answer": "proscrire",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "key": "35b0c7079b56c4c063b2901950cbfaa33df311a6",
+      "kind": "expression",
+      "level": "C2",
+      "text": "leave someone in the lurch",
+      "meaning": "abandon someone in difficulty",
+      "meaning_fr": "laisser quelqu'un dans le pétrin",
+      "example": "He left us in the lurch at the last minute.",
+      "phonetic": "",
+      "anki_answer": "laisser pétrin",
+      "tags": [
+        "betrayal"
+      ]
+    },
+    {
+      "key": "c9c38d6d214666a4287ed823d6f276dc380f15f6",
+      "kind": "history",
+      "level": "C2",
+      "text": "geopolitics",
+      "meaning": "the study of how geography affects politics and power",
+      "meaning_fr": "géopolitique",
+      "example": "Geopolitics shaped the alliance.",
+      "phonetic": "",
+      "anki_answer": "géopolitique",
+      "tags": [
+        "academic"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “friend” mean?",
+      "options": [
+        "ami",
+        "conseil",
+        "pertinent",
+        "phénomène"
+      ],
+      "answer": "ami",
+      "item_key": "ce2b99f9b28ab92ba52f1f63a4ac61729253a7c1"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ back",
+      "options": [
+        "back",
+        "come",
+        "extra",
+        "leave"
+      ],
+      "answer": "come",
+      "item_key": "da54f7f224abe062797d08a80f76586ca53cfc11"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “field” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "50d0d4049963964d1a7783cb9396549ff6fddf13"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “problem” mean?",
+      "options": [
+        "ami",
+        "conseil",
+        "pertinent",
+        "phénomène"
+      ],
+      "answer": "problème",
+      "item_key": "a014430d21e79b307572019b578a2ada596e7e48"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: ____ out of",
+      "options": [
+        "back",
+        "come",
+        "extra",
+        "leave"
+      ],
+      "answer": "run",
+      "item_key": "ed39de237e76fa71603f675ecb42d1735547f32e"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “century” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "6b00fe470acbc616eb65bf1d5ea92ab35ad1c69d"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “advice” mean?",
+      "options": [
+        "ami",
+        "conseil",
+        "pertinent",
+        "phénomène"
+      ],
+      "answer": "conseil",
+      "item_key": "191fe366db6fe1cc0379e370142159a3f5c922b6"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: once in a ____",
+      "options": [
+        "back",
+        "come",
+        "extra",
+        "leave"
+      ],
+      "answer": "while",
+      "item_key": "1ccf70aed46d418e69384001ed321f484fcbec8a"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “settler” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "19th century",
+      "item_key": "cc77550905a0ab2e5ef8342c193f1863116d7089"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “relevant” mean?",
+      "options": [
+        "ami",
+        "conseil",
+        "pertinent",
+        "phénomène"
+      ],
+      "answer": "pertinent",
+      "item_key": "fd0270e2d64db44cab2c25a03a8757c15ff8f064"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: go the ____ mile",
+      "options": [
+        "back",
+        "come",
+        "extra",
+        "leave"
+      ],
+      "answer": "extra",
+      "item_key": "272afaaf0249aa1275073f8cae647d4653be0949"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “colonialism” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "19th century",
+      "item_key": "afb9d9d408755936927a09c7e58fc59ee6de4e91"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “phenomenon” mean?",
+      "options": [
+        "ami",
+        "conseil",
+        "pertinent",
+        "phénomène"
+      ],
+      "answer": "phénomène",
+      "item_key": "25f23928768d2591aeb09b43cf1105a528c6ce18"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: in the ____",
+      "options": [
+        "back",
+        "come",
+        "extra",
+        "leave"
+      ],
+      "answer": "limelight",
+      "item_key": "8511ec457140fe706ee7b72079183d46790c971d"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “suffragette” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "19th century",
+      "item_key": "395b41ad358b9db3e13cc35e15aea1a1fb4c7be1"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “proscribe” mean?",
+      "options": [
+        "ami",
+        "conseil",
+        "pertinent",
+        "phénomène"
+      ],
+      "answer": "proscrire",
+      "item_key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: leave ____ in the lurch",
+      "options": [
+        "back",
+        "come",
+        "extra",
+        "leave"
+      ],
+      "answer": "someone",
+      "item_key": "35b0c7079b56c4c063b2901950cbfaa33df311a6"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “geopolitics” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "Cold War",
+      "item_key": "c9c38d6d214666a4287ed823d6f276dc380f15f6"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 0,
+    "total": 6,
+    "origins": {},
+    "source_count": 0,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-29.json"
+  }
+}

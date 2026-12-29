@@ -1,0 +1,476 @@
+{
+  "A1": {
+    "date": "2026-12-29",
+    "level": "A1",
+    "word": {
+      "text": "friend",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/frend/",
+      "meaning": "a person you like and know well",
+      "meaning_fr": "ami",
+      "example": "He is my best friend.",
+      "anki_answer": "ami",
+      "tags": [
+        "people"
+      ],
+      "key": "ce2b99f9b28ab92ba52f1f63a4ac61729253a7c1",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/fɹɛnd/",
+        "definitions": [
+          "A person other than a family member, spouse or lover whose company one enjoys and towards whom one feels affection.",
+          "An associate who provides assistance.",
+          "A person with whom one is vaguely or indirectly acquainted.",
+          "A person who backs or supports something."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/friend-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A person, typically someone other than a <a rel=\"mw:WikiLink\" href=\"/wiki/family\" title=\"family\">family</a> <a rel=\"mw:WikiLink\" href=\"/wiki/member\" title=\"member\">member</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/spouse\" title=\"spouse\">spouse</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/lover\" title=\"lover\">lover</a>, whose company one enjoys and towards whom one feels <a rel=\"mw:WikiLink\" href=\"/wiki/affection\" title=\"affection\">affection</a>.",
+          "An <a rel=\"mw:WikiLink\" href=\"/wiki/associate\" title=\"associate\">associate</a> who provides <a rel=\"mw:WikiLink\" href=\"/wiki/assistance\" title=\"assistance\">assistance</a>; patron, mentor.",
+          "A person with whom one is <a rel=\"mw:WikiLink\" href=\"/wiki/vaguely\" title=\"vaguely\">vaguely</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/indirectly\" title=\"indirectly\">indirectly</a> <a rel=\"mw:WikiLink\" href=\"/wiki/acquainted\" title=\"acquainted\">acquainted</a>.",
+          "A person who backs or supports something."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "come back",
+      "level": "A1",
+      "type": "phrasal verb",
+      "meaning": "return to a place",
+      "meaning_fr": "revenir",
+      "example": "Please come back tomorrow.",
+      "anki_answer": "revenir",
+      "tags": [
+        "movement"
+      ],
+      "key": "da54f7f224abe062797d08a80f76586ca53cfc11",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/return\" title=\"return\">return</a> to a <a rel=\"mw:WikiLink\" href=\"/wiki/place\" title=\"place\">place</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt7\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/return\" title=\"return\">return</a> to one's <a rel=\"mw:WikiLink\" href=\"/wiki/possession\" title=\"possession\">possession</a>, especially of <a rel=\"mw:WikiLink\" href=\"/wiki/memory\" title=\"memory\">memories</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt9\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/return\" title=\"return\">return</a> to a <a rel=\"mw:WikiLink\" href=\"/wiki/relationship\" title=\"relationship\">relationship</a> with a <a rel=\"mw:WikiLink\" href=\"/wiki/former\" title=\"former\">former</a> <a rel=\"mw:WikiLink\" href=\"/wiki/romantic\" title=\"romantic\">romantic</a> <a rel=\"mw:WikiLink\" href=\"/wiki/partner\" title=\"partner\">partner</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt11\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/return\" title=\"return\">return</a> to a <a rel=\"mw:WikiLink\" href=\"/wiki/former\" title=\"former\">former</a> <a rel=\"mw:WikiLink\" href=\"/wiki/state\" title=\"state\">state</a>, usually a <a rel=\"mw:WikiLink\" href=\"/wiki/desirable\" title=\"desirable\">desirable</a> one; to become <a rel=\"mw:WikiLink\" href=\"/wiki/fashionable\" title=\"fashionable\">fashionable</a> once more."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "field",
+      "aliases": [
+        "field",
+        "fields"
+      ],
+      "level": "A1",
+      "meaning": "an open area of land",
+      "meaning_fr": "champ",
+      "period": "General",
+      "theme": "Economy",
+      "example": "The farmers worked in the field.",
+      "tags": [
+        "nature"
+      ],
+      "key": "50d0d4049963964d1a7783cb9396549ff6fddf13",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-29",
+    "level": "A2",
+    "word": {
+      "text": "problem",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈprɑːbləm/",
+      "meaning": "a difficulty that needs attention",
+      "meaning_fr": "problème",
+      "example": "We can solve this problem.",
+      "anki_answer": "problème",
+      "tags": [
+        "problems"
+      ],
+      "key": "a014430d21e79b307572019b578a2ada596e7e48",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈpɹɒbləm/",
+        "definitions": [
+          "A difficulty that has to be resolved or dealt with.",
+          "A question to be answered, schoolwork exercise.",
+          "A puzzling circumstance.",
+          "Objection."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/problem-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/difficulty\" title=\"difficulty\">difficulty</a> that has to be resolved or dealt with.",
+          "An <a rel=\"mw:WikiLink\" href=\"/wiki/addiction\" title=\"addiction\">addiction</a>, other substance use disorder, or comparable psychological challenge.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/question\" title=\"question\">question</a> to be answered, <a rel=\"mw:WikiLink\" href=\"/wiki/schoolwork\" title=\"schoolwork\">schoolwork</a> <a rel=\"mw:WikiLink\" href=\"/wiki/exercise\" title=\"exercise\">exercise</a>.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/puzzle\" title=\"puzzle\">puzzling</a> <a rel=\"mw:WikiLink\" href=\"/wiki/circumstance\" title=\"circumstance\">circumstance</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "run out of",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "have none left",
+      "meaning_fr": "n'avoir plus de",
+      "example": "We have run out of milk.",
+      "anki_answer": "plus de",
+      "tags": [
+        "quantity"
+      ],
+      "key": "ed39de237e76fa71603f675ecb42d1735547f32e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"form-of-definition use-with-mention\" about=\"#mwt5\" typeof=\"mw:Transclusion\">Alternative form of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/runout#English\" title=\"runout\">runout</a></i></span></span>.",
+          "<span class=\"usage-label-sense\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/use_up\" title=\"use up\">use up</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/consume\" title=\"consume\">consume</a> all <style data-mw-deduplicate=\"TemplateStyles:r90144471\" typeof=\"mw:Extension/templatestyles\" about=\"#mwt10\">.mw-parser-output .object-usage-tag{font-style:italic}.mw-parser-output .deprecated{color:var(--wikt-palette-grey-lime-8,olivedrab)}</style>[<i>with</i> <b class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/of#English\" title=\"of\">of</a></b> <small>‘something’</small> ]",
+          "<span class=\"usage-label-sense\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/expire\" title=\"expire\">expire</a>; to come to an <a rel=\"mw:WikiLink\" href=\"/wiki/end\" title=\"end\">end</a>.",
+          "To be completely used up or consumed."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "century",
+      "aliases": [
+        "century",
+        "centuries"
+      ],
+      "level": "A2",
+      "meaning": "a period of one hundred years",
+      "meaning_fr": "siècle",
+      "period": "General",
+      "theme": "Society",
+      "example": "This bridge is from the nineteenth century.",
+      "tags": [
+        "time"
+      ],
+      "key": "6b00fe470acbc616eb65bf1d5ea92ab35ad1c69d",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-29",
+    "level": "B1",
+    "word": {
+      "text": "advice",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ədˈvaɪs/",
+      "meaning": "a suggestion about what to do",
+      "meaning_fr": "conseil",
+      "example": "Can I give you some advice?",
+      "anki_answer": "conseil",
+      "tags": [
+        "communication"
+      ],
+      "key": "191fe366db6fe1cc0379e370142159a3f5c922b6",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ədˈvaɪs/",
+        "definitions": [
+          "An opinion offered in an effort to be helpful.",
+          "Deliberate consideration; knowledge.",
+          "(commonly in plural) Information or news given; intelligence",
+          "In language about financial transactions executed by formal documents, an advisory document."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/advice-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\"></span> An <a rel=\"mw:WikiLink\" href=\"/wiki/opinion\" title=\"opinion\">opinion</a> <a rel=\"mw:WikiLink\" href=\"/wiki/offer\" title=\"offer\">offered</a> to guide behavior in an effort to be helpful.",
+          "<span class=\"usage-label-sense\" about=\"#mwt37\" typeof=\"mw:Transclusion\"></span> Deliberate <a rel=\"mw:WikiLink\" href=\"/wiki/consideration\" title=\"consideration\">consideration</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/knowledge\" title=\"knowledge\">knowledge</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt39\" typeof=\"mw:Transclusion\"></span> Information or news given; <a rel=\"mw:WikiLink\" href=\"/wiki/intelligence\" title=\"intelligence\">intelligence</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt41\" typeof=\"mw:Transclusion\"></span> In language about financial transactions executed by formal documents, an advisory  document."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "once in a while",
+      "level": "B1",
+      "type": "idiom",
+      "meaning": "occasionally",
+      "meaning_fr": "de temps en temps",
+      "example": "I eat cake once in a while.",
+      "anki_answer": "de temps en temps",
+      "tags": [
+        "frequency"
+      ],
+      "key": "1ccf70aed46d418e69384001ed321f484fcbec8a",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/occasionally\" title=\"occasionally\">Occasionally</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/sometimes\" title=\"sometimes\">sometimes</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "settler",
+      "aliases": [
+        "settler",
+        "settlers"
+      ],
+      "level": "B1",
+      "meaning": "a person who goes to live in a new land",
+      "meaning_fr": "colon",
+      "period": "19th century",
+      "theme": "Empire",
+      "example": "The settler built a small house.",
+      "tags": [
+        "empire"
+      ],
+      "key": "cc77550905a0ab2e5ef8342c193f1863116d7089",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-29",
+    "level": "B2",
+    "word": {
+      "text": "relevant",
+      "level": "B2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈreləvənt/",
+      "meaning": "closely connected to the subject",
+      "meaning_fr": "pertinent",
+      "example": "Please include relevant details.",
+      "anki_answer": "pertinent",
+      "tags": [
+        "communication"
+      ],
+      "key": "fd0270e2d64db44cab2c25a03a8757c15ff8f064",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈɹɛləvənt/",
+        "definitions": [
+          "Directly related, connected, or pertinent to a topic.",
+          "Not out of date; current."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/related#Adjective\" title=\"related\">Related</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/connected#Adjective\" title=\"connected\">connected</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/pertinent\" title=\"pertinent\">pertinent</a> to a <a rel=\"mw:WikiLink\" href=\"/wiki/topic\" title=\"topic\">topic</a>.\n<ol><li><span class=\"usage-label-sense\" about=\"#mwt16\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/directly\" title=\"directly\">Directly</a> related, connected, or pertinent, with <a rel=\"mw:WikiLink\" href=\"/wiki/important\" title=\"important\">important</a> <a rel=\"mw:WikiLink\" href=\"/wiki/ramification#Noun\" title=\"ramification\">ramifications</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/implication#Noun\" title=\"implication\">implications</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt16\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/directly\" title=\"directly\">Directly</a> related, connected, or pertinent, with <a rel=\"mw:WikiLink\" href=\"/wiki/important\" title=\"important\">important</a> <a rel=\"mw:WikiLink\" href=\"/wiki/ramification#Noun\" title=\"ramification\">ramifications</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/implication#Noun\" title=\"implication\">implications</a>.",
+          "Not <a rel=\"mw:WikiLink\" href=\"/wiki/out_of_date\" title=\"out of date\">out of date</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/current\" title=\"current\">current</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt21\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/famous\" title=\"famous\">Famous</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/popular\" title=\"popular\">popular</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/noteworthy\" title=\"noteworthy\">noteworthy</a> in a <a rel=\"mw:WikiLink\" href=\"/wiki/contemporary\" title=\"contemporary\">contemporary</a> <a rel=\"mw:WikiLink\" href=\"/wiki/context\" title=\"context\">context</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "go the extra mile",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "make more effort than expected",
+      "meaning_fr": "aller plus loin que prévu",
+      "example": "She always goes the extra mile for clients.",
+      "anki_answer": "effort supplémentaire",
+      "tags": [
+        "work"
+      ],
+      "key": "272afaaf0249aa1275073f8cae647d4653be0949",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt9\" typeof=\"mw:Transclusion\"></span> To make an extra <a rel=\"mw:WikiLink\" href=\"/wiki/effort\" title=\"effort\">effort</a>; to do a particularly good job."
+        ]
+      },
+      "audio": {
+        "title": "Go the extra mile",
+        "url": "http://www.bbc.co.uk/programmes/p02rs271",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p02rs273.mp3"
+      }
+    },
+    "history": {
+      "text": "colonialism",
+      "aliases": [
+        "colonialism"
+      ],
+      "level": "B2",
+      "meaning": "a system in which a powerful country controls other territories",
+      "meaning_fr": "colonialisme",
+      "period": "19th century",
+      "theme": "Empire",
+      "example": "Colonialism transformed the African map.",
+      "tags": [
+        "empire"
+      ],
+      "key": "afb9d9d408755936927a09c7e58fc59ee6de4e91",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-29",
+    "level": "C1",
+    "word": {
+      "text": "phenomenon",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/fəˈnɑːmɪnən/",
+      "meaning": "an observable event or fact",
+      "meaning_fr": "phénomène",
+      "example": "Migration is a global phenomenon.",
+      "anki_answer": "phénomène",
+      "tags": [
+        "science"
+      ],
+      "key": "25f23928768d2591aeb09b43cf1105a528c6ce18",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/fɪˈnɒmənɒn/",
+        "definitions": [
+          "A thing or being, event or process, perceptible through senses; or a fact or occurrence thereof.",
+          "(by extension) A knowable thing or event (eg by inference, especially in science)",
+          "A kind or type of phenomenon (sense 1 or 2)",
+          "Appearance; a perceptible aspect of something that is mutable."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/phenomenon-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/thing\" title=\"thing\">thing</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/being\" title=\"being\">being</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/event\" title=\"event\">event</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/process\" title=\"process\">process</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/perception\" title=\"perception\">perceptible</a> through <a rel=\"mw:WikiLink/Interwiki\" href=\"https://en.wikipedia.org/wiki/en:sense\" title=\"w:en:sense\" class=\"extiw\">senses</a>; or a <a rel=\"mw:WikiLink\" href=\"/wiki/fact\" title=\"fact\">fact</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/occurrence\" title=\"occurrence\">occurrence</a> thereof.",
+          "<span class=\"usage-label-sense\" about=\"#mwt27\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/knowable\" title=\"knowable\">knowable</a> thing or event .",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/kind\" title=\"kind\">kind</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/type\" title=\"type\">type</a> of phenomenon .",
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt32\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/appearance#English\" title=\"appearance\">Appearance</a></span>; a perceptible aspect of something that is <a rel=\"mw:WikiLink\" href=\"/wiki/mutable\" title=\"mutable\">mutable</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "in the limelight",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "receiving a lot of public attention",
+      "meaning_fr": "sous les feux de la rampe",
+      "example": "The actor has been in the limelight lately.",
+      "anki_answer": "feux rampe",
+      "tags": [
+        "fame"
+      ],
+      "key": "8511ec457140fe706ee7b72079183d46790c971d",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> In the focus of <a rel=\"mw:WikiLink\" href=\"/wiki/attention\" title=\"attention\">attention</a>, especially from the <a rel=\"mw:WikiLink\" href=\"/wiki/media\" title=\"media\">media</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "suffragette",
+      "aliases": [
+        "suffragette",
+        "suffragettes"
+      ],
+      "level": "C1",
+      "meaning": "a woman campaigning for the right to vote",
+      "meaning_fr": "suffragette",
+      "period": "19th century",
+      "theme": "Society",
+      "example": "The suffragette marched through London.",
+      "tags": [
+        "society"
+      ],
+      "key": "395b41ad358b9db3e13cc35e15aea1a1fb4c7be1",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-29",
+    "level": "C2",
+    "word": {
+      "text": "proscribe",
+      "level": "C2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/proʊˈskraɪb/",
+      "meaning": "forbid something officially",
+      "meaning_fr": "proscrire",
+      "example": "The law proscribes public smoking.",
+      "anki_answer": "proscrire",
+      "tags": [
+        "rules"
+      ],
+      "key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈpɹəʊˌskɹaɪb/",
+        "definitions": [
+          "To forbid or prohibit.",
+          "To denounce.",
+          "To banish or exclude."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt15\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/forbid\" title=\"forbid\">forbid</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/prohibit\" title=\"prohibit\">prohibit</a>.",
+          "<span class=\"usage-label-sense\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/denounce\" title=\"denounce\">denounce</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/banish\" title=\"banish\">banish</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/exclude\" title=\"exclude\">exclude</a>.",
+          "<span class=\"form-of-definition use-with-mention\" about=\"#mwt108\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#second_person\" title=\"Appendix:Glossary\">second-person</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#singular_number\" title=\"Appendix:Glossary\">singular</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#present_tense\" title=\"Appendix:Glossary\">present</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#active_voice\" title=\"Appendix:Glossary\">active</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#imperative_mood\" title=\"Appendix:Glossary\">imperative</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"la\"><a rel=\"mw:WikiLink\" href=\"/wiki/proscribo#Latin\" title=\"proscribo\">prōscrībō</a></i></span></span>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "leave someone in the lurch",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "abandon someone in difficulty",
+      "meaning_fr": "laisser quelqu'un dans le pétrin",
+      "example": "He left us in the lurch at the last minute.",
+      "anki_answer": "laisser pétrin",
+      "tags": [
+        "betrayal"
+      ],
+      "key": "35b0c7079b56c4c063b2901950cbfaa33df311a6",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt6\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/abandon\" title=\"abandon\">abandon</a> somebody; especially, to abandon somebody and <a rel=\"mw:WikiLink\" href=\"/wiki/leave\" title=\"leave\">leave</a> them in a <a rel=\"mw:WikiLink\" href=\"/wiki/difficult\" title=\"difficult\">difficult</a> <a rel=\"mw:WikiLink\" href=\"/wiki/situation\" title=\"situation\">situation</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "geopolitics",
+      "aliases": [
+        "geopolitics",
+        "geopolitical"
+      ],
+      "level": "C2",
+      "meaning": "the study of how geography affects politics and power",
+      "meaning_fr": "géopolitique",
+      "period": "Cold War",
+      "theme": "Politics",
+      "example": "Geopolitics shaped the alliance.",
+      "tags": [
+        "academic"
+      ],
+      "key": "c9c38d6d214666a4287ed823d6f276dc380f15f6",
+      "kind": "history"
+    }
+  }
+}

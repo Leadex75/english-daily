@@ -1,0 +1,900 @@
+{
+  "date": "2026-12-29",
+  "lang": "en",
+  "level": "B2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 37,
+        "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+        "source": "The Guardian - World news",
+        "source_id": "guardian_world",
+        "category": "news",
+        "url": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
+        "published_at": "2026-12-29T11:09:31",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 1045,
+        "duration_sec": null,
+        "body_text": "Good morning. On Monday, a few hours after the US targeted Havana with airstrikes, Miguel Díaz-Canel, Cuba’s communist leader, struck a defiant tone as he addressed a crowd wearing military uniform. “Nobody here surrenders, damn it!” he said, as thousands of people took to the streets of the capital city.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "a300dffb57585fbf9c59aa3694b73eb9ffb31551",
+        "summary": "UN security council to hold emergency talks today. Plus, Putin apologizes to Finland for ‘unintentional’ missile incident Good morning. On Monday, a few hours after the US targeted Havana with airstrikes, Miguel Díaz-Canel, Cuba’s communist leader, struck a defiant tone as he addressed a crowd wearing military uniform. “Nobody here surrenders, damn it!” he said, as thousands of people took to the streets of the capital city. What did Trump say yesterday? Trump said his administration was willing to talk with Cuba’s leaders to bring about a “free future” for its people, and that the secretary of state, Marco Rubio, had already done so. But he left the door open for additional attacks. “We’re not finished,” Trump said. “I’ll leave you with that. We’re not finished.” How was the US already pressuring Cuba? Since 3 January, when the US military abducted President Nicolás Maduro of Venezuela, Donald Trump has promised Cuba would fall. Washington has used sanctions to destroy Cuba’s industries. Foreign companies doing business on the island have been driven out, and Cuba has been hit with energy blackouts, water shortages and faltering services . This is a developing story. Follow our live coverage here . Arrests and detentions. The second Trump administration has made at least 582,000 immigration-related arrests. However, the Department of Homeland Security (DHS) has not published updated data since 11 July 2026. Children arrested and detained. More than 8,500 children have been arrested via immigration enforcement since January 2025, according to an analysis by the Marshall Project , co-published by the Guardian. Deaths in ICE custody. A record 33 people died in ICE custody between 1 January and 26 December, the most deaths since the agency was created in 2003. Deportations. It is difficult to measure the scale of deportations due to insufficient published data. But in the first half of 2026, there were 245,000 deportations from the US, compared with more than 360,000 i",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks — The Guardian - World news",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/world/rss",
+        "reading_time_min": 6
+      },
+      "audio": {
+        "id": 4,
+        "title": "7am ET, December 29 | The latest headlines from NPR",
+        "source": "NPR News Now",
+        "source_id": "npr_news_now",
+        "category": "news",
+        "url": "",
+        "published_at": "2026-12-29T12:13:02",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 23,
+        "duration_sec": 280,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/eef2decf-bbdf-4ba7-8d4c-4a76cf1d4b55/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_9ff25e3360427d5660eaa46c963e113b_5060683.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=eef2decf-bbdf-4ba7-8d4c-4a76cf1d4b55&feed=O9WlY7a5&t=podcast&e=nx-s1-20261229-0700-long&p=500005&d=280&size=4586729&hash_redirect=1&x-total-bytes=5060683&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_362__1f689e3c64ceb0abb7b8cb66e90d71892ebf0274",
+        "description": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "2a37822f804324154919a20bb2d67235bf2b6d55",
+        "summary": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "7am ET, December 29 | The latest headlines from NPR — NPR News Now",
+        "duration_formatted": "4:40",
+        "source_url": "https://feeds.npr.org/500005/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": {
+        "id": 44,
+        "title": "‘He certainly doesn’t fit the tech bro description’: who is the real Sam Altman?",
+        "source": "The Guardian - Culture",
+        "source_id": "guardian_culture",
+        "category": "culture",
+        "url": "https://www.theguardian.com/film/2026/dec/23/sam-altman-artificial-movie",
+        "published_at": "2026-12-23T10:00:29",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "B2",
+        "word_count": 2475,
+        "duration_sec": null,
+        "body_text": "It was love at first byte. It emerged on Sunday that artificial intelligence (AI) agents built a virtual world, staged a group “wedding” and trained a small language model on their poetry, calling it their “daughter”. How romantic, said some. We’re all going to die! said everyone else.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "c27cba4ee52507a1ddd3c628e142fc10fa1eeb34",
+        "summary": "As Andrew Garfield brings the OpenAI founder to the screen in Artificial, experts reveal the true story of the man dubbed ‘the Oppenheimer of our age’ It was love at first byte. It emerged on Sunday that artificial intelligence (AI) agents built a virtual world, staged a group “wedding” and trained a small language model on their poetry, calling it their “daughter”. How romantic, said some. We’re all going to die! said everyone else. The spooky experiment unfolded inside OpenAI, one of the world’s most valuable and disruptive companies. Its rise is chronicled in a new biopic, Artificial , which tells how co-founder Sam Altman (Andrew Garfield) was fired and rehired in a 2023 boardroom coup and remains a leader of the multitrillion-dollar AI revolution.",
+        "origin": "fresh",
+        "badges": [
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "‘He certainly doesn’t fit the tech bro description’: who is the real Sam Altman? — The Guardian - Culture",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/culture/rss",
+        "reading_time_min": 13
+      },
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": {
+        "id": 59,
+        "title": "The Crusades: more complicated than you think",
+        "source": "HistoryExtra podcast",
+        "source_id": "historyextra",
+        "category": "history",
+        "url": "",
+        "published_at": "2026-12-29T00:00:00",
+        "level": "B2",
+        "slot_level": "B2",
+        "source_level": "C1",
+        "word_count": 213,
+        "duration_sec": 2104,
+        "body_text": null,
+        "audio_url": "https://dcs-cached.megaphone.fm/NSR9152351007.mp3?key=68bbd4aec4fb71f8c7462e4b46e45dec&request_event_id=f2bdd50c-7d6f-4b48-a564-fe822e378140&session_id=f2bdd50c-7d6f-4b48-a564-fe822e378140&timetoken=1798557609_FC860AA8B84D0588D8ACC289F92FC3CD",
+        "description": "The crusades are often remembered as a clash between Christian Europe and the Muslim world. But the medieval Middle East was far more crowded and complicated than that. Speaking to Emily Briffett, historian and author Nicholas Morton explores just under a century's worth of collision, compromise and cultural exchange, revealing the many empires, communities and competing interests that shaped the region, from the First Crusade to Saladin’s conquest of Jerusalem in 1187. ----- GO BEYOND THE PODCAST Don't miss our Everything you wanted to know episode on the crusader states: https://bit.ly/4jY3yCm ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "9514bdbb7553029be63cf9e5961d2c1d5c0ec4ca",
+        "summary": "The crusades are often remembered as a clash between Christian Europe and the Muslim world. But the medieval Middle East was far more crowded and complicated than that. Speaking to Emily Briffett, historian and author Nicholas Morton explores just under a century's worth of collision, compromise and cultural exchange, revealing the many empires, communities and competing interests that shaped the region, from the First Crusade to Saladin’s conquest of Jerusalem in 1187. ----- GO BEYOND THE PODCAST Don't miss our Everything you wanted to know episode on the crusader states: https://bit.ly/4jY3yCm ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: C1",
+          "Outside preferred window"
+        ],
+        "periods": [
+          "General",
+          "Antiquity",
+          "Middle Ages"
+        ],
+        "themes": [
+          "Culture",
+          "Society",
+          "War"
+        ],
+        "history_terms": [
+          {
+            "text": "story",
+            "aliases": [
+              "story",
+              "tales"
+            ],
+            "level": "A1",
+            "meaning": "an account of past events",
+            "meaning_fr": "histoire, récit",
+            "period": "General",
+            "theme": "Culture",
+            "example": "She told us a story about the past.",
+            "tags": [
+              "culture"
+            ]
+          },
+          {
+            "text": "century",
+            "aliases": [
+              "century",
+              "centuries"
+            ],
+            "level": "A2",
+            "meaning": "a period of one hundred years",
+            "meaning_fr": "siècle",
+            "period": "General",
+            "theme": "Society",
+            "example": "This bridge is from the nineteenth century.",
+            "tags": [
+              "time"
+            ]
+          },
+          {
+            "text": "home",
+            "aliases": [
+              "home",
+              "homes"
+            ],
+            "level": "A1",
+            "meaning": "the place where a person lives",
+            "meaning_fr": "foyer",
+            "period": "General",
+            "theme": "Society",
+            "example": "Families returned home after the war.",
+            "tags": [
+              "daily"
+            ]
+          },
+          {
+            "text": "conquest",
+            "aliases": [
+              "conquest",
+              "conquests"
+            ],
+            "level": "B1",
+            "meaning": "the act of taking land by force",
+            "meaning_fr": "conquête",
+            "period": "Antiquity",
+            "theme": "War",
+            "example": "The conquest changed the region.",
+            "tags": [
+              "war"
+            ]
+          },
+          {
+            "text": "medieval",
+            "aliases": [
+              "medieval",
+              "mediaeval"
+            ],
+            "level": "B1",
+            "meaning": "relating to the Middle Ages",
+            "meaning_fr": "médiéval",
+            "period": "Middle Ages",
+            "theme": "Culture",
+            "example": "The museum has medieval armour.",
+            "tags": [
+              "time"
+            ]
+          }
+        ],
+        "alt_text": "The Crusades: more complicated than you think — HistoryExtra podcast",
+        "duration_formatted": "35:04",
+        "source_url": "https://feeds.megaphone.fm/GLT5697813216",
+        "reading_time_min": 0
+      }
+    }
+  },
+  "phrase": {
+    "date": "2026-12-29",
+    "level": "B2",
+    "word": {
+      "text": "relevant",
+      "level": "B2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈreləvənt/",
+      "meaning": "closely connected to the subject",
+      "meaning_fr": "pertinent",
+      "example": "Please include relevant details.",
+      "anki_answer": "pertinent",
+      "tags": [
+        "communication"
+      ],
+      "key": "fd0270e2d64db44cab2c25a03a8757c15ff8f064",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈɹɛləvənt/",
+        "definitions": [
+          "Directly related, connected, or pertinent to a topic.",
+          "Not out of date; current."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/related#Adjective\" title=\"related\">Related</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/connected#Adjective\" title=\"connected\">connected</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/pertinent\" title=\"pertinent\">pertinent</a> to a <a rel=\"mw:WikiLink\" href=\"/wiki/topic\" title=\"topic\">topic</a>.\n<ol><li><span class=\"usage-label-sense\" about=\"#mwt16\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/directly\" title=\"directly\">Directly</a> related, connected, or pertinent, with <a rel=\"mw:WikiLink\" href=\"/wiki/important\" title=\"important\">important</a> <a rel=\"mw:WikiLink\" href=\"/wiki/ramification#Noun\" title=\"ramification\">ramifications</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/implication#Noun\" title=\"implication\">implications</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt16\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/directly\" title=\"directly\">Directly</a> related, connected, or pertinent, with <a rel=\"mw:WikiLink\" href=\"/wiki/important\" title=\"important\">important</a> <a rel=\"mw:WikiLink\" href=\"/wiki/ramification#Noun\" title=\"ramification\">ramifications</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/implication#Noun\" title=\"implication\">implications</a>.",
+          "Not <a rel=\"mw:WikiLink\" href=\"/wiki/out_of_date\" title=\"out of date\">out of date</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/current\" title=\"current\">current</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt21\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/famous\" title=\"famous\">Famous</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/popular\" title=\"popular\">popular</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/noteworthy\" title=\"noteworthy\">noteworthy</a> in a <a rel=\"mw:WikiLink\" href=\"/wiki/contemporary\" title=\"contemporary\">contemporary</a> <a rel=\"mw:WikiLink\" href=\"/wiki/context\" title=\"context\">context</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "go the extra mile",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "make more effort than expected",
+      "meaning_fr": "aller plus loin que prévu",
+      "example": "She always goes the extra mile for clients.",
+      "anki_answer": "effort supplémentaire",
+      "tags": [
+        "work"
+      ],
+      "key": "272afaaf0249aa1275073f8cae647d4653be0949",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt9\" typeof=\"mw:Transclusion\"></span> To make an extra <a rel=\"mw:WikiLink\" href=\"/wiki/effort\" title=\"effort\">effort</a>; to do a particularly good job."
+        ]
+      },
+      "audio": {
+        "title": "Go the extra mile",
+        "url": "http://www.bbc.co.uk/programmes/p02rs271",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p02rs273.mp3"
+      }
+    },
+    "history": {
+      "text": "colonialism",
+      "aliases": [
+        "colonialism"
+      ],
+      "level": "B2",
+      "meaning": "a system in which a powerful country controls other territories",
+      "meaning_fr": "colonialisme",
+      "period": "19th century",
+      "theme": "Empire",
+      "example": "Colonialism transformed the African map.",
+      "tags": [
+        "empire"
+      ],
+      "key": "afb9d9d408755936927a09c7e58fc59ee6de4e91",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "ce2b99f9b28ab92ba52f1f63a4ac61729253a7c1",
+      "kind": "word",
+      "level": "A1",
+      "text": "friend",
+      "meaning": "a person you like and know well",
+      "meaning_fr": "ami",
+      "example": "He is my best friend.",
+      "phonetic": "/frend/",
+      "anki_answer": "ami",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "key": "da54f7f224abe062797d08a80f76586ca53cfc11",
+      "kind": "expression",
+      "level": "A1",
+      "text": "come back",
+      "meaning": "return to a place",
+      "meaning_fr": "revenir",
+      "example": "Please come back tomorrow.",
+      "phonetic": "",
+      "anki_answer": "revenir",
+      "tags": [
+        "movement"
+      ]
+    },
+    {
+      "key": "50d0d4049963964d1a7783cb9396549ff6fddf13",
+      "kind": "history",
+      "level": "A1",
+      "text": "field",
+      "meaning": "an open area of land",
+      "meaning_fr": "champ",
+      "example": "The farmers worked in the field.",
+      "phonetic": "",
+      "anki_answer": "champ",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "key": "a014430d21e79b307572019b578a2ada596e7e48",
+      "kind": "word",
+      "level": "A2",
+      "text": "problem",
+      "meaning": "a difficulty that needs attention",
+      "meaning_fr": "problème",
+      "example": "We can solve this problem.",
+      "phonetic": "/ˈprɑːbləm/",
+      "anki_answer": "problème",
+      "tags": [
+        "problems"
+      ]
+    },
+    {
+      "key": "ed39de237e76fa71603f675ecb42d1735547f32e",
+      "kind": "expression",
+      "level": "A2",
+      "text": "run out of",
+      "meaning": "have none left",
+      "meaning_fr": "n'avoir plus de",
+      "example": "We have run out of milk.",
+      "phonetic": "",
+      "anki_answer": "plus de",
+      "tags": [
+        "quantity"
+      ]
+    },
+    {
+      "key": "6b00fe470acbc616eb65bf1d5ea92ab35ad1c69d",
+      "kind": "history",
+      "level": "A2",
+      "text": "century",
+      "meaning": "a period of one hundred years",
+      "meaning_fr": "siècle",
+      "example": "This bridge is from the nineteenth century.",
+      "phonetic": "",
+      "anki_answer": "siècle",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "191fe366db6fe1cc0379e370142159a3f5c922b6",
+      "kind": "word",
+      "level": "B1",
+      "text": "advice",
+      "meaning": "a suggestion about what to do",
+      "meaning_fr": "conseil",
+      "example": "Can I give you some advice?",
+      "phonetic": "/ədˈvaɪs/",
+      "anki_answer": "conseil",
+      "tags": [
+        "communication"
+      ]
+    },
+    {
+      "key": "1ccf70aed46d418e69384001ed321f484fcbec8a",
+      "kind": "expression",
+      "level": "B1",
+      "text": "once in a while",
+      "meaning": "occasionally",
+      "meaning_fr": "de temps en temps",
+      "example": "I eat cake once in a while.",
+      "phonetic": "",
+      "anki_answer": "de temps en temps",
+      "tags": [
+        "frequency"
+      ]
+    },
+    {
+      "key": "cc77550905a0ab2e5ef8342c193f1863116d7089",
+      "kind": "history",
+      "level": "B1",
+      "text": "settler",
+      "meaning": "a person who goes to live in a new land",
+      "meaning_fr": "colon",
+      "example": "The settler built a small house.",
+      "phonetic": "",
+      "anki_answer": "colon",
+      "tags": [
+        "empire"
+      ]
+    },
+    {
+      "key": "fd0270e2d64db44cab2c25a03a8757c15ff8f064",
+      "kind": "word",
+      "level": "B2",
+      "text": "relevant",
+      "meaning": "closely connected to the subject",
+      "meaning_fr": "pertinent",
+      "example": "Please include relevant details.",
+      "phonetic": "/ˈreləvənt/",
+      "anki_answer": "pertinent",
+      "tags": [
+        "communication"
+      ]
+    },
+    {
+      "key": "272afaaf0249aa1275073f8cae647d4653be0949",
+      "kind": "expression",
+      "level": "B2",
+      "text": "go the extra mile",
+      "meaning": "make more effort than expected",
+      "meaning_fr": "aller plus loin que prévu",
+      "example": "She always goes the extra mile for clients.",
+      "phonetic": "",
+      "anki_answer": "effort supplémentaire",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "afb9d9d408755936927a09c7e58fc59ee6de4e91",
+      "kind": "history",
+      "level": "B2",
+      "text": "colonialism",
+      "meaning": "a system in which a powerful country controls other territories",
+      "meaning_fr": "colonialisme",
+      "example": "Colonialism transformed the African map.",
+      "phonetic": "",
+      "anki_answer": "colonialisme",
+      "tags": [
+        "empire"
+      ]
+    },
+    {
+      "key": "25f23928768d2591aeb09b43cf1105a528c6ce18",
+      "kind": "word",
+      "level": "C1",
+      "text": "phenomenon",
+      "meaning": "an observable event or fact",
+      "meaning_fr": "phénomène",
+      "example": "Migration is a global phenomenon.",
+      "phonetic": "/fəˈnɑːmɪnən/",
+      "anki_answer": "phénomène",
+      "tags": [
+        "science"
+      ]
+    },
+    {
+      "key": "8511ec457140fe706ee7b72079183d46790c971d",
+      "kind": "expression",
+      "level": "C1",
+      "text": "in the limelight",
+      "meaning": "receiving a lot of public attention",
+      "meaning_fr": "sous les feux de la rampe",
+      "example": "The actor has been in the limelight lately.",
+      "phonetic": "",
+      "anki_answer": "feux rampe",
+      "tags": [
+        "fame"
+      ]
+    },
+    {
+      "key": "395b41ad358b9db3e13cc35e15aea1a1fb4c7be1",
+      "kind": "history",
+      "level": "C1",
+      "text": "suffragette",
+      "meaning": "a woman campaigning for the right to vote",
+      "meaning_fr": "suffragette",
+      "example": "The suffragette marched through London.",
+      "phonetic": "",
+      "anki_answer": "suffragette",
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a",
+      "kind": "word",
+      "level": "C2",
+      "text": "proscribe",
+      "meaning": "forbid something officially",
+      "meaning_fr": "proscrire",
+      "example": "The law proscribes public smoking.",
+      "phonetic": "/proʊˈskraɪb/",
+      "anki_answer": "proscrire",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "key": "35b0c7079b56c4c063b2901950cbfaa33df311a6",
+      "kind": "expression",
+      "level": "C2",
+      "text": "leave someone in the lurch",
+      "meaning": "abandon someone in difficulty",
+      "meaning_fr": "laisser quelqu'un dans le pétrin",
+      "example": "He left us in the lurch at the last minute.",
+      "phonetic": "",
+      "anki_answer": "laisser pétrin",
+      "tags": [
+        "betrayal"
+      ]
+    },
+    {
+      "key": "c9c38d6d214666a4287ed823d6f276dc380f15f6",
+      "kind": "history",
+      "level": "C2",
+      "text": "geopolitics",
+      "meaning": "the study of how geography affects politics and power",
+      "meaning_fr": "géopolitique",
+      "example": "Geopolitics shaped the alliance.",
+      "phonetic": "",
+      "anki_answer": "géopolitique",
+      "tags": [
+        "academic"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “friend” mean?",
+      "options": [
+        "ami",
+        "conseil",
+        "pertinent",
+        "phénomène"
+      ],
+      "answer": "ami",
+      "item_key": "ce2b99f9b28ab92ba52f1f63a4ac61729253a7c1"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ back",
+      "options": [
+        "back",
+        "come",
+        "extra",
+        "leave"
+      ],
+      "answer": "come",
+      "item_key": "da54f7f224abe062797d08a80f76586ca53cfc11"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “field” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "50d0d4049963964d1a7783cb9396549ff6fddf13"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “problem” mean?",
+      "options": [
+        "ami",
+        "conseil",
+        "pertinent",
+        "phénomène"
+      ],
+      "answer": "problème",
+      "item_key": "a014430d21e79b307572019b578a2ada596e7e48"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: ____ out of",
+      "options": [
+        "back",
+        "come",
+        "extra",
+        "leave"
+      ],
+      "answer": "run",
+      "item_key": "ed39de237e76fa71603f675ecb42d1735547f32e"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “century” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "6b00fe470acbc616eb65bf1d5ea92ab35ad1c69d"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “advice” mean?",
+      "options": [
+        "ami",
+        "conseil",
+        "pertinent",
+        "phénomène"
+      ],
+      "answer": "conseil",
+      "item_key": "191fe366db6fe1cc0379e370142159a3f5c922b6"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: once in a ____",
+      "options": [
+        "back",
+        "come",
+        "extra",
+        "leave"
+      ],
+      "answer": "while",
+      "item_key": "1ccf70aed46d418e69384001ed321f484fcbec8a"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “settler” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "19th century",
+      "item_key": "cc77550905a0ab2e5ef8342c193f1863116d7089"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “relevant” mean?",
+      "options": [
+        "ami",
+        "conseil",
+        "pertinent",
+        "phénomène"
+      ],
+      "answer": "pertinent",
+      "item_key": "fd0270e2d64db44cab2c25a03a8757c15ff8f064"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: go the ____ mile",
+      "options": [
+        "back",
+        "come",
+        "extra",
+        "leave"
+      ],
+      "answer": "extra",
+      "item_key": "272afaaf0249aa1275073f8cae647d4653be0949"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “colonialism” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "19th century",
+      "item_key": "afb9d9d408755936927a09c7e58fc59ee6de4e91"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “phenomenon” mean?",
+      "options": [
+        "ami",
+        "conseil",
+        "pertinent",
+        "phénomène"
+      ],
+      "answer": "phénomène",
+      "item_key": "25f23928768d2591aeb09b43cf1105a528c6ce18"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: in the ____",
+      "options": [
+        "back",
+        "come",
+        "extra",
+        "leave"
+      ],
+      "answer": "limelight",
+      "item_key": "8511ec457140fe706ee7b72079183d46790c971d"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “suffragette” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "19th century",
+      "item_key": "395b41ad358b9db3e13cc35e15aea1a1fb4c7be1"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “proscribe” mean?",
+      "options": [
+        "ami",
+        "conseil",
+        "pertinent",
+        "phénomène"
+      ],
+      "answer": "proscrire",
+      "item_key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: leave ____ in the lurch",
+      "options": [
+        "back",
+        "come",
+        "extra",
+        "leave"
+      ],
+      "answer": "someone",
+      "item_key": "35b0c7079b56c4c063b2901950cbfaa33df311a6"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “geopolitics” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "Cold War",
+      "item_key": "c9c38d6d214666a4287ed823d6f276dc380f15f6"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 4,
+    "total": 6,
+    "origins": {
+      "fresh": 3,
+      "adjacent": 1
+    },
+    "source_count": 4,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [
+      "Antiquity",
+      "General",
+      "Middle Ages"
+    ],
+    "history_themes": [
+      "Culture",
+      "Society",
+      "War"
+    ],
+    "search_path": "./data/en/search/2026-12-29.json"
+  }
+}

@@ -1,0 +1,738 @@
+{
+  "date": "2026-12-29",
+  "lang": "en",
+  "level": "C2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 38,
+        "title": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want",
+        "source": "The Guardian - World news",
+        "source_id": "guardian_world",
+        "category": "news",
+        "url": "https://www.theguardian.com/us-news/2026/dec/29/cuba-trump-war",
+        "published_at": "2026-12-29T10:00:48",
+        "level": "C2",
+        "slot_level": "C2",
+        "source_level": "C2",
+        "word_count": 1162,
+        "duration_sec": null,
+        "body_text": "It doesn’t look like the foreign policy of a democracy renowned for checks and balances – and it surely is not what the US electorate voted for in last month’s midterms.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "131442c9406d0ea8badb780345481cb63e199cef",
+        "summary": "The president has unleashed three military campaigns this year despite popular rejection of ‘forever wars’ It doesn’t look like the foreign policy of a democracy renowned for checks and balances – and it surely is not what the US electorate voted for in last month’s midterms. In launching military attacks this year against three different countries – all under the guise of “freedom” – Donald Trump has driven a tank through the idea that America’s actions abroad should reflect the wider will of the people.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want — The Guardian - World news",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/world/rss",
+        "reading_time_min": 6
+      },
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 1768786771,
+        "title": "Project Gutenberg #14082",
+        "source": "Project Gutenberg",
+        "source_id": "gutenberg_text",
+        "category": "culture",
+        "url": "https://www.gutenberg.org/ebooks/14082",
+        "published_at": "2026-12-29T13:20:25",
+        "level": "C2",
+        "slot_level": "C2",
+        "source_level": "C2",
+        "word_count": 923,
+        "duration_sec": null,
+        "body_text": "On the morrow _he_ will leave me, as my Hopes have flown before.\" Then the bird said, \"Nevermore.\" _Mais le Corbeau, perché solitairement sur ce buste placide, parla ce seul mot comme si, son âme, en ce seul mot, il la répandait. Je ne proférai donc rien de plus: il n'agita donc pas de plume--jusqu'à ce que je fis à peine davantage que marmotter «D'autres amis déjà ont pris leur vol--demain il me laissera comme mes Espérances déjà ont pris leur vol.» Alors l'oiseau dit: «Jamais plus.»_ Startled at the stillness broken by reply so aptly spoken, \"Doubtless,\" said I, \"what it utters is its only stock and store, Caught from some unhappy master, whom unmerciful Disaster Followed fast and followed faster till his songs one burden bore-- Till the dirges of his Hope the melancholy burden bore Of 'Never--nevermore.'\" _Tressaillant au calme rompu par une réplique si bien parlée: «Sans doute dis-je, ce qu'il profère est tout son fonds et son bagage, pris à quelque malheureux maître que l'impitoyable Désastre suivit de près et de très-près suivit jusqu'à ce que ses chansons comportassent un unique refrain; jusqu'à ce que les chants funèbres de son Espérance comportassent le mélancolique refrain de «Jamais--jamais plus.»_ But the Raven still beguiling all my sad soul into smiling, Straight I wheeled a cushioned seat in front of bird and bust and door; Then, upon the velvet sinking, I betook myself to linking Fancy unto fancy, thinking what this ominous bird of yore-- What this grim, ungainly, ghastly, gaunt and ominous bird of yore Meant in croaking \"Nevermore.\" _Le Corbeau induisant toute ma triste âme encore au sourire, je roulai soudain un siége à coussins en face de l'oiseau et du buste et de la porte; et m'enfonçant dans le velours, je me pris à enchaîner songerie à songerie, pensant à ce que cet augural oiseau de jadis--à ce que ce sombre, disgracieux, sinistre, maigre et augural oiseau de jadis signifiait en croassant: «Jamais plus.»_ This I sat engaged in guessing, but no syllable expressing To the fowl whose fiery eyes now burned into my bosom's core; This and more I sat divining, with my head at ease reclining On the cushion's velvet lining that the lamp-light gloated o'er, But whose velvet violet lining with the lamp-light gloating o'er, _She_ shall press, ah, nevermore! _Cela, je m'assis occupé à le conjecturer, mais n'adressant pas une syllabe à l'oiseau dont les yeux de feu brûlaient, maintenant, au fond de mon sein; cela et plus encore, je m'assis pour le deviner, ma tête reposant à l'aise sur la housse de velours des coussins que dévorait la lumière de la lampe, housse violette de velours dévoré par la lumière de la lampe qu'_Elle_ ne pressera plus, ah! jamais plus._ Then, methought, the air grew denser, perfumed from an unseen censer, Swung by Seraphim whose foot-falls tinkled on the tufted floor. \"Wretch,\" I cried, \"thy God hath lent thee--by these angels he hath sent thee Respite--respite and nepenthe from thy memories of Lenore! Quaff, oh quaff this kind nepenthe, and forget this lost Lenore!\" Quoth the Raven, \"Nevermore.\" _L'air, me sembla-t-il, devint alors plus dense, parfumé selon un encensoir invisible balancé par les Séraphins dont le pied, dans sa chute, tintait sur l'étoffe du parquet. «Misérable, m'écriai-je, ton Dieu t'a prêté--il t'a envoyé, par ces anges, le répit--le répit et le népenthès dans ta mémoire de Lénore! Bois! oh! bois ce bon népenthès et oublie cette Lénore perdue!» Le Corbeau dit: «Jamais plus!»_ \"Prophet!\" said I, \"thing of evil!--prophet still, if bird or devil!-- Whether Tempter sent, or whether tempest tossed thee here ashore, Desolate yet all undaunted, on this desert land enchanted-- On this home by Horror haunted--tell me truly, I implore-- Is there--_is_ there balm in Gilead?--tell me--tell me, I implore!\" Quoth the Raven, \"Nevermore.\" _«Prophète, dis-je, être de malheur! prophète, oui, oiseau ou démon! Que si le Tentateur t'envoya ou la tempête t'échoua vers ces bords, désolé et encore tout indompté, vers cette déserte terre enchantée--vers ce logis par l'horreur hanté: dis-moi véritablement, je t'implore! y a-t-il du baume en Judée?--dis-moi, je t'implore.» Le Corbeau dit: «Jamais plus!»_ \"Prophet!\" said I, \"thing of evil!--prophet still, if bird or devil! By that Heaven that bends above us--by that God we both adore-- Tell this soul with sorrow laden if, within the distant Aidenn, It shall clasp a saintly maiden whom the angels name Lenore-- Clasp a rare and radiant maiden whom the angels name Lenore.\" Quoth the Raven, \"Nevermore.\" _«Prophète, dis-je, être de malheur! prophète, oui, oiseau ou démon! Par les Cieux sur nous épars--et le Dieu que nous adorons tous deux--dis à cette âme de chagrin chargée si, dans le distant Eden, elle doit embrasser une jeune fille sanctifiée que les anges nomment Lénore--embrasser une rare et rayonnante jeune fille que les anges nomment Lénore.» Le Corbeau dit: «Jamais plus!»_ \"Be that word our sign of parting, bird or fiend!\" I shrieked, upstarting-- \"Get thee back into the tempest and the Night's Plutonian shore! Leave no black plume as a token of that lie thy soul hath spoken! Leave my loneliness unbroken!--quit the bust above my door! Take thy beak from out my heart, and take thy form from off my door!\" Quoth the Raven, \"Nevermore.\" _«Que ce mot soit le signal de notre séparation, oiseau ou malin esprit,» hurlai-je, en me dressant. «Recule en la",
+        "audio_url": null,
+        "description": null,
+        "license": "public_domain",
+        "attribution": "Project Gutenberg",
+        "truncated": false,
+        "guid_hash": "cfed8230528b70704f367ab1615146a15307ef28",
+        "summary": "On the morrow _he_ will leave me, as my Hopes have flown before.\" Then the bird said, \"Nevermore.\" _Mais le Corbeau, perché solitairement sur ce buste placide, parla ce seul mot comme si, son âme, en ce seul mot, il la répandait. Je ne proférai donc rien de plus: il n'agita donc pas de plume--jusqu'à ce que je fis à peine davantage que marmotter «D'autres amis déjà ont pris leur vol--demain il me ",
+        "origin": "reserve",
+        "badges": [
+          "Reserve · Project Gutenberg"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Project Gutenberg #14082 — Project Gutenberg",
+        "duration_formatted": "",
+        "source_url": "https://www.gutenberg.org/cache/epub/",
+        "reading_time_min": 5
+      },
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-29",
+    "level": "C2",
+    "word": {
+      "text": "proscribe",
+      "level": "C2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/proʊˈskraɪb/",
+      "meaning": "forbid something officially",
+      "meaning_fr": "proscrire",
+      "example": "The law proscribes public smoking.",
+      "anki_answer": "proscrire",
+      "tags": [
+        "rules"
+      ],
+      "key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈpɹəʊˌskɹaɪb/",
+        "definitions": [
+          "To forbid or prohibit.",
+          "To denounce.",
+          "To banish or exclude."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt15\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/forbid\" title=\"forbid\">forbid</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/prohibit\" title=\"prohibit\">prohibit</a>.",
+          "<span class=\"usage-label-sense\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/denounce\" title=\"denounce\">denounce</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/banish\" title=\"banish\">banish</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/exclude\" title=\"exclude\">exclude</a>.",
+          "<span class=\"form-of-definition use-with-mention\" about=\"#mwt108\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#second_person\" title=\"Appendix:Glossary\">second-person</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#singular_number\" title=\"Appendix:Glossary\">singular</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#present_tense\" title=\"Appendix:Glossary\">present</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#active_voice\" title=\"Appendix:Glossary\">active</a> <a rel=\"mw:WikiLink\" href=\"/wiki/Appendix:Glossary#imperative_mood\" title=\"Appendix:Glossary\">imperative</a> of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"la\"><a rel=\"mw:WikiLink\" href=\"/wiki/proscribo#Latin\" title=\"proscribo\">prōscrībō</a></i></span></span>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "leave someone in the lurch",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "abandon someone in difficulty",
+      "meaning_fr": "laisser quelqu'un dans le pétrin",
+      "example": "He left us in the lurch at the last minute.",
+      "anki_answer": "laisser pétrin",
+      "tags": [
+        "betrayal"
+      ],
+      "key": "35b0c7079b56c4c063b2901950cbfaa33df311a6",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt6\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/abandon\" title=\"abandon\">abandon</a> somebody; especially, to abandon somebody and <a rel=\"mw:WikiLink\" href=\"/wiki/leave\" title=\"leave\">leave</a> them in a <a rel=\"mw:WikiLink\" href=\"/wiki/difficult\" title=\"difficult\">difficult</a> <a rel=\"mw:WikiLink\" href=\"/wiki/situation\" title=\"situation\">situation</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "geopolitics",
+      "aliases": [
+        "geopolitics",
+        "geopolitical"
+      ],
+      "level": "C2",
+      "meaning": "the study of how geography affects politics and power",
+      "meaning_fr": "géopolitique",
+      "period": "Cold War",
+      "theme": "Politics",
+      "example": "Geopolitics shaped the alliance.",
+      "tags": [
+        "academic"
+      ],
+      "key": "c9c38d6d214666a4287ed823d6f276dc380f15f6",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "ce2b99f9b28ab92ba52f1f63a4ac61729253a7c1",
+      "kind": "word",
+      "level": "A1",
+      "text": "friend",
+      "meaning": "a person you like and know well",
+      "meaning_fr": "ami",
+      "example": "He is my best friend.",
+      "phonetic": "/frend/",
+      "anki_answer": "ami",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "key": "da54f7f224abe062797d08a80f76586ca53cfc11",
+      "kind": "expression",
+      "level": "A1",
+      "text": "come back",
+      "meaning": "return to a place",
+      "meaning_fr": "revenir",
+      "example": "Please come back tomorrow.",
+      "phonetic": "",
+      "anki_answer": "revenir",
+      "tags": [
+        "movement"
+      ]
+    },
+    {
+      "key": "50d0d4049963964d1a7783cb9396549ff6fddf13",
+      "kind": "history",
+      "level": "A1",
+      "text": "field",
+      "meaning": "an open area of land",
+      "meaning_fr": "champ",
+      "example": "The farmers worked in the field.",
+      "phonetic": "",
+      "anki_answer": "champ",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "key": "a014430d21e79b307572019b578a2ada596e7e48",
+      "kind": "word",
+      "level": "A2",
+      "text": "problem",
+      "meaning": "a difficulty that needs attention",
+      "meaning_fr": "problème",
+      "example": "We can solve this problem.",
+      "phonetic": "/ˈprɑːbləm/",
+      "anki_answer": "problème",
+      "tags": [
+        "problems"
+      ]
+    },
+    {
+      "key": "ed39de237e76fa71603f675ecb42d1735547f32e",
+      "kind": "expression",
+      "level": "A2",
+      "text": "run out of",
+      "meaning": "have none left",
+      "meaning_fr": "n'avoir plus de",
+      "example": "We have run out of milk.",
+      "phonetic": "",
+      "anki_answer": "plus de",
+      "tags": [
+        "quantity"
+      ]
+    },
+    {
+      "key": "6b00fe470acbc616eb65bf1d5ea92ab35ad1c69d",
+      "kind": "history",
+      "level": "A2",
+      "text": "century",
+      "meaning": "a period of one hundred years",
+      "meaning_fr": "siècle",
+      "example": "This bridge is from the nineteenth century.",
+      "phonetic": "",
+      "anki_answer": "siècle",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "191fe366db6fe1cc0379e370142159a3f5c922b6",
+      "kind": "word",
+      "level": "B1",
+      "text": "advice",
+      "meaning": "a suggestion about what to do",
+      "meaning_fr": "conseil",
+      "example": "Can I give you some advice?",
+      "phonetic": "/ədˈvaɪs/",
+      "anki_answer": "conseil",
+      "tags": [
+        "communication"
+      ]
+    },
+    {
+      "key": "1ccf70aed46d418e69384001ed321f484fcbec8a",
+      "kind": "expression",
+      "level": "B1",
+      "text": "once in a while",
+      "meaning": "occasionally",
+      "meaning_fr": "de temps en temps",
+      "example": "I eat cake once in a while.",
+      "phonetic": "",
+      "anki_answer": "de temps en temps",
+      "tags": [
+        "frequency"
+      ]
+    },
+    {
+      "key": "cc77550905a0ab2e5ef8342c193f1863116d7089",
+      "kind": "history",
+      "level": "B1",
+      "text": "settler",
+      "meaning": "a person who goes to live in a new land",
+      "meaning_fr": "colon",
+      "example": "The settler built a small house.",
+      "phonetic": "",
+      "anki_answer": "colon",
+      "tags": [
+        "empire"
+      ]
+    },
+    {
+      "key": "fd0270e2d64db44cab2c25a03a8757c15ff8f064",
+      "kind": "word",
+      "level": "B2",
+      "text": "relevant",
+      "meaning": "closely connected to the subject",
+      "meaning_fr": "pertinent",
+      "example": "Please include relevant details.",
+      "phonetic": "/ˈreləvənt/",
+      "anki_answer": "pertinent",
+      "tags": [
+        "communication"
+      ]
+    },
+    {
+      "key": "272afaaf0249aa1275073f8cae647d4653be0949",
+      "kind": "expression",
+      "level": "B2",
+      "text": "go the extra mile",
+      "meaning": "make more effort than expected",
+      "meaning_fr": "aller plus loin que prévu",
+      "example": "She always goes the extra mile for clients.",
+      "phonetic": "",
+      "anki_answer": "effort supplémentaire",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "afb9d9d408755936927a09c7e58fc59ee6de4e91",
+      "kind": "history",
+      "level": "B2",
+      "text": "colonialism",
+      "meaning": "a system in which a powerful country controls other territories",
+      "meaning_fr": "colonialisme",
+      "example": "Colonialism transformed the African map.",
+      "phonetic": "",
+      "anki_answer": "colonialisme",
+      "tags": [
+        "empire"
+      ]
+    },
+    {
+      "key": "25f23928768d2591aeb09b43cf1105a528c6ce18",
+      "kind": "word",
+      "level": "C1",
+      "text": "phenomenon",
+      "meaning": "an observable event or fact",
+      "meaning_fr": "phénomène",
+      "example": "Migration is a global phenomenon.",
+      "phonetic": "/fəˈnɑːmɪnən/",
+      "anki_answer": "phénomène",
+      "tags": [
+        "science"
+      ]
+    },
+    {
+      "key": "8511ec457140fe706ee7b72079183d46790c971d",
+      "kind": "expression",
+      "level": "C1",
+      "text": "in the limelight",
+      "meaning": "receiving a lot of public attention",
+      "meaning_fr": "sous les feux de la rampe",
+      "example": "The actor has been in the limelight lately.",
+      "phonetic": "",
+      "anki_answer": "feux rampe",
+      "tags": [
+        "fame"
+      ]
+    },
+    {
+      "key": "395b41ad358b9db3e13cc35e15aea1a1fb4c7be1",
+      "kind": "history",
+      "level": "C1",
+      "text": "suffragette",
+      "meaning": "a woman campaigning for the right to vote",
+      "meaning_fr": "suffragette",
+      "example": "The suffragette marched through London.",
+      "phonetic": "",
+      "anki_answer": "suffragette",
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a",
+      "kind": "word",
+      "level": "C2",
+      "text": "proscribe",
+      "meaning": "forbid something officially",
+      "meaning_fr": "proscrire",
+      "example": "The law proscribes public smoking.",
+      "phonetic": "/proʊˈskraɪb/",
+      "anki_answer": "proscrire",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "key": "35b0c7079b56c4c063b2901950cbfaa33df311a6",
+      "kind": "expression",
+      "level": "C2",
+      "text": "leave someone in the lurch",
+      "meaning": "abandon someone in difficulty",
+      "meaning_fr": "laisser quelqu'un dans le pétrin",
+      "example": "He left us in the lurch at the last minute.",
+      "phonetic": "",
+      "anki_answer": "laisser pétrin",
+      "tags": [
+        "betrayal"
+      ]
+    },
+    {
+      "key": "c9c38d6d214666a4287ed823d6f276dc380f15f6",
+      "kind": "history",
+      "level": "C2",
+      "text": "geopolitics",
+      "meaning": "the study of how geography affects politics and power",
+      "meaning_fr": "géopolitique",
+      "example": "Geopolitics shaped the alliance.",
+      "phonetic": "",
+      "anki_answer": "géopolitique",
+      "tags": [
+        "academic"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “friend” mean?",
+      "options": [
+        "ami",
+        "conseil",
+        "pertinent",
+        "phénomène"
+      ],
+      "answer": "ami",
+      "item_key": "ce2b99f9b28ab92ba52f1f63a4ac61729253a7c1"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ back",
+      "options": [
+        "back",
+        "come",
+        "extra",
+        "leave"
+      ],
+      "answer": "come",
+      "item_key": "da54f7f224abe062797d08a80f76586ca53cfc11"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “field” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "50d0d4049963964d1a7783cb9396549ff6fddf13"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “problem” mean?",
+      "options": [
+        "ami",
+        "conseil",
+        "pertinent",
+        "phénomène"
+      ],
+      "answer": "problème",
+      "item_key": "a014430d21e79b307572019b578a2ada596e7e48"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: ____ out of",
+      "options": [
+        "back",
+        "come",
+        "extra",
+        "leave"
+      ],
+      "answer": "run",
+      "item_key": "ed39de237e76fa71603f675ecb42d1735547f32e"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “century” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "6b00fe470acbc616eb65bf1d5ea92ab35ad1c69d"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “advice” mean?",
+      "options": [
+        "ami",
+        "conseil",
+        "pertinent",
+        "phénomène"
+      ],
+      "answer": "conseil",
+      "item_key": "191fe366db6fe1cc0379e370142159a3f5c922b6"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: once in a ____",
+      "options": [
+        "back",
+        "come",
+        "extra",
+        "leave"
+      ],
+      "answer": "while",
+      "item_key": "1ccf70aed46d418e69384001ed321f484fcbec8a"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “settler” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "19th century",
+      "item_key": "cc77550905a0ab2e5ef8342c193f1863116d7089"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “relevant” mean?",
+      "options": [
+        "ami",
+        "conseil",
+        "pertinent",
+        "phénomène"
+      ],
+      "answer": "pertinent",
+      "item_key": "fd0270e2d64db44cab2c25a03a8757c15ff8f064"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: go the ____ mile",
+      "options": [
+        "back",
+        "come",
+        "extra",
+        "leave"
+      ],
+      "answer": "extra",
+      "item_key": "272afaaf0249aa1275073f8cae647d4653be0949"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “colonialism” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "19th century",
+      "item_key": "afb9d9d408755936927a09c7e58fc59ee6de4e91"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “phenomenon” mean?",
+      "options": [
+        "ami",
+        "conseil",
+        "pertinent",
+        "phénomène"
+      ],
+      "answer": "phénomène",
+      "item_key": "25f23928768d2591aeb09b43cf1105a528c6ce18"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: in the ____",
+      "options": [
+        "back",
+        "come",
+        "extra",
+        "leave"
+      ],
+      "answer": "limelight",
+      "item_key": "8511ec457140fe706ee7b72079183d46790c971d"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “suffragette” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "19th century",
+      "item_key": "395b41ad358b9db3e13cc35e15aea1a1fb4c7be1"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “proscribe” mean?",
+      "options": [
+        "ami",
+        "conseil",
+        "pertinent",
+        "phénomène"
+      ],
+      "answer": "proscrire",
+      "item_key": "bd721245f64046dcad20cf9cb393a3e3cca3c52a"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: leave ____ in the lurch",
+      "options": [
+        "back",
+        "come",
+        "extra",
+        "leave"
+      ],
+      "answer": "someone",
+      "item_key": "35b0c7079b56c4c063b2901950cbfaa33df311a6"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “geopolitics” belong to?",
+      "options": [
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "Cold War",
+      "item_key": "c9c38d6d214666a4287ed823d6f276dc380f15f6"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "reserve": 1,
+      "fresh": 1
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2026-12-29.json"
+  }
+}
