@@ -1,0 +1,350 @@
+{
+  "A1": {
+    "date": "2026-12-30",
+    "level": "A1",
+    "word": {
+      "text": "casa",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈkasa/",
+      "meaning": "un edificio donde vive la gente",
+      "meaning_fr": "maison",
+      "example": "Nuestra casa está cerca del parque.",
+      "anki_answer": "casa",
+      "tags": [
+        "hogar"
+      ],
+      "key": "b7d3750580038fdfcd412209a1a0b4fe4de970c6",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "muchas gracias",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "una forma enfática de dar las gracias",
+      "meaning_fr": "merci beaucoup",
+      "example": "Muchas gracias por tu ayuda.",
+      "anki_answer": "muchas gracias",
+      "tags": [
+        "cortesía"
+      ],
+      "key": "4f28930c7aa006407a645ba8cc06fcbc2f94f210",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "torre",
+      "aliases": [
+        "torre",
+        "torres"
+      ],
+      "level": "A1",
+      "meaning": "una construcción alta",
+      "meaning_fr": "tour",
+      "period": "Edad Media",
+      "theme": "Cultura",
+      "example": "La torre dominaba el paisaje.",
+      "tags": [
+        "arquitectura"
+      ],
+      "key": "3330fd6f50012c60e587503f1d48cdeca6f8a3bc",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-30",
+    "level": "A2",
+    "word": {
+      "text": "mercado",
+      "level": "A2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/meɾˈkaðo/",
+      "meaning": "un lugar donde se compran y venden productos",
+      "meaning_fr": "marché",
+      "example": "El mercado abre al amanecer.",
+      "anki_answer": "mercado",
+      "tags": [
+        "economía"
+      ],
+      "key": "ff4881c47131d37994a2f5efcd5684c64794d10f",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "interesarse por",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "querer saber sobre algo",
+      "meaning_fr": "s'intéresser à",
+      "example": "Me intereso por la historia.",
+      "anki_answer": "interesarse por",
+      "tags": [
+        "intereses"
+      ],
+      "key": "d86e0a625692c7f09db0571700f39cb1ffde17b2",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "puerto",
+      "aliases": [
+        "puerto",
+        "puertos"
+      ],
+      "level": "A2",
+      "meaning": "un lugar seguro para los barcos",
+      "meaning_fr": "port",
+      "period": "General",
+      "theme": "Economía",
+      "example": "Los barcos esperaban en el puerto.",
+      "tags": [
+        "comercio"
+      ],
+      "key": "0057951d1325157bfaa8e57f68b6ccb1c1979fc7",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-30",
+    "level": "B1",
+    "word": {
+      "text": "medieval",
+      "level": "B1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/meðiˈeβal/",
+      "meaning": "relativo a la Edad Media",
+      "meaning_fr": "médiéval",
+      "example": "El museo tiene armaduras medievales.",
+      "anki_answer": "medieval",
+      "tags": [
+        "tiempo"
+      ],
+      "key": "6867ad6688e19c630369f5ed2d5aaa36a6729ca3",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "dar un paso adelante",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "avanzar o asumir responsabilidad",
+      "meaning_fr": "faire un pas en avant",
+      "example": "El equipo dio un paso adelante.",
+      "anki_answer": "dar un paso adelante",
+      "tags": [
+        "movimiento"
+      ],
+      "key": "ecc658f35283f5d3f3f9b0be113158e2a19386e1",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "dinastía",
+      "aliases": [
+        "dinastía",
+        "dinastías"
+      ],
+      "level": "B1",
+      "meaning": "una sucesión de gobernantes de una familia",
+      "meaning_fr": "dynastie",
+      "period": "Edad Media",
+      "theme": "Política",
+      "example": "La dinastía duró tres siglos.",
+      "tags": [
+        "política"
+      ],
+      "key": "3f7e5f91a272c59740037269ba7a87f89983780b",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-30",
+    "level": "B2",
+    "word": {
+      "text": "imperio",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/imˈpeɾjo/",
+      "meaning": "un conjunto de territorios gobernados por un emperador",
+      "meaning_fr": "empire",
+      "example": "El imperio se expandió por Europa.",
+      "anki_answer": "imperio",
+      "tags": [
+        "historia"
+      ],
+      "key": "a133d28b70895407b457a3b4add98b6cd7488188",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "ejercer presión",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "presionar para lograr algo",
+      "meaning_fr": "exercer une pression",
+      "example": "Los vecinos ejercieron presión.",
+      "anki_answer": "ejercer presión",
+      "tags": [
+        "influencia"
+      ],
+      "key": "642d73d7e808ebf212804f5eea912fe62d086fa3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "soberanía",
+      "aliases": [
+        "soberanía",
+        "soberanias"
+      ],
+      "level": "B2",
+      "meaning": "el poder supremo de un Estado",
+      "meaning_fr": "souveraineté",
+      "period": "Edad Moderna",
+      "theme": "Política",
+      "example": "El tratado reconoció la soberanía.",
+      "tags": [
+        "política"
+      ],
+      "key": "a367b5afbd95673b5d2c0ae3ad2217ffca3b0860",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-30",
+    "level": "C1",
+    "word": {
+      "text": "armisticio",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/aɾmisˈtiθjo/",
+      "meaning": "un acuerdo para suspender temporalmente la lucha",
+      "meaning_fr": "armistice",
+      "example": "El armisticio se firmó en noviembre de 1918.",
+      "anki_answer": "armisticio",
+      "tags": [
+        "historia"
+      ],
+      "key": "d268a11d2fe44349e55f35b35f2bfd504228b845",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "interpretar el silencio",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "dar sentido a una ausencia de información",
+      "meaning_fr": "interpréter le silence",
+      "example": "Interpretaron el silencio del archivo.",
+      "anki_answer": "interpretar el silencio",
+      "tags": [
+        "historia"
+      ],
+      "key": "495fe574528141c04f863287e9e7f843373bcc5f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "absolutismo",
+      "aliases": [
+        "absolutismo",
+        "absolutista"
+      ],
+      "level": "C1",
+      "meaning": "un sistema donde el monarca tiene poder sin límites",
+      "meaning_fr": "absolutisme",
+      "period": "Edad Moderna",
+      "theme": "Política",
+      "example": "El absolutismo se consolidó en el siglo XVII.",
+      "tags": [
+        "política"
+      ],
+      "key": "325efc17b257ebff2622879b871eac8fc1704573",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-30",
+    "level": "C2",
+    "word": {
+      "text": "diacronía",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/djakɾoˈnia/",
+      "meaning": "el estudio de un fenómeno a lo largo del tiempo",
+      "meaning_fr": "diachronie",
+      "example": "La diacronía reveló cambios en la lengua.",
+      "anki_answer": "diacronía",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "089fd64b3ee33cff1af9f82c445702c3a2479383",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "desmitificar un episodio",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "quitar el carácter mítico a un hecho",
+      "meaning_fr": "démythifier un épisode",
+      "example": "Desmitificaron el episodio.",
+      "anki_answer": "desmitificar un episodio",
+      "tags": [
+        "cultura"
+      ],
+      "key": "d59010587dd87edd1065baeb657c36c707fb78f5",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "cartografía",
+      "aliases": [
+        "cartografía",
+        "cartografia"
+      ],
+      "level": "C2",
+      "meaning": "el arte y la ciencia de elaborar mapas",
+      "meaning_fr": "cartographie",
+      "period": "Edad Moderna",
+      "theme": "Ciencia",
+      "example": "La cartografía portuguesa avanzó rápido.",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "2da340c3e6bc8b48cb4c5f7edceb3d693c19405a",
+      "kind": "history"
+    }
+  }
+}

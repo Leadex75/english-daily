@@ -1,0 +1,979 @@
+{
+  "date": "2026-12-30",
+  "lang": "en",
+  "level": "B1",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 27,
+        "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+        "source": "BBC News - World",
+        "source_id": "bbc_news_world",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-30T10:28:38",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 692,
+        "duration_sec": null,
+        "body_text": "The sole survivor of a plane crash in south-eastern Nigeria has died in hospital, bringing the death toll to five, the country's aviation minister has announced. The co-pilot was the only person to initially survive Monday's crash, which also killed a Ukrainian pilot, two cabin crew members and a flight engineer.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "a20b2de4143afff870fb49b4c04648a99a7ab0d5",
+        "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Co-pilot who survived Nigeria plane crash dies in hospital — BBC News - World",
+        "duration_formatted": "",
+        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "reading_time_min": 4
+      },
+      "audio": {
+        "id": 4,
+        "title": "6am ET, December 30 | The latest headlines from NPR",
+        "source": "NPR News Now",
+        "source_id": "npr_news_now",
+        "category": "news",
+        "url": "",
+        "published_at": "2026-12-30T11:12:52",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 23,
+        "duration_sec": 280,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/0782e298-d920-4cd0-ac07-8967acd707f3/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_875a86d3c5f9025e512af6e27d77bbae_5086597.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=0782e298-d920-4cd0-ac07-8967acd707f3&feed=O9WlY7a5&t=podcast&e=nx-s1-20261230-0600-long&p=500005&d=280&size=4586729&hash_redirect=1&x-total-bytes=5086597&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_363__f2a67af5a376c4503e0901d66c781083ae6c14fc",
+        "description": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "a0fc814653825048d5223661926ad3f2b57e6ede",
+        "summary": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "6am ET, December 30 | The latest headlines from NPR — NPR News Now",
+        "duration_formatted": "4:40",
+        "source_url": "https://feeds.npr.org/500005/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": {
+        "id": 1486777635,
+        "title": "Project Gutenberg #13650",
+        "source": "Project Gutenberg",
+        "source_id": "gutenberg_text",
+        "category": "culture",
+        "url": "https://www.gutenberg.org/ebooks/13650",
+        "published_at": "2026-12-30T12:35:09",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B1",
+        "word_count": 900,
+        "duration_sec": null,
+        "body_text": "was caught in a net; But he got out again, And is quite alive yet. f! Lively young fish! G [Illustration] G was a goat Who was spotted with brown: When he did not lie still He walked up and down. g! Good little goat! H [Illustration] H was a hat Which was all on one side; Its crown was too high, And its brim was too wide. h! Oh, what a hat! I [Illustration] I was some ice So white and so nice, But which nobody tasted; And so it was wasted. i! All that good ice! J [Illustration] J was a jackdaw Who hopped up and down In the principal street Of a neighboring town. j! All through the town! K [Illustration] K was a kite Which flew out of sight, Above houses so high, Quite into the sky. k Fly away, kite! L [Illustration] L was a light Which burned all the night, And lighted the gloom Of a very dark room. l! Useful nice light! M [Illustration] M was a mill Which stood on a hill, And turned round and round With a loud hummy sound. m! Useful old mill! N [Illustration] N was a net Which was thrown in the sea To catch fish for dinner For you and for me. n! Nice little net! O [Illustration] O was an orange So yellow and round: When it fell off the tree, It fell down to the ground. o! Down to the ground! P [Illustration] P was a pig, Who was not very big; But his tail was too curly, And that made him surly. p! Cross little pig! Q [Illustration] Q was a quail With a very short tail; And he fed upon corn In the evening and morn. q! Quaint little quail! R [Illustration] R was a rabbit, Who had a bad habit Of eating the flowers In gardens and bowers. r! Naughty fat rabbit! S [Illustration] S was the sugar-tongs, Nippity-nee, To take up the sugar To put in our tea. s! Nippity-nee! T [Illustration] T was a tortoise, All yellow and black: He walked slowly away, And he never came back. t! Torty never came back! U [Illustration] U was an urn All polished and bright, And full of hot water At noon and at night. u! Useful old urn! V [Illustration] V was a villa Which stood on a hill, By the side of a river, And close to a mill. v! Nice little villa! W [Illustration] W was a whale With a very long tail, Whose movements were frantic Across the Atlantic. w! Monstrous old whale! X [Illustration] X was King Xerxes, Who, more than all Turks, is Renowned for his fashion Of fury and passion. x! Angry old Xerxes! Y [Illustration] Y was a yew, Which flourished and grew By a quiet abode Near the side of a road. y! Dark little yew! Z [Illustration] Z was some zinc, So shiny and bright, Which caused you to wink In the sun's merry light. z! Beautiful zinc! A [Illustration] a A was once an apple-pie, Pidy, Widy, Tidy, Pidy, Nice insidy, Apple-pie! B [Illustration] b B was once a little bear, Beary, Wary, Hairy, Beary, Taky cary, Little bear! C [Illustration] c C was once a little cake, Caky, Baky, Maky, Caky, Taky caky, Little cake! D [Illustration] d D was once a little doll, Dolly, Molly, Polly, Nolly, Nursy dolly, Little doll! E [Illustration] e E was once a little eel, Eely, Weely, Peely, Eely, Twirly, tweely, Little eel! F [Illustration] f F was once a little fish, Fishy, Wishy, Squishy, Fishy, In a dishy, Little fish! G [Illustration] g G was once a little goose, Goosy, Moosy, Boosey, Goosey, Waddly-woosy, Little goose! H [Illustration] h H was once a little hen, Henny, Chenny, Tenny, Henny. Eggsy-any, Little hen? I [Illustration] i I was once a bottle of ink Inky, Dinky, Thinky, Inky, Blacky minky, Bottle of ink! J [Illustration] j J was once a jar of jam, Jammy, Mammy, Clammy, Jammy, Sweety, swammy, Jar of jam! K [Illustration] k K was once a little kite, Kity, Whity, Flighty, Kity, Out of sighty, Little kite! L [Illustration] l L was once a little lark, Larky, Marky, Harky, Larky, In the parky, Little lark! M [Illustration] m M was once a little mouse, Mousy, Bousy, Sousy, Mousy, In the housy, Little mouse! N [Illustration] n N was once a little needle, Needly, Tweedly, Threedly, Needly, Wisky, wheedly, Little needle! O [Illustration] o O was once a little owl, Owly, Prowly, Howly, Owly, Browny fowly, Little owl! P [Illustration] p P was once a little pump, Pumpy, Slumpy, Flumpy, Pumpy, Dumpy, thumpy, Little pump! Q [Illustration] q Q was once a little quail, Quaily, Faily, Daily, Quaily, Stumpy-taily, Little quail! R [Illustration] r R was once a little rose, Rosy, Posy, Nosy, Rosy, Blows-y, grows-y, Little rose! S [Illustration] s S was once a little shrimp, Shrimpy, Nimpy, Flimpy, Shrimpy. Jumpy, jimpy, Little shrimp! T [Illustration] t T was once a little thrush, Thrushy, Hushy, Bushy, Thrushy, Flitty, flushy, Little thrush! U [Illustration] u U was once a little urn, Urny, Burny, Turny, Urny, Bubbly, burny, Little urn! V [Illustration] v V was once a little vine, Viny, Winy, Twiny, Viny, Twisty-twiny, Little vine! W [Illustration] w W was once a whale, Whaly, Scaly, Shaly, Whaly, Tumbly-taily, Mighty whale! X [Illustration]",
+        "audio_url": null,
+        "description": null,
+        "license": "public_domain",
+        "attribution": "Project Gutenberg",
+        "truncated": false,
+        "guid_hash": "51705558e064f975e726120ed1d32457a42e7afe",
+        "summary": "was caught in a net; But he got out again, And is quite alive yet. f! Lively young fish! G [Illustration] G was a goat Who was spotted with brown: When he did not lie still He walked up and down. g! Good little goat! H [Illustration] H was a hat Which was all on one side; Its crown was too high, And its brim was too wide. h! Oh, what a hat! I [Illustration] I was some ice So white and so nice, But",
+        "origin": "reserve",
+        "badges": [
+          "Reserve · Project Gutenberg"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Project Gutenberg #13650 — Project Gutenberg",
+        "duration_formatted": "",
+        "source_url": "https://www.gutenberg.org/cache/epub/",
+        "reading_time_min": 5
+      },
+      "audio": {
+        "id": 14,
+        "title": "What if time was just an illusion?",
+        "source": "NPR Short Wave",
+        "source_id": "npr_short_wave",
+        "category": "culture",
+        "url": "https://www.npr.org/2026/12/30/nx-s1-6094507/time-clocks-atomic-collisions-expansion-universe",
+        "published_at": "2026-12-30T08:00:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 120,
+        "duration_sec": 823,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/3259b83d-297b-4a10-a7e3-32642f3dfa8e/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_94d5c08a6aa199c0d332de8836474988_14918688.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=3259b83d-297b-4a10-a7e3-32642f3dfa8e&feed=F0qJcgXZ&t=podcast&e=nx-s1-6094507&p=510351&d=823&size=13178320&hash_redirect=1&x-total-bytes=14918688&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_363__04134784d5b6c8ffd91ce7ffd172d912a59c1d48",
+        "description": "Time is a concept so central to our daily lives. Yet, the closer scientists look at it, the more it seems to fall apart. Time ticks by differently at sea level than it does on a mountaintop. The universe's expansion slows the passing of time. There are periods of the universe's existence where time gets twisted beyond recognition. \"And some scientists think time might not even be 'real' — or at least not fundamental,\" says NPR science correspondent Geoff Brumfiel. In this encore episode, we revisit a conversation between Brumfiel and Short Wave host Regina G. Barber to bend our brains with his learnings about the true nature of time. Want to know more about fundamental physics? Email shortwave@npr.org.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "723c5097c2f4ea3b723e363972427dea7ff7b6b0",
+        "summary": "Time is a concept so central to our daily lives. Yet, the closer scientists look at it, the more it seems to fall apart. Time ticks by differently at sea level than it does on a mountaintop. The universe's expansion slows the passing of time. There are periods of the universe's existence where time gets twisted beyond recognition. \"And some scientists think time might not even be 'real' — or at least not fundamental,\" says NPR science correspondent Geoff Brumfiel. In this encore episode, we revisit a conversation between Brumfiel and Short Wave host Regina G. Barber to bend our brains with his learnings about the true nature of time. Want to know more about fundamental physics? Email shortwave@npr.org.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "What if time was just an illusion? — NPR Short Wave",
+        "duration_formatted": "13:43",
+        "source_url": "https://feeds.npr.org/510351/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": {
+        "id": 63,
+        "title": "On this day: 30 December",
+        "source": "Wikipedia On this day",
+        "source_id": "wikipedia_onthisday",
+        "category": "history",
+        "url": "https://en.wikipedia.org/wiki/December_30",
+        "published_at": "2026-12-30T00:00:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 94,
+        "duration_sec": null,
+        "body_text": "2020 — A large explosion at the airport in the southern Yemeni city of Aden kills at least 22 people and wounds 50.\n\n2013 — More than 100 people are killed when anti-government forces attack key buildings in Kinshasa, Democratic Republic of the Congo.\n\n2009 — A segment of the Lanzhou–Zhengzhou–Changsha pipeline ruptures in Shaanxi, China, and approximately 150,000 L (40,000 US gal) of diesel oil flows down the Wei River before finally reaching the Yellow River.\n\n2009 — A suicide bomber kills nine people at Forward Operating Base Chapman, a key facility of the Central Intelligence Agency in Afghanistan.\n\n2006 — Madrid–Barajas Airport is bombed.",
+        "audio_url": null,
+        "description": null,
+        "license": "cc_by_sa",
+        "attribution": "Wikipedia, CC BY-SA 4.0",
+        "truncated": false,
+        "guid_hash": "dd02aef2cbe82a9fec2be28d1fe666a182fb005f",
+        "summary": "2020 — A large explosion at the airport in the southern Yemeni city of Aden kills at least 22 people and wounds 50.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [
+          "General"
+        ],
+        "themes": [
+          "Society",
+          "War"
+        ],
+        "history_terms": [
+          {
+            "text": "city",
+            "aliases": [
+              "city",
+              "town"
+            ],
+            "level": "A1",
+            "meaning": "a large place where people live and work",
+            "meaning_fr": "ville",
+            "period": "General",
+            "theme": "Society",
+            "example": "Rome is an ancient city.",
+            "tags": [
+              "places"
+            ]
+          },
+          {
+            "text": "invasion",
+            "aliases": [
+              "invasion",
+              "attack"
+            ],
+            "level": "B1",
+            "meaning": "an attack by an army entering another land",
+            "meaning_fr": "invasion",
+            "period": "General",
+            "theme": "War",
+            "example": "The invasion began in spring.",
+            "tags": [
+              "conflict"
+            ]
+          }
+        ],
+        "alt_text": "On this day: 30 December — Wikipedia On this day",
+        "duration_formatted": "",
+        "source_url": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/events/MM/DD",
+        "reading_time_min": 1
+      },
+      "audio": {
+        "id": 59,
+        "title": "Did the 1960s really happen?",
+        "source": "HistoryExtra podcast",
+        "source_id": "historyextra",
+        "category": "history",
+        "url": "",
+        "published_at": "2026-12-30T00:00:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 236,
+        "duration_sec": 2418,
+        "body_text": null,
+        "audio_url": "https://dcs-cached.megaphone.fm/NSR9311246234.mp3?key=2431ed0e90b528cb07c01f9daf939650&request_event_id=a407cca0-e213-4adf-b159-d49ed9de214d&session_id=a407cca0-e213-4adf-b159-d49ed9de214d&timetoken=1798641293_47229EC34F5AFA84F4C7941AB4124644",
+        "description": "David Kynaston loved the Beatles. As a 15-year-old schoolboy in 1966, he consumed the Fab Four's output voraciously. Yet, as his new book on England in 1965-66 reveals, thousands of Britons disagreed with him. In this episode, David (now a historian and author) talks to Spencer Mizen about our tendency to over-mythologise the swinging sixties, and argues that Mary Quant, Carnaby Street, and even the Rolling Stones passed many people by. ----- GO BEYOND THE PODCAST If you’d like to hear more from David Kynaston on the HistoryExtra podcast, check out our interview with him about Britain between 1962-65, when Harold Wilson – and the Beatles – threatened to smash the status quo. You'll find that here: https://bit.ly/4dva9Az ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "fa64d78dc2451b4f5d41ad22a8b8a53ad96f0dd2",
+        "summary": "David Kynaston loved the Beatles. As a 15-year-old schoolboy in 1966, he consumed the Fab Four's output voraciously. Yet, as his new book on England in 1965-66 reveals, thousands of Britons disagreed with him. In this episode, David (now a historian and author) talks to Spencer Mizen about our tendency to over-mythologise the swinging sixties, and argues that Mary Quant, Carnaby Street, and even the Rolling Stones passed many people by. ----- GO BEYOND THE PODCAST If you’d like to hear more from David Kynaston on the HistoryExtra podcast, check out our interview with him about Britain between 1962-65, when Harold Wilson – and the Beatles – threatened to smash the status quo. You'll find that here: https://bit.ly/4dva9Az ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [
+          "General"
+        ],
+        "themes": [
+          "Culture",
+          "Society"
+        ],
+        "history_terms": [
+          {
+            "text": "story",
+            "aliases": [
+              "story",
+              "tales"
+            ],
+            "level": "A1",
+            "meaning": "an account of past events",
+            "meaning_fr": "histoire, récit",
+            "period": "General",
+            "theme": "Culture",
+            "example": "She told us a story about the past.",
+            "tags": [
+              "culture"
+            ]
+          },
+          {
+            "text": "home",
+            "aliases": [
+              "home",
+              "homes"
+            ],
+            "level": "A1",
+            "meaning": "the place where a person lives",
+            "meaning_fr": "foyer",
+            "period": "General",
+            "theme": "Society",
+            "example": "Families returned home after the war.",
+            "tags": [
+              "daily"
+            ]
+          },
+          {
+            "text": "year",
+            "aliases": [
+              "year",
+              "years"
+            ],
+            "level": "A1",
+            "meaning": "a period of twelve months",
+            "meaning_fr": "année",
+            "period": "General",
+            "theme": "Society",
+            "example": "The treaty lasted only one year.",
+            "tags": [
+              "time"
+            ]
+          },
+          {
+            "text": "book",
+            "aliases": [
+              "book",
+              "books"
+            ],
+            "level": "A1",
+            "meaning": "a written work with pages",
+            "meaning_fr": "livre",
+            "period": "General",
+            "theme": "Culture",
+            "example": "The book describes ancient Rome.",
+            "tags": [
+              "culture"
+            ]
+          }
+        ],
+        "alt_text": "Did the 1960s really happen? — HistoryExtra podcast",
+        "duration_formatted": "40:18",
+        "source_url": "https://feeds.megaphone.fm/GLT5697813216",
+        "reading_time_min": 0
+      }
+    }
+  },
+  "phrase": {
+    "date": "2026-12-30",
+    "level": "B1",
+    "word": {
+      "text": "explain",
+      "level": "B1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ɪkˈspleɪn/",
+      "meaning": "make something clear to someone",
+      "meaning_fr": "expliquer",
+      "example": "Can you explain this word?",
+      "anki_answer": "expliquer",
+      "tags": [
+        "communication"
+      ],
+      "key": "12fea5c0338025c7b364963081cf14f7b90fb015",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt16\" typeof=\"mw:Transclusion\"></span> To make <a rel=\"mw:WikiLink\" href=\"/wiki/plain\" title=\"plain\">plain</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/manifest\" title=\"manifest\">manifest</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/intelligible\" title=\"intelligible\">intelligible</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/clear\" title=\"clear\">clear</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/obscurity\" title=\"obscurity\">obscurity</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/illustrate\" title=\"illustrate\">illustrate</a> the <a rel=\"mw:WikiLink\" href=\"/wiki/meaning\" title=\"meaning\">meaning</a> of.",
+          "<span class=\"usage-label-sense\" about=\"#mwt21\" typeof=\"mw:Transclusion\"></span> To give the reason for, justification for, or cause of.",
+          "<span class=\"usage-label-sense\" about=\"#mwt23\" typeof=\"mw:Transclusion\"></span> To make <a rel=\"mw:WikiLink\" href=\"/wiki/flat\" title=\"flat\">flat</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/smooth_out\" title=\"smooth out\">smooth out</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt24\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/unfold\" title=\"unfold\">unfold</a> or make <a rel=\"mw:WikiLink\" href=\"/wiki/visible\" title=\"visible\">visible</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "set up",
+      "level": "B1",
+      "type": "phrasal verb",
+      "meaning": "establish or arrange something",
+      "meaning_fr": "mettre en place",
+      "example": "They set up a small company.",
+      "anki_answer": "mettre en place",
+      "tags": [
+        "work"
+      ],
+      "key": "cf69686e595038924f4b18074cac7ebb2b37ea17",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\"></span> To make <a rel=\"mw:WikiLink\" href=\"/wiki/ready\" title=\"ready\">ready</a> for use.",
+          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> To arrange logically.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> To cause to happen.",
+          "<span class=\"usage-label-sense\" about=\"#mwt15\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/trap\" title=\"trap\">trap</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/ensnare\" title=\"ensnare\">ensnare</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "frontier",
+      "aliases": [
+        "frontier",
+        "frontiers"
+      ],
+      "level": "B1",
+      "meaning": "the edge of settled land",
+      "meaning_fr": "frontière",
+      "period": "19th century",
+      "theme": "Empire",
+      "example": "The frontier moved west each year.",
+      "tags": [
+        "empire"
+      ],
+      "key": "f7bca5edcca2f5edf57d2ed150c4ee487701d07f",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "00fd22655e2b04c7661946a7484db8b402023af8",
+      "kind": "word",
+      "level": "A1",
+      "text": "clean",
+      "meaning": "not dirty",
+      "meaning_fr": "propre",
+      "example": "The room is clean now.",
+      "phonetic": "/kliːn/",
+      "anki_answer": "propre",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "8032a918d73fa12e71c7380924e8790b3ed6235d",
+      "kind": "expression",
+      "level": "A1",
+      "text": "get up",
+      "meaning": "leave bed after sleeping",
+      "meaning_fr": "se lever",
+      "example": "I get up at seven every day.",
+      "phonetic": "",
+      "anki_answer": "se lever",
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "key": "2e86717f62a0f30e8039b476028365ed37fc7aa0",
+      "kind": "history",
+      "level": "A1",
+      "text": "year",
+      "meaning": "a period of twelve months",
+      "meaning_fr": "année",
+      "example": "The treaty lasted only one year.",
+      "phonetic": "",
+      "anki_answer": "année",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "71434316f63fba69a2e40e44bf7658ab4b91ae01",
+      "kind": "word",
+      "level": "A2",
+      "text": "forget",
+      "meaning": "fail to keep something in mind",
+      "meaning_fr": "oublier",
+      "example": "Do not forget your keys.",
+      "phonetic": "/fərˈɡet/",
+      "anki_answer": "oublier",
+      "tags": [
+        "memory"
+      ]
+    },
+    {
+      "key": "a843be910947c22523250db391925de290a2033f",
+      "kind": "expression",
+      "level": "A2",
+      "text": "on the left",
+      "meaning": "on the left side",
+      "meaning_fr": "à gauche",
+      "example": "The station is on the left.",
+      "phonetic": "",
+      "anki_answer": "à gauche",
+      "tags": [
+        "place"
+      ]
+    },
+    {
+      "key": "0adff7f1ad2f3d26091b22ea6ab7f5a09551b68d",
+      "kind": "history",
+      "level": "A2",
+      "text": "revolution",
+      "meaning": "a major change in government or society",
+      "meaning_fr": "révolution",
+      "example": "The revolution changed the country.",
+      "phonetic": "",
+      "anki_answer": "révolution",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "key": "12fea5c0338025c7b364963081cf14f7b90fb015",
+      "kind": "word",
+      "level": "B1",
+      "text": "explain",
+      "meaning": "make something clear to someone",
+      "meaning_fr": "expliquer",
+      "example": "Can you explain this word?",
+      "phonetic": "/ɪkˈspleɪn/",
+      "anki_answer": "expliquer",
+      "tags": [
+        "communication"
+      ]
+    },
+    {
+      "key": "cf69686e595038924f4b18074cac7ebb2b37ea17",
+      "kind": "expression",
+      "level": "B1",
+      "text": "set up",
+      "meaning": "establish or arrange something",
+      "meaning_fr": "mettre en place",
+      "example": "They set up a small company.",
+      "phonetic": "",
+      "anki_answer": "mettre en place",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "f7bca5edcca2f5edf57d2ed150c4ee487701d07f",
+      "kind": "history",
+      "level": "B1",
+      "text": "frontier",
+      "meaning": "the edge of settled land",
+      "meaning_fr": "frontière",
+      "example": "The frontier moved west each year.",
+      "phonetic": "",
+      "anki_answer": "frontière",
+      "tags": [
+        "empire"
+      ]
+    },
+    {
+      "key": "4b2f70ab4b7df17fe9de36905b5bd9caa71f6acb",
+      "kind": "word",
+      "level": "B2",
+      "text": "opportunity",
+      "meaning": "a chance to do something",
+      "meaning_fr": "occasion",
+      "example": "Do not miss this opportunity.",
+      "phonetic": "/ˌɑːpərˈtuːnəti/",
+      "anki_answer": "occasion",
+      "tags": [
+        "opportunity"
+      ]
+    },
+    {
+      "key": "581c31ac92552c6d9a349566c4c44d4f81b3d25e",
+      "kind": "expression",
+      "level": "B2",
+      "text": "get out of hand",
+      "meaning": "become uncontrolled",
+      "meaning_fr": "dégénérer, échapper de contrôle",
+      "example": "The argument got out of hand.",
+      "phonetic": "",
+      "anki_answer": "dégénérer",
+      "tags": [
+        "problems"
+      ]
+    },
+    {
+      "key": "abcb5815467737f8d1b664f581c39320e9a38830",
+      "kind": "history",
+      "level": "B2",
+      "text": "renaissance",
+      "meaning": "a European cultural revival from the fourteenth to seventeenth century",
+      "meaning_fr": "renaissance",
+      "example": "The renaissance produced great art.",
+      "phonetic": "",
+      "anki_answer": "renaissance",
+      "tags": [
+        "art"
+      ]
+    },
+    {
+      "key": "f56ab01d3364c86aace09dd0c9fc9aad816cf8ec",
+      "kind": "word",
+      "level": "C1",
+      "text": "ambiguity",
+      "meaning": "the quality of having more than one meaning",
+      "meaning_fr": "ambiguïté",
+      "example": "The wording leaves room for ambiguity.",
+      "phonetic": "/ˌæmbɪˈɡjuːəti/",
+      "anki_answer": "ambiguïté",
+      "tags": [
+        "language"
+      ]
+    },
+    {
+      "key": "57d29350b91830e3e390c69c02c565d631572dce",
+      "kind": "expression",
+      "level": "C1",
+      "text": "with a fine-tooth comb",
+      "meaning": "very thoroughly",
+      "meaning_fr": "au peigne fin",
+      "example": "The lawyer examined the contract with a fine-tooth comb.",
+      "phonetic": "",
+      "anki_answer": "peigne fin",
+      "tags": [
+        "checking"
+      ]
+    },
+    {
+      "key": "a11f17fe48a90899c8912981c2dc94f62b21335f",
+      "kind": "history",
+      "level": "C1",
+      "text": "absolutism",
+      "meaning": "a system where a ruler has unlimited power",
+      "meaning_fr": "absolutisme",
+      "example": "Absolutism shaped the French state.",
+      "phonetic": "",
+      "anki_answer": "absolutisme",
+      "tags": [
+        "government"
+      ]
+    },
+    {
+      "key": "a3ac728495490695eb9ad582bbf17eba30df9396",
+      "kind": "word",
+      "level": "C2",
+      "text": "nuance",
+      "meaning": "a very small difference in meaning or feeling",
+      "meaning_fr": "nuance",
+      "example": "The translation misses the nuance.",
+      "phonetic": "/ˈnuːɑːns/",
+      "anki_answer": "nuance",
+      "tags": [
+        "language"
+      ]
+    },
+    {
+      "key": "2db99174a912758ed955baa3b5dd53518d0c33e8",
+      "kind": "expression",
+      "level": "C2",
+      "text": "turn the tide",
+      "meaning": "reverse a situation",
+      "meaning_fr": "inverser la tendance",
+      "example": "A late goal turned the tide of the match.",
+      "phonetic": "",
+      "anki_answer": "inverser tendance",
+      "tags": [
+        "change"
+      ]
+    },
+    {
+      "key": "4bd4789be4e3e7965ec8d57a569e2210e8c2c931",
+      "kind": "history",
+      "level": "C2",
+      "text": "cartography",
+      "meaning": "the art and science of making maps",
+      "meaning_fr": "cartographie",
+      "example": "Portuguese cartography improved rapidly.",
+      "phonetic": "",
+      "anki_answer": "cartographie",
+      "tags": [
+        "science"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “clean” mean?",
+      "options": [
+        "ambiguïté",
+        "expliquer",
+        "nuance",
+        "occasion"
+      ],
+      "answer": "propre",
+      "item_key": "00fd22655e2b04c7661946a7484db8b402023af8"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: ____ up",
+      "options": [
+        "comb",
+        "fine-tooth",
+        "get",
+        "hand"
+      ],
+      "answer": "get",
+      "item_key": "8032a918d73fa12e71c7380924e8790b3ed6235d"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “year” belong to?",
+      "options": [
+        "19th century",
+        "Early modern",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "2e86717f62a0f30e8039b476028365ed37fc7aa0"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “forget” mean?",
+      "options": [
+        "ambiguïté",
+        "expliquer",
+        "nuance",
+        "occasion"
+      ],
+      "answer": "oublier",
+      "item_key": "71434316f63fba69a2e40e44bf7658ab4b91ae01"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: on the ____",
+      "options": [
+        "comb",
+        "fine-tooth",
+        "get",
+        "hand"
+      ],
+      "answer": "left",
+      "item_key": "a843be910947c22523250db391925de290a2033f"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “revolution” belong to?",
+      "options": [
+        "19th century",
+        "Early modern",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "0adff7f1ad2f3d26091b22ea6ab7f5a09551b68d"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “explain” mean?",
+      "options": [
+        "ambiguïté",
+        "expliquer",
+        "nuance",
+        "occasion"
+      ],
+      "answer": "expliquer",
+      "item_key": "12fea5c0338025c7b364963081cf14f7b90fb015"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: ____ up",
+      "options": [
+        "comb",
+        "fine-tooth",
+        "get",
+        "hand"
+      ],
+      "answer": "set",
+      "item_key": "cf69686e595038924f4b18074cac7ebb2b37ea17"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “frontier” belong to?",
+      "options": [
+        "19th century",
+        "Early modern",
+        "General"
+      ],
+      "answer": "19th century",
+      "item_key": "f7bca5edcca2f5edf57d2ed150c4ee487701d07f"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “opportunity” mean?",
+      "options": [
+        "ambiguïté",
+        "expliquer",
+        "nuance",
+        "occasion"
+      ],
+      "answer": "occasion",
+      "item_key": "4b2f70ab4b7df17fe9de36905b5bd9caa71f6acb"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: get out of ____",
+      "options": [
+        "comb",
+        "fine-tooth",
+        "get",
+        "hand"
+      ],
+      "answer": "hand",
+      "item_key": "581c31ac92552c6d9a349566c4c44d4f81b3d25e"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “renaissance” belong to?",
+      "options": [
+        "19th century",
+        "Early modern",
+        "General"
+      ],
+      "answer": "Early modern",
+      "item_key": "abcb5815467737f8d1b664f581c39320e9a38830"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “ambiguity” mean?",
+      "options": [
+        "ambiguïté",
+        "expliquer",
+        "nuance",
+        "occasion"
+      ],
+      "answer": "ambiguïté",
+      "item_key": "f56ab01d3364c86aace09dd0c9fc9aad816cf8ec"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: with a ____ comb",
+      "options": [
+        "comb",
+        "fine-tooth",
+        "get",
+        "hand"
+      ],
+      "answer": "fine-tooth",
+      "item_key": "57d29350b91830e3e390c69c02c565d631572dce"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “absolutism” belong to?",
+      "options": [
+        "19th century",
+        "Early modern",
+        "General"
+      ],
+      "answer": "Early modern",
+      "item_key": "a11f17fe48a90899c8912981c2dc94f62b21335f"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “nuance” mean?",
+      "options": [
+        "ambiguïté",
+        "expliquer",
+        "nuance",
+        "occasion"
+      ],
+      "answer": "nuance",
+      "item_key": "a3ac728495490695eb9ad582bbf17eba30df9396"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: ____ the tide",
+      "options": [
+        "comb",
+        "fine-tooth",
+        "get",
+        "hand"
+      ],
+      "answer": "turn",
+      "item_key": "2db99174a912758ed955baa3b5dd53518d0c33e8"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “cartography” belong to?",
+      "options": [
+        "19th century",
+        "Early modern",
+        "General"
+      ],
+      "answer": "Early modern",
+      "item_key": "4bd4789be4e3e7965ec8d57a569e2210e8c2c931"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 6,
+    "total": 6,
+    "origins": {
+      "adjacent": 5,
+      "reserve": 1
+    },
+    "source_count": 6,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [
+      "General"
+    ],
+    "history_themes": [
+      "Culture",
+      "Society",
+      "War"
+    ],
+    "search_path": "./data/en/search/2026-12-30.json"
+  }
+}

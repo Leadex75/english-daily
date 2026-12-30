@@ -1,0 +1,686 @@
+{
+  "date": "2026-12-30",
+  "lang": "es",
+  "level": "C2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 1859564342,
+        "title": "Babuinos majestuosos y un elefante en duelo: las mejores fotos de naturaleza de 2026",
+        "source": "BBC Mundo (texto)",
+        "source_id": "es_bbc_mundo_text",
+        "category": "news",
+        "url": "https://www.bbc.com/mundo/articles/cm1wwnz25wv9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-30T10:38:40",
+        "level": "C2",
+        "slot_level": "C2",
+        "source_level": "C2",
+        "word_count": 1469,
+        "duration_sec": null,
+        "body_text": "Babuinos majestuosos y un elefante en duelo: las mejores fotos de naturaleza de 2026 - Autor, - Fecha de publicación - Tiempo de lectura: 8 min Este año nos deja imágenes impactantes, algunas sobrecogedoras, en la naturaleza.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "b3683616b65ca84f4ed85b54dc100ad6c0d1b1a2",
+        "summary": "Los editores de la BBC seleccionaron las fotografías más llamativas de este año que además revelan escenas únicas y emotivas.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Babuinos majestuosos y un elefante en duelo: las mejores fotos de naturaleza de 2026 — BBC Mundo (texto)",
+        "duration_formatted": "",
+        "source_url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+        "reading_time_min": 8
+      },
+      "audio": null
+    },
+    "culture": {
+      "text": null,
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2026-12-30",
+    "level": "C2",
+    "word": {
+      "text": "diacronía",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/djakɾoˈnia/",
+      "meaning": "el estudio de un fenómeno a lo largo del tiempo",
+      "meaning_fr": "diachronie",
+      "example": "La diacronía reveló cambios en la lengua.",
+      "anki_answer": "diacronía",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "089fd64b3ee33cff1af9f82c445702c3a2479383",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "desmitificar un episodio",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "quitar el carácter mítico a un hecho",
+      "meaning_fr": "démythifier un épisode",
+      "example": "Desmitificaron el episodio.",
+      "anki_answer": "desmitificar un episodio",
+      "tags": [
+        "cultura"
+      ],
+      "key": "d59010587dd87edd1065baeb657c36c707fb78f5",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "cartografía",
+      "aliases": [
+        "cartografía",
+        "cartografia"
+      ],
+      "level": "C2",
+      "meaning": "el arte y la ciencia de elaborar mapas",
+      "meaning_fr": "cartographie",
+      "period": "Edad Moderna",
+      "theme": "Ciencia",
+      "example": "La cartografía portuguesa avanzó rápido.",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "2da340c3e6bc8b48cb4c5f7edceb3d693c19405a",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "b7d3750580038fdfcd412209a1a0b4fe4de970c6",
+      "kind": "word",
+      "level": "A1",
+      "text": "casa",
+      "meaning": "un edificio donde vive la gente",
+      "meaning_fr": "maison",
+      "example": "Nuestra casa está cerca del parque.",
+      "phonetic": "/ˈkasa/",
+      "anki_answer": "casa",
+      "tags": [
+        "hogar"
+      ]
+    },
+    {
+      "key": "4f28930c7aa006407a645ba8cc06fcbc2f94f210",
+      "kind": "expression",
+      "level": "A1",
+      "text": "muchas gracias",
+      "meaning": "una forma enfática de dar las gracias",
+      "meaning_fr": "merci beaucoup",
+      "example": "Muchas gracias por tu ayuda.",
+      "phonetic": "",
+      "anki_answer": "muchas gracias",
+      "tags": [
+        "cortesía"
+      ]
+    },
+    {
+      "key": "3330fd6f50012c60e587503f1d48cdeca6f8a3bc",
+      "kind": "history",
+      "level": "A1",
+      "text": "torre",
+      "meaning": "una construcción alta",
+      "meaning_fr": "tour",
+      "example": "La torre dominaba el paisaje.",
+      "phonetic": "",
+      "anki_answer": "tour",
+      "tags": [
+        "arquitectura"
+      ]
+    },
+    {
+      "key": "ff4881c47131d37994a2f5efcd5684c64794d10f",
+      "kind": "word",
+      "level": "A2",
+      "text": "mercado",
+      "meaning": "un lugar donde se compran y venden productos",
+      "meaning_fr": "marché",
+      "example": "El mercado abre al amanecer.",
+      "phonetic": "/meɾˈkaðo/",
+      "anki_answer": "mercado",
+      "tags": [
+        "economía"
+      ]
+    },
+    {
+      "key": "d86e0a625692c7f09db0571700f39cb1ffde17b2",
+      "kind": "expression",
+      "level": "A2",
+      "text": "interesarse por",
+      "meaning": "querer saber sobre algo",
+      "meaning_fr": "s'intéresser à",
+      "example": "Me intereso por la historia.",
+      "phonetic": "",
+      "anki_answer": "interesarse por",
+      "tags": [
+        "intereses"
+      ]
+    },
+    {
+      "key": "0057951d1325157bfaa8e57f68b6ccb1c1979fc7",
+      "kind": "history",
+      "level": "A2",
+      "text": "puerto",
+      "meaning": "un lugar seguro para los barcos",
+      "meaning_fr": "port",
+      "example": "Los barcos esperaban en el puerto.",
+      "phonetic": "",
+      "anki_answer": "port",
+      "tags": [
+        "comercio"
+      ]
+    },
+    {
+      "key": "6867ad6688e19c630369f5ed2d5aaa36a6729ca3",
+      "kind": "word",
+      "level": "B1",
+      "text": "medieval",
+      "meaning": "relativo a la Edad Media",
+      "meaning_fr": "médiéval",
+      "example": "El museo tiene armaduras medievales.",
+      "phonetic": "/meðiˈeβal/",
+      "anki_answer": "medieval",
+      "tags": [
+        "tiempo"
+      ]
+    },
+    {
+      "key": "ecc658f35283f5d3f3f9b0be113158e2a19386e1",
+      "kind": "expression",
+      "level": "B1",
+      "text": "dar un paso adelante",
+      "meaning": "avanzar o asumir responsabilidad",
+      "meaning_fr": "faire un pas en avant",
+      "example": "El equipo dio un paso adelante.",
+      "phonetic": "",
+      "anki_answer": "dar un paso adelante",
+      "tags": [
+        "movimiento"
+      ]
+    },
+    {
+      "key": "3f7e5f91a272c59740037269ba7a87f89983780b",
+      "kind": "history",
+      "level": "B1",
+      "text": "dinastía",
+      "meaning": "una sucesión de gobernantes de una familia",
+      "meaning_fr": "dynastie",
+      "example": "La dinastía duró tres siglos.",
+      "phonetic": "",
+      "anki_answer": "dynastie",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "a133d28b70895407b457a3b4add98b6cd7488188",
+      "kind": "word",
+      "level": "B2",
+      "text": "imperio",
+      "meaning": "un conjunto de territorios gobernados por un emperador",
+      "meaning_fr": "empire",
+      "example": "El imperio se expandió por Europa.",
+      "phonetic": "/imˈpeɾjo/",
+      "anki_answer": "imperio",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "642d73d7e808ebf212804f5eea912fe62d086fa3",
+      "kind": "expression",
+      "level": "B2",
+      "text": "ejercer presión",
+      "meaning": "presionar para lograr algo",
+      "meaning_fr": "exercer une pression",
+      "example": "Los vecinos ejercieron presión.",
+      "phonetic": "",
+      "anki_answer": "ejercer presión",
+      "tags": [
+        "influencia"
+      ]
+    },
+    {
+      "key": "a367b5afbd95673b5d2c0ae3ad2217ffca3b0860",
+      "kind": "history",
+      "level": "B2",
+      "text": "soberanía",
+      "meaning": "el poder supremo de un Estado",
+      "meaning_fr": "souveraineté",
+      "example": "El tratado reconoció la soberanía.",
+      "phonetic": "",
+      "anki_answer": "souveraineté",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "d268a11d2fe44349e55f35b35f2bfd504228b845",
+      "kind": "word",
+      "level": "C1",
+      "text": "armisticio",
+      "meaning": "un acuerdo para suspender temporalmente la lucha",
+      "meaning_fr": "armistice",
+      "example": "El armisticio se firmó en noviembre de 1918.",
+      "phonetic": "/aɾmisˈtiθjo/",
+      "anki_answer": "armisticio",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "495fe574528141c04f863287e9e7f843373bcc5f",
+      "kind": "expression",
+      "level": "C1",
+      "text": "interpretar el silencio",
+      "meaning": "dar sentido a una ausencia de información",
+      "meaning_fr": "interpréter le silence",
+      "example": "Interpretaron el silencio del archivo.",
+      "phonetic": "",
+      "anki_answer": "interpretar el silencio",
+      "tags": [
+        "historia"
+      ]
+    },
+    {
+      "key": "325efc17b257ebff2622879b871eac8fc1704573",
+      "kind": "history",
+      "level": "C1",
+      "text": "absolutismo",
+      "meaning": "un sistema donde el monarca tiene poder sin límites",
+      "meaning_fr": "absolutisme",
+      "example": "El absolutismo se consolidó en el siglo XVII.",
+      "phonetic": "",
+      "anki_answer": "absolutisme",
+      "tags": [
+        "política"
+      ]
+    },
+    {
+      "key": "089fd64b3ee33cff1af9f82c445702c3a2479383",
+      "kind": "word",
+      "level": "C2",
+      "text": "diacronía",
+      "meaning": "el estudio de un fenómeno a lo largo del tiempo",
+      "meaning_fr": "diachronie",
+      "example": "La diacronía reveló cambios en la lengua.",
+      "phonetic": "/djakɾoˈnia/",
+      "anki_answer": "diacronía",
+      "tags": [
+        "ciencia"
+      ]
+    },
+    {
+      "key": "d59010587dd87edd1065baeb657c36c707fb78f5",
+      "kind": "expression",
+      "level": "C2",
+      "text": "desmitificar un episodio",
+      "meaning": "quitar el carácter mítico a un hecho",
+      "meaning_fr": "démythifier un épisode",
+      "example": "Desmitificaron el episodio.",
+      "phonetic": "",
+      "anki_answer": "desmitificar un episodio",
+      "tags": [
+        "cultura"
+      ]
+    },
+    {
+      "key": "2da340c3e6bc8b48cb4c5f7edceb3d693c19405a",
+      "kind": "history",
+      "level": "C2",
+      "text": "cartografía",
+      "meaning": "el arte y la ciencia de elaborar mapas",
+      "meaning_fr": "cartographie",
+      "example": "La cartografía portuguesa avanzó rápido.",
+      "phonetic": "",
+      "anki_answer": "cartographie",
+      "tags": [
+        "ciencia"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "¿Qué significa “casa”?",
+      "options": [
+        "armistice",
+        "diachronie",
+        "empire",
+        "maison"
+      ],
+      "answer": "maison",
+      "item_key": "b7d3750580038fdfcd412209a1a0b4fe4de970c6"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Completa la expresión: muchas ____",
+      "options": [
+        "adelante",
+        "dar",
+        "desmitificar",
+        "ejercer"
+      ],
+      "answer": "gracias",
+      "item_key": "4f28930c7aa006407a645ba8cc06fcbc2f94f210"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "¿A qué período pertenece “torre”?",
+      "options": [
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "Edad Media",
+      "item_key": "3330fd6f50012c60e587503f1d48cdeca6f8a3bc"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "¿Qué significa “mercado”?",
+      "options": [
+        "armistice",
+        "diachronie",
+        "empire",
+        "maison"
+      ],
+      "answer": "marché",
+      "item_key": "ff4881c47131d37994a2f5efcd5684c64794d10f"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Completa la expresión: ____ por",
+      "options": [
+        "adelante",
+        "dar",
+        "desmitificar",
+        "ejercer"
+      ],
+      "answer": "interesarse",
+      "item_key": "d86e0a625692c7f09db0571700f39cb1ffde17b2"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "¿A qué período pertenece “puerto”?",
+      "options": [
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "0057951d1325157bfaa8e57f68b6ccb1c1979fc7"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "¿Qué significa “medieval”?",
+      "options": [
+        "armistice",
+        "diachronie",
+        "empire",
+        "maison"
+      ],
+      "answer": "médiéval",
+      "item_key": "6867ad6688e19c630369f5ed2d5aaa36a6729ca3"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Completa la expresión: dar un paso ____",
+      "options": [
+        "adelante",
+        "dar",
+        "desmitificar",
+        "ejercer"
+      ],
+      "answer": "adelante",
+      "item_key": "ecc658f35283f5d3f3f9b0be113158e2a19386e1"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "¿A qué período pertenece “dinastía”?",
+      "options": [
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "Edad Media",
+      "item_key": "3f7e5f91a272c59740037269ba7a87f89983780b"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "¿Qué significa “imperio”?",
+      "options": [
+        "armistice",
+        "diachronie",
+        "empire",
+        "maison"
+      ],
+      "answer": "empire",
+      "item_key": "a133d28b70895407b457a3b4add98b6cd7488188"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Completa la expresión: ejercer ____",
+      "options": [
+        "adelante",
+        "dar",
+        "desmitificar",
+        "ejercer"
+      ],
+      "answer": "presión",
+      "item_key": "642d73d7e808ebf212804f5eea912fe62d086fa3"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "¿A qué período pertenece “soberanía”?",
+      "options": [
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "Edad Moderna",
+      "item_key": "a367b5afbd95673b5d2c0ae3ad2217ffca3b0860"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "¿Qué significa “armisticio”?",
+      "options": [
+        "armistice",
+        "diachronie",
+        "empire",
+        "maison"
+      ],
+      "answer": "armistice",
+      "item_key": "d268a11d2fe44349e55f35b35f2bfd504228b845"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Completa la expresión: ____ el silencio",
+      "options": [
+        "adelante",
+        "dar",
+        "desmitificar",
+        "ejercer"
+      ],
+      "answer": "interpretar",
+      "item_key": "495fe574528141c04f863287e9e7f843373bcc5f"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "¿A qué período pertenece “absolutismo”?",
+      "options": [
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "Edad Moderna",
+      "item_key": "325efc17b257ebff2622879b871eac8fc1704573"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "¿Qué significa “diacronía”?",
+      "options": [
+        "armistice",
+        "diachronie",
+        "empire",
+        "maison"
+      ],
+      "answer": "diachronie",
+      "item_key": "089fd64b3ee33cff1af9f82c445702c3a2479383"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Completa la expresión: ____ un episodio",
+      "options": [
+        "adelante",
+        "dar",
+        "desmitificar",
+        "ejercer"
+      ],
+      "answer": "desmitificar",
+      "item_key": "d59010587dd87edd1065baeb657c36c707fb78f5"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "¿A qué período pertenece “cartografía”?",
+      "options": [
+        "Edad Media",
+        "Edad Moderna",
+        "General"
+      ],
+      "answer": "Edad Moderna",
+      "item_key": "2da340c3e6bc8b48cb4c5f7edceb3d693c19405a"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Empieza desde casa",
+      "body": "Hoy es tu punto de partida: elige un nivel, lee, escucha y practica.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Elige tu nivel",
+      "body": "Empieza con un nivel CEFR y cámbialo cuando quieras.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Explora el día",
+      "body": "Lee noticias, cultura e historia en texto y audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Aprende la frase",
+      "body": "Cada nivel tiene una palabra, una expresión y un término histórico.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practica activamente",
+      "body": "Responde tres ejercicios breves para repasar lo aprendido.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Exporta lo aprendido",
+      "body": "Guarda una frase y abre la página Anki para enviar notas o descargar una baraja TSV.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Crea tu glosario",
+      "body": "Marca elementos, expórtalos a Anki y conserva tu progreso.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 1,
+    "total": 6,
+    "origins": {
+      "fresh": 1
+    },
+    "source_count": 1,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/es/search/2026-12-30.json"
+  }
+}

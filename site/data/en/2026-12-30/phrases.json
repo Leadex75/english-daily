@@ -1,0 +1,453 @@
+{
+  "A1": {
+    "date": "2026-12-30",
+    "level": "A1",
+    "word": {
+      "text": "clean",
+      "level": "A1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/kliːn/",
+      "meaning": "not dirty",
+      "meaning_fr": "propre",
+      "example": "The room is clean now.",
+      "anki_answer": "propre",
+      "tags": [
+        "home"
+      ],
+      "key": "00fd22655e2b04c7661946a7484db8b402023af8",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/kleːn/",
+        "definitions": [
+          "Removal of dirt.",
+          "The first part of the event clean and jerk in which the weight is brought from the ground to the shoulders.",
+          "To remove dirt from a place or object.",
+          "To tidy up, make a place neat."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/clean-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt63\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/free#English\" title=\"free\">Free</a></span> of dirt, filth, or impurities (extraneous matter); not <a rel=\"mw:WikiLink\" href=\"/wiki/dirty\" title=\"dirty\">dirty</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/filthy\" title=\"filthy\">filthy</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/soiled\" title=\"soiled\">soiled</a>.",
+          "Of <a rel=\"mw:WikiLink\" href=\"/wiki/metal\" title=\"metal\">metal</a>, having relatively few <a rel=\"mw:WikiLink\" href=\"/wiki/impurity\" title=\"impurity\">impurities</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt69\" typeof=\"mw:Transclusion\"></span> Of a <a rel=\"mw:WikiLink\" href=\"/wiki/bodybuilder\" title=\"bodybuilder\">bodybuilder</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/abstaining\" title=\"abstaining\">abstaining</a> from <a rel=\"mw:WikiLink\" href=\"/wiki/anabolic_steroid\" title=\"anabolic steroid\">anabolic steroids</a> or other <a rel=\"mw:WikiLink\" href=\"/wiki/performance\" title=\"performance\">performance</a>-<a rel=\"mw:WikiLink\" href=\"/wiki/enhancing\" title=\"enhancing\">enhancing</a> <a rel=\"mw:WikiLink\" href=\"/wiki/substance\" title=\"substance\">substances</a>.",
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt72\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/free#English\" title=\"free\">Free</a></span> of contamination, (unwanted) germs, <a rel=\"mw:WikiLink\" href=\"/wiki/infection\" title=\"infection\">infection</a><span class=\"serial-comma\" about=\"#mwt73\" typeof=\"mw:Transclusion\">,</span> or <a rel=\"mw:WikiLink\" href=\"/wiki/disease\" title=\"disease\">disease</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "get up",
+      "level": "A1",
+      "type": "phrasal verb",
+      "meaning": "leave bed after sleeping",
+      "meaning_fr": "se lever",
+      "example": "I get up at seven every day.",
+      "anki_answer": "se lever",
+      "tags": [
+        "daily"
+      ],
+      "key": "8032a918d73fa12e71c7380924e8790b3ed6235d",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/move\" title=\"move\">move</a> in an <a rel=\"mw:WikiLink\" href=\"/wiki/upward\" title=\"upward\">upward</a> <a rel=\"mw:WikiLink\" href=\"/wiki/direction\" title=\"direction\">direction</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/ascend\" title=\"ascend\">ascend</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/climb\" title=\"climb\">climb</a>.",
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/rise\" title=\"rise\">rise</a> from one's <a rel=\"mw:WikiLink\" href=\"/wiki/bed\" title=\"bed\">bed</a>, usually upon <a rel=\"mw:WikiLink\" href=\"/wiki/wake_up\" title=\"wake up\">waking up</a> in order to begin one's day.",
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/move\" title=\"move\">move</a> from a <a rel=\"mw:WikiLink\" href=\"/wiki/sit\" title=\"sit\">sitting</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/lie\" title=\"lie\">lying</a> <a rel=\"mw:WikiLink\" href=\"/wiki/position\" title=\"position\">position</a> to a <a rel=\"mw:WikiLink\" href=\"/wiki/stand\" title=\"stand\">standing</a> position; to <a rel=\"mw:WikiLink\" href=\"/wiki/stand_up\" title=\"stand up\">stand up</a>.",
+          "To <a rel=\"mw:WikiLink\" href=\"/wiki/materialise\" title=\"materialise\">materialise</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/grow\" title=\"grow\">grow</a> <a rel=\"mw:WikiLink\" href=\"/wiki/strong\" title=\"strong\">stronger</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "year",
+      "aliases": [
+        "year",
+        "years"
+      ],
+      "level": "A1",
+      "meaning": "a period of twelve months",
+      "meaning_fr": "année",
+      "period": "General",
+      "theme": "Society",
+      "example": "The treaty lasted only one year.",
+      "tags": [
+        "time"
+      ],
+      "key": "2e86717f62a0f30e8039b476028365ed37fc7aa0",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-30",
+    "level": "A2",
+    "word": {
+      "text": "forget",
+      "level": "A2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/fərˈɡet/",
+      "meaning": "fail to keep something in mind",
+      "meaning_fr": "oublier",
+      "example": "Do not forget your keys.",
+      "anki_answer": "oublier",
+      "tags": [
+        "memory"
+      ],
+      "key": "71434316f63fba69a2e40e44bf7658ab4b91ae01",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/fəˈɡɛt/",
+        "definitions": [
+          "To lose remembrance of.",
+          "To unintentionally not do, neglect.",
+          "To unintentionally leave something behind.",
+          "To cease remembering."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/forget-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt44\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/lose\" title=\"lose\">lose</a> <a rel=\"mw:WikiLink\" href=\"/wiki/remembrance\" title=\"remembrance\">remembrance</a> of.",
+          "<span class=\"usage-label-sense\" about=\"#mwt52\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/unintentionally\" title=\"unintentionally\">unintentionally</a> not <a rel=\"mw:WikiLink\" href=\"/wiki/do\" title=\"do\">do</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/neglect\" title=\"neglect\">neglect</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt55\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/unintentionally\" title=\"unintentionally\">unintentionally</a> leave something behind.",
+          "<span class=\"usage-label-sense\" about=\"#mwt57\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/cease\" title=\"cease\">cease</a> <a rel=\"mw:WikiLink\" href=\"/wiki/remembering\" title=\"remembering\">remembering</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "on the left",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "on the left side",
+      "meaning_fr": "à gauche",
+      "example": "The station is on the left.",
+      "anki_answer": "à gauche",
+      "tags": [
+        "place"
+      ],
+      "key": "a843be910947c22523250db391925de290a2033f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "revolution",
+      "aliases": [
+        "revolution",
+        "revolt"
+      ],
+      "level": "A2",
+      "meaning": "a major change in government or society",
+      "meaning_fr": "révolution",
+      "period": "General",
+      "theme": "Revolution",
+      "example": "The revolution changed the country.",
+      "tags": [
+        "politics"
+      ],
+      "key": "0adff7f1ad2f3d26091b22ea6ab7f5a09551b68d",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-30",
+    "level": "B1",
+    "word": {
+      "text": "explain",
+      "level": "B1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ɪkˈspleɪn/",
+      "meaning": "make something clear to someone",
+      "meaning_fr": "expliquer",
+      "example": "Can you explain this word?",
+      "anki_answer": "expliquer",
+      "tags": [
+        "communication"
+      ],
+      "key": "12fea5c0338025c7b364963081cf14f7b90fb015",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt16\" typeof=\"mw:Transclusion\"></span> To make <a rel=\"mw:WikiLink\" href=\"/wiki/plain\" title=\"plain\">plain</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/manifest\" title=\"manifest\">manifest</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/intelligible\" title=\"intelligible\">intelligible</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/clear\" title=\"clear\">clear</a> of <a rel=\"mw:WikiLink\" href=\"/wiki/obscurity\" title=\"obscurity\">obscurity</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/illustrate\" title=\"illustrate\">illustrate</a> the <a rel=\"mw:WikiLink\" href=\"/wiki/meaning\" title=\"meaning\">meaning</a> of.",
+          "<span class=\"usage-label-sense\" about=\"#mwt21\" typeof=\"mw:Transclusion\"></span> To give the reason for, justification for, or cause of.",
+          "<span class=\"usage-label-sense\" about=\"#mwt23\" typeof=\"mw:Transclusion\"></span> To make <a rel=\"mw:WikiLink\" href=\"/wiki/flat\" title=\"flat\">flat</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/smooth_out\" title=\"smooth out\">smooth out</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt24\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/unfold\" title=\"unfold\">unfold</a> or make <a rel=\"mw:WikiLink\" href=\"/wiki/visible\" title=\"visible\">visible</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "set up",
+      "level": "B1",
+      "type": "phrasal verb",
+      "meaning": "establish or arrange something",
+      "meaning_fr": "mettre en place",
+      "example": "They set up a small company.",
+      "anki_answer": "mettre en place",
+      "tags": [
+        "work"
+      ],
+      "key": "cf69686e595038924f4b18074cac7ebb2b37ea17",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\"></span> To make <a rel=\"mw:WikiLink\" href=\"/wiki/ready\" title=\"ready\">ready</a> for use.",
+          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> To arrange logically.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> To cause to happen.",
+          "<span class=\"usage-label-sense\" about=\"#mwt15\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/trap\" title=\"trap\">trap</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/ensnare\" title=\"ensnare\">ensnare</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "frontier",
+      "aliases": [
+        "frontier",
+        "frontiers"
+      ],
+      "level": "B1",
+      "meaning": "the edge of settled land",
+      "meaning_fr": "frontière",
+      "period": "19th century",
+      "theme": "Empire",
+      "example": "The frontier moved west each year.",
+      "tags": [
+        "empire"
+      ],
+      "key": "f7bca5edcca2f5edf57d2ed150c4ee487701d07f",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-30",
+    "level": "B2",
+    "word": {
+      "text": "opportunity",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˌɑːpərˈtuːnəti/",
+      "meaning": "a chance to do something",
+      "meaning_fr": "occasion",
+      "example": "Do not miss this opportunity.",
+      "anki_answer": "occasion",
+      "tags": [
+        "opportunity"
+      ],
+      "key": "4b2f70ab4b7df17fe9de36905b5bd9caa71f6acb",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˌɒp.əˈtjuː.nɪ.tɪ/",
+        "definitions": [
+          "A chance for advancement, progress or profit.",
+          "A favorable circumstance or occasion.",
+          "(Euro-English) opportuneness"
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/opportunity-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/chance\" title=\"chance\">chance</a> for <a rel=\"mw:WikiLink\" href=\"/wiki/advancement\" title=\"advancement\">advancement</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/progress\" title=\"progress\">progress</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/profit\" title=\"profit\">profit</a>.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/favorable\" title=\"favorable\">favorable</a> <a rel=\"mw:WikiLink\" href=\"/wiki/circumstance\" title=\"circumstance\">circumstance</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/occasion\" title=\"occasion\">occasion</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt28\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/opportuneness\" title=\"opportuneness\">Opportuneness</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "get out of hand",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "become uncontrolled",
+      "meaning_fr": "dégénérer, échapper de contrôle",
+      "example": "The argument got out of hand.",
+      "anki_answer": "dégénérer",
+      "tags": [
+        "problems"
+      ],
+      "key": "581c31ac92552c6d9a349566c4c44d4f81b3d25e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "Without (further) <a rel=\"mw:WikiLink\" href=\"/wiki/thought\" title=\"thought\">thought</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/consideration\" title=\"consideration\">consideration</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt7\" typeof=\"mw:Transclusion\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/immediately\" title=\"immediately\">Immediately</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/forthwith\" title=\"forthwith\">forthwith</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/incontinently\" title=\"incontinently\">incontinently</a>.",
+          "Barely <a rel=\"mw:WikiLink\" href=\"/wiki/under_control\" title=\"under control\">under control</a>; not under control."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "renaissance",
+      "aliases": [
+        "renaissance",
+        "rebirth"
+      ],
+      "level": "B2",
+      "meaning": "a European cultural revival from the fourteenth to seventeenth century",
+      "meaning_fr": "renaissance",
+      "period": "Early modern",
+      "theme": "Culture",
+      "example": "The renaissance produced great art.",
+      "tags": [
+        "art"
+      ],
+      "key": "abcb5815467737f8d1b664f581c39320e9a38830",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-30",
+    "level": "C1",
+    "word": {
+      "text": "ambiguity",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˌæmbɪˈɡjuːəti/",
+      "meaning": "the quality of having more than one meaning",
+      "meaning_fr": "ambiguïté",
+      "example": "The wording leaves room for ambiguity.",
+      "anki_answer": "ambiguïté",
+      "tags": [
+        "language"
+      ],
+      "key": "f56ab01d3364c86aace09dd0c9fc9aad816cf8ec",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/æmbɪˈɡjuːɪti/",
+        "definitions": [
+          "Something, particularly words and sentences, that is open to more than one interpretation, explanation or meaning, if that meaning etc cannot be determined from its context.",
+          "The state of being ambiguous."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/ambiguity-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt19\" typeof=\"mw:Transclusion\"></span> The state of being <a rel=\"mw:WikiLink\" href=\"/wiki/ambiguous\" title=\"ambiguous\">ambiguous</a>; the state of leaving room for more than one interpretation.",
+          "<span class=\"usage-label-sense\" about=\"#mwt22\" typeof=\"mw:Transclusion\"></span> An instance of this state: <a rel=\"mw:WikiLink\" href=\"/wiki/word\" title=\"word\">words</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/statement\" title=\"statement\">statements</a> that are open to more than one <a rel=\"mw:WikiLink\" href=\"/wiki/interpretation\" title=\"interpretation\">interpretation</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/explanation\" title=\"explanation\">explanation</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/meaning\" title=\"meaning\">meaning</a>, especially if that <a rel=\"mw:WikiLink\" href=\"/wiki/meaning\" title=\"meaning\">meaning</a> cannot be determined from the <a rel=\"mw:WikiLink\" href=\"/wiki/context\" title=\"context\">context</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "with a fine-tooth comb",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "very thoroughly",
+      "meaning_fr": "au peigne fin",
+      "example": "The lawyer examined the contract with a fine-tooth comb.",
+      "anki_answer": "peigne fin",
+      "tags": [
+        "checking"
+      ],
+      "key": "57d29350b91830e3e390c69c02c565d631572dce",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "absolutism",
+      "aliases": [
+        "absolutism",
+        "absolute monarchy"
+      ],
+      "level": "C1",
+      "meaning": "a system where a ruler has unlimited power",
+      "meaning_fr": "absolutisme",
+      "period": "Early modern",
+      "theme": "Politics",
+      "example": "Absolutism shaped the French state.",
+      "tags": [
+        "government"
+      ],
+      "key": "a11f17fe48a90899c8912981c2dc94f62b21335f",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-30",
+    "level": "C2",
+    "word": {
+      "text": "nuance",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈnuːɑːns/",
+      "meaning": "a very small difference in meaning or feeling",
+      "meaning_fr": "nuance",
+      "example": "The translation misses the nuance.",
+      "anki_answer": "nuance",
+      "tags": [
+        "language"
+      ],
+      "key": "a3ac728495490695eb9ad582bbf17eba30df9396",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈnjuː.ɑːns/",
+        "definitions": [
+          "A minor distinction.",
+          "Subtlety or fine detail.",
+          "To apply a nuance to; to change or redefine in a subtle way."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/nuance-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/minor\" title=\"minor\">minor</a> <a rel=\"mw:WikiLink\" href=\"/wiki/distinction\" title=\"distinction\">distinction</a>.",
+          "<span class=\"Latn\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/subtlety#English\" title=\"subtlety\">Subtlety</a></span> or fine <a rel=\"mw:WikiLink\" href=\"/wiki/detail\" title=\"detail\">detail</a>.",
+          "<span class=\"usage-label-sense\"></span> To apply a nuance to; to <a rel=\"mw:WikiLink\" href=\"/wiki/change\" title=\"change\">change</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/redefine\" title=\"redefine\">redefine</a> in a <a rel=\"mw:WikiLink\" href=\"/wiki/subtle\" title=\"subtle\">subtle</a> way.",
+          "<span class=\"Latn\" lang=\"en\" about=\"#mwt164\" typeof=\"mw:Transclusion\"><a rel=\"mw:WikiLink\" href=\"/wiki/nuance#English\" class=\"mw-selflink-fragment\">nuance</a></span> <span class=\"mention-gloss-paren\" about=\"#mwt165\" typeof=\"mw:Transclusion\">(</span><span class=\"mention-gloss\" about=\"#mwt165\">minor distinction</span><span class=\"mention-gloss-paren\" about=\"#mwt165\">)</span>"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "turn the tide",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "reverse a situation",
+      "meaning_fr": "inverser la tendance",
+      "example": "A late goal turned the tide of the match.",
+      "anki_answer": "inverser tendance",
+      "tags": [
+        "change"
+      ],
+      "key": "2db99174a912758ed955baa3b5dd53518d0c33e8",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt6\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/undergo\" title=\"undergo\">undergo</a> a <a rel=\"mw:WikiLink\" href=\"/wiki/change\" title=\"change\">change</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/reversal\" title=\"reversal\">reversal</a> of a <a rel=\"mw:WikiLink\" href=\"/wiki/general\" title=\"general\">general</a> <a rel=\"mw:WikiLink\" href=\"/wiki/trend\" title=\"trend\">trend</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "cartography",
+      "aliases": [
+        "cartography"
+      ],
+      "level": "C2",
+      "meaning": "the art and science of making maps",
+      "meaning_fr": "cartographie",
+      "period": "Early modern",
+      "theme": "Science",
+      "example": "Portuguese cartography improved rapidly.",
+      "tags": [
+        "science"
+      ],
+      "key": "4bd4789be4e3e7965ec8d57a569e2210e8c2c931",
+      "kind": "history"
+    }
+  }
+}
