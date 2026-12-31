@@ -1,0 +1,450 @@
+{
+  "A1": {
+    "date": "2026-12-31",
+    "level": "A1",
+    "word": {
+      "text": "bread",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/bred/",
+      "meaning": "a common food made from flour",
+      "meaning_fr": "pain",
+      "example": "We bought bread and cheese.",
+      "anki_answer": "pain",
+      "tags": [
+        "food"
+      ],
+      "key": "8eb169e78b6f6104fa3645add59308c9e231902a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/bɹeːd/",
+        "definitions": [
+          "A foodstuff made by baking dough made from cereals.",
+          "Any variety of bread.",
+          "Money.",
+          "Food; sustenance; support of life, in general."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/bread-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt100\" typeof=\"mw:Transclusion\"></span>\n<ol><li class=\"mw-empty-elt\"></li><li class=\"senseid\" id=\"English:_Q7802\" data-lang=\"en\" data-id=\"Q7802\" about=\"#mwt101\" typeof=\"mw:Transclusion\"> A <a rel=\"mw:WikiLink\" href=\"/wiki/foodstuff\" title=\"foodstuff\">foodstuff</a> made by <a rel=\"mw:WikiLink\" href=\"/wiki/bake\" title=\"bake\">baking</a> <a rel=\"mw:WikiLink\" href=\"/wiki/dough\" title=\"dough\">dough</a> made from <a rel=\"mw:WikiLink\" href=\"/wiki/cereal\" title=\"cereal\">cereals</a>.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/foodstuff\" title=\"foodstuff\">foodstuff</a> made by <a rel=\"mw:WikiLink\" href=\"/wiki/bake\" title=\"bake\">baking</a> <a rel=\"mw:WikiLink\" href=\"/wiki/dough\" title=\"dough\">dough</a> made from <a rel=\"mw:WikiLink\" href=\"/wiki/cereal\" title=\"cereal\">cereals</a>.",
+          "<span class=\"usage-label-sense\"></span> Such foodstuff that is not difficult to <a rel=\"mw:WikiLink\" href=\"/wiki/chew#Verb\" title=\"chew\">chew</a>, being not extremely hard, dense, and dry.",
+          "Food; sustenance; support of life, in general."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be tired",
+      "level": "A1",
+      "type": "collocation",
+      "meaning": "need rest or sleep",
+      "meaning_fr": "être fatigué",
+      "example": "I am tired after the walk.",
+      "anki_answer": "fatigué",
+      "tags": [
+        "feelings"
+      ],
+      "key": "5a50283958b3cf2a8a343a72a8cfe13372336085",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "name",
+      "aliases": [
+        "name",
+        "names"
+      ],
+      "level": "A1",
+      "meaning": "what a person or place is called",
+      "meaning_fr": "nom",
+      "period": "General",
+      "theme": "Society",
+      "example": "The city changed its name.",
+      "tags": [
+        "language"
+      ],
+      "key": "763b3ad193bc922655753057398e1ea35c45d9fb",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-31",
+    "level": "A2",
+    "word": {
+      "text": "strong",
+      "level": "A2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/strɔːŋ/",
+      "meaning": "having great physical power",
+      "meaning_fr": "fort",
+      "example": "He is strong enough to lift it.",
+      "anki_answer": "fort",
+      "tags": [
+        "strength"
+      ],
+      "key": "cf2e38a864428ecb6cb29449dfdfca92e6e445dc",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/stɹɑŋ/",
+        "definitions": [
+          "Capable of producing great physical force.",
+          "Capable of withstanding great physical force.",
+          "(of water, wind, etc.) Having a lot of power.",
+          "Determined; unyielding."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/strong-uk.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\"></span> Possessing <a rel=\"mw:WikiLink\" href=\"/wiki/power\" title=\"power\">power</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/might\" title=\"might\">might</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/strength\" title=\"strength\">strength</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/determined\" title=\"determined\">Determined</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/unyielding\" title=\"unyielding\">unyielding</a>.",
+          "Capable of <a rel=\"mw:WikiLink\" href=\"/wiki/produce\" title=\"produce\">producing</a> great <a rel=\"mw:WikiLink\" href=\"/wiki/physical\" title=\"physical\">physical</a> <a rel=\"mw:WikiLink\" href=\"/wiki/force\" title=\"force\">force</a>.",
+          "<span class=\"usage-label-sense\"></span> <a rel=\"mw:WikiLink\" href=\"/wiki/convincing\" title=\"convincing\">Convincing</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "put on",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "wear clothing",
+      "meaning_fr": "enfiler, mettre",
+      "example": "Put on your coat, it is cold.",
+      "anki_answer": "mettre, vêtement",
+      "tags": [
+        "clothes"
+      ],
+      "key": "c5a77efe460dd5d5b5936229a90a1d46bca9ecf3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/don\" title=\"don\">don</a> (clothing, equipment<span class=\"serial-comma\">,</span> or the like).",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> To decorate or dress (something) onto another person or a surface.",
+          "<span class=\"usage-label-sense\" about=\"#mwt15\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/fool\" title=\"fool\">fool</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/kid\" title=\"kid\">kid</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/deceive\" title=\"deceive\">deceive</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt18\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/assume\" title=\"assume\">assume</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/adopt\" title=\"adopt\">adopt</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/affect\" title=\"affect\">affect</a>; to behave in a particular way as a <a rel=\"mw:WikiLink\" href=\"/wiki/pretense\" title=\"pretense\">pretense</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "century",
+      "aliases": [
+        "century",
+        "centuries"
+      ],
+      "level": "A2",
+      "meaning": "a period of one hundred years",
+      "meaning_fr": "siècle",
+      "period": "General",
+      "theme": "Society",
+      "example": "This bridge is from the nineteenth century.",
+      "tags": [
+        "time"
+      ],
+      "key": "6b00fe470acbc616eb65bf1d5ea92ab35ad1c69d",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-31",
+    "level": "B1",
+    "word": {
+      "text": "customer",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈkʌstəmər/",
+      "meaning": "a person who buys goods or services",
+      "meaning_fr": "client",
+      "example": "The customer asked for a refund.",
+      "anki_answer": "client",
+      "tags": [
+        "shopping"
+      ],
+      "key": "e65f34b0f839e56d089736643a451dceef55353b",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈkʌstəmə/",
+        "definitions": [
+          "A patron, a client; one who purchases or receives a product or service from a business or merchant, or intends to do so.",
+          "A person, especially one engaging in some sort of interaction with others."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt16\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/habitual\" title=\"habitual\">habitual</a> <a rel=\"mw:WikiLink\" href=\"/wiki/patron\" title=\"patron\">patron</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/regular\" title=\"regular\">regular</a> <a rel=\"mw:WikiLink\" href=\"/wiki/purchaser\" title=\"purchaser\">purchaser</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/returning\" title=\"returning\">returning</a> <a rel=\"mw:WikiLink\" href=\"/wiki/client\" title=\"client\">client</a>; a <a rel=\"mw:WikiLink\" href=\"/wiki/person\" title=\"person\">person</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/company\" title=\"company\">company</a> who has a <a rel=\"mw:WikiLink\" href=\"/wiki/custom\" title=\"custom\">custom</a> of buying from a particular business.",
+          "A <a rel=\"mw:WikiLink\" href=\"/wiki/person\" title=\"person\">person</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/company\" title=\"company\">company</a> who <a rel=\"mw:WikiLink\" href=\"/wiki/purchase\" title=\"purchase\">purchases</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/receive\" title=\"receive\">receives</a> a <a rel=\"mw:WikiLink\" href=\"/wiki/product\" title=\"product\">product</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/service\" title=\"service\">service</a> from a <a rel=\"mw:WikiLink\" href=\"/wiki/business\" title=\"business\">business</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/merchant\" title=\"merchant\">merchant</a> or intends to do so.",
+          "<span class=\"usage-label-sense\" about=\"#mwt20\" typeof=\"mw:Transclusion\"></span> A person, especially one engaging in some sort of <a rel=\"mw:WikiLink\" href=\"/wiki/interaction\" title=\"interaction\">interaction</a> with others.",
+          "<span class=\"usage-label-sense\" about=\"#mwt23\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/native\" title=\"native\">native</a> <a rel=\"mw:WikiLink\" href=\"/wiki/official\" title=\"official\">official</a> who <a rel=\"mw:WikiLink\" href=\"/wiki/exact\" title=\"exact\">exacted</a> <a rel=\"mw:WikiLink\" href=\"/wiki/customs\" title=\"customs\">customs</a> <a rel=\"mw:WikiLink\" href=\"/wiki/duty\" title=\"duty\">duties</a>. <!--for full citation sources, see Hobson&#x2D;Jobson 1903-->"
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be responsible for",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "have the duty for something",
+      "meaning_fr": "être responsable de",
+      "example": "Who is responsible for the project?",
+      "anki_answer": "responsable",
+      "tags": [
+        "work"
+      ],
+      "key": "17c62b984e3ee0d4a8ba7cb81e231061ddc6081f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "merchant",
+      "aliases": [
+        "merchant",
+        "merchants"
+      ],
+      "level": "B1",
+      "meaning": "a person who buys and sells goods",
+      "meaning_fr": "marchand",
+      "period": "General",
+      "theme": "Economy",
+      "example": "The merchant travelled with silk.",
+      "tags": [
+        "economy"
+      ],
+      "key": "23ccc7db2f77ca9b53a1481302c1fd46ffdbad9a",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-31",
+    "level": "B2",
+    "word": {
+      "text": "consequence",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈkɑːnsɪkwens/",
+      "meaning": "a result of an action",
+      "meaning_fr": "conséquence",
+      "example": "Every choice has consequences.",
+      "anki_answer": "conséquence",
+      "tags": [
+        "causes"
+      ],
+      "key": "4e396bf555f2f693489aa7d61c2cd75d9d9b8e2a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈkɒnsɪkwɛns/",
+        "definitions": [
+          "That which follows something on which it depends; that which is produced by a cause.",
+          "A result of actions, especially if such a result is unwanted or unpleasant.",
+          "A proposition collected from the agreement of other previous propositions; any conclusion which results from reason or argument; inference.",
+          "Chain of causes and effects; consecution."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/consequence-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "An <a rel=\"mw:WikiLink\" href=\"/wiki/effect\" title=\"effect\">effect</a>; something that follows a <a rel=\"mw:WikiLink\" href=\"/wiki/cause\" title=\"cause\">cause</a> as a result.\n<ol><li><div class=\"h-usage-example usex-auto\" about=\"#mwt17\" typeof=\"mw:Transclusion\"><span class=\"usex-text\"><i class=\"Latn mention e-example\" lang=\"en\">One of the <b>consequences</b> of the new industrialization policy has lead to increase in food security.</i></span></div><span class=\"mw-empty-elt\" about=\"#mwt17\"><link rel=\"mw:PageProp/Category\" href=\"./Category:English_terms_with_usage_examples#CONSEQUENCE\"></span></li></ol>\n\n<ol><li>An unwanted or unpleasant <a rel=\"mw:WikiLink\" href=\"/wiki/effect\" title=\"effect\">effect</a>.",
+          "<div class=\"h-usage-example usex-auto\" about=\"#mwt17\" typeof=\"mw:Transclusion\"><span class=\"usex-text\"><i class=\"Latn mention e-example\" lang=\"en\">One of the <b>consequences</b> of the new industrialization policy has lead to increase in food security.</i></span></div><span class=\"mw-empty-elt\" about=\"#mwt17\"><link rel=\"mw:PageProp/Category\" href=\"./Category:English_terms_with_usage_examples#CONSEQUENCE\"></span>",
+          "An unwanted or unpleasant <a rel=\"mw:WikiLink\" href=\"/wiki/effect\" title=\"effect\">effect</a>.",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/consecution\" title=\"consecution\">Consecution</a>; the chain of causes and effects."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "throw in the towel",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "stop trying or give up",
+      "meaning_fr": "jeter l'éponge",
+      "example": "After three hours, we threw in the towel.",
+      "anki_answer": "jeter éponge",
+      "tags": [
+        "giving up"
+      ],
+      "key": "214fad96715625a27855a5c80ebc3c16e8a6d631",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt5\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/quit\" title=\"quit\">quit</a>; to <a rel=\"mw:WikiLink\" href=\"/wiki/give_up\" title=\"give up\">give up</a>."
+        ]
+      },
+      "audio": {
+        "title": "Throw in the towel",
+        "url": "http://www.bbc.co.uk/programmes/p06s9p6w",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p06s9mpz.mp3"
+      }
+    },
+    "history": {
+      "text": "industrialization",
+      "aliases": [
+        "industrialization",
+        "industrialisation"
+      ],
+      "level": "B2",
+      "meaning": "the change from farming and crafts to factory production",
+      "meaning_fr": "industrialisation",
+      "period": "19th century",
+      "theme": "Economy",
+      "example": "Industrialization transformed cities.",
+      "tags": [
+        "economy"
+      ],
+      "key": "bfd72b7ff0022b35e0df86d566ed3ceca9d834c1",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-31",
+    "level": "C1",
+    "word": {
+      "text": "scrutinise",
+      "level": "C1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ˈskruːtɪnaɪz/",
+      "meaning": "examine something very closely",
+      "meaning_fr": "scruter",
+      "example": "Journalists scrutinised the report.",
+      "anki_answer": "scruter",
+      "tags": [
+        "checking"
+      ],
+      "key": "beaba0910fd82dbc343095b7c41fe0e12d336731",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": null,
+        "definitions": [
+          "To examine something with great care.",
+          "To audit accounts etc in order to verify them."
+        ],
+        "audio_url": null
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt9\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/examine\" title=\"examine\">examine</a> something with great <a rel=\"mw:WikiLink\" href=\"/wiki/care\" title=\"care\">care</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/audit\" title=\"audit\">audit</a> <a rel=\"mw:WikiLink\" href=\"/wiki/account\" title=\"account\">accounts</a> etc in order to <a rel=\"mw:WikiLink\" href=\"/wiki/verify\" title=\"verify\">verify</a> them."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "have your work cut out",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "face a very difficult task",
+      "meaning_fr": "avoir du pain sur la planche",
+      "example": "You have your work cut out with this project.",
+      "anki_answer": "pain planche",
+      "tags": [
+        "difficulty"
+      ],
+      "key": "e3ae7afe226ecb2d87a014739f004346da5f2176",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "absolutist",
+      "aliases": [
+        "absolutist",
+        "absolutism"
+      ],
+      "level": "C1",
+      "meaning": "supporting rule by a monarch with unrestricted power",
+      "meaning_fr": "absolutiste",
+      "period": "Early modern",
+      "theme": "Politics",
+      "example": "The absolutist monarch resisted reform.",
+      "tags": [
+        "politics"
+      ],
+      "key": "65862e7d958be7c181fa68a24829835c6d715b61",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-31",
+    "level": "C2",
+    "word": {
+      "text": "ameliorate",
+      "level": "C2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/əˈmiːliəreɪt/",
+      "meaning": "make a bad situation better",
+      "meaning_fr": "améliorer, atténuer",
+      "example": "Reforms failed to ameliorate poverty.",
+      "anki_answer": "améliorer",
+      "tags": [
+        "improvement"
+      ],
+      "key": "cd2e7b2a6816ed55e8a5599109d4d3de5623fd23",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/əˈmiːli.əɹeɪt/",
+        "definitions": [
+          "To make better, or improve, something perceived to be in a negative condition.",
+          "To become better; improve."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/ameliorate-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> To make <a rel=\"mw:WikiLink\" href=\"/wiki/better\" title=\"better\">better</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/improve\" title=\"improve\">improve</a>, something perceived to be in a negative condition.",
+          "<span class=\"usage-label-sense\" about=\"#mwt18\" typeof=\"mw:Transclusion\"></span> To become better; <a rel=\"mw:WikiLink\" href=\"/wiki/improve\" title=\"improve\">improve</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "hold something in abeyance",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "postpone something temporarily",
+      "meaning_fr": "mettre en suspens",
+      "example": "The committee held the proposal in abeyance.",
+      "anki_answer": "mettre en suspens",
+      "tags": [
+        "delay"
+      ],
+      "key": "8ae0f64f137a8ff7d86729fad536f0f6d62fc93e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "legitimism",
+      "aliases": [
+        "legitimism"
+      ],
+      "level": "C2",
+      "meaning": "support for a dynasty's traditional right to rule",
+      "meaning_fr": "légitimisme",
+      "period": "19th century",
+      "theme": "Politics",
+      "example": "Legitimism opposed the new regime.",
+      "tags": [
+        "politics"
+      ],
+      "key": "6d50b3ff44cbf73d1f9f805c524fa11cd66540ee",
+      "kind": "history"
+    }
+  }
+}

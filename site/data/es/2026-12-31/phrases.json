@@ -1,0 +1,349 @@
+{
+  "A1": {
+    "date": "2026-12-31",
+    "level": "A1",
+    "word": {
+      "text": "amigo",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/aˈmiɣo/",
+      "meaning": "una persona que te gusta y conoces bien",
+      "meaning_fr": "ami",
+      "example": "Es mi mejor amigo.",
+      "anki_answer": "amigo",
+      "tags": [
+        "personas"
+      ],
+      "key": "94a473c43a77d698e1d04db1a6d0c8e233ccebfd",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "hasta luego",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "se dice al despedirse",
+      "meaning_fr": "à plus tard",
+      "example": "Hasta luego, nos vemos mañana.",
+      "anki_answer": "hasta luego",
+      "tags": [
+        "despedidas"
+      ],
+      "key": "68834749e67c57f4c481ea6730ee93c8d6d41d56",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "mercado",
+      "aliases": [
+        "mercado",
+        "mercados"
+      ],
+      "level": "A1",
+      "meaning": "un lugar donde se compra y vende",
+      "meaning_fr": "marché",
+      "period": "General",
+      "theme": "Economía",
+      "example": "El mercado abría al amanecer.",
+      "tags": [
+        "economía"
+      ],
+      "key": "a41a2540df1ea944ab78c56eedc4bb48fc2235c0",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2026-12-31",
+    "level": "A2",
+    "word": {
+      "text": "tranquilo",
+      "level": "A2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/tɾanˈkilo/",
+      "meaning": "que hace poco ruido",
+      "meaning_fr": "calme",
+      "example": "La calle estaba tranquila por la noche.",
+      "anki_answer": "tranquilo",
+      "tags": [
+        "sonido"
+      ],
+      "key": "8e9fad91533b5ace75ce24c8ef7eecc44b8fe9c9",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "dar un paseo",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "caminar sin prisa",
+      "meaning_fr": "faire une promenade",
+      "example": "Dimos un paseo por el parque.",
+      "anki_answer": "dar un paseo",
+      "tags": [
+        "movimiento"
+      ],
+      "key": "86d4e16186d3c5d67ecfe03fda55de98803c6c47",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "campesino",
+      "aliases": [
+        "campesino",
+        "campesinos"
+      ],
+      "level": "A2",
+      "meaning": "una persona que trabaja la tierra",
+      "meaning_fr": "paysan",
+      "period": "Edad Media",
+      "theme": "Economía",
+      "example": "El campesino pagaba impuestos por la cosecha.",
+      "tags": [
+        "trabajo"
+      ],
+      "key": "1d141e83710895b20a0f34115fff803d6de62fda",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2026-12-31",
+    "level": "B1",
+    "word": {
+      "text": "costumbre",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/kosˈtumbre/",
+      "meaning": "una tradición seguida por un grupo",
+      "meaning_fr": "coutume",
+      "example": "La costumbre sobrevivió siglos.",
+      "anki_answer": "costumbre",
+      "tags": [
+        "cultura"
+      ],
+      "key": "6ab5f616acf084645298dc16cddde5180d6a0d81",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "dar un paso adelante",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "avanzar o asumir responsabilidad",
+      "meaning_fr": "faire un pas en avant",
+      "example": "El equipo dio un paso adelante.",
+      "anki_answer": "dar un paso adelante",
+      "tags": [
+        "movimiento"
+      ],
+      "key": "ecc658f35283f5d3f3f9b0be113158e2a19386e1",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "impresor",
+      "aliases": [
+        "impresor",
+        "impresores"
+      ],
+      "level": "B1",
+      "meaning": "una persona que imprime libros",
+      "meaning_fr": "imprimeur",
+      "period": "Edad Moderna",
+      "theme": "Cultura",
+      "example": "El impresor publicó un folleto.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "530ecdf5fa18cc968ade374db24a99676181cc49",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2026-12-31",
+    "level": "B2",
+    "word": {
+      "text": "canal",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/kaˈnal/",
+      "meaning": "una vía de agua artificial",
+      "meaning_fr": "canal",
+      "example": "El canal unía dos ríos.",
+      "anki_answer": "canal",
+      "tags": [
+        "economía"
+      ],
+      "key": "ba5f6a3223a5d73b462f8ef0a753d4bcb99a7773",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "hacer balance",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "resumir resultados",
+      "meaning_fr": "faire le bilan",
+      "example": "Hicieron balance del año.",
+      "anki_answer": "hacer balance",
+      "tags": [
+        "evaluación"
+      ],
+      "key": "20b5be911e696631802f36dab5e10d70676d230b",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "insurrección",
+      "aliases": [
+        "insurrección",
+        "insurrecciones"
+      ],
+      "level": "B2",
+      "meaning": "un levantamiento contra la autoridad",
+      "meaning_fr": "insurrection",
+      "period": "General",
+      "theme": "Revolución",
+      "example": "La insurrección estalló en la capital.",
+      "tags": [
+        "revolución"
+      ],
+      "key": "eff3720a50d9acea7ce949ebc6f35ce11aa315fb",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2026-12-31",
+    "level": "C1",
+    "word": {
+      "text": "suzeranía",
+      "level": "C1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/suθeɾaˈnia/",
+      "meaning": "la autoridad de un Estado sobre otro",
+      "meaning_fr": "suzeraineté",
+      "example": "El reino reclamaba la suzeranía del ducado.",
+      "anki_answer": "suzeranía",
+      "tags": [
+        "política"
+      ],
+      "key": "2f672c2fa74c8644dfb23cf83694c102d8fd7d23",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "legitimar una reforma",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "dar justificación a una reforma",
+      "meaning_fr": "légitimer une réforme",
+      "example": "El decreto legitimó la reforma.",
+      "anki_answer": "legitimar una reforma",
+      "tags": [
+        "política"
+      ],
+      "key": "92589d7ca095ba6275c2dbaee8e3530d5e16c4c5",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "anales",
+      "aliases": [
+        "anales"
+      ],
+      "level": "C1",
+      "meaning": "registros de sucesos año por año",
+      "meaning_fr": "annales",
+      "period": "Edad Media",
+      "theme": "Cultura",
+      "example": "Los anales citan una epidemia.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "a3ac2329845358b8d07c76dd9e3dd27826df258f",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2026-12-31",
+    "level": "C2",
+    "word": {
+      "text": "anacronismo",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/anaˈkɾonismo/",
+      "meaning": "algo que pertenece a una época distinta de su contexto",
+      "meaning_fr": "anachronisme",
+      "example": "La película tenía un anacronismo evidente.",
+      "anki_answer": "anacronismo",
+      "tags": [
+        "cultura"
+      ],
+      "key": "3a07c2f5922c901783a32400f48ff25afec13b32",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "recalibrar la cronología",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "ajustar la secuencia temporal",
+      "meaning_fr": "recalibrer la chronologie",
+      "example": "Recalibraron la cronología de la batalla.",
+      "anki_answer": "recalibrar la cronología",
+      "tags": [
+        "historia"
+      ],
+      "key": "a95168142f679f7898f0e807e770f52d9fbabd9f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "metarrelato",
+      "aliases": [
+        "metarrelato",
+        "metarrelatos"
+      ],
+      "level": "C2",
+      "meaning": "una narrativa global que explica el pasado",
+      "meaning_fr": "métarécit",
+      "period": "Contemporáneo",
+      "theme": "Cultura",
+      "example": "Rechazaron el metarrelato nacional.",
+      "tags": [
+        "cultura"
+      ],
+      "key": "1de3c2244bfca436a3ce86f5b25cbfc8e09176d0",
+      "kind": "history"
+    }
+  }
+}
