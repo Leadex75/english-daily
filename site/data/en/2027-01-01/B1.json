@@ -1,0 +1,1009 @@
+{
+  "date": "2027-01-01",
+  "lang": "en",
+  "level": "B1",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 20,
+        "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+        "source": "BBC News - World",
+        "source_id": "bbc_news_world",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2027-01-01T13:10:09",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 807,
+        "duration_sec": null,
+        "body_text": "Villagers spent four days searching through the snow as news of the avalanche that killed dozens in Indian-administered Kashmir failed to reach the outside world, locals who were first to reach the scene have told the BBC. They say the avalanche struck on 27 December, but poor connectivity and blocked roads prevented news of the disaster from spreading.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "787a8dbec06a3db51c9d694007b5ffe7b48f020d",
+        "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC — BBC News - World",
+        "duration_formatted": "",
+        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "reading_time_min": 5
+      },
+      "audio": {
+        "id": 4,
+        "title": "7am ET, January 01 | The latest headlines from NPR",
+        "source": "NPR News Now",
+        "source_id": "npr_news_now",
+        "category": "news",
+        "url": "",
+        "published_at": "2027-01-01T12:10:07",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 23,
+        "duration_sec": 280,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/f9ab2a66-649f-4ae7-94fb-f6ffc1061e2f/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_d38cb25a679ddf2b60953b098119a584_5117107.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=f9ab2a66-649f-4ae7-94fb-f6ffc1061e2f&feed=O9WlY7a5&t=podcast&e=nx-s1-20270101-0700-long&p=500005&d=280&size=4586729&hash_redirect=1&x-total-bytes=5117107&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_0__c39d7fc9d0b71ed6a1cf8974d0e72df16253323e",
+        "description": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "3114e43d42af79d565a9b8bdd3e8fcd939b7ddfa",
+        "summary": "The latest headlines from NPR at the top of this hour. The stories you hear are written, reported and fact-checked by NPR journalists.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "7am ET, January 01 | The latest headlines from NPR — NPR News Now",
+        "duration_formatted": "4:40",
+        "source_url": "https://feeds.npr.org/500005/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": {
+        "id": 41,
+        "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+        "source": "The Guardian - Culture",
+        "source_id": "guardian_culture",
+        "category": "culture",
+        "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+        "published_at": "2026-12-31T05:00:44",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B1",
+        "word_count": 2419,
+        "duration_sec": null,
+        "body_text": "The reasons people write films are generally quite self-serving. Money. Fame. To be the one who gets to share an amazing story. Simon Rich did it to save our souls. In 2022, an old school friend working in AI showed him a prototype of ChatGPT.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "7958c779b3ad4222847757b978264beec9730f02",
+        "summary": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed of awareness about the AI apocalypse The reasons people write films are generally quite self-serving. Money. Fame. To be the one who gets to share an amazing story. Simon Rich did it to save our souls. In 2022, an old school friend working in AI showed him a prototype of ChatGPT. Terrified, Rich decided to warn the world about the mortal peril into which it’s now pitched. And he did so the best way he knew how: witty liberal commentary in erudite east coast periodicals and meta-textual podcasts.",
+        "origin": "fresh",
+        "badges": [
+          "Outside preferred window"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday — The Guardian - Culture",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/culture/rss",
+        "reading_time_min": 13
+      },
+      "audio": {
+        "id": 14,
+        "title": "Why big numbers break our brains",
+        "source": "NPR Short Wave",
+        "source_id": "npr_short_wave",
+        "category": "culture",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6088129/how-many-math-brain-human-numbers",
+        "published_at": "2027-01-01T08:00:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 132,
+        "duration_sec": 691,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/e8d674de-897e-47d5-9966-b7d99eaf6e63/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_7077b36b26b81b76b9bb02e3c73d86b1_11944887.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=e8d674de-897e-47d5-9966-b7d99eaf6e63&feed=F0qJcgXZ&t=podcast&e=nx-s1-6088129&p=510351&d=691&size=11060916&hash_redirect=1&x-total-bytes=11944887&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_0__86292fbf96a460277e71a7c3643e080e686f5407",
+        "description": "Happy New Year, Short Wavers! A standard year is 365 days, 8,760 hours, or 525,600 minutes… and in honor of THIS year, 2027, we’re wrapping our heads around big numbers. This episode originally aired in 2024, when educational neuroscientist Elizabeth Toomarian chatted with us about why our brains are so bad at comprehending large quantities – like national debt and the size of the universe. We get into how we can better understand these quantities, and how that will help us approach important issues, like the impacts of climate change. Elizabeth's article on why human brains are bad at big numbers , co-written with Lindsey Hasak, is here. If you liked this episode, check out our episode on the trouble with zero . Interested in other ways our brains make sense of the world? Email us at shortwave@npr.org .",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "e3717ccf75c51dfb05dcbf6b1ea0042a5d39594b",
+        "summary": "Happy New Year, Short Wavers! A standard year is 365 days, 8,760 hours, or 525,600 minutes… and in honor of THIS year, 2027, we’re wrapping our heads around big numbers. This episode originally aired in 2024, when educational neuroscientist Elizabeth Toomarian chatted with us about why our brains are so bad at comprehending large quantities – like national debt and the size of the universe. We get into how we can better understand these quantities, and how that will help us approach important issues, like the impacts of climate change. Elizabeth's article on why human brains are bad at big numbers , co-written with Lindsey Hasak, is here. If you liked this episode, check out our episode on the trouble with zero . Interested in other ways our brains make sense of the world? Email us at shortwave@npr.org .",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Why big numbers break our brains — NPR Short Wave",
+        "duration_formatted": "11:31",
+        "source_url": "https://feeds.npr.org/510351/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "history": {
+      "text": {
+        "id": 60,
+        "title": "On this day: 01 January",
+        "source": "Wikipedia On this day",
+        "source_id": "wikipedia_onthisday",
+        "category": "history",
+        "url": "https://en.wikipedia.org/wiki/January_01",
+        "published_at": "2027-01-01T00:00:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 90,
+        "duration_sec": null,
+        "body_text": "2026 — Bulgaria officially adopts the Euro, becoming the 21st Eurozone country.\n\n2026 — A fire at a bar during New Year's Eve celebrations in Crans-Montana, Switzerland, kills 41 people and injures 116 others.\n\n2025 — Fourteen people are killed and 57 others injured during a vehicle-ramming and shooting attack in New Orleans, Louisiana.\n\n2024 — A 7.5 Mww earthquake strikes the western coast of Japan, killing more than 500 people and injuring over 1,000 others. A majority of direct deaths were due to collapsed homes.\n\n2024 — Disney's copyright protection on Steamboat Willie and the original Mickey Mouse expires as they enter the public domain.",
+        "audio_url": null,
+        "description": null,
+        "license": "cc_by_sa",
+        "attribution": "Wikipedia, CC BY-SA 4.0",
+        "truncated": false,
+        "guid_hash": "2a628915fe7c8f03f29ba6884bcae714abbcd0fb",
+        "summary": "2026 — Bulgaria officially adopts the Euro, becoming the 21st Eurozone country.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [
+          "General"
+        ],
+        "themes": [
+          "War",
+          "Society"
+        ],
+        "history_terms": [
+          {
+            "text": "invasion",
+            "aliases": [
+              "invasion",
+              "attack"
+            ],
+            "level": "B1",
+            "meaning": "an attack by an army entering another land",
+            "meaning_fr": "invasion",
+            "period": "General",
+            "theme": "War",
+            "example": "The invasion began in spring.",
+            "tags": [
+              "conflict"
+            ]
+          },
+          {
+            "text": "home",
+            "aliases": [
+              "home",
+              "homes"
+            ],
+            "level": "A1",
+            "meaning": "the place where a person lives",
+            "meaning_fr": "foyer",
+            "period": "General",
+            "theme": "Society",
+            "example": "Families returned home after the war.",
+            "tags": [
+              "daily"
+            ]
+          },
+          {
+            "text": "year",
+            "aliases": [
+              "year",
+              "years"
+            ],
+            "level": "A1",
+            "meaning": "a period of twelve months",
+            "meaning_fr": "année",
+            "period": "General",
+            "theme": "Society",
+            "example": "The treaty lasted only one year.",
+            "tags": [
+              "time"
+            ]
+          },
+          {
+            "text": "coast",
+            "aliases": [
+              "coast",
+              "coasts"
+            ],
+            "level": "A2",
+            "meaning": "the land next to the sea",
+            "meaning_fr": "côte",
+            "period": "General",
+            "theme": "Society",
+            "example": "The army marched along the coast.",
+            "tags": [
+              "nature"
+            ]
+          }
+        ],
+        "alt_text": "On this day: 01 January — Wikipedia On this day",
+        "duration_formatted": "",
+        "source_url": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/events/MM/DD",
+        "reading_time_min": 1
+      },
+      "audio": {
+        "id": 56,
+        "title": "Why werewolves stalked the medieval imagination",
+        "source": "HistoryExtra podcast",
+        "source_id": "historyextra",
+        "category": "history",
+        "url": "",
+        "published_at": "2027-01-01T00:00:00",
+        "level": "B1",
+        "slot_level": "B1",
+        "source_level": "B2",
+        "word_count": 216,
+        "duration_sec": 1672,
+        "body_text": null,
+        "audio_url": "https://dcs-cached.megaphone.fm/NSR8668909371.mp3?key=f72d1bb41eaa6c264adec3811c271f74&request_event_id=9ae58cb2-5d36-43b8-aefa-99a02d29daf1&session_id=9ae58cb2-5d36-43b8-aefa-99a02d29daf1&timetoken=1798817172_4D215CE57BBF71A25EDA6C8E5D1FC367",
+        "description": "Ripping livestock limb from limb. Terrorising villagers. Howling under a full moon. Werewolves have long been a source of fearful fascination – as evidenced most recently by new film Werwulf, which is horrifying cinema-goers with its portrayal of a lycanthropic monster in the Middle Ages. But what did medieval people really believe about werewolves? In this episode, Ellie Cawthorne speaks to medievalist Hannah Skoda to learn more about terrifying tales – and real-life trials – of werewolves in medieval Europe. ----- GO BEYOND THE PODCAST Listen to Ellie's podcast series on the Salem witch trials here: https://bit.ly/3VPZIBG ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "c8e917ccbdf69bc2b47940632d31a40cbe4ebbad",
+        "summary": "Ripping livestock limb from limb. Terrorising villagers. Howling under a full moon. Werewolves have long been a source of fearful fascination – as evidenced most recently by new film Werwulf, which is horrifying cinema-goers with its portrayal of a lycanthropic monster in the Middle Ages. But what did medieval people really believe about werewolves? In this episode, Ellie Cawthorne speaks to medievalist Hannah Skoda to learn more about terrifying tales – and real-life trials – of werewolves in medieval Europe. ----- GO BEYOND THE PODCAST Listen to Ellie's podcast series on the Salem witch trials here: https://bit.ly/3VPZIBG ----- GET MORE WITH MEMBERSHIP Become a HistoryExtra podcast member and unlock access to The Full Story podcast, plus enjoy ad-free listening, early access to other podcast episodes, and a member-exclusive newsletter. Find out more and sign up here: ⁠https://historyextra.supportingcast.fm⁠ ----- EXPLORE MORE For more fascinating stories from the past, head to HistoryExtra, the home of ‘History’s Greatest’ podcasts. Find out more at ⁠⁠⁠historyextra.com/podcast⁠⁠⁠. ----- GET IN TOUCH We'd love to know what you think about the podcast, so leave us a review and let us know the topics you think we should be covering. Or, follow us on ⁠Facebook⁠, ⁠X⁠, ⁠Instagram⁠ or ⁠YouTube⁠ to keep in touch. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B2",
+          "Outside preferred window"
+        ],
+        "periods": [
+          "General",
+          "Middle Ages"
+        ],
+        "themes": [
+          "Culture",
+          "Society"
+        ],
+        "history_terms": [
+          {
+            "text": "story",
+            "aliases": [
+              "story",
+              "tales"
+            ],
+            "level": "A1",
+            "meaning": "an account of past events",
+            "meaning_fr": "histoire, récit",
+            "period": "General",
+            "theme": "Culture",
+            "example": "She told us a story about the past.",
+            "tags": [
+              "culture"
+            ]
+          },
+          {
+            "text": "home",
+            "aliases": [
+              "home",
+              "homes"
+            ],
+            "level": "A1",
+            "meaning": "the place where a person lives",
+            "meaning_fr": "foyer",
+            "period": "General",
+            "theme": "Society",
+            "example": "Families returned home after the war.",
+            "tags": [
+              "daily"
+            ]
+          },
+          {
+            "text": "medieval",
+            "aliases": [
+              "medieval",
+              "mediaeval"
+            ],
+            "level": "B1",
+            "meaning": "relating to the Middle Ages",
+            "meaning_fr": "médiéval",
+            "period": "Middle Ages",
+            "theme": "Culture",
+            "example": "The museum has medieval armour.",
+            "tags": [
+              "time"
+            ]
+          }
+        ],
+        "alt_text": "Why werewolves stalked the medieval imagination — HistoryExtra podcast",
+        "duration_formatted": "27:52",
+        "source_url": "https://feeds.megaphone.fm/GLT5697813216",
+        "reading_time_min": 0
+      }
+    }
+  },
+  "phrase": {
+    "date": "2027-01-01",
+    "level": "B1",
+    "word": {
+      "text": "passenger",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈpæsɪndʒər/",
+      "meaning": "a person travelling in a vehicle",
+      "meaning_fr": "passager",
+      "example": "All passengers must fasten seat belts.",
+      "anki_answer": "passager",
+      "tags": [
+        "travel"
+      ],
+      "key": "f3e15411090bf8abd59586aa57d3cdf4a3b073cb",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈpæsənd͡ʒə/",
+        "definitions": [
+          "One who rides or travels in a vehicle, but who does not operate it and is not a member of the crew.",
+          "A young hunting bird that can fly and is taken while it is still in its first year.",
+          "A passer-by; a wayfarer.",
+          "To ride as a passenger in a vehicle."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/passenger-us.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "One who <a rel=\"mw:WikiLink\" href=\"/wiki/rides\" title=\"rides\">rides</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/travels\" title=\"travels\">travels</a> in a <a rel=\"mw:WikiLink\" href=\"/wiki/vehicle\" title=\"vehicle\">vehicle</a>, but who does not operate it and is not a member of the <a rel=\"mw:WikiLink\" href=\"/wiki/crew\" title=\"crew\">crew</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt10\" typeof=\"mw:Transclusion\"></span> Somebody in a <a rel=\"mw:WikiLink\" href=\"/wiki/team\" title=\"team\">team</a> who does not do their <a rel=\"mw:WikiLink\" href=\"/wiki/fair\" title=\"fair\">fair</a> <a rel=\"mw:WikiLink\" href=\"/wiki/share\" title=\"share\">share</a> of the <a rel=\"mw:WikiLink\" href=\"/wiki/work\" title=\"work\">work</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt11\" typeof=\"mw:Transclusion\"></span> A young <a rel=\"mw:WikiLink\" href=\"/wiki/hunting\" title=\"hunting\">hunting</a> <a rel=\"mw:WikiLink\" href=\"/wiki/bird\" title=\"bird\">bird</a> that can fly and is taken while it is still in its first year.",
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/migratory_bird\" title=\"migratory bird\">migratory bird</a>, a <a rel=\"mw:WikiLink\" href=\"/wiki/bird_of_passage\" title=\"bird of passage\">bird of passage</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "in the long run",
+      "level": "B1",
+      "type": "idiom",
+      "meaning": "over a long period in the future",
+      "meaning_fr": "à long terme",
+      "example": "It will save money in the long run.",
+      "anki_answer": "long terme",
+      "tags": [
+        "time"
+      ],
+      "key": "77d8064d730b59182a2850d120b80ae31f9e9477",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> After a very long time; <a rel=\"mw:WikiLink\" href=\"/wiki/eventually\" title=\"eventually\">eventually</a>; over a long period of time; more generally."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "truce",
+      "aliases": [
+        "truce",
+        "truces"
+      ],
+      "level": "B1",
+      "meaning": "an agreement to stop fighting",
+      "meaning_fr": "trêve",
+      "period": "General",
+      "theme": "War",
+      "example": "A truce was signed in winter.",
+      "tags": [
+        "war"
+      ],
+      "key": "b2bed8df5951f989960d38181c673b5672a39fc7",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "13a2df96ad90eaeab49beca35ae2026f317f7091",
+      "kind": "word",
+      "level": "A1",
+      "text": "river",
+      "meaning": "a long natural flow of water",
+      "meaning_fr": "rivière",
+      "example": "The river is very wide here.",
+      "phonetic": "/ˈrɪvər/",
+      "anki_answer": "rivière",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "key": "4b8ecc8dfedae1181b483b2dc1f87f377393c26d",
+      "kind": "expression",
+      "level": "A1",
+      "text": "see you soon",
+      "meaning": "goodbye until a short time later",
+      "meaning_fr": "à bientôt",
+      "example": " Thanks for coming, see you soon.",
+      "phonetic": "",
+      "anki_answer": "à bientôt",
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "key": "50d0d4049963964d1a7783cb9396549ff6fddf13",
+      "kind": "history",
+      "level": "A1",
+      "text": "field",
+      "meaning": "an open area of land",
+      "meaning_fr": "champ",
+      "example": "The farmers worked in the field.",
+      "phonetic": "",
+      "anki_answer": "champ",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "key": "f45e94b23e0528c793b6259e689546b5785238bf",
+      "kind": "word",
+      "level": "A2",
+      "text": "kitchen",
+      "meaning": "the room where food is prepared",
+      "meaning_fr": "cuisine",
+      "example": "She is cooking in the kitchen.",
+      "phonetic": "/ˈkɪtʃɪn/",
+      "anki_answer": "cuisine",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "e80e0e16b69934382ae1b077a267080c5ab34585",
+      "kind": "expression",
+      "level": "A2",
+      "text": "do the shopping",
+      "meaning": "buy food and goods",
+      "meaning_fr": "faire les courses",
+      "example": "I do the shopping on Saturday.",
+      "phonetic": "",
+      "anki_answer": "courses",
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "key": "8391409731bf858babbdef8315d9bd81155e390c",
+      "kind": "history",
+      "level": "A2",
+      "text": "castle",
+      "meaning": "a strong building from the Middle Ages",
+      "meaning_fr": "château",
+      "example": "The castle stands on a hill.",
+      "phonetic": "",
+      "anki_answer": "château",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "f3e15411090bf8abd59586aa57d3cdf4a3b073cb",
+      "kind": "word",
+      "level": "B1",
+      "text": "passenger",
+      "meaning": "a person travelling in a vehicle",
+      "meaning_fr": "passager",
+      "example": "All passengers must fasten seat belts.",
+      "phonetic": "/ˈpæsɪndʒər/",
+      "anki_answer": "passager",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "key": "77d8064d730b59182a2850d120b80ae31f9e9477",
+      "kind": "expression",
+      "level": "B1",
+      "text": "in the long run",
+      "meaning": "over a long period in the future",
+      "meaning_fr": "à long terme",
+      "example": "It will save money in the long run.",
+      "phonetic": "",
+      "anki_answer": "long terme",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "b2bed8df5951f989960d38181c673b5672a39fc7",
+      "kind": "history",
+      "level": "B1",
+      "text": "truce",
+      "meaning": "an agreement to stop fighting",
+      "meaning_fr": "trêve",
+      "example": "A truce was signed in winter.",
+      "phonetic": "",
+      "anki_answer": "trêve",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "b6e963d7227b68f4b22b78db34842cfae32f6dff",
+      "kind": "word",
+      "level": "B2",
+      "text": "prevent",
+      "meaning": "stop something from happening",
+      "meaning_fr": "empêcher",
+      "example": "Vaccines prevent disease.",
+      "phonetic": "/prɪˈvent/",
+      "anki_answer": "empêcher",
+      "tags": [
+        "prevention"
+      ]
+    },
+    {
+      "key": "44553b66f1bf3bd6f619d5ddf21767396bd23ab6",
+      "kind": "expression",
+      "level": "B2",
+      "text": "bite the bullet",
+      "meaning": "do something difficult but necessary",
+      "meaning_fr": "prendre son courage à deux mains",
+      "example": "We bit the bullet and paid the bill.",
+      "phonetic": "",
+      "anki_answer": "courage, payer",
+      "tags": [
+        "difficulty"
+      ]
+    },
+    {
+      "key": "abcb5815467737f8d1b664f581c39320e9a38830",
+      "kind": "history",
+      "level": "B2",
+      "text": "renaissance",
+      "meaning": "a European cultural revival from the fourteenth to seventeenth century",
+      "meaning_fr": "renaissance",
+      "example": "The renaissance produced great art.",
+      "phonetic": "",
+      "anki_answer": "renaissance",
+      "tags": [
+        "art"
+      ]
+    },
+    {
+      "key": "20d43eff7db9a5430c4248683909836068a55ff2",
+      "kind": "word",
+      "level": "C1",
+      "text": "inevitable",
+      "meaning": "certain to happen",
+      "meaning_fr": "inévitable",
+      "example": "Some mistakes are inevitable.",
+      "phonetic": "/ɪnˈevɪtəbl/",
+      "anki_answer": "inévitable",
+      "tags": [
+        "certainty"
+      ]
+    },
+    {
+      "key": "1222099347826bd672ce3ce9b42a4706cd604764",
+      "kind": "expression",
+      "level": "C1",
+      "text": "keep something at bay",
+      "meaning": "prevent something unpleasant from coming near",
+      "meaning_fr": "tenir à distance",
+      "example": "Exercise keeps illness at bay.",
+      "phonetic": "",
+      "anki_answer": "tenir distance",
+      "tags": [
+        "prevention"
+      ]
+    },
+    {
+      "key": "59dea0b9cec51253808dfd85009ef48cacc7308a",
+      "kind": "history",
+      "level": "C1",
+      "text": "archaeology",
+      "meaning": "the study of past societies through material remains",
+      "meaning_fr": "archéologie",
+      "example": "Archaeology uncovered the ancient city.",
+      "phonetic": "",
+      "anki_answer": "archéologie",
+      "tags": [
+        "science"
+      ]
+    },
+    {
+      "key": "a905d39f82eea18d60a94986c51498cb588201a9",
+      "kind": "word",
+      "level": "C2",
+      "text": "dichotomy",
+      "meaning": "a division into two opposing parts",
+      "meaning_fr": "dichotomie",
+      "example": "The article sets up a false dichotomy.",
+      "phonetic": "/daɪˈkɑːtəmi/",
+      "anki_answer": "dichotomie",
+      "tags": [
+        "reasoning"
+      ]
+    },
+    {
+      "key": "b3bff3a31f80489dbb31c1ff5e3f1967b29f9200",
+      "kind": "expression",
+      "level": "C2",
+      "text": "be hoist by your own petard",
+      "meaning": "be harmed by your own plan",
+      "meaning_fr": "être victime de son propre stratagème",
+      "example": "The fraudster was hoist by his own petard.",
+      "phonetic": "",
+      "anki_answer": "victime stratagème",
+      "tags": [
+        "irony"
+      ]
+    },
+    {
+      "key": "11e728a5bb166447740bf88ad5ea07ff16d8269f",
+      "kind": "history",
+      "level": "C2",
+      "text": "periodization",
+      "meaning": "the division of history into named periods",
+      "meaning_fr": "périodisation",
+      "example": "Marxist periodization influenced the curriculum.",
+      "phonetic": "",
+      "anki_answer": "périodisation",
+      "tags": [
+        "science"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “river” mean?",
+      "options": [
+        "cuisine",
+        "dichotomie",
+        "empêcher",
+        "inévitable"
+      ],
+      "answer": "rivière",
+      "item_key": "13a2df96ad90eaeab49beca35ae2026f317f7091"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: see you ____",
+      "options": [
+        "bay",
+        "bite",
+        "bullet",
+        "hoist"
+      ],
+      "answer": "soon",
+      "item_key": "4b8ecc8dfedae1181b483b2dc1f87f377393c26d"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “field” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "50d0d4049963964d1a7783cb9396549ff6fddf13"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “kitchen” mean?",
+      "options": [
+        "cuisine",
+        "dichotomie",
+        "empêcher",
+        "inévitable"
+      ],
+      "answer": "cuisine",
+      "item_key": "f45e94b23e0528c793b6259e689546b5785238bf"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: do the ____",
+      "options": [
+        "bay",
+        "bite",
+        "bullet",
+        "hoist"
+      ],
+      "answer": "shopping",
+      "item_key": "e80e0e16b69934382ae1b077a267080c5ab34585"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “castle” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "8391409731bf858babbdef8315d9bd81155e390c"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “passenger” mean?",
+      "options": [
+        "cuisine",
+        "dichotomie",
+        "empêcher",
+        "inévitable"
+      ],
+      "answer": "passager",
+      "item_key": "f3e15411090bf8abd59586aa57d3cdf4a3b073cb"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: in the ____ run",
+      "options": [
+        "bay",
+        "bite",
+        "bullet",
+        "hoist"
+      ],
+      "answer": "long",
+      "item_key": "77d8064d730b59182a2850d120b80ae31f9e9477"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “truce” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "b2bed8df5951f989960d38181c673b5672a39fc7"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “prevent” mean?",
+      "options": [
+        "cuisine",
+        "dichotomie",
+        "empêcher",
+        "inévitable"
+      ],
+      "answer": "empêcher",
+      "item_key": "b6e963d7227b68f4b22b78db34842cfae32f6dff"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: bite the ____",
+      "options": [
+        "bay",
+        "bite",
+        "bullet",
+        "hoist"
+      ],
+      "answer": "bullet",
+      "item_key": "44553b66f1bf3bd6f619d5ddf21767396bd23ab6"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “renaissance” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Early modern",
+      "item_key": "abcb5815467737f8d1b664f581c39320e9a38830"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “inevitable” mean?",
+      "options": [
+        "cuisine",
+        "dichotomie",
+        "empêcher",
+        "inévitable"
+      ],
+      "answer": "inévitable",
+      "item_key": "20d43eff7db9a5430c4248683909836068a55ff2"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: keep ____ at bay",
+      "options": [
+        "bay",
+        "bite",
+        "bullet",
+        "hoist"
+      ],
+      "answer": "something",
+      "item_key": "1222099347826bd672ce3ce9b42a4706cd604764"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “archaeology” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Antiquity",
+      "item_key": "59dea0b9cec51253808dfd85009ef48cacc7308a"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “dichotomy” mean?",
+      "options": [
+        "cuisine",
+        "dichotomie",
+        "empêcher",
+        "inévitable"
+      ],
+      "answer": "dichotomie",
+      "item_key": "a905d39f82eea18d60a94986c51498cb588201a9"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: be hoist by your own ____",
+      "options": [
+        "bay",
+        "bite",
+        "bullet",
+        "hoist"
+      ],
+      "answer": "petard",
+      "item_key": "b3bff3a31f80489dbb31c1ff5e3f1967b29f9200"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “periodization” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "11e728a5bb166447740bf88ad5ea07ff16d8269f"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 6,
+    "total": 6,
+    "origins": {
+      "adjacent": 5,
+      "fresh": 1
+    },
+    "source_count": 6,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [
+      "General",
+      "Middle Ages"
+    ],
+    "history_themes": [
+      "Culture",
+      "Society",
+      "War"
+    ],
+    "search_path": "./data/en/search/2027-01-01.json"
+  }
+}

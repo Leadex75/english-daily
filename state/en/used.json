@@ -244,6 +244,10 @@
     "date": "2026-12-17"
   },
   {
+    "guid_hash": "1be7a33f3f69fffb21875d5f21415069338a499f",
+    "date": "2027-01-01"
+  },
+  {
     "guid_hash": "1bf694b4b470ad26ea683c98c3894af17e21b6ae",
     "date": "2026-12-18"
   },
@@ -408,6 +412,14 @@
     "date": "2026-12-29"
   },
   {
+    "guid_hash": "2a628915fe7c8f03f29ba6884bcae714abbcd0fb",
+    "date": "2027-01-01"
+  },
+  {
+    "guid_hash": "2abad0951b1a7cf41ebfe9885c0cc164ab4e3deb",
+    "date": "2027-01-01"
+  },
+  {
     "guid_hash": "2aebc59d45f9dae256dbdbc6aec8191ce887ef12",
     "date": "2026-12-08"
   },
@@ -456,12 +468,20 @@
     "date": "2026-12-10"
   },
   {
+    "guid_hash": "2f7e65639fb8c46dd7254963e07264317e12219b",
+    "date": "2027-01-01"
+  },
+  {
     "guid_hash": "3085b66b92e1cec03585c1141be2118d48c5aefb",
     "date": "2026-12-12"
   },
   {
     "guid_hash": "30e2330a31dd8955645347f2d11a4575edeb7b9c",
     "date": "2026-12-06"
+  },
+  {
+    "guid_hash": "3114e43d42af79d565a9b8bdd3e8fcd939b7ddfa",
+    "date": "2027-01-01"
   },
   {
     "guid_hash": "3137155d725adbbd53e6a02b641dd725489eddd3",
@@ -654,6 +674,10 @@
   {
     "guid_hash": "43f00ef3b96a0ac19d9dc439f752992bf3d5f058",
     "date": "2026-12-22"
+  },
+  {
+    "guid_hash": "4477655d3b90120486e614411a7fdad00d67b339",
+    "date": "2027-01-01"
   },
   {
     "guid_hash": "44e0235308bb00f4ea197c2fbe5dac2ff5c159f1",
@@ -956,6 +980,10 @@
     "date": "2026-12-18"
   },
   {
+    "guid_hash": "6ce3ef9d73fab398e9ac63f36dd969a9f6c620f7",
+    "date": "2027-01-01"
+  },
+  {
     "guid_hash": "6d30b00dedfdbda63a9e02ce5e175c08a40fde9e",
     "date": "2026-12-04"
   },
@@ -1080,8 +1108,16 @@
     "date": "2026-12-07"
   },
   {
+    "guid_hash": "787a8dbec06a3db51c9d694007b5ffe7b48f020d",
+    "date": "2027-01-01"
+  },
+  {
     "guid_hash": "787f6d4de7fe73f4ac3185b8bdfd606f1dd54aba",
     "date": "2026-12-09"
+  },
+  {
+    "guid_hash": "7958c779b3ad4222847757b978264beec9730f02",
+    "date": "2027-01-01"
   },
   {
     "guid_hash": "79793700f41163389e9a8f33a106bf163e62db75",
@@ -1114,6 +1150,10 @@
   {
     "guid_hash": "801c5dc2d844beffdd2f5e436ca74dbb89cf9abb",
     "date": "2026-12-05"
+  },
+  {
+    "guid_hash": "806ff2ca5456343f631dce75a77129d34a66ed60",
+    "date": "2027-01-01"
   },
   {
     "guid_hash": "80a39ed46aaa966357ea3a1216612aeeadd49cf0",
@@ -1180,6 +1220,10 @@
     "date": "2026-12-03"
   },
   {
+    "guid_hash": "88a15300bc1b692dbe587dc630dad9d381709cfe",
+    "date": "2027-01-01"
+  },
+  {
     "guid_hash": "894525dc661fdeb49636d646e08795fab2486d4b",
     "date": "2026-12-12"
   },
@@ -1232,6 +1276,10 @@
     "date": "2026-12-14"
   },
   {
+    "guid_hash": "8ff6da02cca2936b9d55931816dcc66855b29b18",
+    "date": "2027-01-01"
+  },
+  {
     "guid_hash": "91284cc54f83d471d6496a332f71d3aba9ef85d9",
     "date": "2026-12-02"
   },
@@ -1246,6 +1294,10 @@
   {
     "guid_hash": "927322043eb66c13784711d87efd3ed934d528d0",
     "date": "2026-12-06"
+  },
+  {
+    "guid_hash": "92978f06fcfc84564849a2f0e393eeff2b039f41",
+    "date": "2027-01-01"
   },
   {
     "guid_hash": "937c9993fb904f2c9250782d64d1160fa5c4cda2",
@@ -1342,6 +1394,10 @@
   {
     "guid_hash": "9daecabd3dfe15de6d747771e8737d358e6a3882",
     "date": "2026-12-05"
+  },
+  {
+    "guid_hash": "9dc1513467d246bd92797d6a8838808dce0af74a",
+    "date": "2027-01-01"
   },
   {
     "guid_hash": "9dcbe88ce86236182be3ad3b751a62f0d0333e29",
@@ -1676,6 +1732,10 @@
     "date": "2026-12-04"
   },
   {
+    "guid_hash": "c8e917ccbdf69bc2b47940632d31a40cbe4ebbad",
+    "date": "2027-01-01"
+  },
+  {
     "guid_hash": "caa395615319d36330fd3d54c9055a0c5f87f5b6",
     "date": "2026-12-28"
   },
@@ -1888,6 +1948,10 @@
     "date": "2026-12-16"
   },
   {
+    "guid_hash": "df4bc773e6c06dead8ed8889f3b4559f0949fda8",
+    "date": "2027-01-01"
+  },
+  {
     "guid_hash": "e015a3ca3decd7b89a3ea4ba5a321072f0d7839e",
     "date": "2026-12-04"
   },
@@ -1922,6 +1986,10 @@
   {
     "guid_hash": "e2e13ef5ac92cd0e06e9f4a8dc8eebb499651eda",
     "date": "2026-12-29"
+  },
+  {
+    "guid_hash": "e3717ccf75c51dfb05dcbf6b1ea0042a5d39594b",
+    "date": "2027-01-01"
   },
   {
     "guid_hash": "e6354666599939a73c1fe3e4ba926bc7daa92741",
@@ -1962,6 +2030,10 @@
   {
     "guid_hash": "eb8306f81ad2db84e81a5e8516bdde76540d8ae0",
     "date": "2026-12-16"
+  },
+  {
+    "guid_hash": "eb9d5cb7a1062ceff2df5235f90b0db189e4e01a",
+    "date": "2027-01-01"
   },
   {
     "guid_hash": "ebcb5cfbfe102397a4f3fa8f5c5c8aee4552f6a8",

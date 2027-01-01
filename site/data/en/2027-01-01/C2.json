@@ -1,0 +1,771 @@
+{
+  "date": "2027-01-01",
+  "lang": "en",
+  "level": "C2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 36,
+        "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
+        "source": "The Guardian - World news",
+        "source_id": "guardian_world",
+        "category": "news",
+        "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+        "published_at": "2026-12-31T18:24:38",
+        "level": "C2",
+        "slot_level": "C2",
+        "source_level": "C2",
+        "word_count": 531,
+        "duration_sec": null,
+        "body_text": "Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and released under house arrest, the Council for a Democratic Transition in Cuba (CDTC), an opposition group, said on Thursday.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "4477655d3b90120486e614411a7fdad00d67b339",
+        "summary": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and released under house arrest, the Council for a Democratic Transition in Cuba (CDTC), an opposition group, said on Thursday.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Cuba releases dissident arrested shortly after US attack on Havana base — The Guardian - World news",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/world/rss",
+        "reading_time_min": 3
+      },
+      "audio": {
+        "id": 7,
+        "title": "Cuba Cracks Down On Dissidents, Russia-Ukraine Ceasefire, California Storm",
+        "source": "NPR Up First",
+        "source_id": "npr_up_first",
+        "category": "news",
+        "url": "https://www.npr.org/2026/12/31/nx-s1-6097211/cuba-cracks-down-on-dissidents-russia-ukraine-ceasefire-california-storm",
+        "published_at": "2026-12-31T10:44:09",
+        "level": "C2",
+        "slot_level": "C2",
+        "source_level": "C1",
+        "word_count": 115,
+        "duration_sec": 851,
+        "body_text": null,
+        "audio_url": "https://npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/dc522242-d3fc-48f9-af01-c562b1a1f38f/audio/128/default.mp3/default.mp3_ywr3ahjkcgo_acaca3ae8ebdc15f0b7945b2c4b0ba65_14821698.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=dc522242-d3fc-48f9-af01-c562b1a1f38f&feed=HMwRVgVt&t=podcast&e=nx-s1-6097211&p=510318&d=851&size=13624260&hash_redirect=1&x-total-bytes=14821698&x-ais-classified=unclassified&x-access-range=0-1023&listeningSessionID=0CD_382_0__fd5b703bcb1e40fb20ad0b6c416f98ab4fcf6f41",
+        "description": "Cuban activists say the government has intensified its crackdown on dissidents following Monday’s U.S. military strikes, detaining at least seven people as Cuba’s leaders continue to push back against pressure from the Trump administration. Russia and Ukraine are observing another 48-hour holiday ceasefire and have agreed to resume peace talks in January, but Russian President Vladimir Putin’s continued demands for Ukrainian concessions and escalating tensions with Europe are casting doubt on the prospects for peace in 2027. And a major storm that brought widespread flooding to Northern California is threatening Southern California with life-threatening flash floods and mudslides, forcing the postponement of Pasadena’s New Year’s Day Rose Parade for the first time in its history.",
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": false,
+        "guid_hash": "9dc1513467d246bd92797d6a8838808dce0af74a",
+        "summary": "Cuban activists say the government has intensified its crackdown on dissidents following Monday’s U.S. military strikes, detaining at least seven people as Cuba’s leaders continue to push back against pressure from the Trump administration. Russia and Ukraine are observing another 48-hour holiday ceasefire and have agreed to resume peace talks in January, but Russian President Vladimir Putin’s continued demands for Ukrainian concessions and escalating tensions with Europe are casting doubt on the prospects for peace in 2027. And a major storm that brought widespread flooding to Northern California is threatening Southern California with life-threatening flash floods and mudslides, forcing the postponement of Pasadena’s New Year’s Day Rose Parade for the first time in its history.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: C1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Cuba Cracks Down On Dissidents, Russia-Ukraine Ceasefire, California Storm — NPR Up First",
+        "duration_formatted": "14:11",
+        "source_url": "https://feeds.npr.org/510318/podcast.xml",
+        "reading_time_min": 0
+      }
+    },
+    "culture": {
+      "text": {
+        "id": 39,
+        "title": "Books to look out for in 2027 – fiction",
+        "source": "The Guardian - Culture",
+        "source_id": "guardian_culture",
+        "category": "culture",
+        "url": "https://www.theguardian.com/books/2026/dec/31/books-to-look-out-for-in-2027-fiction",
+        "published_at": "2026-12-31T09:00:47",
+        "level": "C2",
+        "slot_level": "C2",
+        "source_level": "C2",
+        "word_count": 1200,
+        "duration_sec": null,
+        "body_text": "The year begins with the long-awaited return of a cult American writer.",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "6ce3ef9d73fab398e9ac63f36dd969a9f6c620f7",
+        "summary": "New novels by Kazuo Ishiguro, Ottessa Moshfegh and Percival Everett are among the highlights of the year ahead The year begins with the long-awaited return of a cult American writer. Donald Antrim’s My Eliot (Granta, January), his first novel in more than a quarter of a century, is a psychedelic, funny-sad autofictional romp in which the protagonist Donald reckons with the ghosts of his family and the difficulties of midlife – featuring TS Eliot as a glowing green possum, and a transcendental parsnip. Kazuo Ishiguro is also in a quirky mood with Miss Lambert Steps Aboard Danger (Faber, March), a spy thriller-cum-musical comedy set in prewar England against the rise of nazism. With influences galore from Wodehouse to Tintin, Christie to The 39 Steps, and characters who frequently burst into song, it’s a knowing caper lit by the glow of nostalgia, with shadows pressing in from all sides.",
+        "origin": "fresh",
+        "badges": [],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Books to look out for in 2027 – fiction — The Guardian - Culture",
+        "duration_formatted": "",
+        "source_url": "https://www.theguardian.com/culture/rss",
+        "reading_time_min": 6
+      },
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2027-01-01",
+    "level": "C2",
+    "word": {
+      "text": "dichotomy",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/daɪˈkɑːtəmi/",
+      "meaning": "a division into two opposing parts",
+      "meaning_fr": "dichotomie",
+      "example": "The article sets up a false dichotomy.",
+      "anki_answer": "dichotomie",
+      "tags": [
+        "reasoning"
+      ],
+      "key": "a905d39f82eea18d60a94986c51498cb588201a9",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/daɪˈkɒt.ə.mi/",
+        "definitions": [
+          "A separation or division into two; a distinction that results in such a division.",
+          "Such a division involving apparently incompatible or opposite principles; a duality.",
+          "The division of a class into two disjoint subclasses that are together comprehensive, as the division of man into white and not white.",
+          "The division of a genus into two species; a division into two subordinate parts."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/dichotomy-au.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "A separation or <a rel=\"mw:WikiLink\" href=\"/wiki/division\" title=\"division\">division</a> into two; a <a rel=\"mw:WikiLink\" href=\"/wiki/distinction\" title=\"distinction\">distinction</a> that results in such a division.",
+          "Such a division involving apparently <a rel=\"mw:WikiLink\" href=\"/wiki/incompatible\" title=\"incompatible\">incompatible</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/opposite\" title=\"opposite\">opposite</a> principles; a <a rel=\"mw:WikiLink\" href=\"/wiki/duality\" title=\"duality\">duality</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt24\" typeof=\"mw:Transclusion\"></span> The division of a <a rel=\"mw:WikiLink\" href=\"/wiki/class\" title=\"class\">class</a> into two <a rel=\"mw:WikiLink\" href=\"/wiki/disjoint\" title=\"disjoint\">disjoint</a> <a rel=\"mw:WikiLink\" href=\"/wiki/subclass\" title=\"subclass\">subclasses</a> that are together <a rel=\"mw:WikiLink\" href=\"/wiki/comprehensive\" title=\"comprehensive\">comprehensive</a>, as the division of <i><a rel=\"mw:WikiLink\" href=\"/wiki/human\" title=\"human\">human</a></i> into <i><a rel=\"mw:WikiLink\" href=\"/wiki/female\" title=\"female\">female</a></i> and <i><a rel=\"mw:WikiLink\" href=\"/wiki/male\" title=\"male\">male</a></i>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt26\" typeof=\"mw:Transclusion\"></span> The division of a <a rel=\"mw:WikiLink\" href=\"/wiki/genus\" title=\"genus\">genus</a> into two <a rel=\"mw:WikiLink\" href=\"/wiki/species\" title=\"species\">species</a>; a division into two subordinate parts."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be hoist by your own petard",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "be harmed by your own plan",
+      "meaning_fr": "être victime de son propre stratagème",
+      "example": "The fraudster was hoist by his own petard.",
+      "anki_answer": "victime stratagème",
+      "tags": [
+        "irony"
+      ],
+      "key": "b3bff3a31f80489dbb31c1ff5e3f1967b29f9200",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "periodization",
+      "aliases": [
+        "periodization",
+        "periodisation"
+      ],
+      "level": "C2",
+      "meaning": "the division of history into named periods",
+      "meaning_fr": "périodisation",
+      "period": "General",
+      "theme": "Science",
+      "example": "Marxist periodization influenced the curriculum.",
+      "tags": [
+        "science"
+      ],
+      "key": "11e728a5bb166447740bf88ad5ea07ff16d8269f",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "13a2df96ad90eaeab49beca35ae2026f317f7091",
+      "kind": "word",
+      "level": "A1",
+      "text": "river",
+      "meaning": "a long natural flow of water",
+      "meaning_fr": "rivière",
+      "example": "The river is very wide here.",
+      "phonetic": "/ˈrɪvər/",
+      "anki_answer": "rivière",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "key": "4b8ecc8dfedae1181b483b2dc1f87f377393c26d",
+      "kind": "expression",
+      "level": "A1",
+      "text": "see you soon",
+      "meaning": "goodbye until a short time later",
+      "meaning_fr": "à bientôt",
+      "example": " Thanks for coming, see you soon.",
+      "phonetic": "",
+      "anki_answer": "à bientôt",
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "key": "50d0d4049963964d1a7783cb9396549ff6fddf13",
+      "kind": "history",
+      "level": "A1",
+      "text": "field",
+      "meaning": "an open area of land",
+      "meaning_fr": "champ",
+      "example": "The farmers worked in the field.",
+      "phonetic": "",
+      "anki_answer": "champ",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "key": "f45e94b23e0528c793b6259e689546b5785238bf",
+      "kind": "word",
+      "level": "A2",
+      "text": "kitchen",
+      "meaning": "the room where food is prepared",
+      "meaning_fr": "cuisine",
+      "example": "She is cooking in the kitchen.",
+      "phonetic": "/ˈkɪtʃɪn/",
+      "anki_answer": "cuisine",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "e80e0e16b69934382ae1b077a267080c5ab34585",
+      "kind": "expression",
+      "level": "A2",
+      "text": "do the shopping",
+      "meaning": "buy food and goods",
+      "meaning_fr": "faire les courses",
+      "example": "I do the shopping on Saturday.",
+      "phonetic": "",
+      "anki_answer": "courses",
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "key": "8391409731bf858babbdef8315d9bd81155e390c",
+      "kind": "history",
+      "level": "A2",
+      "text": "castle",
+      "meaning": "a strong building from the Middle Ages",
+      "meaning_fr": "château",
+      "example": "The castle stands on a hill.",
+      "phonetic": "",
+      "anki_answer": "château",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "key": "f3e15411090bf8abd59586aa57d3cdf4a3b073cb",
+      "kind": "word",
+      "level": "B1",
+      "text": "passenger",
+      "meaning": "a person travelling in a vehicle",
+      "meaning_fr": "passager",
+      "example": "All passengers must fasten seat belts.",
+      "phonetic": "/ˈpæsɪndʒər/",
+      "anki_answer": "passager",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "key": "77d8064d730b59182a2850d120b80ae31f9e9477",
+      "kind": "expression",
+      "level": "B1",
+      "text": "in the long run",
+      "meaning": "over a long period in the future",
+      "meaning_fr": "à long terme",
+      "example": "It will save money in the long run.",
+      "phonetic": "",
+      "anki_answer": "long terme",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "b2bed8df5951f989960d38181c673b5672a39fc7",
+      "kind": "history",
+      "level": "B1",
+      "text": "truce",
+      "meaning": "an agreement to stop fighting",
+      "meaning_fr": "trêve",
+      "example": "A truce was signed in winter.",
+      "phonetic": "",
+      "anki_answer": "trêve",
+      "tags": [
+        "war"
+      ]
+    },
+    {
+      "key": "b6e963d7227b68f4b22b78db34842cfae32f6dff",
+      "kind": "word",
+      "level": "B2",
+      "text": "prevent",
+      "meaning": "stop something from happening",
+      "meaning_fr": "empêcher",
+      "example": "Vaccines prevent disease.",
+      "phonetic": "/prɪˈvent/",
+      "anki_answer": "empêcher",
+      "tags": [
+        "prevention"
+      ]
+    },
+    {
+      "key": "44553b66f1bf3bd6f619d5ddf21767396bd23ab6",
+      "kind": "expression",
+      "level": "B2",
+      "text": "bite the bullet",
+      "meaning": "do something difficult but necessary",
+      "meaning_fr": "prendre son courage à deux mains",
+      "example": "We bit the bullet and paid the bill.",
+      "phonetic": "",
+      "anki_answer": "courage, payer",
+      "tags": [
+        "difficulty"
+      ]
+    },
+    {
+      "key": "abcb5815467737f8d1b664f581c39320e9a38830",
+      "kind": "history",
+      "level": "B2",
+      "text": "renaissance",
+      "meaning": "a European cultural revival from the fourteenth to seventeenth century",
+      "meaning_fr": "renaissance",
+      "example": "The renaissance produced great art.",
+      "phonetic": "",
+      "anki_answer": "renaissance",
+      "tags": [
+        "art"
+      ]
+    },
+    {
+      "key": "20d43eff7db9a5430c4248683909836068a55ff2",
+      "kind": "word",
+      "level": "C1",
+      "text": "inevitable",
+      "meaning": "certain to happen",
+      "meaning_fr": "inévitable",
+      "example": "Some mistakes are inevitable.",
+      "phonetic": "/ɪnˈevɪtəbl/",
+      "anki_answer": "inévitable",
+      "tags": [
+        "certainty"
+      ]
+    },
+    {
+      "key": "1222099347826bd672ce3ce9b42a4706cd604764",
+      "kind": "expression",
+      "level": "C1",
+      "text": "keep something at bay",
+      "meaning": "prevent something unpleasant from coming near",
+      "meaning_fr": "tenir à distance",
+      "example": "Exercise keeps illness at bay.",
+      "phonetic": "",
+      "anki_answer": "tenir distance",
+      "tags": [
+        "prevention"
+      ]
+    },
+    {
+      "key": "59dea0b9cec51253808dfd85009ef48cacc7308a",
+      "kind": "history",
+      "level": "C1",
+      "text": "archaeology",
+      "meaning": "the study of past societies through material remains",
+      "meaning_fr": "archéologie",
+      "example": "Archaeology uncovered the ancient city.",
+      "phonetic": "",
+      "anki_answer": "archéologie",
+      "tags": [
+        "science"
+      ]
+    },
+    {
+      "key": "a905d39f82eea18d60a94986c51498cb588201a9",
+      "kind": "word",
+      "level": "C2",
+      "text": "dichotomy",
+      "meaning": "a division into two opposing parts",
+      "meaning_fr": "dichotomie",
+      "example": "The article sets up a false dichotomy.",
+      "phonetic": "/daɪˈkɑːtəmi/",
+      "anki_answer": "dichotomie",
+      "tags": [
+        "reasoning"
+      ]
+    },
+    {
+      "key": "b3bff3a31f80489dbb31c1ff5e3f1967b29f9200",
+      "kind": "expression",
+      "level": "C2",
+      "text": "be hoist by your own petard",
+      "meaning": "be harmed by your own plan",
+      "meaning_fr": "être victime de son propre stratagème",
+      "example": "The fraudster was hoist by his own petard.",
+      "phonetic": "",
+      "anki_answer": "victime stratagème",
+      "tags": [
+        "irony"
+      ]
+    },
+    {
+      "key": "11e728a5bb166447740bf88ad5ea07ff16d8269f",
+      "kind": "history",
+      "level": "C2",
+      "text": "periodization",
+      "meaning": "the division of history into named periods",
+      "meaning_fr": "périodisation",
+      "example": "Marxist periodization influenced the curriculum.",
+      "phonetic": "",
+      "anki_answer": "périodisation",
+      "tags": [
+        "science"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “river” mean?",
+      "options": [
+        "cuisine",
+        "dichotomie",
+        "empêcher",
+        "inévitable"
+      ],
+      "answer": "rivière",
+      "item_key": "13a2df96ad90eaeab49beca35ae2026f317f7091"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: see you ____",
+      "options": [
+        "bay",
+        "bite",
+        "bullet",
+        "hoist"
+      ],
+      "answer": "soon",
+      "item_key": "4b8ecc8dfedae1181b483b2dc1f87f377393c26d"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “field” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "50d0d4049963964d1a7783cb9396549ff6fddf13"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “kitchen” mean?",
+      "options": [
+        "cuisine",
+        "dichotomie",
+        "empêcher",
+        "inévitable"
+      ],
+      "answer": "cuisine",
+      "item_key": "f45e94b23e0528c793b6259e689546b5785238bf"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: do the ____",
+      "options": [
+        "bay",
+        "bite",
+        "bullet",
+        "hoist"
+      ],
+      "answer": "shopping",
+      "item_key": "e80e0e16b69934382ae1b077a267080c5ab34585"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “castle” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Middle Ages",
+      "item_key": "8391409731bf858babbdef8315d9bd81155e390c"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “passenger” mean?",
+      "options": [
+        "cuisine",
+        "dichotomie",
+        "empêcher",
+        "inévitable"
+      ],
+      "answer": "passager",
+      "item_key": "f3e15411090bf8abd59586aa57d3cdf4a3b073cb"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: in the ____ run",
+      "options": [
+        "bay",
+        "bite",
+        "bullet",
+        "hoist"
+      ],
+      "answer": "long",
+      "item_key": "77d8064d730b59182a2850d120b80ae31f9e9477"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “truce” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "b2bed8df5951f989960d38181c673b5672a39fc7"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “prevent” mean?",
+      "options": [
+        "cuisine",
+        "dichotomie",
+        "empêcher",
+        "inévitable"
+      ],
+      "answer": "empêcher",
+      "item_key": "b6e963d7227b68f4b22b78db34842cfae32f6dff"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: bite the ____",
+      "options": [
+        "bay",
+        "bite",
+        "bullet",
+        "hoist"
+      ],
+      "answer": "bullet",
+      "item_key": "44553b66f1bf3bd6f619d5ddf21767396bd23ab6"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “renaissance” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Early modern",
+      "item_key": "abcb5815467737f8d1b664f581c39320e9a38830"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “inevitable” mean?",
+      "options": [
+        "cuisine",
+        "dichotomie",
+        "empêcher",
+        "inévitable"
+      ],
+      "answer": "inévitable",
+      "item_key": "20d43eff7db9a5430c4248683909836068a55ff2"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: keep ____ at bay",
+      "options": [
+        "bay",
+        "bite",
+        "bullet",
+        "hoist"
+      ],
+      "answer": "something",
+      "item_key": "1222099347826bd672ce3ce9b42a4706cd604764"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “archaeology” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "Antiquity",
+      "item_key": "59dea0b9cec51253808dfd85009ef48cacc7308a"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “dichotomy” mean?",
+      "options": [
+        "cuisine",
+        "dichotomie",
+        "empêcher",
+        "inévitable"
+      ],
+      "answer": "dichotomie",
+      "item_key": "a905d39f82eea18d60a94986c51498cb588201a9"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: be hoist by your own ____",
+      "options": [
+        "bay",
+        "bite",
+        "bullet",
+        "hoist"
+      ],
+      "answer": "petard",
+      "item_key": "b3bff3a31f80489dbb31c1ff5e3f1967b29f9200"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “periodization” belong to?",
+      "options": [
+        "Antiquity",
+        "Early modern",
+        "General",
+        "Middle Ages"
+      ],
+      "answer": "General",
+      "item_key": "11e728a5bb166447740bf88ad5ea07ff16d8269f"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 3,
+    "total": 6,
+    "origins": {
+      "fresh": 2,
+      "adjacent": 1
+    },
+    "source_count": 3,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2027-01-01.json"
+  }
+}

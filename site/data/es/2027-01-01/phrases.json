@@ -1,0 +1,350 @@
+{
+  "A1": {
+    "date": "2027-01-01",
+    "level": "A1",
+    "word": {
+      "text": "negro",
+      "level": "A1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈneɣɾo/",
+      "meaning": "del color más oscuro",
+      "meaning_fr": "noir",
+      "example": "Tiene un gato negro.",
+      "anki_answer": "negro",
+      "tags": [
+        "colores"
+      ],
+      "key": "fba366bdadedf332ab1bfe492671374c4fa49fcd",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "muchas gracias",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "una forma enfática de dar las gracias",
+      "meaning_fr": "merci beaucoup",
+      "example": "Muchas gracias por tu ayuda.",
+      "anki_answer": "muchas gracias",
+      "tags": [
+        "cortesía"
+      ],
+      "key": "4f28930c7aa006407a645ba8cc06fcbc2f94f210",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "barco",
+      "aliases": [
+        "barco",
+        "barcos"
+      ],
+      "level": "A1",
+      "meaning": "un vehículo que navega por el agua",
+      "meaning_fr": "bateau",
+      "period": "Edad Moderna",
+      "theme": "Guerra",
+      "example": "El barco zarpó al amanecer.",
+      "tags": [
+        "viajes"
+      ],
+      "key": "791783ba8853bf9df3fcff967ba0a630c9c79162",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2027-01-01",
+    "level": "A2",
+    "word": {
+      "text": "pesado",
+      "level": "A2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/peˈsaðo/",
+      "meaning": "que pesa mucho",
+      "meaning_fr": "lourd",
+      "example": "Esta caja es demasiado pesada.",
+      "anki_answer": "pesado",
+      "tags": [
+        "peso"
+      ],
+      "key": "f95821e1707f3f5cc70290b4e9dcf3686e0f320e",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "ponerse la ropa",
+      "level": "A2",
+      "type": "phrasal verb",
+      "meaning": "vestirse",
+      "meaning_fr": "s'habiller",
+      "example": "Me pongo la ropa antes de desayunar.",
+      "anki_answer": "ponerse la ropa",
+      "tags": [
+        "diario"
+      ],
+      "key": "f4a7327ae9cfb721722f6f2ca7a4de613564f0a3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "artesanía",
+      "aliases": [
+        "artesanía",
+        "artesanías"
+      ],
+      "level": "A2",
+      "meaning": "una actividad manual especializada",
+      "meaning_fr": "artisanat",
+      "period": "Edad Media",
+      "theme": "Economía",
+      "example": "La artesanía floreció en el pueblo.",
+      "tags": [
+        "trabajo"
+      ],
+      "key": "88978f0d9173df981cb1432d27ae7a095e897067",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2027-01-01",
+    "level": "B1",
+    "word": {
+      "text": "vecino",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/beˈθino/",
+      "meaning": "una persona que vive cerca",
+      "meaning_fr": "voisin",
+      "example": "Mi vecino tiene un jardín pequeño.",
+      "anki_answer": "vecino",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "74165018824fa684a17e7a297f1adf331318ca81",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "salir a la luz",
+      "level": "B1",
+      "type": "phrasal verb",
+      "meaning": "hacerse público",
+      "meaning_fr": "voir le jour",
+      "example": "El documento salió a la luz.",
+      "anki_answer": "salir a la luz",
+      "tags": [
+        "información"
+      ],
+      "key": "6e32d0e1e6fe49e41a1e188aa5833cecb39344b3",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "tregua",
+      "aliases": [
+        "tregua",
+        "treguas"
+      ],
+      "level": "B1",
+      "meaning": "un acuerdo para dejar de combatir",
+      "meaning_fr": "trêve",
+      "period": "General",
+      "theme": "Guerra",
+      "example": "Firmaron una tregua en invierno.",
+      "tags": [
+        "guerra"
+      ],
+      "key": "8da214393c06519f4555fc0553c25f083d0c1f5e",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2027-01-01",
+    "level": "B2",
+    "word": {
+      "text": "industria",
+      "level": "B2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/indusˈtɾja/",
+      "meaning": "la actividad de fabricar bienes a gran escala",
+      "meaning_fr": "industrie",
+      "example": "La industria textil creció deprisa.",
+      "anki_answer": "industria",
+      "tags": [
+        "economía"
+      ],
+      "key": "879f8be55f177153a930d661897dbc7ea575a7f6",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "dar lugar a",
+      "level": "B2",
+      "type": "collocation",
+      "meaning": "producir o permitir algo",
+      "meaning_fr": "donner lieu à",
+      "example": "El error dio lugar a un debate.",
+      "anki_answer": "dar lugar a",
+      "tags": [
+        "causa"
+      ],
+      "key": "b3292a6aa03276037ad161f25119e1c9b2008938",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "soberanía",
+      "aliases": [
+        "soberanía",
+        "soberanias"
+      ],
+      "level": "B2",
+      "meaning": "el poder supremo de un Estado",
+      "meaning_fr": "souveraineté",
+      "period": "Edad Moderna",
+      "theme": "Política",
+      "example": "El tratado reconoció la soberanía.",
+      "tags": [
+        "política"
+      ],
+      "key": "a367b5afbd95673b5d2c0ae3ad2217ffca3b0860",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2027-01-01",
+    "level": "C1",
+    "word": {
+      "text": "igualitario",
+      "level": "C1",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/iɣwaliˈtaɾjo/",
+      "meaning": "que defiende la igualdad de derechos",
+      "meaning_fr": "égalitaire",
+      "example": "El movimiento igualitario creció tras 1830.",
+      "anki_answer": "igualitario",
+      "tags": [
+        "sociedad"
+      ],
+      "key": "6e8ed0c613cbec10a2d7e0586d2b91dbafda626d",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "reconfigurar el mapa político",
+      "level": "C1",
+      "type": "collocation",
+      "meaning": "cambiar la distribución del poder",
+      "meaning_fr": "reconfigurer la carte politique",
+      "example": "El tratado reconfiguró el mapa político.",
+      "anki_answer": "reconfigurar el mapa político",
+      "tags": [
+        "política"
+      ],
+      "key": "9c3eabc2721ecfe7d66056953b3e0ac787cff0e2",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "arqueología",
+      "aliases": [
+        "arqueología",
+        "arqueologia"
+      ],
+      "level": "C1",
+      "meaning": "el estudio de sociedades pasadas mediante restos materiales",
+      "meaning_fr": "archéologie",
+      "period": "Antigüedad",
+      "theme": "Ciencia",
+      "example": "La arqueología reveló la ciudad enterrada.",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "0e3ae5d0508866d840454d560dfd7ee7c8bb0986",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2027-01-01",
+    "level": "C2",
+    "word": {
+      "text": "cartografía",
+      "level": "C2",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/kaɾtoɣɾaˈfia/",
+      "meaning": "el arte y la ciencia de hacer mapas",
+      "meaning_fr": "cartographie",
+      "example": "La cartografía portuguesa mejoró rápidamente.",
+      "anki_answer": "cartografía",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "ba6275ea6d926358822050ea139ef4b860872029",
+      "kind": "word",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "expression": {
+      "expression": "desvelar una continuidad",
+      "level": "C2",
+      "type": "collocation",
+      "meaning": "revelar una continuidad oculta",
+      "meaning_fr": "révéler une continuité",
+      "example": "Desvelaron una continuidad institucional.",
+      "anki_answer": "desvelar una continuidad",
+      "tags": [
+        "historia"
+      ],
+      "key": "385f2001dd9a752772dd0477a1323dcdfbad8bc8",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "periodización",
+      "aliases": [
+        "periodización",
+        "periodizacion"
+      ],
+      "level": "C2",
+      "meaning": "la división de la historia en períodos nombrados",
+      "meaning_fr": "périodisation",
+      "period": "General",
+      "theme": "Ciencia",
+      "example": "La periodización marxista influyó en la escuela.",
+      "tags": [
+        "ciencia"
+      ],
+      "key": "5af1f62f3d51b896ce477bd18bb414fd1745c0b4",
+      "kind": "history"
+    }
+  }
+}
