@@ -1,0 +1,470 @@
+{
+  "A1": {
+    "date": "2027-01-02",
+    "level": "A1",
+    "word": {
+      "text": "water",
+      "level": "A1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈwɔːtər/",
+      "meaning": "a clear liquid used for drinking",
+      "meaning_fr": "eau",
+      "example": "Can I have a glass of water?",
+      "anki_answer": "eau",
+      "tags": [
+        "food"
+      ],
+      "key": "4281452816c6514f9de206484d0dcd0b2395120a",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈwɔː.tə/",
+        "definitions": [
+          "(uncountable) An inorganic compound (of molecular formula H₂O) found at room temperature and pressure as a clear liquid; it is present naturally as rain, and found in rivers, lakes and seas; its solid form is ice and its gaseous form is steam.",
+          "(uncountable, in particular) An inorganic compound (of molecular formula H₂O) found at room temperature and pressure as a clear liquid; it is present naturally as rain, and found in rivers, lakes and seas; its solid form is ice and its gaseous form is steam. The liquid form of this substance: liquid H₂O.",
+          "(uncountable, countable) An inorganic compound (of molecular formula H₂O) found at room temperature and pressure as a clear liquid; it is present naturally as rain, and found in rivers, lakes and seas; its solid form is ice and its gaseous form is steam. A serving of liquid water.",
+          "(alchemy, philosophy) The aforementioned liquid, considered one of the Classical elements or basic elements of alchemy."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/En-uk-water.ogg.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\"></span> An inorganic compound (of molecular formula <style data-mw-deduplicate=\"TemplateStyles:r77195254\" typeof=\"mw:Extension/templatestyles\" about=\"#mwt103\">.mw-parser-output .template-chem2-su{display:inline-block;font-size:80%;line-height:1;vertical-align:-0.35em}.mw-parser-output .template-chem2-su>span{display:block;text-align:left}.mw-parser-output sub.template-chem2-sub{font-size:80%;vertical-align:-0.35em}.mw-parser-output sup.template-chem2-sup{font-size:80%;vertical-align:0.65em}</style><span class=\"chemf nowrap\">H<sub class=\"template-chem2-sub\">2</sub>O</span>) found at <a rel=\"mw:WikiLink\" href=\"/wiki/room_temperature\" title=\"room temperature\">room temperature</a> and pressure as a clear <a rel=\"mw:WikiLink\" href=\"/wiki/liquid\" title=\"liquid\">liquid</a>; it is present naturally as <a rel=\"mw:WikiLink\" href=\"/wiki/rain#Noun\" title=\"rain\">rain</a>, and found in <a rel=\"mw:WikiLink\" href=\"/wiki/river\" title=\"river\">rivers</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/lake\" title=\"lake\">lakes</a> and <a rel=\"mw:WikiLink\" href=\"/wiki/sea\" title=\"sea\">seas</a>; its solid form is <a rel=\"mw:WikiLink\" href=\"/wiki/ice#Noun\" title=\"ice\">ice</a> and its gaseous form is <a rel=\"mw:WikiLink\" href=\"/wiki/steam#Noun\" title=\"steam\">steam</a>.",
+          "<span class=\"usage-label-sense\"></span> The liquid form of this substance: liquid <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r77195254\" about=\"#mwt112\" typeof=\"mw:Extension/templatestyles\"><span class=\"chemf nowrap\">H<sub class=\"template-chem2-sub\">2</sub>O</span>.",
+          "<span class=\"usage-label-sense\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/serving#Noun\" title=\"serving\">serving</a> of liquid water.",
+          "<span class=\"usage-label-sense\" about=\"#mwt124\" typeof=\"mw:Transclusion\"></span> The aforementioned liquid, considered one of the <a rel=\"mw:WikiLink/Interwiki\" href=\"https://en.wikipedia.org/wiki/Classical%20elements\" title=\"w:Classical elements\" about=\"#mwt125\" typeof=\"mw:Transclusion\" class=\"extiw\">Classical elements</a> or basic elements of alchemy."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "how are you",
+      "level": "A1",
+      "type": "everyday phrase",
+      "meaning": "a friendly way to ask about someone",
+      "meaning_fr": "comment ça va",
+      "example": "Hello, how are you today?",
+      "anki_answer": "comment ça va",
+      "tags": [
+        "greeting"
+      ],
+      "key": "41bbbc6aa4eb1d387ed43b3d4f4e035048c8c21e",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> An informal greeting, not requiring a literal response. In form a question, and thus followed by a question mark. Typical responses include:",
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> (Following a noun phrase; stress on <i>are</i>) An expression of derision, that the preceding referent is unworthy of the name. In form of an exclamation, and thus often followed by an exclamation mark."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "year",
+      "aliases": [
+        "year",
+        "years"
+      ],
+      "level": "A1",
+      "meaning": "a period of twelve months",
+      "meaning_fr": "année",
+      "period": "General",
+      "theme": "Society",
+      "example": "The treaty lasted only one year.",
+      "tags": [
+        "time"
+      ],
+      "key": "2e86717f62a0f30e8039b476028365ed37fc7aa0",
+      "kind": "history"
+    }
+  },
+  "A2": {
+    "date": "2027-01-02",
+    "level": "A2",
+    "word": {
+      "text": "quiet",
+      "level": "A2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈkwaɪət/",
+      "meaning": "making little noise",
+      "meaning_fr": "calme, silencieux",
+      "example": "The street was quiet at night.",
+      "anki_answer": "calme",
+      "tags": [
+        "sound"
+      ],
+      "key": "7df4dd0a92abf3cc55a561cb3bd8351ddb8342c0",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈkwaɪ̯.ət/",
+        "definitions": [
+          "With little or no sound; free of disturbing noise.",
+          "Having little motion or activity; calm.",
+          "Not busy, of low quantity.",
+          "Not talking much or not talking loudly; reserved."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/En-us-quiet.ogg.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "With little or no sound; free of <a rel=\"mw:WikiLink\" href=\"/wiki/disturb\" title=\"disturb\">disturbing</a> <a rel=\"mw:WikiLink\" href=\"/wiki/noise\" title=\"noise\">noise</a>.",
+          "Having little <a rel=\"mw:WikiLink\" href=\"/wiki/motion\" title=\"motion\">motion</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/activity\" title=\"activity\">activity</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/calm\" title=\"calm\">calm</a>.",
+          "Not <a rel=\"mw:WikiLink\" href=\"/wiki/busy\" title=\"busy\">busy</a>, of low <a rel=\"mw:WikiLink\" href=\"/wiki/quantity\" title=\"quantity\">quantity</a>.",
+          "Not <a rel=\"mw:WikiLink\" href=\"/wiki/talking\" title=\"talking\">talking</a> much or not talking <a rel=\"mw:WikiLink\" href=\"/wiki/loudly\" title=\"loudly\">loudly</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/reserved\" title=\"reserved\">reserved</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "in front of",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "before something in position",
+      "meaning_fr": "devant",
+      "example": "The car is in front of the house.",
+      "anki_answer": "devant",
+      "tags": [
+        "place"
+      ],
+      "key": "9eb99e7d400a9f1b534a9389632562edcaa90b48",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "At or <a rel=\"mw:WikiLink\" href=\"/wiki/near\" title=\"near\">near</a> the front part of (something).",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/in_the_presence_of\" title=\"in the presence of\">In the presence of</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/in_view_of\" title=\"in view of\">in view of</a> (someone).",
+          "Located <a rel=\"mw:WikiLink\" href=\"/wiki/before\" title=\"before\">before</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/ahead_of\" title=\"ahead of\">ahead of</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/previous\" title=\"previous\">previous</a> to (someone or something)."
+        ]
+      },
+      "audio": {
+        "title": "Beating Speaking Anxiety: 4. I'm scared of speaking in front of people",
+        "url": "http://www.bbc.co.uk/programmes/p0n00bx6",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0n004ry.mp3"
+      }
+    },
+    "history": {
+      "text": "harbor",
+      "aliases": [
+        "harbor",
+        "harbours",
+        "harbour"
+      ],
+      "level": "A2",
+      "meaning": "a safe place for ships to stop",
+      "meaning_fr": "port",
+      "period": "General",
+      "theme": "Economy",
+      "example": "Ships waited in the harbor.",
+      "tags": [
+        "travel"
+      ],
+      "key": "7023032008f71f895461956e4150800b0de4ba0d",
+      "kind": "history"
+    }
+  },
+  "B1": {
+    "date": "2027-01-02",
+    "level": "B1",
+    "word": {
+      "text": "framework",
+      "level": "B1",
+      "type": "word",
+      "pos": "noun",
+      "phonetic": "/ˈfreɪmwɜːrk/",
+      "meaning": "a basic structure that supports something",
+      "meaning_fr": "cadre, structure",
+      "example": "The report provides a useful framework.",
+      "anki_answer": "cadre",
+      "tags": [
+        "structure"
+      ],
+      "key": "987172f3a1717a7f1673ac08d38945e9bde8742d",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈfɹeɪm.wɜːk/",
+        "definitions": [
+          "(literally) A support structure comprising joined parts or conglomerated particles and intervening open spaces of similar or larger size.",
+          "(literally) The arrangement of support beams that represent a building's general shape and size.",
+          "(figuratively) The larger branches of a tree that determine its shape.",
+          "(figuratively) A basic conceptual structure."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/LL-Q1860_%28eng%29-Vealhurl-framework.wav.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt12\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/support\" title=\"support\">support</a> <a rel=\"mw:WikiLink\" href=\"/wiki/structure\" title=\"structure\">structure</a> comprising joined parts or conglomerated particles and intervening open spaces of similar or larger size.",
+          "<span class=\"usage-label-sense\" about=\"#mwt13\" typeof=\"mw:Transclusion\"></span> The arrangement of <a rel=\"mw:WikiLink\" href=\"/wiki/support\" title=\"support\">support</a> <a rel=\"mw:WikiLink\" href=\"/wiki/beam\" title=\"beam\">beams</a> that represent a building's general <a rel=\"mw:WikiLink\" href=\"/wiki/shape\" title=\"shape\">shape</a> and size.",
+          "<span class=\"usage-label-sense\" about=\"#mwt15\" typeof=\"mw:Transclusion\"></span> The larger branches of a <a rel=\"mw:WikiLink\" href=\"/wiki/tree\" title=\"tree\">tree</a> that <a rel=\"mw:WikiLink\" href=\"/wiki/determine\" title=\"determine\">determine</a> its <a rel=\"mw:WikiLink\" href=\"/wiki/shape\" title=\"shape\">shape</a>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt16\" typeof=\"mw:Transclusion\"></span> A <a rel=\"mw:WikiLink\" href=\"/wiki/basic\" title=\"basic\">basic</a> <a rel=\"mw:WikiLink\" href=\"/wiki/conceptual\" title=\"conceptual\">conceptual</a> <a rel=\"mw:WikiLink\" href=\"/wiki/structure\" title=\"structure\">structure</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "be responsible for",
+      "level": "B1",
+      "type": "collocation",
+      "meaning": "have the duty for something",
+      "meaning_fr": "être responsable de",
+      "example": "Who is responsible for the project?",
+      "anki_answer": "responsable",
+      "tags": [
+        "work"
+      ],
+      "key": "17c62b984e3ee0d4a8ba7cb81e231061ddc6081f",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "migration",
+      "aliases": [
+        "migration",
+        "migrations"
+      ],
+      "level": "B1",
+      "meaning": "movement of people to another place",
+      "meaning_fr": "migration",
+      "period": "General",
+      "theme": "Society",
+      "example": "Migration changed the cities.",
+      "tags": [
+        "society"
+      ],
+      "key": "805b14216c9e92517697bc8453c108f325ffd5da",
+      "kind": "history"
+    }
+  },
+  "B2": {
+    "date": "2027-01-02",
+    "level": "B2",
+    "word": {
+      "text": "suggest",
+      "level": "B2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/səˈdʒest/",
+      "meaning": "put forward an idea",
+      "meaning_fr": "suggérer",
+      "example": "I suggest we leave early.",
+      "anki_answer": "suggérer",
+      "tags": [
+        "ideas"
+      ],
+      "key": "3da74e842ad37afdf32b5892dc609275660f2be6",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/səˈd͡ʒɛst/",
+        "definitions": [
+          "(transitive) To imply but stop short of explicitly stating (something).",
+          "(transitive) To cause one to suppose (something); to bring to one's mind the idea (of something).",
+          "(transitive) To explicitly mention (something) as a possibility for consideration, often to recommend it.",
+          "(obsolete, transitive) To seduce; to prompt to evil; to tempt."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/En-us-suggest.ogg.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt14\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/imply\" title=\"imply\">imply</a> but stop short of <a rel=\"mw:WikiLink\" href=\"/wiki/explicitly\" title=\"explicitly\">explicitly</a> stating (something).",
+          "<span class=\"usage-label-sense\" about=\"#mwt17\" typeof=\"mw:Transclusion\"></span> To cause one to <a rel=\"mw:WikiLink\" href=\"/wiki/suppose\" title=\"suppose\">suppose</a> (something); to bring to one's mind the idea (of something).",
+          "<span class=\"usage-label-sense\" about=\"#mwt23\" typeof=\"mw:Transclusion\"></span> To explicitly <a rel=\"mw:WikiLink\" href=\"/wiki/mention\" title=\"mention\">mention</a> (something) as a possibility for consideration, often to <a rel=\"mw:WikiLink\" href=\"/wiki/recommend\" title=\"recommend\">recommend</a> it.",
+          "<span class=\"usage-label-sense\" about=\"#mwt30\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/seduce\" title=\"seduce\">seduce</a>; to prompt to evil; to <a rel=\"mw:WikiLink\" href=\"/wiki/tempt\" title=\"tempt\">tempt</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "hit the sack",
+      "level": "B2",
+      "type": "idiom",
+      "meaning": "go to bed",
+      "meaning_fr": "aller au lit",
+      "example": "It is midnight, I will hit the sack.",
+      "anki_answer": "aller lit",
+      "tags": [
+        "sleep"
+      ],
+      "key": "bc4594be245811025e1f1e7415c4bfdb9e4cf1f7",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt4\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/go_to_bed\" title=\"go to bed\">go to bed</a>."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "railway",
+      "aliases": [
+        "railway",
+        "railroads",
+        "railroad"
+      ],
+      "level": "B2",
+      "meaning": "a track for trains",
+      "meaning_fr": "chemin de fer",
+      "period": "19th century",
+      "theme": "Economy",
+      "example": "The railway reached the coast.",
+      "tags": [
+        "travel"
+      ],
+      "key": "3d977b83d28f9111659d6c23f89b2b36fc115b5f",
+      "kind": "history"
+    }
+  },
+  "C1": {
+    "date": "2027-01-02",
+    "level": "C1",
+    "word": {
+      "text": "advocate",
+      "level": "C1",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ˈædvəkeɪt/",
+      "meaning": "publicly support a policy or idea",
+      "meaning_fr": "préconiser",
+      "example": "She advocates shorter working hours.",
+      "anki_answer": "préconiser",
+      "tags": [
+        "opinion"
+      ],
+      "key": "29e68837011084c08a050afb8a6f11e32f51ddea",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈæd.və.kət/",
+        "definitions": [
+          "Someone whose job is to speak for someone's case in a court of law; a counsel.",
+          "Anyone who argues the case of another; an intercessor.",
+          "A person who speaks in support of something, or someone; proponent",
+          "A person who supports others to make their voices heard, or ideally for them to speak up for themselves."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/En-us-advocate-noun.ogg.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "Someone whose job is to speak for someone's case in a court of law; a <a rel=\"mw:WikiLink\" href=\"/wiki/counsel\" title=\"counsel\">counsel</a>. <style data-mw-deduplicate=\"TemplateStyles:r90144991\" typeof=\"mw:Extension/templatestyles mw:Transclusion\" about=\"#mwt28\">.mw-parser-output .defdate{font-size:smaller}</style>",
+          "Anyone who argues the case of another; an <a rel=\"mw:WikiLink\" href=\"/wiki/intercessor\" title=\"intercessor\">intercessor</a>. <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt31\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "A person who speaks in support of something, or someone; proponent <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r90144991\" about=\"#mwt34\" typeof=\"mw:Extension/templatestyles mw:Transclusion\">",
+          "A person who supports others to make their voices heard, or ideally for them to speak up for themselves."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "hedge your bets",
+      "level": "C1",
+      "type": "idiom",
+      "meaning": "reduce risk by supporting several options",
+      "meaning_fr": "ne pas mettre tous ses œufs dans le même panier",
+      "example": "Investors hedge their bets.",
+      "anki_answer": "réduire risque",
+      "tags": [
+        "risk"
+      ],
+      "key": "7230adbe8b6f37662f8f5cc16b47e278cda963ce",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {},
+      "audio": null
+    },
+    "history": {
+      "text": "philosophe",
+      "aliases": [
+        "philosophe",
+        "philosophes"
+      ],
+      "level": "C1",
+      "meaning": "an eighteenth-century French intellectual",
+      "meaning_fr": "philosophe",
+      "period": "18th century",
+      "theme": "Culture",
+      "example": "Each philosophe defended reasoned debate.",
+      "tags": [
+        "culture"
+      ],
+      "key": "a0d4e82a61cb05542cfe3a69853e90c1c53030c0",
+      "kind": "history"
+    }
+  },
+  "C2": {
+    "date": "2027-01-02",
+    "level": "C2",
+    "word": {
+      "text": "obviate",
+      "level": "C2",
+      "type": "word",
+      "pos": "verb",
+      "phonetic": "/ˈɑːbvieɪt/",
+      "meaning": "remove the need for something",
+      "meaning_fr": "rendre inutile",
+      "example": "Automation obviates manual entry.",
+      "anki_answer": "rendre inutile",
+      "tags": [
+        "necessity"
+      ],
+      "key": "685325b4dda5c5993287bcd0d383f63530087d27",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈɒb.viˌeɪt/",
+        "definitions": [
+          "(transitive) To anticipate and prevent or bypass (something which would otherwise have been necessary or required); to render (something) unnecessary.",
+          "(transitive) To avoid (a future problem or difficult situation)."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/LL-Q1860_%28eng%29-Vealhurl-obviate.wav.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt17\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/make#Verb\" title=\"make\">make</a> (something) <a rel=\"mw:WikiLink\" href=\"/wiki/unnecessary\" title=\"unnecessary\">unnecessary</a>; to anticipate and prevent or bypass (something which would otherwise have been necessary or required)",
+          "<span class=\"usage-label-sense\" about=\"#mwt20\" typeof=\"mw:Transclusion\"></span> To <a rel=\"mw:WikiLink\" href=\"/wiki/avoid\" title=\"avoid\">avoid</a> (a future <a rel=\"mw:WikiLink\" href=\"/wiki/problem\" title=\"problem\">problem</a> or difficult situation).",
+          "<span class=\"usage-label-sense\" about=\"#mwt72\" typeof=\"mw:Transclusion\"></span> <span class=\"form-of-definition use-with-mention\" about=\"#mwt73\" typeof=\"mw:Transclusion\">Synonym of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/obviative#English\" title=\"obviative\">obviative</a></i></span></span>.",
+          "<span class=\"usage-label-sense\" about=\"#mwt75\" typeof=\"mw:Transclusion\"></span> <span class=\"form-of-definition use-with-mention\" about=\"#mwt76\" typeof=\"mw:Transclusion\">Synonym of <span class=\"form-of-definition-link\"><i class=\"Latn mention\" lang=\"en\"><a rel=\"mw:WikiLink\" href=\"/wiki/obviative#English\" title=\"obviative\">obviative</a></i></span></span>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "flog a dead horse",
+      "level": "C2",
+      "type": "idiom",
+      "meaning": "waste effort on a hopeless cause",
+      "meaning_fr": "battre l'eau, perdre son temps",
+      "example": "Arguing now is flogging a dead horse.",
+      "anki_answer": "perdre temps",
+      "tags": [
+        "futility"
+      ],
+      "key": "c9261a328706cb9daec6bc8ba4b36e5ef9fad6ef",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "<span class=\"usage-label-sense\" about=\"#mwt6\" typeof=\"mw:Transclusion\"></span> To attempt to get more out of something that cannot give more; to attempt to arouse fresh interest in something that is either hopeless or already settled.",
+          "<span class=\"usage-label-sense\" about=\"#mwt7\" typeof=\"mw:Transclusion\"></span> To attempt to get extra <a rel=\"mw:WikiLink\" href=\"/wiki/work\" title=\"work\">work</a> out of a ship's crew during the <a rel=\"mw:WikiLink\" href=\"/wiki/dead_horse\" title=\"dead horse\">dead horse</a> period."
+        ]
+      },
+      "audio": null
+    },
+    "history": {
+      "text": "hegemony",
+      "aliases": [
+        "hegemony",
+        "dominance"
+      ],
+      "level": "C2",
+      "meaning": "leadership or dominance by one state or group",
+      "meaning_fr": "hégémonie",
+      "period": "Cold War",
+      "theme": "Empire",
+      "example": "The empire maintained regional hegemony.",
+      "tags": [
+        "power"
+      ],
+      "key": "83bc272abfd3282bbffcbb88d77dfa56f1703dbc",
+      "kind": "history"
+    }
+  }
+}

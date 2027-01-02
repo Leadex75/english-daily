@@ -1,0 +1,754 @@
+{
+  "date": "2027-01-02",
+  "lang": "en",
+  "level": "A2",
+  "slots": {
+    "news": {
+      "text": {
+        "id": 24,
+        "title": "Truck explosion in New York City injures eight people",
+        "source": "BBC News - World",
+        "source_id": "bbc_news_world",
+        "category": "news",
+        "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2027-01-01T20:38:39",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 561,
+        "duration_sec": null,
+        "body_text": "A truck in New York City's East Village neighbourhood of Manhattan has exploded, injuring eight people, including two who are in \"severe\" condition. According to police, the explosion appears to have been caused \"by a propane tank attached to a makeshift stove inside the truck\".",
+        "audio_url": null,
+        "description": null,
+        "license": "proprietary",
+        "attribution": null,
+        "truncated": true,
+        "guid_hash": "466a3ebd36f33e94111d7ffe754be7394c71697b",
+        "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+        "origin": "adjacent",
+        "badges": [
+          "Closest level: B1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Truck explosion in New York City injures eight people — BBC News - World",
+        "duration_formatted": "",
+        "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "reading_time_min": 3
+      },
+      "audio": null
+    },
+    "culture": {
+      "text": {
+        "id": 1853033068,
+        "title": "Project Gutenberg #964",
+        "source": "Project Gutenberg",
+        "source_id": "gutenberg_text",
+        "category": "culture",
+        "url": "https://www.gutenberg.org/ebooks/964",
+        "published_at": "2027-01-02T11:58:55",
+        "level": "A2",
+        "slot_level": "A2",
+        "source_level": "B1",
+        "word_count": 900,
+        "duration_sec": null,
+        "body_text": "richest coursing that ever I saw. The Knight dismounts and they come this way, and are even now below in the great hall.\" \"Lo, see ye there now,\" quoth Prior Vincent. \"Here ye have a knight with so lean a purse as scarce to buy him a crust of bread to munch, yet he keeps a band of retainers and puts rich trappings upon his horse's hide, while his own back goeth bare. Is it not well that such men should be brought low?\" \"But art thou sure,\" said the little doctor tremulously, \"that this knight will do us no harm? Such as he are fierce when crossed, and he hath a band of naughty men at his heels. Mayhap thou hadst better give an extension of his debt.\" Thus he spake, for he was afraid Sir Richard might do him a harm. \"Thou needst not fear,\" said the Prior, looking down at the little man beside him. \"This knight is gentle and would as soon think of harming an old woman as thee.\" As the Prior finished, a door at the lower end of the refectory swung open, and in came Sir Richard, with folded hands and head bowed upon his breast. Thus humbly he walked slowly up the hall, while his men-at-arms stood about the door. When he had come to where the Prior sat, he knelt upon one knee. \"Save and keep thee, Sir Prior,\" said he, \"I am come to keep my day.\" Then the first word that the Prior said to him was \"Hast thou brought my money?\" \"Alas! I have not so much as one penny upon my body,\" said the Knight; whereat the Prior's eyes sparkled. \"Now, thou art a shrewd debtor, I wot,\" said he. Then, \"Sir Sheriff, I drink to thee.\" But still the Knight kneeled upon the hard stones, so the Prior turned to him again. \"What wouldst thou have?\" quoth he sharply. At these words, a slow red mounted into the Knight's cheeks; but still he knelt. \"I would crave thy mercy,\" said he. \"As thou hopest for Heaven's mercy, show mercy to me. Strip me not of my lands and so reduce a true knight to poverty.\" \"Thy day is broken and thy lands forfeit,\" said the man of law, plucking up his spirits at the Knight's humble speech. Quoth Sir Richard, \"Thou man of law, wilt thou not befriend me in mine hour of need?\" \"Nay,\" said the other, \"I hold with this holy Prior, who hath paid me my fees in hard gold, so that I am bounder to him.\" \"Wilt thou not be my friend, Sir Sheriff?\" said Sir Richard. \"Nay, 'fore Heaven,\" quoth the Sheriff of Nottingham, \"this is no business of mine, yet I will do what I may,\" and he nudged the Prior beneath the cloth with his knee. \"Wilt thou not ease him of some of his debts, Sir Prior?\" At this the Prior smiled grimly. \"Pay me three hundred pounds, Sir Richard,\" said he, \"and I will give thee quittance of thy debt.\" \"Thou knowest, Sir Prior, that it is as easy for me to pay four hundred pounds as three hundred,\" said Sir Richard. \"But wilt thou not give me another twelvemonth to pay my debt?\" \"Not another day,\" said the Prior sternly. \"And is this all thou wilt do for me?\" asked the Knight. \"Now, out upon thee, false knight!\" cried the Prior, bursting forth in anger. \"Either pay thy debt as I have said, or release thy land and get thee gone from out my hall.\" Then Sir Richard arose to his feet. \"Thou false, lying priest!\" said he in so stern a voice that the man of law shrunk affrighted, \"I am no false knight, as thou knowest full well, but have even held my place in the press and the tourney. Hast thou so little courtesy that thou wouldst see a true knight kneel for all this time, or see him come into thy hall and never offer him meat or drink?\" Then quoth the man of law in a trembling voice, \"This is surely an ill way to talk of matters appertaining to business; let us be mild in speech. What wilt thou pay this knight, Sir Prior, to give thee release of his land?\" \"I would have given him two hundred pounds,\" quoth the Prior, \"but since he hath spoken so vilely to my teeth, not one groat over one hundred pounds will he get.\" \"Hadst thou offered me a thousand pounds, false prior,\" said the Knight, \"thou wouldst not have got an inch of my land.\" Then turning to where his men-at-arms stood near the door, he called, \"Come hither,\" and beckoned with his finger; whereupon the tallest of them all came forward and handed him a long leathern bag. Sir Richard took the bag and shot from it upon the table a glittering stream of golden money. \"Bear in mind, Sir Prior,\" said he, \"that thou hast promised me quittance for three hundred pounds. Not one farthing above that shalt thou get.\" So saying, he counted out three hundred pounds and pushed it toward the Prior. But now the Prior's hands dropped at his sides and the Prior's head hung upon his shoulder, for not only had he lost all hopes of the land, but he had forgiven the Knight one",
+        "audio_url": null,
+        "description": null,
+        "license": "public_domain",
+        "attribution": "Project Gutenberg",
+        "truncated": false,
+        "guid_hash": "c36697a91ebd38820fea79f83598da6f5d05452c",
+        "summary": "richest coursing that ever I saw. The Knight dismounts and they come this way, and are even now below in the great hall.\" \"Lo, see ye there now,\" quoth Prior Vincent. \"Here ye have a knight with so lean a purse as scarce to buy him a crust of bread to munch, yet he keeps a band of retainers and puts rich trappings upon his horse's hide, while his own back goeth bare. Is it not well that such men s",
+        "origin": "adjacent",
+        "badges": [
+          "Reserve · Project Gutenberg",
+          "Closest level: B1"
+        ],
+        "periods": [],
+        "themes": [],
+        "history_terms": [],
+        "alt_text": "Project Gutenberg #964 — Project Gutenberg",
+        "duration_formatted": "",
+        "source_url": "https://www.gutenberg.org/cache/epub/",
+        "reading_time_min": 5
+      },
+      "audio": null
+    },
+    "history": {
+      "text": null,
+      "audio": null
+    }
+  },
+  "phrase": {
+    "date": "2027-01-02",
+    "level": "A2",
+    "word": {
+      "text": "quiet",
+      "level": "A2",
+      "type": "word",
+      "pos": "adjective",
+      "phonetic": "/ˈkwaɪət/",
+      "meaning": "making little noise",
+      "meaning_fr": "calme, silencieux",
+      "example": "The street was quiet at night.",
+      "anki_answer": "calme",
+      "tags": [
+        "sound"
+      ],
+      "key": "7df4dd0a92abf3cc55a561cb3bd8351ddb8342c0",
+      "kind": "word",
+      "dictionary": {
+        "phonetic": "/ˈkwaɪ̯.ət/",
+        "definitions": [
+          "With little or no sound; free of disturbing noise.",
+          "Having little motion or activity; calm.",
+          "Not busy, of low quantity.",
+          "Not talking much or not talking loudly; reserved."
+        ],
+        "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/En-us-quiet.ogg.mp3"
+      },
+      "wiktionary": {
+        "definitions": [
+          "With little or no sound; free of <a rel=\"mw:WikiLink\" href=\"/wiki/disturb\" title=\"disturb\">disturbing</a> <a rel=\"mw:WikiLink\" href=\"/wiki/noise\" title=\"noise\">noise</a>.",
+          "Having little <a rel=\"mw:WikiLink\" href=\"/wiki/motion\" title=\"motion\">motion</a> or <a rel=\"mw:WikiLink\" href=\"/wiki/activity\" title=\"activity\">activity</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/calm\" title=\"calm\">calm</a>.",
+          "Not <a rel=\"mw:WikiLink\" href=\"/wiki/busy\" title=\"busy\">busy</a>, of low <a rel=\"mw:WikiLink\" href=\"/wiki/quantity\" title=\"quantity\">quantity</a>.",
+          "Not <a rel=\"mw:WikiLink\" href=\"/wiki/talking\" title=\"talking\">talking</a> much or not talking <a rel=\"mw:WikiLink\" href=\"/wiki/loudly\" title=\"loudly\">loudly</a>; <a rel=\"mw:WikiLink\" href=\"/wiki/reserved\" title=\"reserved\">reserved</a>."
+        ]
+      },
+      "audio": null
+    },
+    "expression": {
+      "expression": "in front of",
+      "level": "A2",
+      "type": "collocation",
+      "meaning": "before something in position",
+      "meaning_fr": "devant",
+      "example": "The car is in front of the house.",
+      "anki_answer": "devant",
+      "tags": [
+        "place"
+      ],
+      "key": "9eb99e7d400a9f1b534a9389632562edcaa90b48",
+      "kind": "expression",
+      "dictionary": {},
+      "wiktionary": {
+        "definitions": [
+          "At or <a rel=\"mw:WikiLink\" href=\"/wiki/near\" title=\"near\">near</a> the front part of (something).",
+          "<a rel=\"mw:WikiLink\" href=\"/wiki/in_the_presence_of\" title=\"in the presence of\">In the presence of</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/in_view_of\" title=\"in view of\">in view of</a> (someone).",
+          "Located <a rel=\"mw:WikiLink\" href=\"/wiki/before\" title=\"before\">before</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/ahead_of\" title=\"ahead of\">ahead of</a>, <a rel=\"mw:WikiLink\" href=\"/wiki/previous\" title=\"previous\">previous</a> to (someone or something)."
+        ]
+      },
+      "audio": {
+        "title": "Beating Speaking Anxiety: 4. I'm scared of speaking in front of people",
+        "url": "http://www.bbc.co.uk/programmes/p0n00bx6",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0n004ry.mp3"
+      }
+    },
+    "history": {
+      "text": "harbor",
+      "aliases": [
+        "harbor",
+        "harbours",
+        "harbour"
+      ],
+      "level": "A2",
+      "meaning": "a safe place for ships to stop",
+      "meaning_fr": "port",
+      "period": "General",
+      "theme": "Economy",
+      "example": "Ships waited in the harbor.",
+      "tags": [
+        "travel"
+      ],
+      "key": "7023032008f71f895461956e4150800b0de4ba0d",
+      "kind": "history"
+    }
+  },
+  "glossary": [
+    {
+      "key": "4281452816c6514f9de206484d0dcd0b2395120a",
+      "kind": "word",
+      "level": "A1",
+      "text": "water",
+      "meaning": "a clear liquid used for drinking",
+      "meaning_fr": "eau",
+      "example": "Can I have a glass of water?",
+      "phonetic": "/ˈwɔːtər/",
+      "anki_answer": "eau",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "key": "41bbbc6aa4eb1d387ed43b3d4f4e035048c8c21e",
+      "kind": "expression",
+      "level": "A1",
+      "text": "how are you",
+      "meaning": "a friendly way to ask about someone",
+      "meaning_fr": "comment ça va",
+      "example": "Hello, how are you today?",
+      "phonetic": "",
+      "anki_answer": "comment ça va",
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "key": "2e86717f62a0f30e8039b476028365ed37fc7aa0",
+      "kind": "history",
+      "level": "A1",
+      "text": "year",
+      "meaning": "a period of twelve months",
+      "meaning_fr": "année",
+      "example": "The treaty lasted only one year.",
+      "phonetic": "",
+      "anki_answer": "année",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "key": "7df4dd0a92abf3cc55a561cb3bd8351ddb8342c0",
+      "kind": "word",
+      "level": "A2",
+      "text": "quiet",
+      "meaning": "making little noise",
+      "meaning_fr": "calme, silencieux",
+      "example": "The street was quiet at night.",
+      "phonetic": "/ˈkwaɪət/",
+      "anki_answer": "calme",
+      "tags": [
+        "sound"
+      ]
+    },
+    {
+      "key": "9eb99e7d400a9f1b534a9389632562edcaa90b48",
+      "kind": "expression",
+      "level": "A2",
+      "text": "in front of",
+      "meaning": "before something in position",
+      "meaning_fr": "devant",
+      "example": "The car is in front of the house.",
+      "phonetic": "",
+      "anki_answer": "devant",
+      "tags": [
+        "place"
+      ]
+    },
+    {
+      "key": "7023032008f71f895461956e4150800b0de4ba0d",
+      "kind": "history",
+      "level": "A2",
+      "text": "harbor",
+      "meaning": "a safe place for ships to stop",
+      "meaning_fr": "port",
+      "example": "Ships waited in the harbor.",
+      "phonetic": "",
+      "anki_answer": "port",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "key": "987172f3a1717a7f1673ac08d38945e9bde8742d",
+      "kind": "word",
+      "level": "B1",
+      "text": "framework",
+      "meaning": "a basic structure that supports something",
+      "meaning_fr": "cadre, structure",
+      "example": "The report provides a useful framework.",
+      "phonetic": "/ˈfreɪmwɜːrk/",
+      "anki_answer": "cadre",
+      "tags": [
+        "structure"
+      ]
+    },
+    {
+      "key": "17c62b984e3ee0d4a8ba7cb81e231061ddc6081f",
+      "kind": "expression",
+      "level": "B1",
+      "text": "be responsible for",
+      "meaning": "have the duty for something",
+      "meaning_fr": "être responsable de",
+      "example": "Who is responsible for the project?",
+      "phonetic": "",
+      "anki_answer": "responsable",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "805b14216c9e92517697bc8453c108f325ffd5da",
+      "kind": "history",
+      "level": "B1",
+      "text": "migration",
+      "meaning": "movement of people to another place",
+      "meaning_fr": "migration",
+      "example": "Migration changed the cities.",
+      "phonetic": "",
+      "anki_answer": "migration",
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "key": "3da74e842ad37afdf32b5892dc609275660f2be6",
+      "kind": "word",
+      "level": "B2",
+      "text": "suggest",
+      "meaning": "put forward an idea",
+      "meaning_fr": "suggérer",
+      "example": "I suggest we leave early.",
+      "phonetic": "/səˈdʒest/",
+      "anki_answer": "suggérer",
+      "tags": [
+        "ideas"
+      ]
+    },
+    {
+      "key": "bc4594be245811025e1f1e7415c4bfdb9e4cf1f7",
+      "kind": "expression",
+      "level": "B2",
+      "text": "hit the sack",
+      "meaning": "go to bed",
+      "meaning_fr": "aller au lit",
+      "example": "It is midnight, I will hit the sack.",
+      "phonetic": "",
+      "anki_answer": "aller lit",
+      "tags": [
+        "sleep"
+      ]
+    },
+    {
+      "key": "3d977b83d28f9111659d6c23f89b2b36fc115b5f",
+      "kind": "history",
+      "level": "B2",
+      "text": "railway",
+      "meaning": "a track for trains",
+      "meaning_fr": "chemin de fer",
+      "example": "The railway reached the coast.",
+      "phonetic": "",
+      "anki_answer": "chemin de fer",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "key": "29e68837011084c08a050afb8a6f11e32f51ddea",
+      "kind": "word",
+      "level": "C1",
+      "text": "advocate",
+      "meaning": "publicly support a policy or idea",
+      "meaning_fr": "préconiser",
+      "example": "She advocates shorter working hours.",
+      "phonetic": "/ˈædvəkeɪt/",
+      "anki_answer": "préconiser",
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "key": "7230adbe8b6f37662f8f5cc16b47e278cda963ce",
+      "kind": "expression",
+      "level": "C1",
+      "text": "hedge your bets",
+      "meaning": "reduce risk by supporting several options",
+      "meaning_fr": "ne pas mettre tous ses œufs dans le même panier",
+      "example": "Investors hedge their bets.",
+      "phonetic": "",
+      "anki_answer": "réduire risque",
+      "tags": [
+        "risk"
+      ]
+    },
+    {
+      "key": "a0d4e82a61cb05542cfe3a69853e90c1c53030c0",
+      "kind": "history",
+      "level": "C1",
+      "text": "philosophe",
+      "meaning": "an eighteenth-century French intellectual",
+      "meaning_fr": "philosophe",
+      "example": "Each philosophe defended reasoned debate.",
+      "phonetic": "",
+      "anki_answer": "philosophe",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "key": "685325b4dda5c5993287bcd0d383f63530087d27",
+      "kind": "word",
+      "level": "C2",
+      "text": "obviate",
+      "meaning": "remove the need for something",
+      "meaning_fr": "rendre inutile",
+      "example": "Automation obviates manual entry.",
+      "phonetic": "/ˈɑːbvieɪt/",
+      "anki_answer": "rendre inutile",
+      "tags": [
+        "necessity"
+      ]
+    },
+    {
+      "key": "c9261a328706cb9daec6bc8ba4b36e5ef9fad6ef",
+      "kind": "expression",
+      "level": "C2",
+      "text": "flog a dead horse",
+      "meaning": "waste effort on a hopeless cause",
+      "meaning_fr": "battre l'eau, perdre son temps",
+      "example": "Arguing now is flogging a dead horse.",
+      "phonetic": "",
+      "anki_answer": "perdre temps",
+      "tags": [
+        "futility"
+      ]
+    },
+    {
+      "key": "83bc272abfd3282bbffcbb88d77dfa56f1703dbc",
+      "kind": "history",
+      "level": "C2",
+      "text": "hegemony",
+      "meaning": "leadership or dominance by one state or group",
+      "meaning_fr": "hégémonie",
+      "example": "The empire maintained regional hegemony.",
+      "phonetic": "",
+      "anki_answer": "hégémonie",
+      "tags": [
+        "power"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A1",
+      "prompt": "What does “water” mean?",
+      "options": [
+        "cadre, structure",
+        "calme, silencieux",
+        "eau",
+        "préconiser"
+      ],
+      "answer": "eau",
+      "item_key": "4281452816c6514f9de206484d0dcd0b2395120a"
+    },
+    {
+      "id": "A1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A1",
+      "prompt": "Complete the expression: how are ____",
+      "options": [
+        "are",
+        "bets",
+        "dead",
+        "flog"
+      ],
+      "answer": "you",
+      "item_key": "41bbbc6aa4eb1d387ed43b3d4f4e035048c8c21e"
+    },
+    {
+      "id": "A1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A1",
+      "prompt": "Which period does “year” belong to?",
+      "options": [
+        "18th century",
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "2e86717f62a0f30e8039b476028365ed37fc7aa0"
+    },
+    {
+      "id": "A2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "A2",
+      "prompt": "What does “quiet” mean?",
+      "options": [
+        "cadre, structure",
+        "calme, silencieux",
+        "eau",
+        "préconiser"
+      ],
+      "answer": "calme, silencieux",
+      "item_key": "7df4dd0a92abf3cc55a561cb3bd8351ddb8342c0"
+    },
+    {
+      "id": "A2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "A2",
+      "prompt": "Complete the expression: in ____ of",
+      "options": [
+        "are",
+        "bets",
+        "dead",
+        "flog"
+      ],
+      "answer": "front",
+      "item_key": "9eb99e7d400a9f1b534a9389632562edcaa90b48"
+    },
+    {
+      "id": "A2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "A2",
+      "prompt": "Which period does “harbor” belong to?",
+      "options": [
+        "18th century",
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "7023032008f71f895461956e4150800b0de4ba0d"
+    },
+    {
+      "id": "B1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B1",
+      "prompt": "What does “framework” mean?",
+      "options": [
+        "cadre, structure",
+        "calme, silencieux",
+        "eau",
+        "préconiser"
+      ],
+      "answer": "cadre, structure",
+      "item_key": "987172f3a1717a7f1673ac08d38945e9bde8742d"
+    },
+    {
+      "id": "B1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B1",
+      "prompt": "Complete the expression: be ____ for",
+      "options": [
+        "are",
+        "bets",
+        "dead",
+        "flog"
+      ],
+      "answer": "responsible",
+      "item_key": "17c62b984e3ee0d4a8ba7cb81e231061ddc6081f"
+    },
+    {
+      "id": "B1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B1",
+      "prompt": "Which period does “migration” belong to?",
+      "options": [
+        "18th century",
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "General",
+      "item_key": "805b14216c9e92517697bc8453c108f325ffd5da"
+    },
+    {
+      "id": "B2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "B2",
+      "prompt": "What does “suggest” mean?",
+      "options": [
+        "cadre, structure",
+        "calme, silencieux",
+        "eau",
+        "préconiser"
+      ],
+      "answer": "suggérer",
+      "item_key": "3da74e842ad37afdf32b5892dc609275660f2be6"
+    },
+    {
+      "id": "B2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "B2",
+      "prompt": "Complete the expression: hit the ____",
+      "options": [
+        "are",
+        "bets",
+        "dead",
+        "flog"
+      ],
+      "answer": "sack",
+      "item_key": "bc4594be245811025e1f1e7415c4bfdb9e4cf1f7"
+    },
+    {
+      "id": "B2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "B2",
+      "prompt": "Which period does “railway” belong to?",
+      "options": [
+        "18th century",
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "19th century",
+      "item_key": "3d977b83d28f9111659d6c23f89b2b36fc115b5f"
+    },
+    {
+      "id": "C1-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C1",
+      "prompt": "What does “advocate” mean?",
+      "options": [
+        "cadre, structure",
+        "calme, silencieux",
+        "eau",
+        "préconiser"
+      ],
+      "answer": "préconiser",
+      "item_key": "29e68837011084c08a050afb8a6f11e32f51ddea"
+    },
+    {
+      "id": "C1-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C1",
+      "prompt": "Complete the expression: ____ your bets",
+      "options": [
+        "are",
+        "bets",
+        "dead",
+        "flog"
+      ],
+      "answer": "hedge",
+      "item_key": "7230adbe8b6f37662f8f5cc16b47e278cda963ce"
+    },
+    {
+      "id": "C1-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C1",
+      "prompt": "Which period does “philosophe” belong to?",
+      "options": [
+        "18th century",
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "18th century",
+      "item_key": "a0d4e82a61cb05542cfe3a69853e90c1c53030c0"
+    },
+    {
+      "id": "C2-word",
+      "type": "multiple-choice",
+      "kind": "word",
+      "level": "C2",
+      "prompt": "What does “obviate” mean?",
+      "options": [
+        "cadre, structure",
+        "calme, silencieux",
+        "eau",
+        "préconiser"
+      ],
+      "answer": "rendre inutile",
+      "item_key": "685325b4dda5c5993287bcd0d383f63530087d27"
+    },
+    {
+      "id": "C2-expression",
+      "type": "cloze",
+      "kind": "expression",
+      "level": "C2",
+      "prompt": "Complete the expression: flog a dead ____",
+      "options": [
+        "are",
+        "bets",
+        "dead",
+        "flog"
+      ],
+      "answer": "horse",
+      "item_key": "c9261a328706cb9daec6bc8ba4b36e5ef9fad6ef"
+    },
+    {
+      "id": "C2-history",
+      "type": "multiple-choice",
+      "kind": "history",
+      "level": "C2",
+      "prompt": "Which period does “hegemony” belong to?",
+      "options": [
+        "18th century",
+        "19th century",
+        "Cold War",
+        "General"
+      ],
+      "answer": "Cold War",
+      "item_key": "83bc272abfd3282bbffcbb88d77dfa56f1703dbc"
+    }
+  ],
+  "tour": [
+    {
+      "id": "home",
+      "title": "Start at home",
+      "body": "Today is your home base: choose a level, read, listen and practise.",
+      "target": "[data-eds-today]"
+    },
+    {
+      "id": "level",
+      "title": "Choose your level",
+      "body": "Start with a CEFR level, then switch any time.",
+      "target": "[data-eds-level]"
+    },
+    {
+      "id": "tabs",
+      "title": "Browse the day",
+      "body": "Read news, culture and history in both text and audio.",
+      "target": "[data-eds-tabs]"
+    },
+    {
+      "id": "phrase",
+      "title": "Learn the phrase",
+      "body": "Each level has one word, expression and history term.",
+      "target": "[data-eds-phrase]"
+    },
+    {
+      "id": "exercises",
+      "title": "Practise actively",
+      "body": "Answer three short exercises to review what you learned.",
+      "target": "[data-eds-exercises]"
+    },
+    {
+      "id": "anki",
+      "title": "Export learned items",
+      "body": "Save a phrase, then open the Anki page to send notes or download a tab-separated deck.",
+      "target": "[data-eds-anki]"
+    },
+    {
+      "id": "glossary",
+      "title": "Build your glossary",
+      "body": "Star items, export them to Anki, and keep your progress.",
+      "target": "[data-eds-glossary]"
+    }
+  ],
+  "meta": {
+    "contract_version": 2,
+    "filled": 2,
+    "total": 6,
+    "origins": {
+      "adjacent": 2
+    },
+    "source_count": 2,
+    "phrase_count": 6,
+    "glossary_count": 18,
+    "exercise_count": 18,
+    "history_periods": [],
+    "history_themes": [],
+    "search_path": "./data/en/search/2027-01-02.json"
+  }
+}
